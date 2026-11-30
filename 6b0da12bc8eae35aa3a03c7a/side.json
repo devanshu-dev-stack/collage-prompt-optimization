@@ -1,0 +1,558 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 5,
+    "wrong_viewpoint": 1,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 0,
+    "x4": 0,
+    "x5": 0,
+    "x6": 4,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 2,
+    "x12": 0,
+    "x14": 7,
+    "x15": 2
+  },
+  "examples_total": 55,
+  "examples_from_source": 42,
+  "made_up_examples": 12,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15"
+  ],
+  "concepts": 7,
+  "points_lost": 94,
+  "score": 87,
+  "instructions_score": 100,
+  "teaching_score": 90,
+  "problems": [
+    {
+      "check": "off_source_content",
+      "location": "Concept 1: The Scientific Method: Hypotheses, Laws, and Theories / block 4",
+      "lesson_text": "In everyday speech, people often use \"theory\" to mean a hunch or guess.",
+      "source_text": "not in source",
+      "reason": "The source never discusses the everyday meaning of \"theory\" or the claim that theories do not become laws; it only defines theories as well-substantiated explanations reached on a path \"from question and observation to law or hypothesis to theory\"."
+    },
+    {
+      "check": "wrong_viewpoint",
+      "location": "Concept 2: Macroscopic, Microscopic, and Symbolic Domains of Chemistry / block 1",
+      "lesson_text": "Chemistry is unique because it uses an imagined microscopic world and a specialized symbolic language to explain what we directly observe in the macroscopic world.",
+      "source_text": "one of the features that makes chemistry fascinating is the use of a domain that must be imagined to explain behavior in a domain that can be observed.",
+      "reason": "The source calls this a fascinating feature of chemistry, while the lesson turns it into a stronger claim that chemistry is unique, which the source does not make."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Identifying SI base units, power-of-ten metric prefixes, and scientific notation for quantitative measurements / block 2",
+      "lesson_text": "$$2.5 \\times 10^{-6}$$ kg is $$2.5$$ milligrams or $$2.5$$ micrograms, but in grams, microgram ($$\\mu\\text{g}$$) matches the $$10^{-6}$$ factor.",
+      "source_text": "1 gram is exactly 0.001 kilogram. ... milli m 10−3 ... micro µ 10−6",
+      "reason": "2.5 × 10^-6 kg is 2.5 × 10^-3 g, which is 2.5 milligrams, not 2.5 micrograms, so the explanation (and the keyed answer) is wrong."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 5.1: Identifying SI base units, power-of-ten metric prefixes, and scientific notation for quantitative measurements / block 2",
+      "lesson_text": "A scientist records a sample's mass as $$2.5 \\times 10^{-6}$$ kg. Which metric prefix and unit would best express this value in grams?",
+      "source_text": "not about the source",
+      "reason": "The key marks \"microgram\" correct, but the value is 2.5 mg, so the correct choice is the distractor \"milligram\" and the answer key is wrong."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 7.1: Reconstructing multi-step dimensional analysis setups using unit conversion factors for length, mass, volume, and density / block 2",
+      "lesson_text": "Density = 436 lb/ft³",
+      "source_text": "1 lb = 453.59 g ... 1 in. = 2.54 cm (exact)",
+      "reason": "7.00 g/cm³ × (1 lb/453.59 g) × (2.54 cm/1 in.)³ × (12 in./1 ft)³ = 437.0 lb/ft³, so the given solution (repeated in the rubric's Step 5) is a calculation error."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 7.2: Explaining the slopes and zero-point offsets in linear equations converting among Celsius, Fahrenheit, and Kelvin scales / block 2",
+      "lesson_text": "$$\\frac{9}{5}$$ is the slope (the ratio of the size of a Fahrenheit degree to a Celsius degree)",
+      "source_text": "The space between the two temperatures is divided into 100 equal intervals, which we call degrees. On the Fahrenheit scale ... The space between these two points on a Fahrenheit thermometer is divided into 180 equal parts (degrees).",
+      "reason": "Since 180 Fahrenheit degrees span the same range as 100 Celsius degrees, a Fahrenheit degree is 5/9 the size of a Celsius degree; 9/5 is the number of Fahrenheit degrees per Celsius degree, so the stated size ratio is inverted."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 7.2: Explaining the slopes and zero-point offsets in linear equations converting among Celsius, Fahrenheit, and Kelvin scales / block 3",
+      "lesson_text": "Ratio of Fahrenheit to Celsius degree sizes",
+      "source_text": "not about the source",
+      "reason": "The keyed answer for what 9/5 means repeats the inverted ratio (the size of a Fahrenheit degree over a Celsius degree is 5/9), so the answer key teaches a wrong idea."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 7.3: Identifying and correcting unit cancellation, significant figure, and scale-offset errors in unit and temperature conversions / block 4",
+      "lesson_text": "Step 4: rounds to three significant figures without considering the decimal precision of 273.15; correct rounding gives $$311 \\text{ K}$$.",
+      "source_text": "When adding or subtracting numbers, round the result to the same number of decimal places as the number with the least number of decimal places",
+      "reason": "By the addition rule, 37.8 °C + 273.15 must be reported to the tenths place (311.0 K, or 310.9 K without rounding the middle step, like the source's 37.0 °C → 310.2 K), so \"311 K\" repeats the three-significant-figure rounding the rubric calls an error."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Interpreting the mathematical relationship between mass, volume, and density as derived SI quantities / block 7",
+      "lesson_text": "Density is mass divided by volume: $$\\frac{52.5\\ \\text{g}}{5.0\\ \\text{cm}^3} = 10.5\\ \\text{g/cm}^3$$.",
+      "source_text": "When multiplying or dividing numbers, round the result to the same number of digits as the number with the least number of significant figures",
+      "reason": "5.0 cm³ has two significant figures, so the density should be reported as 11 g/cm³, not 10.5 g/cm³ (the ethanol answer 0.79 g/mL likewise should be 0.790 g/mL)."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 3",
+      "lesson_text": "**Elements** are pure substances that cannot be broken down into simpler substances by chemical changes.",
+      "source_text": "not about the source",
+      "reason": "Elements, compounds and mixtures are defined through \"chemical changes\" and \"physical changes\", which the lesson only defines in Concept 4 (with a brief note in the later block 5 callout)."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Macroscopic, Microscopic, and Symbolic Domains of Chemistry / block 2",
+      "lesson_text": "At the molecular level, each water molecule consists of two hydrogen atoms and one oxygen atom.",
+      "source_text": "not about the source",
+      "reason": "The card's image is a ball-and-stick model of a large ring molecule with nitrogen, sulfur and oxygen atoms, not a water molecule, and it shows nothing about how molecules are arranged in each state, so it misleads."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Macroscopic, Microscopic, and Symbolic Domains of Chemistry / block 2",
+      "lesson_text": "The chemical formula $$\\text{H}_2\\text{O}$$ represents water, while phase abbreviations denote its physical state",
+      "source_text": "not about the source",
+      "reason": "The card's image is a chalkboard of calculus and trigonometry formulas with no H2O or (s), (l), (g) symbols, so it does not show the symbolic representation of water the card describes."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 2",
+      "lesson_text": "A gaseous state containing appreciable numbers of electrically charged particles, found in stars, lightning, and plasma torches.",
+      "source_text": "not about the source",
+      "reason": "The plasma card's image shows a gas cutting torch with an ordinary yellow fuel flame, not a plasma, which can lead students to think any flame is plasma."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 2",
+      "lesson_text": "Water vapor cooling on a pot lid turns back into liquid water droplets; both gas and liquid consist of the exact same water molecules.",
+      "source_text": "not about the source",
+      "reason": "The image is a black-and-white photo of a closed pot with no visible steam or droplets, so it does not show the condensation the card explains."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.1: Distinguishing among hypotheses, scientific laws, and theories based on scientific statements and experimental observations / block 2",
+      "lesson_text": "To memorize the results for future use",
+      "source_text": "not about the source",
+      "reason": "This and \"To make the experiment more complex\" are obviously implausible reasons for repeating a test, leaving the right answer easy to spot by elimination."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.1: Distinguishing among hypotheses, scientific laws, and theories based on scientific statements and experimental observations / block 6",
+      "lesson_text": "Because changing theories is enjoyable for scientists",
+      "source_text": "not about the source",
+      "reason": "This and \"Because they want new ideas every year\" are joke-like distractors no student would pick, so the question does not test understanding."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 2.1: Classifying chemical observations, atomic-level explanations, and chemical formulas into macroscopic, microscopic, and symbolic domains / block 3",
+      "lesson_text": "What does the formula $$\\text{H}_2\\text{O}_{(l)}$$ represent in the example \"Writing $$\\text{H}_2\\text{O}_{(l)}$$\"?",
+      "source_text": "not about the source",
+      "reason": "The formula represents liquid water, yet the stem asks what it represents and keys \"Symbolic domain\", mixing up what a symbol is with what it stands for."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.2: Identifying and correcting misclassifications of chemical symbols that represent both macroscopic substances and microscopic particles / block 4",
+      "lesson_text": "Step 3: misclassifies $$\\text{H}_2\\text{O}_{(l)}$$ in a chemical equation as macroscopic; correct classification is symbolic domain, since the formula is a specialized chemical representation.",
+      "source_text": "For any in the symbolic domain, indicate whether they are symbols for a macroscopic or a microscopic feature.",
+      "reason": "The rubric grades Steps 1 and 2 by what H2O stands for but Step 3 by what kind of thing the formula is, so it never makes the key point that H2O is always a symbol that can stand for a macroscopic sample or a microscopic molecule, and it leaves out the flawed Step 4 (\"always refers to the macroscopic domain\")."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.1: Distinguishing physical properties and changes from chemical properties and changes in matter / block 2",
+      "lesson_text": "Which property of the spoon is observed when it gets warm in the tea?",
+      "source_text": "not about the source",
+      "reason": "Temperature is both a physical property and an intensive property (Concept 4 lists it as intensive), so \"Intensive property\" is also correct, and the explanation wrongly calls a \"Temperature change\" a property."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 7.1: Reconstructing multi-step dimensional analysis setups using unit conversion factors for length, mass, volume, and density / block 3",
+      "lesson_text": "After finding the density in $$\\text{g/cm}^3$$, which step comes next to reach $$\\text{lb/ft}^3$$?",
+      "source_text": "not about the source",
+      "reason": "Converting cm³ to ft³ is just as valid a next step as converting g to lb, since the order does not matter, so two options are correct."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 5.2: Interpreting the mathematical relationship between mass, volume, and density as derived SI quantities / block 5",
+      "lesson_text": "A student doubles the mass of a sample but keeps its volume the same. According to the equation, what happens to its density?",
+      "source_text": "not about the source",
+      "reason": "Right after teaching that density is intensive, the question does not say this needs a different or compressed material, so it can reinforce the misconception that adding more of a substance raises its density."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 6.1: Distinguishing exact numbers from measured quantities and applying significant figure and rounding rules in calculations / block 2",
+      "lesson_text": "Calculate $$0.6238\\text{ cm} \\times 6.6\\text{ cm}$$ and report the answer with the correct number of significant figures.",
+      "source_text": "not about the source",
+      "reason": "This is the exact worked example from Concept 6 block 3, where the answer 4.1 cm² is already shown, so students can copy it instead of applying the rule."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 6.1: Distinguishing exact numbers from measured quantities and applying significant figure and rounding rules in calculations / block 2",
+      "lesson_text": "A student records the mass of a sample as 0.01400 g. How many significant figures does this measurement contain?",
+      "source_text": "not about the source",
+      "reason": "Concept 6 block 1 already states \"0.01400 g/mL has 4 significant figures\", so the question can be answered by copying rather than applying the zero rules."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 6: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 3",
+      "lesson_text": "If it is **5 and is the last digit (or followed only by zeros)**, round up or down—whichever makes the retained digit **even**: 0.051065 rounds down to 0.05106, whereas 0.90275 rounds up to 0.9028.",
+      "source_text": "not about the source",
+      "reason": "Objective 4 asks students to apply rounding rules, but no exercise asks them to round a number (Exercise 6.1 claims to cover rounding but does not), and the addition/subtraction rule is only touched in Exercise 7.3, whose key is wrong."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: The Scientific Method: Hypotheses, Laws, and Theories / block 3",
+      "summary": "Truck gas mileage dropped because it needs a tune-up (hypothesis)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: The Scientific Method: Hypotheses, Laws, and Theories / block 3",
+      "summary": "Gas pressure directly proportional to temperature (law)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: The Scientific Method: Hypotheses, Laws, and Theories / block 3",
+      "summary": "Matter consists of tiny particles combining in specific ratios (theory)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Distinguishing among hypotheses, scientific laws, and theories based on scientific statements and experimental observations / block 1",
+      "summary": "Chemist tests metal spoon vs wooden stick in boiling water (hypothesis)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Distinguishing among hypotheses, scientific laws, and theories based on scientific statements and experimental observations / block 3",
+      "summary": "Gas pressure-temperature rule confirmed by many experiments (law)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Distinguishing among hypotheses, scientific laws, and theories based on scientific statements and experimental observations / block 5",
+      "summary": "Cell theory and germ theory of disease (theory)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Predicting how hypotheses and theories are refined or revised when new reproducible experimental data are collected / block 2",
+      "summary": "Metal forms reddish coating; tested in air, pure oxygen and no oxygen",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Macroscopic, Microscopic, and Symbolic Domains of Chemistry / block 2",
+      "summary": "Water across macroscopic, microscopic and symbolic domains",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Macroscopic, Microscopic, and Symbolic Domains of Chemistry / block 4",
+      "summary": "Bottle labeled Al vs Al atom; H2O as a glass of water or one molecule",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Classifying chemical observations, atomic-level explanations, and chemical formulas into macroscopic, microscopic, and symbolic domains / block 2",
+      "summary": "Ice melting observed, water molecules moving, writing H2O(l)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2: Identifying and correcting misclassifications of chemical symbols that represent both macroscopic substances and microscopic particles / block 2",
+      "summary": "H2O as a glass of water, a molecule diagram, and H2O(l) in an equation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 1",
+      "summary": "Astronaut's weight on the moon is one-sixth, mass unchanged",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 1",
+      "summary": "Pouring sand like a liquid; clouds as mixtures of air and droplets",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 3",
+      "summary": "Mercury(II) oxide decomposed by heat; sodium and chlorine form table salt",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 3",
+      "summary": "Italian dressing, cookies, granite; sports drink, salt water, gasoline, air",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 3",
+      "summary": "Molecules H2, O2, S8, water and glucose",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: States, Classification, and Conservation of Matter / block 5",
+      "summary": "Beer fermentation, lead-acid battery, rusting nail, baking bread dough",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Distinguishing between mass and weight and identifying physical states, atoms, and molecules in matter / block 2",
+      "summary": "Glowing gas tube that conducts electricity (plasma)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Distinguishing between mass and weight and identifying physical states, atoms, and molecules in matter / block 2",
+      "summary": "Sand and salt mixed in a beaker (heterogeneous mixture)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Distinguishing between mass and weight and identifying physical states, atoms, and molecules in matter / block 2",
+      "summary": "100 g of water evaporating in a sealed container (conservation)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Distinguishing between mass and weight and identifying physical states, atoms, and molecules in matter / block 2",
+      "summary": "Astronaut's mass vs weight on the Moon",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Classifying samples of matter as elements, compounds, homogeneous mixtures, or heterogeneous mixtures / block 2",
+      "summary": "Salt water, granite countertop, tank of oxygen gas",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.3: Applying the law of conservation of matter to predict total mass before and after physical and chemical changes / block 2",
+      "summary": "Sealed flask with 50 g water and 10 g salt dissolving (conservation)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 1",
+      "summary": "Melting wax, sugar in coffee, condensing steam, magnetizing, grinding",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 1",
+      "summary": "Iron rusts vs chromium; nitroglycerin vs neon",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 1",
+      "summary": "Burning match, rusting, cooking red meat, browning banana",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 2",
+      "summary": "Cards: melting wax, condensing steam, rusting iron, burning match",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 3",
+      "summary": "Gallon vs cup of milk (mass, volume); milk at 20 °C mixed",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 3",
+      "summary": "Drop vs pot of hot cooking oil (heat vs temperature)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Physical, Chemical, Extensive, and Intensive Properties / block 3",
+      "summary": "Gold coin and gold bar share color, melting point and density",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Distinguishing physical properties and changes from chemical properties and changes in matter / block 1",
+      "summary": "Metal spoon warming in hot tea (physical change)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1: Distinguishing physical properties and changes from chemical properties and changes in matter / block 3",
+      "summary": "Steel shovel rusting in the rain (chemical change)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2: Identifying and correcting errors when categorizing measurable properties of matter as extensive or intensive / block 2",
+      "summary": "Pure gold sample: mass, density, color",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: SI Base Units, Metric Prefixes, and Derived Quantities / block 1",
+      "summary": "Boeing 777 takeoff mass and mosquito mass in scientific notation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: SI Base Units, Metric Prefixes, and Derived Quantities / block 1",
+      "summary": "Phenobarbital 100 mg vs 100 g dose",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: SI Base Units, Metric Prefixes, and Derived Quantities / block 4",
+      "summary": "Lead cube 2.00 cm edge, 90.7 g, density 11.3 g/cm³",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Identifying SI base units, power-of-ten metric prefixes, and scientific notation for quantitative measurements / block 2",
+      "summary": "Sample mass of 2.5 × 10^-6 kg (the source's mosquito mass) in grams",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Identifying SI base units, power-of-ten metric prefixes, and scientific notation for quantitative measurements / block 2",
+      "summary": "Density of a substance with 7.9 g and 1.0 cm³",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Interpreting the mathematical relationship between mass, volume, and density as derived SI quantities / block 7",
+      "summary": "Density problems for silver, ethanol and iron using the source's tabulated densities",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+      "summary": "Counting eggs, defined units, reading a meniscus at 21.6 mL",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2",
+      "summary": "1,300 g written in exponential notation with 2, 3 or 4 significant figures",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 3",
+      "summary": "Significant-figure calculations and rounding examples (5.385 g, 65 g, 4.1 cm², 0.867 g/mL)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 4",
+      "summary": "Archery target for accuracy and precision",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 5",
+      "summary": "Three cough syrup dispensers aiming for 296 mL",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Distinguishing exact numbers from measured quantities and applying significant figure and rounding rules in calculations / block 2",
+      "summary": "Recipe with 2 eggs (counted) and 0.250 L milk (measured)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Distinguishing exact numbers from measured quantities and applying significant figure and rounding rules in calculations / block 2",
+      "summary": "Significant figures in 0.01400 g",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Distinguishing exact numbers from measured quantities and applying significant figure and rounding rules in calculations / block 2",
+      "summary": "0.6238 cm × 6.6 cm with significant figures",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Distinguishing exact numbers from measured quantities and applying significant figure and rounding rules in calculations / block 2",
+      "summary": "Three cough syrup machines evaluated for accuracy and precision",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Evaluating repeated experimental measurements and reported digits to determine accuracy, precision, and measurement uncertainty / block 2",
+      "summary": "50.0 mL dispenser with five readings around 48.8 mL",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 7: Dimensional Analysis and Temperature Scale Conversions / block 1",
+      "summary": "Competition frisbee 125 g converted to ounces",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Dimensional Analysis and Temperature Scale Conversions / block 1",
+      "summary": "Antifreeze density from 4.00 qt weighing 9.26 lb",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Dimensional Analysis and Temperature Scale Conversions / block 3",
+      "summary": "Body temperature 37.0 °C converted to K and °F",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1: Reconstructing multi-step dimensional analysis setups using unit conversion factors for length, mass, volume, and density / block 2",
+      "summary": "Metal block 350 g and 50.0 cm³ converted to density in lb/ft³",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.2: Explaining the slopes and zero-point offsets in linear equations converting among Celsius, Fahrenheit, and Kelvin scales / block 7",
+      "summary": "Converting 20.0 °C, 77.0 °F and -10.0 °C between scales",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.3: Identifying and correcting unit cancellation, significant figure, and scale-offset errors in unit and temperature conversions / block 2",
+      "summary": "Body temperature of 100.0 °F converted to kelvins",
+      "from_source": false,
+      "source_had_one": true
+    }
+  ]
+}

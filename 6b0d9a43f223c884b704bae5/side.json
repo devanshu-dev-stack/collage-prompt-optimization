@@ -1,0 +1,575 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 7,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 1,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 1,
+    "x9": 1,
+    "x10": 0,
+    "x11": 2,
+    "x12": 0,
+    "x14": 10,
+    "x15": 2
+  },
+  "examples_total": 52,
+  "examples_from_source": 40,
+  "made_up_examples": 12,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15"
+  ],
+  "concepts": 6,
+  "points_lost": 106,
+  "score": 82,
+  "instructions_score": 100,
+  "teaching_score": 85,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Reconstructing unit conversion steps in multi-step dimensional analysis problems / block 2 and block 3",
+      "lesson_text": "to get 0.96 lb/qt, because 1 qt = 946.35 mL.",
+      "source_text": "1 lb = 453.59 g; 1 L = 1.0567 qt; 1 L = 1,000 mL",
+      "reason": "The arithmetic is wrong: 0.0020 lb/mL x 946.35 mL/qt = 1.9 lb/qt (455 g in 500 mL is about 1.90 lb/qt), so the stated solution 0.96 lb/qt, used in the Situation, the quiz and the rubric, is off by about a factor of two (it matches 0.91 x 1.0567, a wrong factor)."
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 4: Measurements, SI Units, and Derived Quantities / block 5",
+      "lesson_text": "Substances less dense than water (1.0 g/cm³), such as ice and ethanol, float on water.",
+      "source_text": "not in source",
+      "reason": "Ethanol mixes completely with water, so it does not float on water; only ice is a correct example here."
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 4: Measurements, SI Units, and Derived Quantities / block 5",
+      "lesson_text": "Most common liquids and solids have densities ranging from about 0.8 g/cm³ to 19.3 g/cm³.",
+      "source_text": "most liquids and solids have densities that range from about 0.7 g/cm3 (the density of gasoline) to 19 g/cm3 (the density of gold)",
+      "reason": "The lesson moves the low end of the range to 0.8 g/cm³, contradicting the source's 0.7 g/cm³ (gasoline); the source's own table also lists oak at 0.60-0.90 g/cm³."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.1: Distinguishing between physical and chemical properties and changes of matter / block 1",
+      "lesson_text": "After cooling, the liquid wax solidifies again, returning to its original shape and appearance.",
+      "source_text": "Wax undergoes a physical change when solid wax is heated and forms liquid wax.",
+      "reason": "Wax melted in a dish hardens in the shape of the dish, not its original shape, and the same text says it turns into a clear liquid while its color stays unchanged, which contradicts itself."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.3: Distinguishing between mass and weight and identifying atoms and molecules / block 2",
+      "lesson_text": "Which sample is a compound made of molecules with different atoms joined by chemical bonds?",
+      "source_text": "Free sodium, an element that is a soft, shiny, metallic solid, and free chlorine, an element that is a yellow-green gas, combine to form sodium chloride (table salt), a compound that is a white, crystalline solid.",
+      "reason": "The keyed answer is table salt, but sodium chloride is an ionic compound made of ions in a crystal, not of molecules, so the question teaches a well-known error."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Understanding the linear relationships among the Celsius, Fahrenheit, and Kelvin temperature scales / block 2",
+      "lesson_text": "The number 32 is a unitless constant that shifts the zero point, since 0 °C equals 32 °F.",
+      "source_text": "An abbreviated form of this equation that omits the measurement units is:",
+      "reason": "In the source's full equation the factor is 9 °F per 5 °C and the intercept is 32 °F; the short form only leaves the units out, so calling 9, 5 and 32 unitless is wrong and clashes with the lesson's own rule that units follow the numbers."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.3: Performing unit conversions and temperature calculations using dimensional analysis and conversion equations / block 2",
+      "lesson_text": "100 \\(^\\circ\\text{C}\\)",
+      "source_text": "In cases where only the decimal-formatted number is available, it is prudent to assume that all trailing zeros are not significant.",
+      "reason": "The question asks for the correct number of significant figures; 212 °F has three, but the key '100 °C' reads as one significant figure under the rule the lesson itself teaches (it should be 100. °C or 1.00 x 10² °C)."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 4",
+      "lesson_text": "link: Pure Substances -> Elements",
+      "source_text": "not about the source",
+      "reason": "The mind map (and block 3's definition of an atom as 'the smallest particle of an element') uses pure substance, element, compound, homogeneous and heterogeneous mixture before any block defines them; the definitions only come in the block 5 callout."
+    },
+    {
+      "check": "x8",
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 5",
+      "lesson_text": "Pure substances have a constant composition: elements cannot be broken down chemically, while compounds can only be separated into simpler substances by chemical changes.",
+      "source_text": "not about the source",
+      "reason": "Classifying matter is a main learning objective, yet it gets only a mind map and a two-sentence closing callout (with no definition of a compound as two or more elements), less room than side points such as sand, clouds and plasma."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 6: Dimensional Analysis and Temperature Conversions / block 5",
+      "lesson_text": "The official SI unit of temperature. Water freezes at 273.15 K and boils at 373.15 K. No degree symbol is used, and 0 K is absolute zero.",
+      "source_text": "not about the source",
+      "reason": "The cards explain again the kelvin facts already given in Concept 4 block 1 and the 100 and 180 degree spans just given in block 4, instead of pointing back to them."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Dimensional Analysis and Temperature Conversions / block 4",
+      "lesson_text": "Because of this, converting between them requires a linear equation of the form $$y = mx + b$$ rather than simple multiplication:",
+      "source_text": "The linear equation relating Celsius and Fahrenheit temperatures is easily derived from the two temperatures used to define each scale.",
+      "reason": "The text jumps from '100 vs 180 degrees' to the 9/5 and +32 equation without showing that 9/5 = 180/100 is the slope and 32 °F is the value at 0 °C, a step the source works through."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: The Scientific Method and Domains of Chemistry / block 4",
+      "lesson_text": "Individual water molecules, atoms, and subatomic particles that cannot be seen directly and explain how water behaves.",
+      "source_text": "most of the subjects in the microscopic domain of chemistry are too small to be seen even with the most advanced microscopes and may only be pictured in the mind.",
+      "reason": "The block promises water in each domain, but the microscopic card shows a light microscope (suggesting molecules can be seen with one) and the symbolic card shows a chalkboard of calculus, not H2O or (s), (l), (g)."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 5",
+      "lesson_text": "A quality control chemist tests three machines meant to dispense 296 mL (10 oz) of cough syrup across five trials each.",
+      "source_text": "not about the source",
+      "reason": "The three images are stock photos of blank archery targets and kayak paddles; they show no data or arrow groupings, so they do not help students see precise versus accurate results."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Dimensional Analysis and Temperature Conversions / block 5",
+      "lesson_text": "Kelvin (K)",
+      "source_text": "not about the source",
+      "reason": "The kelvin card's image is a smoking grill, unrelated to the kelvin scale or absolute zero, while the other two cards show thermometers."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2 and block 3",
+      "lesson_text": "Rules for Identifying Significant Zeros",
+      "source_text": "not about the source",
+      "reason": "The rules for zeros, the addition and subtraction rule and the round-to-even rule are taught, but no exercise asks students to count significant figures in a number with zeros, add or subtract measurements, or round a 5; the only counting question (6.723 g) has no zeros."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 1.2: Classifying chemical descriptions and phenomena across the macroscopic, microscopic, and symbolic domains / block 3",
+      "lesson_text": "When a student observes ice melting in a glass and measures the temperature change, which domain of chemistry are they applying?",
+      "source_text": "not about the source",
+      "reason": "The cards just above state each answer ('Observing ice cubes melting into liquid water is a macroscopic phenomenon', and so on), so questions 1-3 can be answered by copying rather than classifying."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 2.2: Classifying matter by physical state and composition as elements, compounds, homogeneous mixtures, or heterogeneous mixtures / block 3",
+      "lesson_text": "The air inside a balloon is best classified as which type of matter?",
+      "source_text": "not about the source",
+      "reason": "The cards just above already say 'Air is a homogeneous mixture', 'Table salt is a compound' and 'Italian salad dressing is a heterogeneous mixture', so questions 1-3 test copying, not classifying."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.2: Classifying chemical descriptions and phenomena across the macroscopic, microscopic, and symbolic domains / block 3",
+      "lesson_text": "Microscopic-symbolic domain",
+      "source_text": "not about the source",
+      "reason": "Distractors such as 'Microscopic-symbolic domain', 'Macroscopic-symbolic domain' and 'Macroscopic-microscopic domain' are not real categories, so they are obviously wrong."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 2.2: Classifying matter by physical state and composition as elements, compounds, homogeneous mixtures, or heterogeneous mixtures / block 3",
+      "lesson_text": "homogeneous mixture compound",
+      "source_text": "not about the source",
+      "reason": "Options that pair 'mixture' with 'compound' contradict themselves, and the stem's 'atoms bonded together' gives the answer away."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 2.3: Distinguishing between mass and weight and identifying atoms and molecules / block 2",
+      "lesson_text": "Mass stays",
+      "source_text": "not about the source",
+      "reason": "The question asks which property 'stays exactly the same' and only the correct option says 'stays' while all others say 'changes', so the wording gives the answer away."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.1: Distinguishing between physical and chemical properties and changes of matter / block 2",
+      "lesson_text": "Which property of wax is demonstrated by its ability to melt and then solidify again without changing its composition?",
+      "source_text": "not about the source",
+      "reason": "Melting point is both a physical and an intensive property, so 'Intensive property' is also a correct choice."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.1: Distinguishing between physical and chemical properties and changes of matter / block 4",
+      "lesson_text": "Which property of iron is shown when it reacts with oxygen and water to form rust?",
+      "source_text": "not about the source",
+      "reason": "The lesson's own table classes flammability, a chemical property, as intensive, so 'Intensive property' is also defensible here."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.1: Identifying the components of a measurement, selecting SI base units, and applying metric prefixes / block 2",
+      "lesson_text": "Uncertainty (how reliable)",
+      "source_text": "not about the source",
+      "reason": "The option repeats 'reliable' from the stem ('best shows the reliability'), giving the answer away."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.1: Identifying the components of a measurement, selecting SI base units, and applying metric prefixes / block 2",
+      "lesson_text": "A laboratory thermometer reads $$273.15$$ K. Which SI base unit is used to express this temperature?",
+      "source_text": "not about the source",
+      "reason": "The stem already shows 'K' and the other options are not temperature units, so the question gives the answer away."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.2: Interpreting the mass-to-volume relationship in density and derived SI units / block 3",
+      "lesson_text": "What does the variable $$V$$ stand for in the equation?",
+      "source_text": "not about the source",
+      "reason": "Both 'volume, L' and 'volume, cm³' are correct, since the lesson taught the liter as a common volume unit."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.1: Reconstructing unit conversion steps in multi-step dimensional analysis problems / block 3",
+      "lesson_text": "Convert both units together",
+      "source_text": "not about the source",
+      "reason": "The lesson's own rubric for question 5 says the next step after finding g/mL is to convert grams to pounds, so 'Convert grams to pounds' is also correct by its key."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.3: Performing unit conversions and temperature calculations using dimensional analysis and conversion equations / block 2",
+      "lesson_text": "$$2.50\\text{ m} \\times \\frac{1\\text{ in.}}{2.54\\text{ cm}} \\times \\frac{100\\text{ cm}}{1\\text{ m}}$$",
+      "source_text": "not about the source",
+      "reason": "This option also cancels m and cm and gives inches (the order of factors in a product does not matter), so the question has two correct answers."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.1: Applying the law of conservation of matter to physical and chemical changes / block 2",
+      "lesson_text": "The student then heats the beaker until all the water boils away, leaving only the empty beaker.",
+      "source_text": "not about the source",
+      "reason": "Saying the water boils away 'leaving only the empty beaker' feeds the misconception that boiled water is gone and clashes with 'no vapor escapes', so the setup muddles the very idea it should correct."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 5.1: Applying significant figure and rounding rules to measurements and arithmetic calculations / block 3",
+      "lesson_text": "round the answer to one decimal place: density = 1.5 g/mL.",
+      "source_text": "not about the source",
+      "reason": "The wrong decimal-place rule gives the same 1.5 g/mL as the correct significant-figure rule, so students never see why the misconception matters, and the rubric also calls keeping calculator digits in Step 2 an error although the lesson shows full calculator values before rounding."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: The Scientific Method and Domains of Chemistry / block 3",
+      "summary": "Water as liquid, ice and gas (macroscopic), H2O molecules and attractions (microscopic), H2O and (s)/(l)/(g) (symbolic)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: The Scientific Method and Domains of Chemistry / block 4",
+      "summary": "Water in oceans, icebergs and clouds across the three domains",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Differentiating among observations, hypotheses, scientific laws, and scientific theories / block 1",
+      "summary": "Student tests a metal strip rusting in dry vs moist air to show observation and experiment",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Differentiating among observations, hypotheses, scientific laws, and scientific theories / block 3",
+      "summary": "Repeated mass measurements in reactions summarized as the law of conservation of matter",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Classifying chemical descriptions and phenomena across the macroscopic, microscopic, and symbolic domains / block 2",
+      "summary": "Ice melting, water molecule structure, H2O formula as the three domains",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 1",
+      "summary": "Astronaut on the Moon: same mass, one-sixth weight",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 1",
+      "summary": "Sand pouring like a liquid; clouds as mixtures of air and water particles",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 3",
+      "summary": "Brewing (sugar to ethanol and CO2) and lead-acid car battery conserve mass",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 3",
+      "summary": "Molecules H2, O2, P4, S8, H2O, CO2 and glucose",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 4",
+      "summary": "Gold, oxygen, water, table salt, sports drink, air, Italian dressing, granite in the classification map",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Phases, Conservation, and Classification of Matter / block 5",
+      "summary": "Salt water (homogeneous) and chocolate chip cookies (heterogeneous)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Applying the law of conservation of matter to physical and chemical changes / block 2",
+      "summary": "Covered beaker of 100 g water boiled on a balance (total 150 g)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2: Classifying matter by physical state and composition as elements, compounds, homogeneous mixtures, or heterogeneous mixtures / block 2",
+      "summary": "Air in a balloon, table salt, Italian salad dressing classified",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.3: Distinguishing between mass and weight and identifying atoms and molecules / block 2, question 1",
+      "summary": "A rock taken from Earth to the Moon keeps its mass",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.3: Distinguishing between mass and weight and identifying atoms and molecules / block 2, question 5",
+      "summary": "Water evaporating from a puddle and conservation of matter",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 1",
+      "summary": "Physical changes: melting wax, sugar in coffee, condensing steam, magnetizing metal, grinding",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 1",
+      "summary": "Chemical properties: iron rusts but chromium does not; nitroglycerin explodes, neon unreactive",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 1",
+      "summary": "Chemical changes: rusting, burning a match, copper with nitric acid, cooking meat, browning banana",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 2",
+      "summary": "Cards: melting wax, steam on a pot lid, rusting iron, burning match",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 3",
+      "summary": "Gallon vs cup of milk at 20 °C (extensive vs intensive)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 3",
+      "summary": "Drop vs pot of hot cooking oil (temperature vs heat)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Physical and Chemical Properties and Changes / block 5",
+      "summary": "NFPA 704 hazard diamond on chemical containers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Distinguishing between physical and chemical properties and changes of matter / block 1",
+      "summary": "Wax heated in a metal dish melts and resolidifies",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Distinguishing between physical and chemical properties and changes of matter / block 3",
+      "summary": "Iron shovel left outside rusts",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Categorizing measurable properties of matter as extensive or intensive / block 2",
+      "summary": "Classifying mass, temperature and density of a cooking oil sample",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Measurements, SI Units, and Derived Quantities / block 1",
+      "summary": "Airliner 2.98 x 10^5 kg and mosquito 2.5 x 10^-6 kg in scientific notation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Measurements, SI Units, and Derived Quantities / block 1",
+      "summary": "Phenobarbital dose '100' without units: mg vs g",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Measurements, SI Units, and Derived Quantities / block 3",
+      "summary": "Gold (19.3 g/cm³) vs lead-filled counterfeit (11.3 g/cm³)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Measurements, SI Units, and Derived Quantities / block 4",
+      "summary": "Lead cube 2.00 cm, 90.7 g, density 11.3 g/cm³",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Identifying the components of a measurement, selecting SI base units, and applying metric prefixes / block 2, question 1",
+      "summary": "Copper block 89.5 g and 10.0 cm³ reported as 8.95 g/cm³",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1: Identifying the components of a measurement, selecting SI base units, and applying metric prefixes / block 2, question 4",
+      "summary": "Iron cube 39.5 g, 5.0 cm³, density 7.9 g/cm³",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1: Identifying the components of a measurement, selecting SI base units, and applying metric prefixes / block 2, question 5",
+      "summary": "Nurse giving 2 mL with a syringe marked in cm³ (cc)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2: Interpreting the mass-to-volume relationship in density and derived SI units / block 7, question 1",
+      "summary": "Lead cube 90.7 g, 8.00 cm³, density 11.3 g/cm³",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2: Interpreting the mass-to-volume relationship in density and derived SI units / block 7, question 2",
+      "summary": "Ethanol sample 39.5 g at 0.79 g/cm³, volume 50 cm³",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+      "summary": "Counting eggs in a carton; defined conversions 1 ft = 12 in., 1 in. = 2.54 cm",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+      "summary": "Graduated cylinder read as 21.6 mL; quarter weighed as 6.72 g and 6.723 g",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2",
+      "summary": "Zeros in 70.607 mL, 0.00832407 mL, 55.0 g, 1,300 g",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 3",
+      "summary": "1.0023 g + 4.383 g, 486 g - 421.23 g, 0.6238 cm x 6.6 cm, 421.23 g / 486 mL; rounding 6.8752, 0.051065, 0.90275",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 4",
+      "summary": "120 lb on a scale read to the nearest pound",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 5",
+      "summary": "Three cough syrup dispensers tested against 296 mL",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Applying significant figure and rounding rules to measurements and arithmetic calculations / block 2",
+      "summary": "Liquid sample 12.40 g and 8.2 mL, density with significant figures",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Distinguishing exact numbers from measured quantities and evaluating data sets for accuracy and precision / block 2, question 1",
+      "summary": "Syrup dispenser readings 283.3-284.1 mL vs 296 mL",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Distinguishing exact numbers from measured quantities and evaluating data sets for accuracy and precision / block 2, question 3",
+      "summary": "Coin weighed at 6.723 g",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Dimensional Analysis and Temperature Conversions / block 1",
+      "summary": "Basketball vertical jump 34 in. converted to 86 cm",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Dimensional Analysis and Temperature Conversions / block 1",
+      "summary": "Antifreeze 4.00 qt weighing 9.26 lb, density 1.11 g/mL",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Dimensional Analysis and Temperature Conversions / block 4",
+      "summary": "Body temperature 37.0 °C to 310.2 K and 98.6 °F",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Reconstructing unit conversion steps in multi-step dimensional analysis problems / block 2",
+      "summary": "Cooking oil 455 g in 500 mL converted to lb/qt",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.2: Understanding the linear relationships among the Celsius, Fahrenheit, and Kelvin temperature scales / block 7, question 1",
+      "summary": "Laboratory sample at 20.0 °C converted to °F",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.2: Understanding the linear relationships among the Celsius, Fahrenheit, and Kelvin temperature scales / block 7, question 2",
+      "summary": "Weather report 77.0 °F converted to °C",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.2: Understanding the linear relationships among the Celsius, Fahrenheit, and Kelvin temperature scales / block 7, question 3",
+      "summary": "0 °C as 32 °F and 273.15 K",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3: Performing unit conversions and temperature calculations using dimensional analysis and conversion equations / block 2, question 1",
+      "summary": "Wire 2.50 m long converted to inches",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.3: Performing unit conversions and temperature calculations using dimensional analysis and conversion equations / block 2, question 3",
+      "summary": "212 °F (boiling water) converted to °C",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ]
+}
