@@ -13,7 +13,7 @@ from pathlib import Path
 from runner.api_client import CollageClient
 from runner.assessment_flow import run_assessment_case
 from runner.assessment_models import AssessmentRunResult, AssessmentStep
-from runner.constants import DEFAULT_OUTPUT_DIR, RESULT_FILE_NAME, SUMMATIVE_PAGE_PATH
+from runner.constants import ASSESSMENT_FILE_NAME, DEFAULT_OUTPUT_DIR, RESULT_FILE_NAME, SUMMATIVE_PAGE_PATH
 from runner.course_setup import find_or_create_course
 from runner.errors import RunnerInputError, RunnerStepError
 from runner.loaders import find_case_dirs, load_assessment, load_case
@@ -33,8 +33,12 @@ def parse_args() -> argparse.Namespace:
 def run(args: argparse.Namespace) -> int:
     target = resolve_target(args.target)
     email, password = teacher_login()
-    case_dirs = [(REPO_ROOT / c).resolve() for c in args.case] or find_case_dirs(REPO_ROOT)
-    cases = [(case_dir, load_case(REPO_ROOT, case_dir), load_assessment(REPO_ROOT, case_dir)) for case_dir in case_dirs]
+    # Some lesson cases have no assessment settings; "all" means every case that has them.
+    case_dirs = [(REPO_ROOT / c).resolve() for c in args.case] or [
+        d for d in find_case_dirs(REPO_ROOT) if (d / ASSESSMENT_FILE_NAME).is_file()]
+    loaded = [(case_dir, load_case(REPO_ROOT, case_dir), load_assessment(REPO_ROOT, case_dir)) for case_dir in case_dirs]
+    # An imported case is a teacher's finished assessment, judged as it is, so nothing is generated for it.
+    cases = [item for item in loaded if not item[2].imported]
     if not cases:
         raise RunnerInputError("No test cases found.")
     run_name = args.run_name or f"assessment-{target.name}-{datetime.now(UTC).strftime(RUN_STAMP_FORMAT)}"

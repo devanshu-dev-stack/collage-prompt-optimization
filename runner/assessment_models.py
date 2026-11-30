@@ -44,12 +44,17 @@ class QuestionSpec(BaseModel):
 
 
 class AssessmentCase(BaseModel):
-    """test-set/<case>/assessment.yaml: the same objectives and question mix for every run."""
+    """test-set/<case>/assessment.yaml: the same objectives and question mix for every run.
+
+    An imported case (imported: true) is an assessment a teacher imported from a question sheet and
+    then edited. It is judged as it is, never generated, so it has no objectives or question mix.
+    """
 
     model_config = ConfigDict(extra="forbid")
 
-    objectives: list[str] = Field(min_length=1)
-    questions: list[QuestionSpec] = Field(min_length=1)
+    imported: bool = False
+    objectives: list[str] = Field(default_factory=list)
+    questions: list[QuestionSpec] = Field(default_factory=list)
     custom_instructions: Optional[str] = None
 
     @property
@@ -57,7 +62,13 @@ class AssessmentCase(BaseModel):
         return sum(spec.quantity for spec in self.questions)
 
     @model_validator(mode="after")
-    def _within_limit(self) -> "AssessmentCase":
+    def _settings_fit_kind(self) -> "AssessmentCase":
+        if self.imported:
+            if self.objectives or self.questions or self.custom_instructions:
+                raise ValueError("An imported case has no objectives, question mix or custom instructions.")
+            return self
+        if not self.objectives or not self.questions:
+            raise ValueError("Give at least one objective and one question type.")
         if self.question_count > MAX_SUMMATIVE_QUESTIONS:
             raise ValueError(f"At most {MAX_SUMMATIVE_QUESTIONS} questions in one assessment.")
         return self
