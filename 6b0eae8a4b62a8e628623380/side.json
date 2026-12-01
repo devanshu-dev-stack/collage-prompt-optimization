@@ -1,0 +1,632 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 2,
+    "misattributed_quote": 0,
+    "factual_error": 1,
+    "wrong_viewpoint": 2,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 12,
+    "x1": 3,
+    "x2": 1,
+    "x3": 1,
+    "x4": 1,
+    "x5": 0,
+    "x6": 1,
+    "x7": 2,
+    "x8": 1,
+    "x9": 1,
+    "x10": 1,
+    "x11": 3,
+    "x12": 0,
+    "x14": 4,
+    "x15": 1
+  },
+  "examples_total": 51,
+  "examples_from_source": 27,
+  "made_up_examples": 20,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15"
+  ],
+  "concepts": 7,
+  "points_lost": 89,
+  "score": 87,
+  "instructions_score": 40,
+  "teaching_score": 89,
+  "problems": [
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Situated Learning and the Six-Touchpoint Learning Ecosystem / block 1",
+      "lesson_text": "## One Learner, Three Ecosystems",
+      "source_text": "Tessa and Dock: from last week’s map to your own context, and what the capstone asks of you",
+      "reason": "The requested Tessa and Dock part, which should come right after the opening prompt, is missing; the lesson jumps straight from the opening reflection to Priya."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Navigating the Spectrum of Visible and Invisible AI in Learning Environments / block 1",
+      "lesson_text": "To make sense of what is already operating in a learning ecosystem, it helps to map AI along a spectrum from **most visible** to **least visible**:",
+      "source_text": "Visible and Invisible AI (Compass webpage): the AI people see and the AI that works in the background.",
+      "reason": "The flow asks for Visible and Invisible AI near the start, before Priya's cases, but the lesson teaches it as the very last concept."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Situated Learning and the Six-Touchpoint Learning Ecosystem / block 1",
+      "lesson_text": "it requires designing opportunities for **deliberate practice**, **legitimate participation**, and **relational knowledge**.",
+      "source_text": "Opportunities to learn: practice, participation, and relationships",
+      "reason": "The requested part on opportunities to learn gets only this passing phrase, with no section or prompt asking learners to look at practice, participation and relationships for a learner."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Thinking routine: Digital Habits Checkup (Project Zero), used to look closely at the technology in one learner’s day before mapping it.",
+      "reason": "The Digital Habits Checkup thinking routine and its link are left out."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Exercise 1.2: Mapping a learner's six-touchpoint ecology to evaluate where AI acts as connective tissue versus replacing human relationships / block 3",
+      "lesson_text": "Describe, in your own words, how all three examples illustrate the role of AI in supporting or limiting situated learning within a six-touchpoint learning ecosystem.",
+      "source_text": "Activity: map the AI in one learner’s life, seen and hidden, across home, school, and work. Mark where AI connects them to people and where it stands in for people.",
+      "reason": "The mapping activity is replaced by questions about three ready-made examples; learners never map the AI in one learner's life across home, school and work."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Recap: the six questions",
+      "reason": "The requested recap of the six questions is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Capstone Brief and Scoping Guide, plus a worked scoping example.",
+      "reason": "There is no Capstone Brief, no Scoping Guide and no worked scoping example."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Activity: scope your capstone with the six questions",
+      "reason": "The capstone scoping activity is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Knowledge check covering this week’s ideas, with a few items from Week 1",
+      "reason": "There is no end-of-week knowledge check and no Week 1 items; only per-concept exercises appear."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Capstone scope: submit the scoped capstone (the Week 2 capstone step).",
+      "reason": "The final capstone submission step is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Learning objectives; Concepts 2 to 6",
+      "lesson_text": "objective[3]: Explain how cultural context, neurobiological development, executive function, reconstructive memory, and motivational factors (such as self-efficacy, mastery goals, and social identity) interact to shape learning across the life span.",
+      "source_text": "Focus primarily on the slides, with the other two sources being additional information to fill in any gaps or as “fun facts”.",
+      "reason": "Five of the seven concepts and three of the five objectives are built on How People Learn II, so the lesson is built mainly on a supporting source instead of the slides."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Exercise 4.2: Predicting the effects of stereotype threat and cultural self-construals on persistence and justifying belonging-centered interventions / block 2",
+      "lesson_text": "A college student, Maya, is the only woman of color in her advanced statistics seminar.",
+      "source_text": "This is for an educational audience, so make sure all exercises have relevant examples to education leaders, such as L&D leaders or district leaders in schools.",
+      "reason": "This exercise's scenario is about one student and her instructor, with no role or decision for an education leader."
+    },
+    {
+      "check": "off_source_content",
+      "location": "Concept 1: Situated Learning and the Six-Touchpoint Learning Ecosystem / block 3",
+      "lesson_text": "Adapted from workforce ecology studies (e.g., apprentices Nelson and Carlos) to K-12 and L&D contexts.",
+      "source_text": "Two apprentices from our study. Each box is a source of learning; each line, how they reach it.",
+      "reason": "The source text does not name the two apprentices, so the names Nelson and Carlos are not in the source."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 7.1: Classifying AI applications across the nine-point visible-to-invisible spectrum to analyze impacts on learner agency and awareness / block 3",
+      "lesson_text": "Priya, a junior analyst, receives automated feedback on her writing from an AI system that suggests edits and scores her drafts.",
+      "source_text": "Priya: seven years in financial services consulting, just staffed on a healthcare transformation project.",
+      "reason": "The lesson reuses the source's learner Priya but makes her a junior analyst in new-hire onboarding, which contradicts the source's experienced consultant."
+    },
+    {
+      "check": "wrong_viewpoint",
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 3",
+      "lesson_text": "Design complex problem-solving tasks that allow adults to draw on broader integrative networks rather than relying solely on rapid, isolated recall.",
+      "source_text": "Although changes in brain structures have not been directly linked to learning throughout the life span, we note several points from this research.",
+      "reason": "The table turns brain-imaging models of aging into direct training design rules, while the source warns that these brain changes have not been directly linked to learning."
+    },
+    {
+      "check": "wrong_viewpoint",
+      "location": "Concept 3: Cognitive Architecture: Executive Function, Self-Regulation, and Reconstructive Memory / block 1",
+      "lesson_text": "Research indicates that executive function—demonstrated by behaviors such as paying attention and following rules—is often a stronger predictor of school readiness and academic achievement than general intelligence.",
+      "source_text": "recent research suggests that executive function (indicated by behaviors such as paying attention and following rules, for example) may be a better predictor of school readiness and academic achievement than general intelligence is",
+      "reason": "The source's cautious 'may be' becomes a firm 'is often', overstating the evidence in a course that asks learners to appraise evidence."
+    },
+    {
+      "check": "inexact_quote",
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 1",
+      "lesson_text": "praising *ability* (\"You're so smart\")",
+      "source_text": "Some students were praised for their ability (“well done for being so smart”)",
+      "reason": "The quoted ability praise from the Mueller and Dweck study has its words changed."
+    },
+    {
+      "check": "inexact_quote",
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 1",
+      "lesson_text": "praising *effort and strategy* (\"You worked hard on that approach\")",
+      "source_text": "others for their effort (“well done for working so hard”)",
+      "reason": "The quoted effort praise from the study is reworded, and the study praised effort only, not strategy."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 3",
+      "lesson_text": "Reduce extraneous cognitive load in workplace training by providing clear structure, step-by-step scaffolding, and self-paced navigation.",
+      "source_text": "not about the source",
+      "reason": "Extraneous cognitive load is used here but only explained much later, through Mayer's principles in Concept 6."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 2",
+      "lesson_text": "misses retrieval-induced network strengthening",
+      "source_text": "not about the source",
+      "reason": "Retrieval and its strengthening effect are used here before retrieval practice is taught in Concept 5."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 6: Aligning Digital Technology Affordances with Learning Goals and Universal Design / block 2",
+      "lesson_text": "Targets the learner's zone of proximal development; high cost to build and integrate.",
+      "source_text": "not about the source",
+      "reason": "The zone of proximal development is never defined anywhere in the lesson."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 7: Navigating the Spectrum of Visible and Invisible AI in Learning Environments / block 1",
+      "lesson_text": "Before evaluating any new educational technology, try a quick audit: **list every AI system you—or a learner in your district or organization—encountered today, both seen and hidden.**",
+      "source_text": "not about the source",
+      "reason": "This repeats the opening reflection from Concept 1, block 1 as if it were new, instead of pointing back to it."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 3",
+      "lesson_text": "Older adults recruit prefrontal regions bilaterally (both hemispheres) on tasks where younger adults recruit unilaterally, supporting better performance.",
+      "source_text": "not about the source",
+      "reason": "The table jumps from brain-activation findings like this one to design rules in the next column with no reasoning that links them."
+    },
+    {
+      "check": "x4",
+      "location": "Concept 5: Evidence-Based Learning Strategies and Asset-Based Instructional Design / block 3",
+      "lesson_text": "**Evidence-Centered Design (ECD):** A rigorous assessment framework built around three reciprocal components: the **claim space** (exactly what knowledge and skills we want to infer), **evidence** (what observations confirm those claims and how to interpret them), and **tasks** (the activities designed to elicit that evidence).",
+      "source_text": "not about the source",
+      "reason": "Evidence-centered design is explained only in abstract terms; no example shows a claim, its evidence and a task for one real assessment."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 4",
+      "lesson_text": "Self-Determination -> Effort Praise",
+      "source_text": "not about the source",
+      "reason": "The mind map puts effort praise under self-determination and future identities under mindsets and goals, groupings the text never makes, so it can mislead."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / blocks 1-4",
+      "lesson_text": "Cultural Context, Neurobiology, and Lifelong Brain Adaptation",
+      "source_text": "not about the source",
+      "reason": "One concept holds race and ethnicity, brain growth, neural recycling, sleep, nutrition, lead, exercise, aging models and research samples, with little link between them or to this week's ecosystem topic."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 5: Evidence-Based Learning Strategies and Asset-Based Instructional Design / blocks 1-5",
+      "lesson_text": "Evidence-Based Learning Strategies and Asset-Based Instructional Design",
+      "source_text": "not about the source",
+      "reason": "Retention strategies, explanation strategies, asset-based design, discipline-specific inquiry and assessment design are packed into one concept with no clear thread."
+    },
+    {
+      "check": "x8",
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 2",
+      "lesson_text": "early care and social factors account for over 40% of IQ variance compared with 1% to 4% for lead",
+      "source_text": "not about the source",
+      "reason": "Minor details such as lead exposure, iron deficiency and aging-brain models get more space than the learning-ecosystem ideas that this week is about."
+    },
+    {
+      "check": "x9",
+      "location": "Exercise 7.1: Classifying AI applications across the nine-point visible-to-invisible spectrum to analyze impacts on learner agency and awareness / block 2",
+      "lesson_text": "What distinguishes the AI tools Maya chooses from those she simply encounters?",
+      "source_text": "not about the source",
+      "reason": "Objective 2 asks learners to classify the nine forms of AI, but no exercise asks them to place a case in talking, making, helping, judging, sorting and so on; they only sort visible from hidden."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 2.1: Predicting how cultural practices, physical well-being, and social-emotional contexts shape neural tuning, synaptic pruning, and lifelong brain adaptation / block 2",
+      "lesson_text": "For each school, predict how the combination of cultural practices, social relationships, and physical context is likely to shape students' neural tuning, motivation, and long-term math learning.",
+      "source_text": "not about the source",
+      "reason": "Learners must predict effects on motivation, which the lesson does not teach until Concept 4."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 3.2: Applying principles of working memory, consolidation, and metacognitive monitoring to diagnose learning bottlenecks in school and workplace settings / block 2",
+      "lesson_text": "What is the term for a learner's awareness and regulation of their own thinking processes?",
+      "source_text": "not about the source",
+      "reason": "This item, and the next one on solving 23 + 47 in your head, only ask learners to recall a term, while the exercise and objectives call for diagnosing and applying."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 6.1: Evaluating digital learning tools against the eight technological affordances, Mayer's multimedia principles, and Universal Design for Learning / block 2",
+      "lesson_text": "What is the term for a feature of a digital tool that enables a specific kind of learner interaction, such as adaptivity or feedback?",
+      "source_text": "not about the source",
+      "reason": "This item and the Segmenting item after it only check recall of a definition, though the exercise is about evaluating tools."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 5.1: Designing an instructional unit that integrates spaced retrieval and generative explanation strategies with asset-based pedagogical frameworks / block 3",
+      "lesson_text": "In the example 'Spaced Retrieval in Onboarding,' what makes this approach more effective for long-term retention than a single intensive session?",
+      "source_text": "not about the source",
+      "reason": "Each answer is the strategy already named in the card title, and learners never design a unit, though the exercise title and objective 4 call for design."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.1: Distinguishing surface differences from structural learning dynamics across contrasting ecosystems to derive situated learning principles / block 4",
+      "lesson_text": "Work-based mentoring",
+      "source_text": "not about the source",
+      "reason": "The key merges two separate touchpoints (mentoring is relational, and the mentor belongs to an afterschool club), and the other options are formats, so the item confuses the framework."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.2: Applying principles of working memory, consolidation, and metacognitive monitoring to diagnose learning bottlenecks in school and workplace settings / block 2",
+      "lesson_text": "Over time, students report feeling less confident in planning their own study routines. Which process is most likely being undermined by the tool's design?",
+      "source_text": "not about the source",
+      "reason": "The stem describes lost confidence, so the distractor 'Self-efficacy' is also a correct answer next to the key 'Intrinsic executive control'."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.1: Evaluating digital learning tools against the eight technological affordances, Mayer's multimedia principles, and Universal Design for Learning / block 2",
+      "lesson_text": "Employees may become disoriented, because nonlinear access lacks guidance",
+      "source_text": "not about the source",
+      "reason": "This distractor says almost the same thing as the key ('lacks metacognitive scaffolding'), so two answers are correct."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 7.1: Classifying AI applications across the nine-point visible-to-invisible spectrum to analyze impacts on learner agency and awareness / block 2",
+      "lesson_text": "Maya selects all AI tools, then receives direct feedback from each",
+      "source_text": "not about the source",
+      "reason": "Distractors like this one and 'Every AI tool asks for consent, then Maya approves each use' plainly contradict the example, so they are not plausible."
+    },
+    {
+      "check": "x15",
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 2",
+      "lesson_text": "Mastery Orientation (Growth Mindset)",
+      "source_text": "Learners who believe intelligence is malleable, she suggested, are predisposed toward adopting mastery goals",
+      "reason": "The table headers treat goal orientations and mindsets as the same thing, reinforcing a common confusion instead of explaining that a mindset only inclines a learner toward a goal."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Situated Learning and the Six-Touchpoint Learning Ecosystem / block 1",
+      "summary": "Priya's three contrasting cases (course, AI platform, project lead and peers)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Situated Learning and the Six-Touchpoint Learning Ecosystem / block 3",
+      "summary": "Priya's Case C sources placed in the six touchpoints, with school versions added",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Distinguishing surface differences from structural learning dynamics across contrasting ecosystems to derive situated learning principles / block 1",
+      "summary": "New teachers learning a digital gradebook through training, tutorial, mentor and peers",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Distinguishing surface differences from structural learning dynamics across contrasting ecosystems to derive situated learning principles / block 3",
+      "summary": "High school student preparing a science capstone through orientation, AI platform, STEM club and shadowing",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Mapping a learner's six-touchpoint ecology to evaluate where AI acts as connective tissue versus replacing human relationships / block 2",
+      "summary": "District AI tool that suggests peer partners and prompts teamwork reflection",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Mapping a learner's six-touchpoint ecology to evaluate where AI acts as connective tissue versus replacing human relationships / block 2",
+      "summary": "Financial services firm onboarding new hires with an adaptive micro-content platform",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Mapping a learner's six-touchpoint ecology to evaluate where AI acts as connective tissue versus replacing human relationships / block 2",
+      "summary": "Teacher learning community using an AI platform that curates best practices",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 1",
+      "summary": "U.S. parents value deviation as creativity; Vanuatu parents value precise imitation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 1",
+      "summary": "Blind people recruiting visual cortex for sound and touch spatial tasks",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 1",
+      "summary": "Literate adults, violinists' left-hand cortex and abacus experts",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 1",
+      "summary": "Brain changes in medical students, concert pianists and a 6-week juggling course",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 2",
+      "summary": "36 hours without sleep cutting new-memory formation by 40%",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Cultural Context, Neurobiology, and Lifelong Brain Adaptation / block 2",
+      "summary": "Infant iron-deficiency anemia and lead exposure versus social factors in IQ",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Predicting how cultural practices, physical well-being, and social-emotional contexts shape neural tuning, synaptic pruning, and lifelong brain adaptation / block 2",
+      "summary": "AI math tutor used at home, in class and after school in three schools",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2: Identifying and correcting misconceptions in educational leadership assumptions about cultural deficits, neurobiology, and age-related cognitive compensation / block 2",
+      "summary": "Vendor of an AI writing assistant claiming to close cultural gaps and speed brain development",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Cognitive Architecture: Executive Function, Self-Regulation, and Reconstructive Memory / block 1",
+      "summary": "Tools of the Mind curriculum with doer and checker roles",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Cognitive Architecture: Executive Function, Self-Regulation, and Reconstructive Memory / block 4",
+      "summary": "Student who handles baseball statistics but blanks on the same math in a test",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Reconstructing how executive function, self-regulation, and retrieval cues interact to govern reconstructive memory in complex tasks / block 2",
+      "summary": "Middle school AI writing assistant that polishes essays while planning skills stall",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Applying principles of working memory, consolidation, and metacognitive monitoring to diagnose learning bottlenecks in school and workplace settings / block 2",
+      "summary": "AI scheduling tool that sequences students' assignments",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Applying principles of working memory, consolidation, and metacognitive monitoring to diagnose learning bottlenecks in school and workplace settings / block 2",
+      "summary": "L&D leader helping employees retain onboarding procedures",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Applying principles of working memory, consolidation, and metacognitive monitoring to diagnose learning bottlenecks in school and workplace settings / block 2",
+      "summary": "Student solving 23 + 47 in their head",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 1",
+      "summary": "Physics of a pump framed around heart surgery",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 1",
+      "summary": "Mueller and Dweck study of ability versus effort praise",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Motivation, Beliefs, Goals, and Social Identity in Learning / block 3",
+      "summary": "Student athletes solving averages in basketball but not in class math",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Analyzing learner responses to feedback, choice, and incentives to identify goal orientations, mindsets, and expectancy-value beliefs / block 1",
+      "summary": "AI math tutor giving effort or ability feedback and public rankings",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1: Analyzing learner responses to feedback, choice, and incentives to identify goal orientations, mindsets, and expectancy-value beliefs / block 3",
+      "summary": "Adaptive AI onboarding tied to career goals versus completion rewards",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.2: Predicting the effects of stereotype threat and cultural self-construals on persistence and justifying belonging-centered interventions / block 2",
+      "summary": "Maya, the only woman of color in a statistics seminar, after a low grade",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5: Evidence-Based Learning Strategies and Asset-Based Instructional Design / block 1",
+      "summary": "Handwritten notes versus laptop typing",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Evidence-Based Learning Strategies and Asset-Based Instructional Design / block 3",
+      "summary": "Cultural modeling through interpreting lyrics",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Designing an instructional unit that integrates spaced retrieval and generative explanation strategies with asset-based pedagogical frameworks / block 2",
+      "summary": "Teacher onboarding rebuilt with weekly spaced quizzes over three months",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.1: Designing an instructional unit that integrates spaced retrieval and generative explanation strategies with asset-based pedagogical frameworks / block 2",
+      "summary": "Biology unit built on families' community gardening practices",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.1: Designing an instructional unit that integrates spaced retrieval and generative explanation strategies with asset-based pedagogical frameworks / block 2",
+      "summary": "Workplace peer mentoring using a construct map for workflow misconceptions",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Critiquing and revising a flawed curriculum and assessment plan that relies on massed practice, deficit framing, and unaligned testing / block 2",
+      "summary": "Science module built on rereading, blocked problems and fact tests with deficit framing",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.3: Deconstructing a learning-progression assessment to trace how diagnostic tasks and rubrics elicit evidence of student reasoning / block 2",
+      "summary": "Diagnostic item on plant nutrients with distractors mapped to progression levels",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Aligning Digital Technology Affordances with Learning Goals and Universal Design / block 1",
+      "summary": "FaCT system spacing trials and dropping facts after three correct answers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Aligning Digital Technology Affordances with Learning Goals and Universal Design / block 1",
+      "summary": "AutoTutor gains strongest for underachieving college students",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Aligning Digital Technology Affordances with Learning Goals and Universal Design / block 1",
+      "summary": "Reich et al. study of K-12 classroom wikis",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Aligning Digital Technology Affordances with Learning Goals and Universal Design / block 5",
+      "summary": "Federal evaluation of reading and math software in 132 schools",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Evaluating digital learning tools against the eight technological affordances, Mayer's multimedia principles, and Universal Design for Learning / block 2",
+      "summary": "District leader choosing a physics simulation over a drill app or video lectures",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.1: Evaluating digital learning tools against the eight technological affordances, Mayer's multimedia principles, and Universal Design for Learning / block 2",
+      "summary": "Workplace AI dashboard with nonlinear access and no added support",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Analyzing a systems-level technology implementation to trace how curriculum alignment and instructor support enable training transfer / block 2",
+      "summary": "Safety onboarding platform where transfer depends on supervisor coaching",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 7: Navigating the Spectrum of Visible and Invisible AI in Learning Environments / block 1",
+      "summary": "Hidden AI in a school laptop, essay grader and resume screener",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Navigating the Spectrum of Visible and Invisible AI in Learning Environments / block 2",
+      "summary": "Compass examples for each of the nine forms of AI",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Navigating the Spectrum of Visible and Invisible AI in Learning Environments / block 4",
+      "summary": "District decision on a reading platform that watches and sorts students into tiers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Navigating the Spectrum of Visible and Invisible AI in Learning Environments / block 4",
+      "summary": "Consulting firm deploying an agent and drafting suite for junior analysts",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1: Classifying AI applications across the nine-point visible-to-invisible spectrum to analyze impacts on learner agency and awareness / block 1",
+      "summary": "Maya's school day with laptop monitoring, automatic grouping and automated essay scoring",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1: Classifying AI applications across the nine-point visible-to-invisible spectrum to analyze impacts on learner agency and awareness / block 3",
+      "summary": "Priya as a junior analyst meeting AI feedback, module access and a scheduling agent",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.2: Auditing a proposed educational AI deployment for hidden judging, watching, or sorting mechanisms and flawed capacity-building claims / block 2",
+      "summary": "Literacy platform that monitors keystrokes and sorts students into reading groups",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.3: Formulating an adopt, adapt, or reject recommendation for an AI learning system grounded in ecosystem, developmental, and transparency criteria / block 2",
+      "summary": "Chatbot math tutor the student prompts",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.3: Formulating an adopt, adapt, or reject recommendation for an AI learning system grounded in ecosystem, developmental, and transparency criteria / block 2",
+      "summary": "Automatic reading group placement with hidden criteria",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.3: Formulating an adopt, adapt, or reject recommendation for an AI learning system grounded in ecosystem, developmental, and transparency criteria / block 2",
+      "summary": "Live AI captions during a lecture",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ]
+}

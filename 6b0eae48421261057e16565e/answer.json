@@ -1,0 +1,435 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Concept 4: SI Units, Metric Prefixes, and Density / block 5",
+   "lesson_text": "Substances less dense than water (1.0 g/cm³), such as ice and ethanol, float on water, while denser metals sink.",
+   "source_text": "not in source",
+   "reason": "Ethanol mixes completely with water instead of floating on it, so naming it as a substance that floats is wrong."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.2: Distinguishing extensive and intensive properties of substances / block 2",
+   "lesson_text": "Intensive properties, such as taste and appearance, do not depend on the amount of milk and are unchanged by physical changes.",
+   "source_text": "Temperature is an example of an intensive property.",
+   "reason": "Intensive properties such as temperature do change in physical changes (the milk in this very example goes from cool to hot), so the claim that they are unchanged by physical changes is false."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.1: Identifying and correcting errors in significant figure counting and rounding during arithmetic operations / block 4",
+   "lesson_text": "Step 2: Does not round intermediate result; should not record all calculator digits. Correct: Carry extra digits in calculation, but do not report them as the answer.",
+   "source_text": "Answer is 5.385 g (round to the thousandths place; three decimal places)",
+   "reason": "Writing the full calculator value and then rounding the final answer is the method the source and the lesson's own Concept 5 cards use (\"5.3853 g, which rounds to 5.385 g\"), so the rubric marks a correct step as an error and contradicts itself."
+  },
+  {
+   "check": "off_source_content",
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 3",
+   "lesson_text": "Because intensive properties remain constant regardless of sample size, they are especially useful in the laboratory for identifying unknown substances—and they also help group elements on the periodic table into **metals** (good conductors), **nonmetals** (poor conductors), and **metalloids** (intermediate conductors).",
+   "source_text": "These properties can be used to sort the elements into three classes: metals (elements that conduct well), nonmetals (elements that conduct poorly), and metalloids (elements that have intermediate conductivities).",
+   "reason": "The source never says intensive properties are used to identify unknown substances, nor links the metal/nonmetal grouping to intensive properties; it only says conductivity sorts the elements."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Dimensional Analysis and Temperature Scale Conversions / block 4",
+   "lesson_text": "$$T_{^\\circ\\text{F}} = \\left(\\frac{9}{5} \\times 37.0\\right) + 32.0 = 66.6 + 32.0 = 98.6\\text{ }^\\circ\\text{F}$$",
+   "source_text": "not about the source",
+   "reason": "The lesson goes from the 100 and 180 interval counts straight to a formula with 9/5 and +32 (and only states the formula in the next block) without showing that 9/5 = 180/100 and that 32 is the gap between the freezing points."
+  },
+  {
+   "check": "x4",
+   "location": "Concept 1: The Scientific Method and the Three Domains of Chemistry / block 2",
+   "lesson_text": "A statement that summarizes a vast number of experimental observations and describes or predicts some facet of the natural world, without explaining why it happens.",
+   "source_text": "not about the source",
+   "reason": "Hypothesis, law and theory are given only as abstract definitions, with no concrete case of each (for example the law of conservation of matter or atomic theory), so students have nothing concrete to tell them apart."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2",
+   "lesson_text": "Round-to-Even Rule (Dropped Digit is 5)",
+   "source_text": "not about the source",
+   "reason": "The card images are generic stock photos (a coffee scale, a calculator, a ruler, a woman at a chalkboard) that show nothing about the rounding rules they sit beside."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 4",
+   "lesson_text": "Indicates flammability based on the substance's flash point. A rating of 0 means the material will not burn, while 4 indicates a flash point below 73 °F.",
+   "source_text": "not about the source",
+   "reason": "The cards describe the diamond's top, left, right and bottom sections, but the images are photos (flames for the fire card, a door sign with an unexplained \"SA\" code) rather than a labeled diamond, so students never see the layout being described."
+  },
+  {
+   "check": "x8",
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 4",
+   "lesson_text": "Laboratories and workplaces use this four-part symbol on chemical containers to summarize key physical and chemical hazards on a scale from 0 (no hazard) to 4 (extremely hazardous).",
+   "source_text": "not about the source",
+   "reason": "A side note gets a full four-card block of detailed rating codes, more space than the extensive/intensive objective in the same concept, yet it is tied to no objective and never practiced."
+  },
+  {
+   "check": "x15",
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 5",
+   "lesson_text": "When deciding whether an observation represents a physical or chemical change, ask yourself: Can I get the original substance back just by reversing a physical condition like temperature?",
+   "source_text": "not about the source",
+   "reason": "This test fails for physical changes listed in the same concept (grinding a solid, dissolving sugar) and for reversible chemical changes, so it plants the common \"physical means reversible\" misconception instead of correcting it."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+   "lesson_text": "**Leading zeros** (to the left of the first nonzero digit) are *never* significant; they only locate the decimal point.",
+   "source_text": "not about the source",
+   "reason": "Counting significant figures in measured values (leading, captive and trailing zeros, the 1,300 g case) is taught at length, but no exercise asks students to count them; Exercise 5.2 only asks for the name \"captive zeros\"."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements / block 2",
+   "lesson_text": "What does the scientist's measurement of unchanged total mass illustrate?",
+   "source_text": "not about the source",
+   "reason": "The keyed answer \"Conservation of matter\" depends on the law of conservation of matter, which is only taught later in Concept 2."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 6.2: Applying dimensional analysis and temperature conversion equations across metric, English, Celsius, Fahrenheit, and Kelvin scales / block 2",
+   "lesson_text": "Explain why it is important to use the correct number of significant figures when performing multi-step dimensional analysis calculations, and describe what could happen if you round too early or too late.",
+   "source_text": "not about the source",
+   "reason": "The lesson never teaches when to round in a multi-step calculation (carrying extra digits and rounding only at the end), so students have no basis to discuss rounding too early or too late."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 1.2: Classifying chemical phenomena into macroscopic, microscopic, and symbolic domains / block 2",
+   "lesson_text": "When ice cubes melt in a glass of water, you observe the change from solid to liquid. This is a macroscopic phenomenon because it is directly visible and measurable.",
+   "source_text": "not about the source",
+   "reason": "Each example card already names its domain, and the quiz in block 3 then asks which domain each same example shows, so students copy the answer instead of classifying."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.2: Evaluating measurement sets for accuracy and precision and distinguishing exact from uncertain numbers / block 2",
+   "lesson_text": "Calculate and round the result of $$0.6238\\text{ cm} \\times 6.6\\text{ cm}$$ to the correct number of significant figures.",
+   "source_text": "not about the source",
+   "reason": "This is the exact worked example from Concept 5 block 2, which already gives the answer 4.1 cm², so it can be answered by copying."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements / block 6",
+   "lesson_text": "Based on the examples, describe the main scientific concept that connects both scenarios. State the general principle in your own words.",
+   "source_text": "not about the source",
+   "reason": "The two scenarios show different ideas (a hypothesis and conservation of mass versus the three domains), so there is no single connecting principle and the task does not match the exercise's stated focus on hypotheses, laws and theories."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 3.2: Distinguishing extensive and intensive properties of substances / block 2",
+   "lesson_text": "When the chef boils the milk, what kind of change occurs?",
+   "source_text": "not about the source",
+   "reason": "In an exercise on extensive versus intensive properties, the boiling-milk example and its first question test physical versus chemical change, and the follow-up link to \"Intensive property\" does not follow from the observation that the milk tastes the same."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.2: Applying dimensional analysis and temperature conversion equations across metric, English, Celsius, Fahrenheit, and Kelvin scales / block 2",
+   "lesson_text": "$$3.50\\text{ ft} \\times \\frac{2.54\\text{ cm}}{1\\text{ in.}} \\times \\frac{12\\text{ in.}}{1\\text{ ft}}$$",
+   "source_text": "not about the source",
+   "reason": "This option uses the same two correctly oriented factors as the keyed answer in a different order, so feet and inches still cancel and it also gives centimeters: the question has two correct answers."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.2: Selecting appropriate SI base units and metric prefixes and calculating density using mass and volume / block 2",
+   "lesson_text": "A scientist measures the mass of a sample as $$4.2 \\times 10^{-3}$$ kilograms. Which metric prefix would best express this mass in grams?",
+   "source_text": "not about the source",
+   "reason": "The mass is simply 4.2 g, which needs no prefix, so the keyed answer \"milli\" is wrong and its reasoning wrongly ties the 10^-3 in kilograms to the milli- prefix."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.2: Classifying chemical phenomena into macroscopic, microscopic, and symbolic domains / block 3",
+   "lesson_text": "Materials science",
+   "source_text": "not about the source",
+   "reason": "Distractors such as \"Materials science\", \"Biology\" and \"Physics\" are fields of study, not domains, so they are obviously wrong and each question is really a choice among three."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements / block 2",
+   "lesson_text": "Which statement best describes the scientist's approach in Example 1?",
+   "source_text": "not about the source",
+   "reason": "The scenario includes careful measurement and the statement that matter is not created or destroyed, which the next question itself calls the law of conservation of matter, so \"Experimental observation\" and \"Scientific law\" are also defensible answers."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: The Scientific Method and the Three Domains of Chemistry / block 4",
+   "summary": "Water described in the macroscopic, microscopic and symbolic domains",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: The Scientific Method and the Three Domains of Chemistry / block 5",
+   "summary": "H2O stands for both a pourable sample and a single molecule",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 1",
+   "summary": "A balloon inflating shows gases take up space",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 1",
+   "summary": "Astronaut's weight on the moon versus unchanged mass",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 1",
+   "summary": "Brewing beer conserves mass",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 1",
+   "summary": "Lead-acid car battery conserves mass",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 2",
+   "summary": "Plasma in stars, lightning and plasma torches",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 3",
+   "summary": "Mercury(II) oxide and sucrose break down when heated",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 3",
+   "summary": "Sodium and chlorine form table salt with different properties",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 3",
+   "summary": "Heterogeneous mixtures: salad dressing, chocolate chip cookies, granite",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 3",
+   "summary": "Homogeneous mixtures: sports drink, air, maple syrup, saltwater",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 3",
+   "summary": "Molecules H2, O2, S8, H2O and glucose",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Phases, Classification, and Conservation of Matter / block 5",
+   "summary": "Electric current decomposes water into hydrogen and oxygen",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 1",
+   "summary": "Iron rusts but chromium does not; nitroglycerin versus neon",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 1",
+   "summary": "Physical changes: melting wax, sugar in coffee, condensing steam, magnetizing, grinding",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 1",
+   "summary": "Chemical changes: rust, burning match, copper with nitric acid, cooking meat, browning banana",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 3",
+   "summary": "Gallon versus cup of milk, and combined milk staying at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 3",
+   "summary": "Drop versus pot of hot cooking oil (heat versus temperature)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Physical and Chemical Properties and Changes / block 4",
+   "summary": "NFPA 704 hazard diamond",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: SI Units, Metric Prefixes, and Density / block 1",
+   "summary": "Airliner takeoff mass and mosquito mass in scientific notation",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: SI Units, Metric Prefixes, and Density / block 1",
+   "summary": "Medication dose of 100 mg versus 100 g",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: SI Units, Metric Prefixes, and Density / block 3",
+   "summary": "Iron rebar volume by water displacement (13.5 mL to 22.4 mL)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: SI Units, Metric Prefixes, and Density / block 4",
+   "summary": "Density of a 2.00 cm lead cube compared with gold",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: SI Units, Metric Prefixes, and Density / block 5",
+   "summary": "Bar graph of densities of common substances",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+   "summary": "Counting eggs in a carton as an exact number",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+   "summary": "Reading a meniscus as 21.6 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+   "summary": "Balance readings of 6.72 g and 6.723 g",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 1",
+   "summary": "Zero rules with 70.607 mL, 0.00832407 mL and 1,300 g",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2",
+   "summary": "Adding 1.0023 g and 4.383 g; subtracting 421.23 g from 486 g",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2",
+   "summary": "Multiplying 0.6238 cm by 6.6 cm; dividing 421.23 g by 486 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 2",
+   "summary": "Rounding 18.3384, 0.028675, 6.8752, 31.57 and 92.85",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 4",
+   "summary": "Archer's arrows showing accuracy and precision",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Measurement Uncertainty, Significant Figures, Accuracy, and Precision / block 5",
+   "summary": "Cough medicine dispensers tested against 296 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Dimensional Analysis and Temperature Scale Conversions / block 1",
+   "summary": "Converting a 125 g frisbee to ounces",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Dimensional Analysis and Temperature Scale Conversions / block 1",
+   "summary": "Density of antifreeze from 9.26 lb and 4.00 qt",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Dimensional Analysis and Temperature Scale Conversions / block 4",
+   "summary": "Body temperature 37.0 °C in kelvin and Fahrenheit",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements / block 1",
+   "summary": "Magnesium burning with unchanged total mass",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements / block 3",
+   "summary": "Researchers describing water changing state with particles and H2O",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Classifying chemical phenomena into macroscopic, microscopic, and symbolic domains / block 2",
+   "summary": "Ice melting, water molecule structure and the H2O formula",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Predicting mass outcomes of physical and chemical changes using the law of conservation of matter / block 2",
+   "summary": "Electrolysis of 20.0 g of water in a sealed flask",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Identifying physical versus chemical properties and changes in matter / block 2",
+   "summary": "Melting ice cube as a physical change",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Identifying physical versus chemical properties and changes in matter / block 2",
+   "summary": "Rusting iron nail as a chemical change",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Identifying physical versus chemical properties and changes in matter / block 2",
+   "summary": "Oil and water forming separate layers as a physical property",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Distinguishing extensive and intensive properties of substances / block 1",
+   "summary": "Chef boiling one of two pans of milk",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Distinguishing extensive and intensive properties of substances / block 3",
+   "summary": "Jeweler comparing a large and a small gold ring",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.1: Identifying and correcting errors in significant figure counting and rounding during arithmetic operations / block 3",
+   "summary": "Flawed density calculation for a 14.32 g, 2.8 mL metal sample",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1: Reconstructing multi-step unit conversion reasoning using the factor-label method / block 2",
+   "summary": "Converting a 68.0 °F lab temperature to 293.2 K",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
