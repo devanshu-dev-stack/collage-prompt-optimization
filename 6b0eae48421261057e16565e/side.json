@@ -20,7 +20,13 @@
     "x11": 2,
     "x12": 2,
     "x14": 4,
-    "x15": 1
+    "x15": 1,
+    "x16": 0,
+    "x17": 12,
+    "x18": 0,
+    "x19": 5,
+    "x20": 0,
+    "x21": 0
   },
   "examples_total": 47,
   "examples_from_source": 41,
@@ -46,13 +52,19 @@
     "x11",
     "x12",
     "x14",
-    "x15"
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21"
   ],
   "concepts": 6,
   "points_lost": 51,
   "score": 92,
   "instructions_score": 100,
-  "teaching_score": 90,
+  "teaching_score": 82,
   "problems": [
     {
       "check": "factual_error",
@@ -200,6 +212,125 @@
       "lesson_text": "Which statement best describes the scientist's approach in Example 1?",
       "source_text": "not about the source",
       "reason": "The scenario includes careful measurement and the statement that matter is not created or destroyed, which the next question itself calls the law of conservation of matter, so \"Experimental observation\" and \"Scientific law\" are also defensible answers."
+    },
+    {
+      "check": "x17",
+      "location": "Concept 1: The Scientific Method and the Three Domains of Chemistry (concept title)",
+      "lesson_text": "The Scientific Method and the Three Domains of Chemistry",
+      "source_text": "not about the source",
+      "reason": "The concept title has 9 words, more than the 7-word limit."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements (exercise title)",
+      "lesson_text": "Distinguishing among hypotheses, laws, and theories from scientific statements",
+      "source_text": "not about the source",
+      "reason": "The title is long (9 words) and unclear, since most of the exercise tests conservation of matter and the three domains rather than telling hypotheses, laws and theories apart."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.2: Classifying chemical phenomena into macroscopic, microscopic, and symbolic domains (exercise title)",
+      "lesson_text": "Classifying chemical phenomena into macroscopic, microscopic, and symbolic domains",
+      "source_text": "not about the source",
+      "reason": "The exercise title is long (9 words) for a short heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.1: Classifying matter as elements, compounds, homogeneous mixtures, or heterogeneous mixtures and comparing states of matter (exercise title)",
+      "lesson_text": "Classifying matter as elements, compounds, homogeneous mixtures, or heterogeneous mixtures and comparing states of matter",
+      "source_text": "not about the source",
+      "reason": "The exercise title is a 15-word sentence listing several skills, far too long for a heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.2: Predicting mass outcomes of physical and chemical changes using the law of conservation of matter (exercise title)",
+      "lesson_text": "Predicting mass outcomes of physical and chemical changes using the law of conservation of matter",
+      "source_text": "not about the source",
+      "reason": "The exercise title is 16 words long, too long for a heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1: Identifying physical versus chemical properties and changes in matter (exercise title)",
+      "lesson_text": "Identifying physical versus chemical properties and changes in matter",
+      "source_text": "not about the source",
+      "reason": "The exercise title is long (9 words) for a short heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.1: Interpreting the density equation and relationships among mass, volume, and density (exercise title)",
+      "lesson_text": "Interpreting the density equation and relationships among mass, volume, and density",
+      "source_text": "not about the source",
+      "reason": "The exercise title is 11 words long and repeats density, too long for a heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.2: Selecting appropriate SI base units and metric prefixes and calculating density using mass and volume (exercise title)",
+      "lesson_text": "Selecting appropriate SI base units and metric prefixes and calculating density using mass and volume",
+      "source_text": "not about the source",
+      "reason": "The exercise title is a 16-word sentence joining two skills, too long for a heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1: Identifying and correcting errors in significant figure counting and rounding during arithmetic operations (exercise title)",
+      "lesson_text": "Identifying and correcting errors in significant figure counting and rounding during arithmetic operations",
+      "source_text": "not about the source",
+      "reason": "The exercise title is 14 words long, too long for a heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.2: Evaluating measurement sets for accuracy and precision and distinguishing exact from uncertain numbers (exercise title)",
+      "lesson_text": "Evaluating measurement sets for accuracy and precision and distinguishing exact from uncertain numbers",
+      "source_text": "not about the source",
+      "reason": "The exercise title is a 13-word sentence joining two skills, too long for a heading."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1: Reconstructing multi-step unit conversion reasoning using the factor-label method (exercise title)",
+      "lesson_text": "Reconstructing multi-step unit conversion reasoning using the factor-label method",
+      "source_text": "not about the source",
+      "reason": "The title is long (9 words) and misleading, since the exercise is a Fahrenheit-to-Kelvin temperature conversion done with the linear equations, not with factor-label conversion factors."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.2: Applying dimensional analysis and temperature conversion equations across metric, English, Celsius, Fahrenheit, and Kelvin scales (exercise title)",
+      "lesson_text": "Applying dimensional analysis and temperature conversion equations across metric, English, Celsius, Fahrenheit, and Kelvin scales",
+      "source_text": "not about the source",
+      "reason": "The exercise title is a 15-word list of scales, too long for a heading."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 1.1: Distinguishing among hypotheses, laws, and theories from scientific statements / block 1",
+      "lesson_text": "Explore the examples below and then discover the concept that connects them.",
+      "source_text": "not about the source",
+      "reason": "The only instruction line is generic and never says what idea the quizzes in blocks 2, 4 and 6 test, and block 4 quietly switches to the three domains of chemistry."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 2.2: Predicting mass outcomes of physical and chemical changes using the law of conservation of matter / block 1",
+      "lesson_text": "You are given a half-completed process. Predict what happens next and justify your reasoning.",
+      "source_text": "not about the source",
+      "reason": "The line describes the activity format but does not tell students the exercise tests the law of conservation of matter."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 3.2: Distinguishing extensive and intensive properties of substances / block 1",
+      "lesson_text": "Explore the examples below and then discover the concept that connects them.",
+      "source_text": "not about the source",
+      "reason": "The generic line does not say what idea the quizzes test, and the first quiz (block 2) actually tests physical change rather than extensive and intensive properties."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 5.1: Identifying and correcting errors in significant figure counting and rounding during arithmetic operations / block 1",
+      "lesson_text": "A worked solution below contains several errors. Identify each one, explain why it is wrong, and provide a corrected version.",
+      "source_text": "not about the source",
+      "reason": "The line names only the find-the-error format, not the skill being tested (significant figures when multiplying or dividing)."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 6.1: Reconstructing multi-step unit conversion reasoning using the factor-label method / block 1",
+      "lesson_text": "Reverse engineer the steps needed to go from the situation to the solution provided by answering the questions.",
+      "source_text": "not about the source",
+      "reason": "The line names only the reverse-engineering format and never says the exercise tests converting temperatures between the Fahrenheit, Celsius and Kelvin scales."
     }
   ],
   "examples": [
