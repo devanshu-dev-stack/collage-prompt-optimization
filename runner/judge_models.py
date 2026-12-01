@@ -112,8 +112,10 @@ class SideJudgement(BaseModel):
     # Source accuracy, 0-100, worked out by the code from the problems (see JUDGE.md, "Score").
     score: int
     # Follows the custom instructions, 0-100: 100 minus the points per problem, for the whole lesson.
-    # None for lessons judged before this check existed.
+    # None for lessons judged before this check existed, and for lessons that had no custom instructions.
     instructions_score: int | None = None
+    # Whether the lesson had custom instructions to follow. None for lessons judged before this was recorded.
+    has_custom_instructions: bool | None = None
     # Teaching quality, 0-100, from the teaching checks only. None when the lesson was judged on none.
     teaching_score: int | None = None
     problems: list[Problem]
@@ -146,6 +148,8 @@ class PromptBase(str, Enum):
 
     DEV = "dev"
     PR2097 = "pr2097"
+    # The wizard quality branch (#2325) as it is: scored for comparison only, not a starting point for tries.
+    WIZARD = "wizard"
 
 
 class BaselineRun(BaseModel):

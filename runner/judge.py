@@ -290,8 +290,13 @@ def made_up_example_points(config: ChecksConfig) -> int:
     return MADE_UP_EXAMPLE_POINTS if config.made_up_example_points is None else config.made_up_example_points
 
 
+def _has_custom_instructions(result: LessonRunResult) -> bool:
+    """Whether the teacher gave the lesson custom instructions (the judge prompt shows "(none)" otherwise)."""
+    return bool(str(_field(result.lesson, "customInstructions") or "").strip())
+
+
 def score_counts(counts: dict[str, int], made_up: int, concepts: int, config: ChecksConfig,
-                 checked: list[str]) -> LessonScores:
+                 checked: list[str], has_custom_instructions: bool | None = None) -> LessonScores:
     """A lesson's scores from its problem counts (JUDGE.md, "Score"). checked: the checks it was judged on.
 
     Checks that no longer exist cost nothing, so a removed check's old counts stay on record but stop counting.
@@ -301,8 +306,9 @@ def score_counts(counts: dict[str, int], made_up: int, concepts: int, config: Ch
     lost = sum(points[check] * count for check, count in counts.items()
                if check in points and check != INSTRUCTION_CHECK and check not in teaching)
     lost += made_up_example_points(config) * made_up
+    # A lesson with no custom instructions has nothing to follow, so it gets no score rather than a perfect one.
     instructions = (max(0, SCORE_START - points[INSTRUCTION_CHECK] * counts.get(INSTRUCTION_CHECK, 0))
-                    if INSTRUCTION_CHECK in points else None)
+                    if INSTRUCTION_CHECK in points and has_custom_instructions is not False else None)
     # A lesson judged before the teaching checks existed has no teaching score, not a perfect one.
     judged_teaching = teaching & set(checked)
     teaching_lost = sum(points[check] * counts.get(check, 0) for check in judged_teaching)
@@ -312,7 +318,8 @@ def score_counts(counts: dict[str, int], made_up: int, concepts: int, config: Ch
     )
 
 
-def check_judgement(raw: str, concept_count: int, config: ChecksConfig | None = None) -> SideJudgement:
+def check_judgement(raw: str, concept_count: int, config: ChecksConfig | None = None,
+                    has_custom_instructions: bool | None = None) -> SideJudgement:
     if concept_count < 1:
         raise ValueError("The lesson has no concepts, so it cannot be scored.")
     config = config or ChecksConfig()
@@ -323,7 +330,7 @@ def check_judgement(raw: str, concept_count: int, config: ChecksConfig | None = 
         raise ValueError(f"The judge used checks that do not exist: {', '.join(unknown)}")
     counts = {check: count for check, count in Counter(problem.check for problem in judgement.problems).items()}
     made_up = sum(1 for example in judgement.examples if not example.from_source and example.source_had_one)
-    scores = score_counts(counts, made_up, concept_count, config, list(points))
+    scores = score_counts(counts, made_up, concept_count, config, list(points), has_custom_instructions)
     return SideJudgement(
         problem_counts={check: counts.get(check, 0) for check in points},
         checked=list(points),
@@ -334,6 +341,7 @@ def check_judgement(raw: str, concept_count: int, config: ChecksConfig | None = 
         points_lost=scores.points_lost,
         score=scores.score,
         instructions_score=scores.instructions_score,
+        has_custom_instructions=has_custom_instructions,
         teaching_score=scores.teaching_score,
         problems=judgement.problems, examples=judgement.examples,
     )
@@ -351,10 +359,12 @@ def rescore(value: JsonValue, config: ChecksConfig) -> int:
             numbers = {check: count for check, count in counts.items() if isinstance(count, int)}
             checked = value.get("checked")
             judged = [check for check in checked if isinstance(check, str)] if isinstance(checked, list) else FIRST_CHECKS
-            scores = score_counts(numbers, made_up, concepts, config, judged)
+            has_instructions = value.get("has_custom_instructions")
+            scores = score_counts(numbers, made_up, concepts, config, judged,
+                                  has_instructions if isinstance(has_instructions, bool) else None)
             value["points_lost"], value["score"] = scores.points_lost, scores.score
             # Lessons judged before the instructions check existed keep no instructions score.
-            if value.get("instructions_score") is not None or scores.instructions_score is None:
+            if value.get("instructions_score") is not None or has_instructions is False:
                 value["instructions_score"] = scores.instructions_score
             value["teaching_score"] = scores.teaching_score
             redone += 1
@@ -410,7 +420,8 @@ def main() -> int:
                                              config, args.only_extra, images), encoding="utf-8")
         elif args.command == "check":
             result = LessonRunResult.model_validate_json(args.result.read_text(encoding="utf-8"))
-            side = check_judgement(args.judgement.read_text(encoding="utf-8"), len(result.concepts), load_config(args.checks))
+            side = check_judgement(args.judgement.read_text(encoding="utf-8"), len(result.concepts), load_config(args.checks),
+                                   _has_custom_instructions(result))
             args.out.write_text(side.model_dump_json(indent=2), encoding="utf-8")
         elif args.command == "merge":
             # The second pass replaces any earlier answers for the same extra checks; the rest stays.
@@ -422,7 +433,7 @@ def main() -> int:
                 problems=[p for p in earlier.problems if p.check not in redone] + [p for p in second.problems if p.check in redone],
                 examples=earlier.examples)
             result = LessonRunResult.model_validate_json(args.result.read_text(encoding="utf-8"))
-            side = check_judgement(joined.model_dump_json(), len(result.concepts), config)
+            side = check_judgement(joined.model_dump_json(), len(result.concepts), config, _has_custom_instructions(result))
             args.out.write_text(side.model_dump_json(indent=2), encoding="utf-8")
         elif args.command == "rescore":
             doc = json.loads(args.doc.read_text(encoding="utf-8"))

@@ -35,6 +35,8 @@ ASSESSMENT_CHECKS: Final[tuple[AssessmentCheck, ...]] = (
                     look_for="A broad or central learning objective is represented only by an item whose result could be dominated by an unrelated difficulty, such as unfamiliar wording or a complex calculation."),
     AssessmentCheck(id="a10", level=_A, points=SERIOUS_POINTS, name="Answer revealed elsewhere",
                     look_for="One question, answer choice, diagram, or piece of feedback provides the answer or a decisive clue to another question on the same assessment."),
+    AssessmentCheck(id="a11", level=_A, points=SERIOUS_POINTS, name="Question mix not followed",
+                    look_for="When a question mix was asked for: the assessment has more or fewer questions than it asked for, or a question has a different type or thinking level than its group asked for."),
     AssessmentCheck(id="q1", level=_Q, points=OTHER_POINTS, name="Question does not test an important idea",
                     look_for="A question focuses on a minor detail or isolated fact rather than an important concept, relationship, or skill from the lesson."),
     AssessmentCheck(id="q2", level=_Q, points=OTHER_POINTS, name="Conceptual reasoning not required",
@@ -77,4 +79,6 @@ ASSESSMENT_CHECKS: Final[tuple[AssessmentCheck, ...]] = (
                     look_for="An option reaches the correct conclusion for an incorrect reason, or combines multiple claims such that its truth is unclear."),
     AssessmentCheck(id="q21", level=_Q, points=OTHER_POINTS, name="Ambiguous or overlapping options",
                     look_for="Two options express substantially the same answer, or an option is true only under assumptions not stated in the question."),
+    AssessmentCheck(id="q22", level=_Q, points=OTHER_POINTS, name="Open-ended question and grading criteria do not match",
+                    look_for="An open-ended question asks for something its grading criteria do not grade, or the criteria grade something the question does not ask for."),
 )
