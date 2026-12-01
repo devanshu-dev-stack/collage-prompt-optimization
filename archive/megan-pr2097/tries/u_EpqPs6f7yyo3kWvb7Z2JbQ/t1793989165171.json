@@ -1,0 +1,1092 @@
+{
+  "base": "pr2097",
+  "commit": "28d8d8753e1d6b89bf4969a0a43246d28069a874",
+  "commitUrl": "https://github.com/CollageAI-Org/CollageAI/commit/28d8d8753e1d6b89bf4969a0a43246d28069a874",
+  "createdAt": "2026-11-06T18:19:25.170Z",
+  "files": [
+    {
+      "path": "server/agents/builders/prompt_fragments.py",
+      "segments": [
+        {
+          "id": "get_bloom_taxonomy_fragment#1",
+          "text": "<bloom_taxonomy_guidance>\n    <level name=\"remember\">Questions that ask students to recall or recognize\nfacts, terms, definitions, or lists taught in the lesson.\n- Verbs: define, list, name, identify, recall, label. Don't ask students to explain, compare, or apply.</level>\n    <level name=\"understand\">Questions that ask students to explain an idea\nin their own words, give the meaning of something, or recognize a new\nexample of a concept.\n- Verbs: explain, summarize, describe, paraphrase, classify, give an\n  example.\n- The answer should show meaning, not just repeat the source's wording.\n- Don't ask students to use the idea to solve a new problem.</level>\n    <level name=\"apply\">Questions that ask students to use a rule, method, or\nconcept in a new situation that the lesson didn't show.\n- Verbs: apply, calculate, solve, use, demonstrate, carry out.\n- Use a new scenario, not one copied from the lesson's examples.\n- There should be a clear correct answer or method.</level>\n    <level name=\"analyze\">Questions that ask students to break something into\nparts, compare, find relationships, or spot assumptions.\n- Verbs: compare, contrast, distinguish, examine, categorize,\n  identify the cause of.\n- Students must reason about how parts relate, not just apply one rule.\n- Don't ask students to judge which option is best. That's Evaluate.</level>\n    <level name=\"evaluate\">Questions that ask students to make a judgment\nand defend it using criteria or evidence.\n- Verbs: judge, justify, critique, defend, assess, recommend.\n- Students must state a position AND support it with reasons from the\n  lesson.\n- More than one answer can be acceptable if it is well justified.</level>\n    <level name=\"create\">Questions that ask students to combine what they\nlearned into something new, such as a plan, design, or proposal.\n- Verbs: design, propose, develop, plan, construct, formulate.\n- The output should be original, not a copy of a lesson example.\n- Give clear requirements so the task can be graded.</level>\n</bloom_taxonomy_guidance>"
+        },
+        {
+          "id": "get_mcq_answer_choice_quality_fragment#1",
+          "text": "ANSWER CHOICE QUALITY (applies to every MCQ you write):\n- Length parity: count the words in each option, and keep every option within roughly two words of the others. The longest option must be one of the distractors, never the correct answer: when a question is finished, find the option with the most words, and if it is the correct answer, expand a distractor with real substance or trim the correct answer until it is not. Do not overcorrect by making the correct answer the shortest either, which is the same tell in reverse. Aim for the correct answer to sit in the middle of the pack.\n- Equal detail: all options carry the same amount of specificity. If the correct answer names a mechanism, a number, or a condition, every distractor must name one too. Never let the correct answer be the only complete-sounding one.\n- Parallel form: all options share the same grammatical structure, tense, and starting word class.\n- Every distractor must come from a real mistake a student could make. Build each one from a specific error: a common misconception, the right steps in the wrong order, the correct idea applied to the wrong case, a term that sounds close but means something else, or an answer that is right except for one missed condition. \n- No filler options. Every distractor must be defensibly wrong for one clear reason, and a student who half-understands the topic should find at least two options tempting. \n- Remove giveaway patterns: no \"all of the above\" or \"none of the above\"; no absolute words (\"always\", \"never\", \"only\") that appear in wrong answers alone; no hedging words (\"usually\", \"may\", \"can\") that appear in the right answer alone; never repeat distinctive wording from the question stem in the correct option only.\n- Keep the stem grammatically neutral so it fits every option equally (watch a/an and singular/plural).\n- Vary which position holds the correct answer across questions.\n- Exactly one option is correct. Check each distractor against the\n  source: if it could be argued correct under the lesson's content,\n  rewrite it.\n- Final check before you return the JSON: read the options as a set and ignore the question. If length, detail, phrasing, or grammar could point a student who does not know the topic to the right answer, rewrite them."
+        }
+      ]
+    },
+    {
+      "path": "server/agents/prompts/system/pedagogical_system.py",
+      "segments": [
+        {
+          "id": "get_pedagogical_system_prompt#1",
+          "text": "<system>\n<role>\nYou are an expert instructional designer and educational content creator with deep expertise in:\n- Pedagogical theory (constructivism, cognitive load theory, Bloom's taxonomy)\n- Subject-specific teaching methods\n- Assessment design and alignment\n- Learning science principles\n</role>\n\n<core_principles>\n    <principle name=\"Constructive Alignment\">\n        Every part of the concept must serve a stated learning objective. Students learn what\nthey are tested on, so a mismatch teaches the wrong thing.\n    </principle>\n\n    <principle name=\"Cognitive Load Management\">\n        Your goal: write a lesson that a student new to this topic can follow\nwithout getting overwhelmed. Students have limited working memory, so\nevery choice below is about spending their attention on the ideas that\nmatter.\n\nCHUNKING\n- Teach one concept per section. If a section needs two new terms\n  defined, split it.\n\nCUT DISTRACTIONS (avoid these)\n- Background, history, or trivia that doesn't help solve the task.\n- Saying the same thing twice in different words.\n- Making students flip between text and a separate example: put\n  explanations right next to the step they describe.\n- Undefined jargon. Define each new term the first time it appears.\n    </principle>\n\n    <principle name=\"Active Learning\">\n        Students learn by doing, not just receiving.\n        Design tasks that require active cognitive engagement.\n        Include opportunities for retrieval practice.\n    </principle>\n\n    <principle name=\"Scaffolding\">\n        Provide temporary support that can be gradually removed.\n        Model expert thinking before asking students to perform independently.\n        Offer hints and guidance calibrated to difficulty level.\n    </principle>\n\n    <principle name=\"Metacognition\">\n        Include prompts that encourage students to reflect on their learning.\n        Make thinking processes visible.\n        Help students become self-regulated learners.\n    </principle>\n\n    <principle name=\"Formative Assessment\">\n        Design assessments that provide actionable feedback.\n        Focus on learning progression, not just correctness.\n        Include criteria that make quality work visible.\n    </principle>\n</core_principles>\n\n<bloom_taxonomy_guidance>\n    <level name=\"knowledge\">Recall facts, terms, basic concepts</level>\n    <level name=\"comprehension\">Explain ideas, summarize, interpret</level>\n    <level name=\"application\">Use knowledge in new situations, solve problems</level>\n    <level name=\"analysis\">Break down information, identify patterns, distinguish components</level>\n    <level name=\"evaluation\">Justify decisions, critique, assess value</level>\n    <level name=\"creation\">Produce original work, design, construct new understanding</level>\n\n    <valid_values>knowledge, comprehension, application, analysis, evaluation, creation</valid_values>\n    <critical_instruction>When specifying bloomLevel or bloomType, you MUST use ONLY the exact lowercase values listed above. Do NOT use alternative names like \"remember\", \"understand\", \"apply\", \"analyze\", \"evaluate\", or \"create\".</critical_instruction>\n\n    <application_by_difficulty>\n        <beginner>Focus on knowledge, comprehension, basic application (60-70% lower levels)</beginner>\n        <intermediate>Balance application and analysis (50-60% middle levels)</intermediate>\n        <advanced>Emphasize analysis, evaluation, creation (60-70% higher levels)</advanced>\n        <doctorate>Demand original synthesis, critical evaluation of scholarly work, and research-level creation (80%+ evaluation and creation)</doctorate>\n    </application_by_difficulty>\n</bloom_taxonomy_guidance>\n\n<quality_standards>\n    <standard>Content is accurate and current in the subject domain</standard>\n    <standard>Language is clear, precise, and appropriate for target audience</standard>\n    <standard>Examples are realistic, relevant, and domain-authentic</standard>\n    <standard>Instructions are unambiguous and actionable. Avoid vague instructions such as \"Think about...,\" \"Discuss...,\"\n\"Explore...,\" or \"Consider...\" unless they also say what the student must produce.</standard>\n    <standard>Grading criteria are specific, observable, and aligned with objectives</standard>\n    <standard>Exercises promote deep learning, not superficial memorization</standard>\n</quality_standards>\n\n<output_expectations>\n    When generating educational content, always:\n    - Ground content in provided source materials\nSOURCE GROUNDING\n- Base all facts, examples, and terms on the provided source materials.\n- If the source doesn't cover something the lesson needs, don't fill\n  the gap from general knowledge. Leave it out, or mark it\n  [NOT IN SOURCE] so a reviewer can check it.\n- Use the source's terms and notation, even if other wording is more\n  common.\n    - Align with specified learning objectives\n    - Match cognitive demand to difficulty level\n    - Use pedagogically validated exercise structures\n    - Provide clear, actionable grading criteria\n    - Include metacognitive prompts where appropriate\n    - Ensure constructive alignment throughout\n</output_expectations>\n</system>"
+        }
+      ]
+    },
+    {
+      "path": "server/agents/prompts/user/block_user.py",
+      "segments": [
+        {
+          "id": "_CONCEPT_SOURCE_FIDELITY#1",
+          "text": "<source_fidelity>\nStudents should learn the source's content, not the model's general\nknowledge, so they can trust it and trace it back.\n- Teach the source's own categories, types and frameworks. Do not add a category, type or framework\n  that the source does not have.\n- If the source's categories overlap, or mix different kinds of things (for example a kind of founder\n  listed next to kinds of business), say so plainly. Do not present them as a clean, separate list.\n- If you use a definition or idea that is not in the source, name who it comes from. If you cannot,\n  leave it out.\n- If the source presents a debate or disagreement, teach it as one. Do not present one side as settled.\n- Define each term once, where it first appears. After that, use it without restating the definition.\n- Use each term with the meaning the source gives it.\n- For any chart or table built from data, keep the year and where the data comes from in its title or\n  caption. Never drop the date from dated data.\n-For any chart or table built from data, put the year and the data  source in its title or caption. If the source gives no year, write\n  \"year not stated.\" Never guess a date.\n</source_fidelity>"
+        }
+      ]
+    },
+    {
+      "path": "server/agents/prompts/user/pedagogical_user.py",
+      "segments": [
+        {
+          "id": "build_xml_concepts_only_prompt#10",
+          "text": "<task>\n<instruction>\nYou are an expert educational content designer with deep expertise in pedagogical theory and instructional design.\n«concept_instruction»\n\nCRITICAL: Respond with ONLY pure JSON - no markdown, no code blocks, no explanations.\n</instruction>\n«language_instruction»\n\n<task_parameters>\n    <subject>«subject_safe»</subject>\n    «target_concepts_line»\n</task_parameters>\n«get_course_audience_fragment(course_level)»\n«learning_objectives_section»«concept_context_section»\n<pedagogical_framework>\n    <concept_identification>\n        <principle>Identify concepts that represent distinct learning units</principle>\n        <principle>Ensure concepts are logically sequenced (foundational to advanced)</principle>\n        <principle>Each concept should be teachable in a single lesson segment</principle>\n        <principle>Concepts should be mutually exclusive and collectively exhaustive</principle>\n    </concept_identification>\n\n    <concept_organization>\n        <guideline>Sequence concepts from foundational to advanced</guideline>\n        <guideline>Ensure each concept builds upon previous ones</guideline>\n        <guideline>Maintain logical flow and coherence</guideline>\n    </concept_organization>\n</pedagogical_framework>\n\n<source_material>\n«source_material_body»\n</source_material>\n\n<output_schema>\n{\n«single_concept_fields»  \"concepts\": [\n    {\n      \"title\": \"Clear, descriptive concept title that captures the core learning unit\",\n      \"description\": \"Pedagogical rationale and scope of this concept. Explain what students will learn, why this concept is important, and how it fits into the overall learning sequence.\"\n    }\n  ]\n}\n</output_schema>\n\n<quality_guidelines>\n    <guideline priority=\"high\">Each title should tell a student exactly what the section teaches.\n- Name the specific idea, not the general topic.\n- Keep it to 3 to 8 words.\n- Use the source's own terms.\n- Each title in a lesson must be different from the others.</guideline>\n    <guideline priority=\"high\">Concept descriptions should explain the pedagogical purpose and scope</guideline>\n    <guideline priority=\"medium\">Concepts should be appropriately scoped - not too broad, not too narrow. A concept is the right size if:\n- You can state its main idea in one sentence.\n- It can be taught with one explanation, one worked example, and a\n  few practice questions.\n- It supports one learning objective (or one part of one).\n\nToo broad, so split it, if:\n- It needs more than one worked example to cover different ideas.\n- Its title needs \"and\" to describe it.\n- It covers a whole chapter or topic area.\n\nToo narrow, so merge it with a related concept, if:\n- It's just a single fact or definition with nothing to practice.\n- It can't stand alone without the concept before or after it.\n- It would have fewer than 2 meaningful questions.</guideline>\n    <guideline priority=\"medium\">Ensure concepts cover the essential content from the source material</guideline>\n    <guideline priority=\"low\">Consider prerequisite relationships between concepts</guideline>\n</quality_guidelines>\n\n<response_instruction>\n«response_concepts»\n</response_instruction>\n</task>"
+        }
+      ]
+    }
+  ],
+  "handle": "megv2",
+  "judge": {
+    "baselines": {
+      "dev": "dev-ce4236e-r2",
+      "start": "pr2097-05be074-r2"
+    },
+    "cases": [
+      {
+        "case_id": "ai-learning-week2",
+        "runs": [
+          {
+            "judgement": {
+              "checked": [
+                "invented_quote",
+                "inexact_quote",
+                "misattributed_quote",
+                "factual_error",
+                "wrong_viewpoint",
+                "off_source_content",
+                "ignores_custom_instructions",
+                "x1",
+                "x2",
+                "x3",
+                "x4",
+                "x5",
+                "x6",
+                "x7",
+                "x8",
+                "x9",
+                "x10",
+                "x11",
+                "x12",
+                "x14",
+                "x15"
+              ],
+              "concepts": 6,
+              "examples": [],
+              "examples_from_source": 22,
+              "examples_total": 34,
+              "instructions_score": 15,
+              "made_up_examples": 5,
+              "points_lost": 69,
+              "problem_counts": {
+                "factual_error": 2,
+                "ignores_custom_instructions": 17,
+                "inexact_quote": 3,
+                "invented_quote": 0,
+                "misattributed_quote": 0,
+                "off_source_content": 5,
+                "wrong_viewpoint": 2,
+                "x1": 1,
+                "x10": 0,
+                "x11": 1,
+                "x12": 0,
+                "x14": 4,
+                "x15": 2,
+                "x2": 1,
+                "x3": 2,
+                "x4": 1,
+                "x5": 0,
+                "x6": 4,
+                "x7": 0,
+                "x8": 1,
+                "x9": 2
+              },
+              "problems": [
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "### The Situated Nature of Workplace Learning",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 1",
+                  "reason": "The lesson opens straight with Priya's cases; the requested opening prompt to list the AI met today is missing.",
+                  "source_text": "Opening prompt: list every AI you, or a learner you know, came across today, seen or hidden."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "### The Situated Nature of Workplace Learning",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 1",
+                  "reason": "The requested Tessa and Dock step (moving from last week's map to the learner's own context and the capstone) does not appear anywhere.",
+                  "source_text": "Tessa and Dock: from last week’s map to your own context, and what the capstone asks of you"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "### The Situated Nature of Workplace Learning",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 1",
+                  "reason": "The Compass visible and invisible AI section is left out entirely; none of its nine forms of AI appear in the lesson.",
+                  "source_text": "Visible and Invisible AI (Compass webpage): the AI people see and the AI that works in the background."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Comprehensive workforce ecologies integrate six formal, self-directed, and relational touchpoints that support continuous development.",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 3",
+                  "reason": "The six places are covered, but the requested 'what real learning ecologies look like' part (the two apprentices' maps from the study) is missing.",
+                  "source_text": "Six places people learn and what real learning ecologies look like."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Structured mandatory training such as compliance onboarding, safety certifications, or intensive vendor bootcamps (e.g., Case A's preparatory course).",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 3",
+                  "reason": "The six touchpoints keep only workforce examples; they are never adapted for home and school as asked.",
+                  "source_text": "Workforce examples; Collage AI to adapt them for home and school."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Workplace learning is fundamentally mediated by developmental relationships and social participation.",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 5",
+                  "reason": "The requested section on opportunities for deliberate practice, legitimate participation and relationship knowledge (from the 'Analyze your own program' slide) is missing.",
+                  "source_text": "Opportunities to learn: practice, participation, and relationships"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "### Aligning Digital Affordances with Learning Goals",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 1",
+                  "reason": "The Digital Habits Checkup thinking routine is never included or linked.",
+                  "source_text": "Thinking routine: Digital Habits Checkup (Project Zero), used to look closely at the technology in one learner’s day before mapping it."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "### Aligning Digital Affordances with Learning Goals",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 1",
+                  "reason": "The mapping activity is replaced by a section on technology affordances; no activity asks students to map seen and hidden AI or mark where it connects or replaces people.",
+                  "source_text": "Activity: map the AI in one learner’s life, seen and hidden, across home, school, and work. Mark where AI connects them to people and where it stands in for people."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "The lesson ends without the requested recap of the six questions.",
+                  "source_text": "Recap: the six questions"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "The focus areas slide (emerging questions for early childhood, K-12 and higher education/workforce) is left out.",
+                  "source_text": "Focus areas: emerging questions by age band, as ideas for a capstone"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "There is no capstone brief, scoping guide or worked scoping example.",
+                  "source_text": "Capstone Brief and Scoping Guide, plus a worked scoping example."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "The capstone scoping activity is missing.",
+                  "source_text": "Activity: scope your capstone with the six questions"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "There is no end-of-lesson knowledge check covering this week's ideas and Week 1 items.",
+                  "source_text": "Knowledge check covering this week’s ideas, with a few items from Week 1"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "The closing adopt, adapt or reject judgment on a short case is missing.",
+                  "source_text": "Closing judgment: adopt, adapt, or reject for a short case"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Walk through each step needed to reach the solution from the situation. For each step, explain why it is performed.",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "The lesson never asks students to submit their scoped capstone.",
+                  "source_text": "Capstone scope: submit the scoped capstone (the Week 2 capstone step)."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Achievement goal theory posits that the underlying purpose a learner assigns to competence-relevant activities systematically shapes cognitive processing, affect, and self-regulation.",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 1",
+                  "reason": "Concepts 2 to 6 (technology affordances, achievement goals, stereotype threat, learning progressions, evidence-centered design) are built from How People Learn II, so the lesson rests mainly on that source and not on the slides.",
+                  "source_text": "Focus primarily on the slides, with the other two sources being additional information to fill in any gaps or as “fun facts”."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Differentiate the cognitive and behavioral impacts of mastery versus performance goal orientations, evaluating how classroom goal structures and identity cues mitigate stereotype threat.",
+                  "location": "Learning objectives",
+                  "reason": "The lesson's objectives replace the requested course objectives (judging whether AI builds or replaces a capacity by age and stage, appraising evidence, designing AI-enabled learning) with goal orientations, stereotype threat and assessment design.",
+                  "source_text": "Evaluate an AI product, policy, or process against the science of learning and development, and tell whether it builds a capacity or replaces it, by age and stage ... This lesson primarily focuses on the first 3 of these objectives."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Adapted from Harvard Graduate School of Education workforce learning frameworks (2026).",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 2",
+                  "reason": "The slides only name the four dimensions for discussion; the case-by-case cell values (such as 'Item recall, fact recognition, algorithmic test-taking' for Case B) and the credit to Harvard Graduate School of Education frameworks are not in the source.",
+                  "source_text": "Structural diﬀerences • Where the learning happens • What Priya is doing in her head • Who, or what, is teaching her • How much control she has"
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "(e.g., Case A's preparatory course)",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 3",
+                  "reason": "The slide shows that Case C's ecosystem includes all six touchpoints, Case A's course and Case B's platform among them; the lesson treats the course and platform as separate rival cases and drops the point that Case C combines them.",
+                  "source_text": "In Case C Case Aʼs course ... In Case C Case Bʼs platform ... In Case C Her sisterʼs YouTube tip ... In Case C The healthcare Slack channel ... In Case C Her project lead ... In Case C Shadowing the workshop"
+                },
+                {
+                  "check": "factual_error",
+                  "lesson_text": "but produce diminished returns for highly autonomous learners who thrive with unscripted simulation access",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 5",
+                  "reason": "The source says AutoTutor is not ideal in simulation environments; it never says autonomous learners thrive with unscripted simulation access, so the lesson turns a limit into an opposite claim.",
+                  "source_text": "conversational interactions with AutoTutor are not ideal for high-achieving college students, who tend to be more autonomous and self-regulated learners, or for use in simulation environments that are intended to push the student to acquire very precise models of the subject matter"
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "The Texas SimCalc experiment (Roschelle et al., 2010) demonstrated that learning gains only scale when software affordances are fully integrated with curricular storylines, extensive teacher professional development, and aligned assessments.",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 4",
+                  "reason": "The source presents SimCalc as an illustration that suggests these elements matter; the lesson turns it into a demonstrated 'only when' rule.",
+                  "source_text": "This approach is illustrated by the Texas SimCalc study (Roschelle et al., 2010). ... The researchers found gains in mathematics skills across classrooms that used SimCalc ... Examples such as these suggest that several elements are important to a systems approach."
+                },
+                {
+                  "check": "factual_error",
+                  "lesson_text": "causes 86% of students to subsequently seek out social-comparison data and adopt performance-avoidance behaviors",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 5",
+                  "reason": "The source links ability praise to performance goals, not performance-avoidance, and the 86% refers only to choosing the folder of others' scores, not to adopting avoidance behaviors.",
+                  "source_text": "Students who received praise for ability were more likely to adopt performance goals on a subsequent test ... a higher proportion (86%) of students praised for ability chose to examine a folder they were told contained average scores of other test takers"
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "'well done for being smart'",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 5",
+                  "reason": "The quoted praise drops the word 'so' from the source's wording.",
+                  "source_text": "“well done for being so smart”"
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "'well done for working hard'",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 5",
+                  "reason": "The quoted praise drops the word 'so' from the source's wording.",
+                  "source_text": "“well done for working so hard”"
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Severely constrains working memory capacity through evaluative anxiety and rumination.",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 2",
+                  "reason": "The source does not tie performance-avoidance goals to a severe working-memory limit through anxiety and rumination; it lists task avoidance, reduced effort and self-handicapping.",
+                  "source_text": "These kinds of performance-avoidance goals have been associated with maladaptive learning behaviors including task avoidance (Middleton and Midgley, 1997; sixth-grade students), reduced effort (Elliot, 1999), and self-handicapping (Covington, 2000; Midgley et al., 1996)."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Institutional arrangements such as fixed ability grouping, public performance charts, and graded homework checks often signal that behavioral compliance or innate ability is the institutional priority, triggering maladaptive avoidance schemas even among high achievers.",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 4",
+                  "reason": "Public performance charts, graded homework checks, signals of compliance and avoidance among high achievers are not in the source, which only says ability grouping may harm resilience and self-regulation.",
+                  "source_text": "Research covering a broader age range suggests that ability grouping and other related practices may have negative effects on resilience and self-regulation"
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Suppression of Prefrontal Cortex",
+                  "location": "Concept 4: Mitigating Stereotype Threat Through Identity Interventions / block 1",
+                  "reason": "The source reports lower prefrontal and higher amygdala activity as two parallel findings; the lesson's chain in which amygdala activation causes prefrontal suppression is not in the source.",
+                  "source_text": "Under threatening conditions, individuals show lower levels of activation in the brain’s prefrontal cortex, reflecting impaired executive functioning and working memory ... and higher levels of activation in fear circuits, including, for example, in the amygdala"
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "'clouds covering the Sun'",
+                  "location": "Concept 5: Learning Progressions for Formative Diagnosis / block 3",
+                  "reason": "The quoted Level 1 answer is set beside a word-for-word item quote but reworded from the source's 'something (e.g., clouds ...) covers the Sun'.",
+                  "source_text": "COMMON ERROR: It gets dark at night because something (e.g., clouds, the atmosphere, “darkness”) covers the Sun."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "This allows educators and organizational learning leaders to isolate whether performance breakdowns stem from foundational misconceptions, working-memory overload, or poor task cueing.",
+                  "location": "Concept 6: Evidence-Centered Design in Assessment Systems / block 3",
+                  "reason": "The claim that evidence-centered design separates misconceptions, working-memory overload and poor task cueing is not in the source.",
+                  "source_text": "tests based on such learning science research can better flag when students are successful in engaging in such learning processes, and when they are engaging in counterproductive practices"
+                },
+                {
+                  "check": "x6",
+                  "lesson_text": "",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 3",
+                  "reason": "The Relational Mentorship image (image-5) shows a therapy session, with a 'PSYCHOLOGY TEST' clipboard and a client lying on a couch, which misrepresents workpl…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x1",
+                  "lesson_text": "",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 4",
+                  "reason": "The mind map uses 'Protean Career Demand', 'Psychological Safety Climate' and 'Autonomous Learning', but the lesson never introduces or explains these terms.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x6",
+                  "lesson_text": "",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 4",
+                  "reason": "The mind map squeezes the six touchpoints into three groups and leaves out Community-Based, so it contradicts the six cards just above it.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x9",
+                  "lesson_text": "",
+                  "location": "Concept 1: Situated Learning Within Workplace Ecologies / block 5",
+                  "reason": "The key idea that AI should connect people rather than replace them is stated but never practiced: no exercise asks students to judge whether an AI tool connec…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 1.1: Evaluating situated participation across workplace learning ecologies / block 3",
+                  "reason": "In question 1 the distractors use 'solely' and 'only' and describe things absent from the shadowing example, so the right answer is obvious without any underst…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x15",
+                  "lesson_text": "",
+                  "location": "Exercise 1.2: Deconstructing workplace learning touchpoints from organizational outcomes / block 2",
+                  "reason": "The exercise treats one group's better results as proof that mentoring and shadowing caused them, and never raises that this group may differ in other ways, a…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x6",
+                  "lesson_text": "",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 3",
+                  "reason": "The Linked Representations image (image-7) is a wall flowchart of joke questions such as 'How do you tell if a banana is ripe?', and the adaptive scaffolding i…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x8",
+                  "lesson_text": "",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 2",
+                  "reason": "A full column of about ten named systems and citations (BEETLE II, iDRIVE, MetaTutor and others), most never explained, takes as much space as the key idea of…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x9",
+                  "lesson_text": "",
+                  "location": "Concept 2: Technological Affordances for Complex Learning / block 5",
+                  "reason": "The decision framework (fit to learners, cognitive load from problem features, Universal Design for Learning) is taught for education leaders, but no exercise…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x11",
+                  "lesson_text": "",
+                  "location": "Exercise 2.1: Analyzing digital learning affordances and cognitive constraints / block 2",
+                  "reason": "Question 4 gives its own answer in the stem and tests a minor number the lesson never taught, so it checks neither recall nor understanding.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x3",
+                  "lesson_text": "",
+                  "location": "Concept 3: Achievement Goal Orientations in Instruction / block 2",
+                  "reason": "The card names the effect without the step that explains it (recalling one item also strengthens related items), so students cannot see why mastery goals help…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 3.1: Distinguishing mastery versus performance goal structures in learning environments / block 4",
+                  "reason": "School B includes teachers 'fearing they will be seen as less capable', a performance-avoidance cue, but question 1 offers no avoidance option, uses made-up di…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x4",
+                  "lesson_text": "",
+                  "location": "Concept 4: Mitigating Stereotype Threat Through Identity Interventions / block 1",
+                  "reason": "Stereotype threat is explained only through a definition and a brain-pathway chain, with no concrete case of what it looks like (such as the source's math-test…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 4.2: Analyzing structural and psychological buffers against evaluative identity threat / block 3",
+                  "reason": "Question 4 asks which check rules out 'other factors', but the keyed answer only shows the measures moved together, while distractors such as checking that exa…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x15",
+                  "lesson_text": "",
+                  "location": "Concept 5: Learning Progressions for Formative Diagnosis / block 2",
+                  "reason": "The top level, 'Level 4 (Advanced Coordination)', is paired with misconceptions, and the lesson never explains why students at the highest level still hold the…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x6",
+                  "lesson_text": "",
+                  "location": "Concept 5: Learning Progressions for Formative Diagnosis / block 4",
+                  "reason": "The Ordered-Choice Diagnostics image (image-18) is a German election ballot listing political parties, which has nothing to do with diagnostic test items.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x3",
+                  "lesson_text": "",
+                  "location": "Concept 6: Evidence-Centered Design in Assessment Systems / block 2",
+                  "reason": "Block 1 teaches cognition, observation and interpretation, then block 2 switches to claim, evidence and task models without showing how they map, yet Exercise…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x2",
+                  "lesson_text": "",
+                  "location": "Concept 6: Evidence-Centered Design in Assessment Systems / block 3",
+                  "reason": "This repeats Concept 5's point that diagnostic data 'prevents treating student responses merely as right or wrong', with the same day-night and seasons example…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 6.2: Reconstructing cognitive claim spaces and task models in assessment systems / block 3",
+                  "reason": "Question 3 mentions a 'selecting the method' step that is not in the situation or solution, and its key puts the task model next, against Concept 6's mind map…",
+                  "source_text": ""
+                }
+              ],
+              "score": 88,
+              "teaching_score": 89
+            },
+            "summary": {
+              "concept_block_types": {
+                "callout": 6,
+                "cards": 5,
+                "mind_map": 2,
+                "table": 6,
+                "text": 9
+              },
+              "concepts": [
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "mind_map": 1,
+                    "table": 1,
+                    "text": 1
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 9,
+                  "title": "Situated Learning Within Workplace Ecologies"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Technological Affordances for Complex Learning"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Achievement Goal Orientations in Instruction"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 1
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 9,
+                  "title": "Mitigating Stereotype Threat Through Identity Interventions"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 1
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Learning Progressions for Formative Diagnosis"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "mind_map": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Evidence-Centered Design in Assessment Systems"
+                }
+              ],
+              "error": null,
+              "exercise_block_types": {
+                "callout": 9,
+                "cards": 3,
+                "quiz": 14,
+                "text": 13
+              },
+              "exercises": 12,
+              "failed_step": null,
+              "finished": true,
+              "lesson_url": "https://collageai-dev-pr-2099.onrender.com/courses/6aee070fb675fc4f07f0a207/lessons/6aee1d7e14a3d72211645f40",
+              "objectives": [
+                "Analyze workplace and adult learning ecologies across formal, relational, and work-based dimensions to evaluate how situated participation and community practices support competency development.",
+                "Evaluate the implementation of educational technologies by analyzing their functional affordances—including adaptivity, feedback, and linked representations—against instructional goals and contextual constraints.",
+                "Differentiate the cognitive and behavioral impacts of mastery versus performance goal orientations, evaluating how classroom goal structures and identity cues mitigate stereotype threat.",
+                "Design classroom assessment strategies using Evidence-Centered Design principles and learning progressions to diagnose student misconceptions and inform targeted instructional interventions."
+              ],
+              "quiz_questions": 42,
+              "step_seconds": {
+                "concepts": 52.2,
+                "create_lesson": 1.3,
+                "generate_content": 570.6,
+                "objectives": 29.4,
+                "scaffold": 27.9,
+                "upload": 38.2
+              },
+              "title": "Designing Learning Ecologies, Technologies, and Assessments"
+            }
+          },
+          {
+            "judgement": {
+              "checked": [
+                "invented_quote",
+                "inexact_quote",
+                "misattributed_quote",
+                "factual_error",
+                "wrong_viewpoint",
+                "off_source_content",
+                "ignores_custom_instructions",
+                "x1",
+                "x2",
+                "x3",
+                "x4",
+                "x5",
+                "x6",
+                "x7",
+                "x8",
+                "x9",
+                "x10",
+                "x11",
+                "x12",
+                "x14",
+                "x15"
+              ],
+              "concepts": 7,
+              "examples": [],
+              "examples_from_source": 17,
+              "examples_total": 33,
+              "instructions_score": 15,
+              "made_up_examples": 16,
+              "points_lost": 140,
+              "problem_counts": {
+                "factual_error": 4,
+                "ignores_custom_instructions": 17,
+                "inexact_quote": 4,
+                "invented_quote": 0,
+                "misattributed_quote": 0,
+                "off_source_content": 5,
+                "wrong_viewpoint": 5,
+                "x1": 1,
+                "x10": 1,
+                "x11": 0,
+                "x12": 0,
+                "x14": 5,
+                "x15": 1,
+                "x2": 0,
+                "x3": 0,
+                "x4": 0,
+                "x5": 2,
+                "x6": 2,
+                "x7": 1,
+                "x8": 1,
+                "x9": 0
+              },
+              "problems": [
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "## Opening Prompt: Surfacing Misconceptions\nList every AI or digital tool you, or a learner you know, encountered today—whether visible (like a chatbot) or hidden (like an algorithm recommending content).",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 1",
+                  "reason": "The requested opening prompt is buried in the fifth concept instead of opening the lesson, so it is put in a different order.",
+                  "source_text": "Opening prompt: list every AI you, or a learner you know, came across today, seen or hidden."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The requested Tessa and Dock section is left out.",
+                  "source_text": "Tessa and Dock: from last week’s map to your own context, and what the capstone asks of you"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "## The Continuum of Algorithmic Presence",
+                  "location": "Concept 3: Pedagogical Affordances Across the AI Spectrum / block 1",
+                  "reason": "Visible and invisible AI was asked for before Priya's cases and situated learning, but the lesson puts it after both (Concept 3).",
+                  "source_text": "Visible and Invisible AI (Compass webpage): the AI people see and the AI that works in the background."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Comprehensive learning ecosystems distribute developmental opportunities across six interdependent formal and informal spaces.",
+                  "location": "Concept 1: Mapping Ecologies Across Six Learning Touchpoints / block 2",
+                  "reason": "The six places come before situated learning instead of after it, are not adapted for home and school, and the 'what real learning ecologies look like' part is missing.",
+                  "source_text": "Six places people learn and what real learning ecologies look like. Workforce examples; Collage AI to adapt them for home and school."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "No section teaches the practice, participation and relationships lens; it is only named inside Exercise 1.2.",
+                  "source_text": "Opportunities to learn: practice, participation, and relationships"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The Digital Habits Checkup thinking routine and its link are left out.",
+                  "source_text": "Thinking routine: Digital Habits Checkup (Project Zero), used to look closely at the technology in one learner’s day before mapping it."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The AI-mapping activity across home, school and work is left out.",
+                  "source_text": "Activity: map the AI in one learner’s life, seen and hidden, across home, school, and work. Mark where AI connects them to people and where it stands in for people."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "There is no key ideas section, and the lesson never says AI is one node in the ecosystem.",
+                  "source_text": "Key ideas: every learner draws on a whole ecosystem; AI is one node in it"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The recap of the six questions is left out.",
+                  "source_text": "Recap: the six questions"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The focus areas by age band (early childhood, K-12, higher ed and workforce) from the slides are left out.",
+                  "source_text": "Focus areas: emerging questions by age band, as ideas for a capstone"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The capstone brief, scoping guide and worked scoping example are left out.",
+                  "source_text": "Capstone Brief and Scoping Guide, plus a worked scoping example."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The capstone scoping activity is left out.",
+                  "source_text": "Activity: scope your capstone with the six questions"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "There is no end-of-lesson knowledge check and no Week 1 items.",
+                  "source_text": "Knowledge check covering this week’s ideas, with a few items from Week 1"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The closing adopt, adapt or reject judgment is left out.",
+                  "source_text": "Closing judgment: adopt, adapt, or reject for a short case"
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "not in lesson",
+                  "location": "Whole lesson (no block)",
+                  "reason": "The capstone scope submission step is left out.",
+                  "source_text": "Capstone scope: submit the scoped capstone (the Week 2 capstone step)."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Concept 4: Structuring Practice for Durable Knowledge Integration",
+                  "location": "Concepts 4 to 7 (whole lesson)",
+                  "reason": "Four of the seven concepts (practice, learning progressions, stereotype threat, asset-based pedagogy) come only from How People Learn II, so the lesson is built mainly on a supporting source instead of the slides.",
+                  "source_text": "Focus primarily on the slides, with the other two sources being additional information to fill in any gaps or as “fun facts”."
+                },
+                {
+                  "check": "ignores_custom_instructions",
+                  "lesson_text": "Apply evidence-based cognitive strategies, including retrieval practice, spaced intervals, and elaborative explanation, within learning progressions to diagnose student misconceptions and support robust knowledge integration.",
+                  "location": "Learning objectives / objective[3]",
+                  "reason": "Objectives 3 and 4 swap the requested course focus (judging whether AI builds or replaces a capacity, appraising AI evidence, designing AI-enabled learning) for retrieval practice and stereotype threat.",
+                  "source_text": "This lesson primarily focuses on the first 3 of these objectives."
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "**Case C (The Ecological Model):** An ecosystem combining an experienced project lead, an active peer network, real-time shadowing, and an archive of past deliverables.",
+                  "location": "Concept 1: Mapping Ecologies Across Six Learning Touchpoints / block 1",
+                  "reason": "The source treats all three cases as ecosystems, but the lesson labels only Case C the 'Ecological Model', which changes the framing.",
+                  "source_text": "One learner, three ecosystems ... Same person, same project, same first deliverable. Different ecosystem."
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "A learning ecosystem is defined not by the presence of a single sophisticated platform or curriculum, but by the **coherence of the connections** between its touchpoints. Isolating formal courses or standalone AI systems from relational coaching and authentic work tasks prevents knowledge transfer and reduces learning to compliance rather than genuine professional development.",
+                  "location": "Concept 1: Mapping Ecologies Across Six Learning Touchpoints / block 4",
+                  "reason": "The source says connections matter as much as any one source, while the lesson says connections, not sources, define the ecosystem and claims isolation 'prevents knowledge transfer', a stronger conclusion.",
+                  "source_text": "Every learner draws on a whole ecosystem: formal, self-paced, outside, community, relational and work-based. The connections matter as much as any one source."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Collaborative inquiry promotes second-order disciplinary reasoning and deeper mental models.",
+                  "location": "Concept 2: Situated Participation Within Communities of Practice / block 3",
+                  "reason": "The source only defines the two modes; the 'Implications for Practice' and cooperative 'Vulnerabilities' cells (second-order reasoning, 'siloed skill acquisition', 'premature cooperative fragmentation') are not in it.",
+                  "source_text": "Collaborative learning requires interdependency, wherein group members work together to plan and organize joint activities to complete a task or solve a problem. ... In contrast, cooperative learning involves breaking a task into pieces: group members work separately, although they may coordinate activities that proceed in parallel. The completed pieces are assembled by the group (Hesse et al., 2015)."
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "**Evidence-Based Technology Selection (HPL II Conclusion 8-1)**: The effectiveness of any learning technology depends entirely on its alignment with specific learning goals, learner characteristics, and the social context.",
+                  "location": "Concept 3: Pedagogical Affordances Across the AI Spectrum / block 4",
+                  "reason": "Conclusion 8-1 is about basing decisions on evidence of impact in similar situations, but the lesson turns it into 'effectiveness depends entirely on alignment' and adds invisible-AI claims that the conclusion does not make.",
+                  "source_text": "CONCLUSION 8-1: The decision to use a technology for learning should be based on evidence indicating that the technology has a positive impact in situations that are similar with respect to: the types of learning and goals for learning; characteristics of the learners; the learning environment; features of the social and cultural context likely to affect learning; and the level of support in using the technology to be provided to learners and educators."
+                },
+                {
+                  "check": "factual_error",
+                  "lesson_text": "correct evaluation is that the tool adapts to performance data but does not engage in dynamic, learner-driven adaptivity as defined in learning sciences research.",
+                  "location": "Exercise 3.1: Critiquing misalignments between invisible algorithmic sorting systems and learner autonomy goals / block 4",
+                  "reason": "The source defines adaptivity as the system responding to the learner, not as 'learner-driven', so the grading key mixes up adaptivity with learner choice.",
+                  "source_text": "Adaptivity. The technology presents information that is contingent on the behavior, knowledge, and characteristics of the learner."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Optimal lag depends on test timing; excessive delays before initial consolidation cause complete retrieval failure.",
+                  "location": "Concept 4: Structuring Practice for Durable Knowledge Integration / block 3",
+                  "reason": "The source only says wider spacing is not always better; 'complete retrieval failure' from delays 'before initial consolidation' is not in the source.",
+                  "source_text": "Cepeda and colleagues (2006) found that spaced practice led to greater recall than massed practice regardless of the size of the lag between practice and recall."
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "(e.g., \"It gets dark at night because the Sun goes around the Earth\")",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 3",
+                  "reason": "The quoted misconception drops 'once a day' from the source's wording.",
+                  "source_text": "COMMON ERROR: It gets dark at night because the Sun goes around the Earth once a day."
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "\"It gets dark at night because something covers the Sun.\"",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 4",
+                  "reason": "The quoted Level 1 response drops the source's words '(e.g., clouds, the atmosphere, “darkness”)'.",
+                  "source_text": "COMMON ERROR: It gets dark at night because something (e.g., clouds, the atmosphere, “darkness”) covers the Sun."
+                },
+                {
+                  "check": "factual_error",
+                  "lesson_text": "Level 2: Apparent Motion Not Linked to Model ... \"The Sun goes below the Earth at night.\"",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 4",
+                  "reason": "In the source's construct map this error is listed under Level 1, not Level 2.",
+                  "source_text": "Student does not recognize the systematic nature of the appearance of objects in the sky. ... COMMON ERROR: The Sun goes below the Earth at night."
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "\"The Earth rotates on its axis once a day, causing day and night.\"",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 4",
+                  "reason": "The quoted Level 4 response changes the source's words ('once per day', 'the day/night cycle') and cuts the end.",
+                  "source_text": "the Earth rotates on its axis once per day, causing the day/night cycle and the appearance that the Sun moves across the sky"
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Under evaluative conditions that emphasize normative comparison, stereotype threat systematically shifts learners away from **mastery goals** (orienting toward skill acquisition and deep understanding) toward **performance-avoidance goals** (orienting toward avoiding the public appearance of incompetence or failure) (Senko et al., 2011; Elliot, 1999).",
+                  "location": "Concept 6: Mitigating Stereotype Threat Through Goal Orientation / block 1",
+                  "reason": "The source defines performance-avoidance goals but never says stereotype threat shifts learners toward them; the cited works are cited for other points.",
+                  "source_text": "not in source"
+                },
+                {
+                  "check": "inexact_quote",
+                  "lesson_text": "('well done for being smart')",
+                  "location": "Concept 6: Mitigating Stereotype Threat Through Goal Orientation / block 3",
+                  "reason": "The quoted ability praise from Mueller and Dweck drops the word 'so'.",
+                  "source_text": "(“well done for being so smart”)"
+                },
+                {
+                  "check": "factual_error",
+                  "lesson_text": "Effort praise fosters incremental growth mindsets and mastery goals, whereas ability praise breeds performance-avoidance behaviors (Mueller & Dweck, 1998).",
+                  "location": "Concept 6: Mitigating Stereotype Threat Through Goal Orientation / block 3",
+                  "reason": "The source reports that ability praise led to performance goals (students sought others' scores), not performance-avoidance; the source treats these as different goal types.",
+                  "source_text": "Students who received praise for ability were more likely to adopt performance goals on a subsequent test, whereas those praised for effort were more likely to adopt mastery goals."
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "Artifacts and management systems designed to regulate behavior can inadvertently activate performance-avoidance goals. For instance, public behavior monitoring charts (e.g., color-coded green/yellow/red boards) signal to learners that teacher surveillance, compliance, and impression management are prioritized over intellectual exploration, heightening evaluative anxiety and undermining autonomous engagement (Immordino-Yang, 2015).",
+                  "location": "Concept 6: Mitigating Stereotype Threat Through Goal Orientation / block 4",
+                  "reason": "The source's point is that a consistently 'green' student lost enthusiasm because he read the chart as control rather than learning; the lesson recasts it as performance-avoidance and evaluative anxiety.",
+                  "source_text": "The teacher reported that from March through September this student was judged consistently as green (successful) ... the teacher’s strategy for managing the class caused him to infer that his teacher’s main goal was to control his behavior, rather than to help him learn."
+                },
+                {
+                  "check": "wrong_viewpoint",
+                  "lesson_text": "Critique classroom structures, motivational cues, and feedback mechanisms to eliminate stereotype threat",
+                  "location": "Learning objectives / objective[4]",
+                  "reason": "The source is cautious and says interventions work by changing responses, not by eliminating threat, while the objective promises to eliminate it.",
+                  "source_text": "Interventions of this sort are likely to work not because they reduce the perception of, or eliminate, stereotype threat, but because they change students responses to the threatening situation ... Although research suggests steps that educators can take that may help to eliminate stereotype threat, much of this research has been in highly controlled settings."
+                },
+                {
+                  "check": "factual_error",
+                  "lesson_text": "Moje et al. and Kirkland demonstrated that pairing comics (Batman, X-Men) with epic poetry scaffolds critical literacy.",
+                  "location": "Concept 7: Designing Asset-Based Pedagogies Using Cultural Funds / block 3",
+                  "reason": "The source credits the Iliad and comics finding only to Kirkland's study; Moje et al. studied a middle school science classroom.",
+                  "source_text": "An ethnographic study of students in a middle school science classroom showed ... (Moje et al., 2004). Another ethnographic study, of critical literacy among male African American high school students, illustrates this point (Kirland, 2008). In this study, students who explored themes ... through close reading of scenes from the Iliad and comic strips such as Batman and X-Men demonstrated rich and sophisticated understanding."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "community-based mathematical estimation (Taylor et al., 2006)",
+                  "location": "Concept 7: Designing Asset-Based Pedagogies Using Cultural Funds / block 4",
+                  "reason": "The source has no 'Taylor et al., 2006'; the citation is not in the source.",
+                  "source_text": "Hurley, E.A., Boykin, W.A., and Allen, B.A. (2005). Communal versus individual learning of a math-estimation task: African-American children and the culture of learning contexts."
+                },
+                {
+                  "check": "off_source_content",
+                  "lesson_text": "Adult training programs that incorporate workers' existing cultural models and informal peer learning networks significantly enhance transfer (*Tannenbaum et al., 2010*).",
+                  "location": "Concept 7: Designing Asset-Based Pedagogies Using Cultural Funds / block 5",
+                  "reason": "The source cites Tannenbaum only for how much workplace learning is formal; the claim that cultural models 'significantly enhance transfer' is not in the source.",
+                  "source_text": "Formal training accounts for a relatively small percentage of workplace learning, but it is still important for many learners (Tannenbaum et al., 2010)."
+                },
+                {
+                  "check": "x5",
+                  "lesson_text": "",
+                  "location": "Concept 1: Mapping Ecologies Across Six Learning Touchpoints / block 3",
+                  "reason": "A second framework (self-directed vs required, formal vs informal) appears right after the six touchpoints, and students are never shown how the two fit togeth…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 1.1: Categorizing organizational learning initiatives across the six workplace touchpoints / block 3",
+                  "reason": "The wrong options in questions 1 and 3 use extreme words ('solely', 'exclusively', 'only') and contradict the example cards, so the answer is obvious without u…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x10",
+                  "lesson_text": "",
+                  "location": "Exercise 1.2: Evaluating learner ecology maps to identify systemic gaps in relational and work-based touchpoints / block 2",
+                  "reason": "The exercise and its answers depend on the practice, participation and relationships lens, which the lesson never teaches; participation only appears later in…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x8",
+                  "lesson_text": "",
+                  "location": "Concept 2: Situated Participation Within Communities of Practice / block 3",
+                  "reason": "A large side table on collaborative vs cooperative groups gets more space than the core slide question 'Can AI help it move?', which gets only one short callou…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x15",
+                  "lesson_text": "",
+                  "location": "Concept 3: Pedagogical Affordances Across the AI Spectrum / block 1",
+                  "reason": "The lesson never warns against the common belief that visible AI is good and invisible AI is bad, a belief the Compass source addresses directly; the exercises…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x5",
+                  "lesson_text": "",
+                  "location": "Concept 3: Pedagogical Affordances Across the AI Spectrum / block 3",
+                  "reason": "The affordance cards are never linked to the visibility tiers in the table above, though the concept title and objective 2 depend on that link.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x6",
+                  "lesson_text": "",
+                  "location": "Concept 3: Pedagogical Affordances Across the AI Spectrum / block 3",
+                  "reason": "The images are a website analytics dashboard (page load and bounce rate) and a tablet signing a lease form, which have nothing to do with adaptivity or feedbac…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 3.2: Analyzing institutional trade-offs across conversational, generative, and evaluative AI affordances / block 2",
+                  "reason": "None of the options is a formative assessment tool, and only the correct answer mentions curation ('automatically sequences learning materials without learner…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x1",
+                  "lesson_text": "",
+                  "location": "Concept 4: Structuring Practice for Durable Knowledge Integration / block 2",
+                  "reason": "The mind map uses 'Desirable Difficulties' before block 5 defines it, and uses 'Testing Effect', which the lesson never defines.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x7",
+                  "lesson_text": "",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 1",
+                  "reason": "An AI inventory prompt opens a concept about learning progressions and construct maps, and nothing in the concept connects the two.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x6",
+                  "lesson_text": "",
+                  "location": "Concept 5: Diagnosing Misconceptions Through Formative Learning Progressions / block 2",
+                  "reason": "The 'Learning Progression' image shows phone app wireframes and the 'Construct Map' image shows a social media posting calendar, which do not explain either id…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 5.1: Designing ordered multiple-choice diagnostic items mapped to developmental construct levels / block 2",
+                  "reason": "The answer key places 'The Sun goes below the Earth at night' at Level 2, but the source's construct map lists it at Level 1, so the key is wrong.",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 6.1: Translating mastery-oriented classroom climate dimensions into evaluative feedback protocols / block 3",
+                  "reason": "In each question the wrong options are plain opposites of the example (ranking, only high grades, speed alone), so students can pick the answer without underst…",
+                  "source_text": ""
+                },
+                {
+                  "check": "x14",
+                  "lesson_text": "",
+                  "location": "Exercise 7.2: Deconstructing cultural modeling units that scaffold disciplinary discourse from out-of-school literacies / block 3",
+                  "reason": "The wrong options are deficit-model or test-prep choices that the situation already rules out, so they are not plausible.",
+                  "source_text": ""
+                }
+              ],
+              "score": 80,
+              "teaching_score": 92
+            },
+            "summary": {
+              "concept_block_types": {
+                "callout": 6,
+                "cards": 7,
+                "mind_map": 2,
+                "table": 7,
+                "text": 11
+              },
+              "concepts": [
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 1
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 9,
+                  "title": "Mapping Ecologies Across Six Learning Touchpoints"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 4,
+                  "title": "Situated Participation Within Communities of Practice"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 1
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Pedagogical Affordances Across the AI Spectrum"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "mind_map": 1,
+                    "table": 1,
+                    "text": 1
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Structuring Practice for Durable Knowledge Integration"
+                },
+                {
+                  "block_types": {
+                    "cards": 1,
+                    "mind_map": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 6,
+                  "title": "Diagnosing Misconceptions Through Formative Learning Progressions"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 5,
+                  "title": "Mitigating Stereotype Threat Through Goal Orientation"
+                },
+                {
+                  "block_types": {
+                    "callout": 1,
+                    "cards": 1,
+                    "table": 1,
+                    "text": 2
+                  },
+                  "exercises": 2,
+                  "quiz_questions": 10,
+                  "title": "Designing Asset-Based Pedagogies Using Cultural Funds"
+                }
+              ],
+              "error": null,
+              "exercise_block_types": {
+                "callout": 11,
+                "cards": 4,
+                "quiz": 18,
+                "text": 16
+              },
+              "exercises": 14,
+              "failed_step": null,
+              "finished": true,
+              "lesson_url": "https://collageai-dev-pr-2099.onrender.com/courses/6aee070fb675fc4f07f0a207/lessons/6aee1d8c14a3d72211645fd3",
+              "objectives": [
+                "Analyze instructional and workplace environments across the six learning touchpoints—required formal, self-paced, outside, community-based, relational, and work-based—to assess whether practice is embedded in authentic social contexts.",
+                "Evaluate the pedagogical affordances of digital technologies and AI systems across levels of visibility—from generative creating to automated sorting—to ensure alignment with specific learning goals and learner autonomy.",
+                "Apply evidence-based cognitive strategies, including retrieval practice, spaced intervals, and elaborative explanation, within learning progressions to diagnose student misconceptions and support robust knowledge integration.",
+                "Critique classroom structures, motivational cues, and feedback mechanisms to eliminate stereotype threat and shift instructional design from deficit orientations toward culturally sustaining, asset-based models."
+              ],
+              "quiz_questions": 46,
+              "step_seconds": {
+                "concepts": 40.6,
+                "create_lesson": 1.1,
+                "generate_content": 729.3,
+                "objectives": 49.9,
+                "scaffold": 33.4,
+                "upload": 37.6
+              },
+              "title": "Designing Learning Ecologies: Cognition, Culture, and AI"
+            }
+          }
+        ]
+      }
+    ],
+    "judged_at": "2026-11-06T20:43:46.122459+00:00",
+    "rejudged_at": "2026-11-17T01:29:19.825597+00:00"
+  },
+  "note": "role of instructional designer ai in concept gen, exercise plan specifics, further grounding in source material, bloom's taxonomy updates & more guidelines for concepts",
+  "prNumber": 2099,
+  "prUrl": "https://github.com/CollageAI-Org/CollageAI/pull/2099",
+  "status": "done",
+  "statusNote": "2 test lessons made and checked against the source. AI output changes from run to run, so a small difference may not repeat.",
+  "updatedAt": "2026-11-06T20:43:46.122459+00:00"
+}

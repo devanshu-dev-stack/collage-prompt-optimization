@@ -1,0 +1,45 @@
+{
+  "devCommit": "05be0741d81331164db815fc358b366d9574518a",
+  "path": "server/agents/prompts/enums/exercise_difficulty_instructions.py",
+  "segments": [
+    {
+      "id": "_PLAN_VS_DIFFICULTY#1",
+      "label": "_PLAN_VS_DIFFICULTY",
+      "placeholders": [],
+      "text": "The exercise plan above sets the question types, how many there are and their order.\nThis section sets how hard each question is."
+    },
+    {
+      "id": "_RAISE_PLAN_WORDING#1",
+      "label": "_RAISE_PLAN_WORDING",
+      "placeholders": [],
+      "text": " Where the plan describes a question in a way\nthat would make it easier than this level (for example \"a term or definition\" or\n\"a one-step result\"), keep the question type and raise it to this level."
+    },
+    {
+      "id": "_EASY#1",
+      "label": "_EASY",
+      "placeholders": [
+        "_PLAN_VS_DIFFICULTY"
+      ],
+      "text": "<difficulty level=\"easy\">\n«_PLAN_VS_DIFFICULTY»\n\nAim: almost every student who read the lesson gets these right. They check that the core\nidea landed.\n\nREASONING\nOne step: recall a term, fact or definition, or apply one rule or formula once. No part\nof the question depends on another part.\n\nCONTEXT\nUse the lesson's own wording and examples, or a case that is nearly identical.\n\nINFORMATION\nGive every value and fact the student needs, in the order they will use it. Nothing extra.\n\nWRONG ANSWERS\nWrong options are still real mistakes, never nonsense: a closely related term, the\ndefinition of a neighbouring idea, or the result of using the rule backwards. A student\nwho did not read the lesson should find them tempting; a student who did should not.\n</difficulty>"
+    },
+    {
+      "id": "_MEDIUM#1",
+      "label": "_MEDIUM",
+      "placeholders": [
+        "_PLAN_VS_DIFFICULTY",
+        "_RAISE_PLAN_WORDING"
+      ],
+      "text": "<difficulty level=\"medium\">\n«_PLAN_VS_DIFFICULTY»«_RAISE_PLAN_WORDING»\n\nAim: most students who studied the concept get these right, but only if they work\ncarefully. A student who skimmed the lesson should get several wrong.\n\nREASONING\nEach question needs at least two connected steps: the result of the first step is what\nthe student needs for the second. Or it links two ideas from <taught_content> that the\nlesson presented separately.\n\nCONTEXT\nUse a standard situation that is close to the lesson's but not the same one. Change the\ncase, the numbers or the setting, never the underlying rule. Do not reuse the lesson's\nown worked example.\n\nINFORMATION\nGive everything needed, but do not lay it out in the order it will be used. The student\nmust decide which given value or fact goes into which step.\n\nWRONG ANSWERS\nEach wrong option is the result a student gets from one specific slip in this question's\nown steps: a skipped step, a sign or unit error, a decimal in the wrong place, the right\nrule applied to the wrong quantity, or stopping one step early. Before writing an option,\nname the slip it comes from; if you cannot, replace it. For a SHORT_ANSWER, the expected\nanswer must come from working through the steps, not from repeating a word in the lesson.\n</difficulty>"
+    },
+    {
+      "id": "_HARD#1",
+      "label": "_HARD",
+      "placeholders": [
+        "_PLAN_VS_DIFFICULTY",
+        "_RAISE_PLAN_WORDING"
+      ],
+      "text": "<difficulty level=\"hard\">\n«_PLAN_VS_DIFFICULTY»«_RAISE_PLAN_WORDING»\n\nAim: only students with a deep grasp of the concept get these right. They should separate\nthe strongest students from the rest.\n\nREASONING\nCombine several ideas from <taught_content> in one question, or test a limit or exception\nof a rule, but only one the taught content actually covers. Where the plan has an\nOPEN_ENDED question, ask the student to justify, evaluate or explain why a method works,\nnot just to state a result.\n\nCONTEXT\nUse a situation the lesson never showed. The student must work back to the underlying\nprinciple to solve it. Every fact in the new situation must stay consistent with\n<taught_content>.\n\nINFORMATION\nInclude one or two details that are not needed to answer. Take them from <taught_content>\nor <source_excerpts>, so they are true; never invent them. The student must decide what\nto ignore. Do not add hints.\n\nWRONG ANSWERS\nEach wrong option is the answer a capable student reaches by a reasonable but flawed\nline of thinking: applying the general rule where the exception holds, using the right\nmethod on the wrong part of the problem, or a conclusion that follows from only part of\nthe evidence. Each must be fully defensible as a first instinct. Name the flawed line of\nthinking behind each one; if you cannot, replace it.\n</difficulty>"
+    }
+  ],
+  "updatedAt": "2026-11-06T17:32:19.305369+00:00"
+}
