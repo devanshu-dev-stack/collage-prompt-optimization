@@ -1,0 +1,515 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.1: Spot rounding and significant figure calculation errors / block 4",
+   "lesson_text": "The correct answer is 3.02 g/mL, with three significant figures and units included.",
+   "source_text": "When multiplying or dividing numbers, round the result to the same number of digits as the number with the least number of significant figures (the least certain value in terms of multiplication and division).",
+   "reason": "4.1 mL has two significant figures, so 12.40 g / 4.1 mL must be reported as 3.0 g/mL; the key wrongly marks the student's correct Step 2 as an error and teaches 3.02 g/mL as the answer."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.1: Reconstruct multi-step dimensional analysis unit conversions / block 2",
+   "lesson_text": "303.15 K, rounded to two decimal places.",
+   "source_text": "When adding or subtracting numbers, round the result to the same number of decimal places as the number with the least number of decimal places",
+   "reason": "30.0 °C has one decimal place, so 30.0 + 273.15 should be reported as 303.2 K, as the lesson's own body-temperature example (310.2 K) does; the key contradicts the rounding rule it taught."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.2: Decode linear temperature conversion equations and scales / block 7",
+   "lesson_text": "298.15 K",
+   "source_text": "When adding or subtracting numbers, round the result to the same number of decimal places as the number with the least number of decimal places",
+   "reason": "25.0 °C has one decimal place, so 25.0 + 273.15 should be reported as 298.2 K, not 298.15 K."
+  },
+  {
+   "check": "off_source_content",
+   "location": "Exercise 7.2: Decode linear temperature conversion equations and scales / block 2",
+   "lesson_text": "Used in the United States for weather, ovens, and some scientific work.",
+   "source_text": "Very few countries (the U.S. and its territories, the Bahamas, Belize, Cayman Islands, and Palau) still use Fahrenheit for weather, medicine, and cooking.",
+   "reason": "The source names weather, medicine and cooking as Fahrenheit's uses; the claim that it is used for scientific work is not in the source."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 5: SI units, prefixes, and density calculations / block 5",
+   "lesson_text": "giving a density of $$\\frac{90.7\\text{ g}}{8.00\\text{ cm}^3} = 11.3\\text{ g/cm}^3$$",
+   "source_text": "(We will discuss the reason for rounding to the first decimal place in the next section.)",
+   "reason": "The worked densities are rounded by significant-figure rules (11.3375 to 11.3, 7.87 to 7.9) that are only taught in Concept 6, and the lesson drops the source's note telling students this."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 3",
+   "lesson_text": "On this scale, water freezes at 273.15 K and boils at 373.15 K. Note that the kelvin symbol K does not use a degree symbol.",
+   "source_text": "not about the source",
+   "reason": "Concept 5 block 1 already explained the kelvin (no degree symbol, 273.15 K freezing, 373.15 K boiling), and this block explains it again instead of pointing back."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 3",
+   "lesson_text": "$$T_{\\text{K}} = 232 + 273.15 = 505.4\\text{ K} \\text{ (or } 5.1 \\times 10^2\\text{ K)}$$",
+   "source_text": "not about the source",
+   "reason": "232 + 273.15 is 505.15, so the shown result silently uses an unrounded Celsius value, and the switch to two significant figures (230 °C, 5.1 x 10^2 K) is never explained, which students cannot follow."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: The scientific method and chemistry domains / block 4",
+   "lesson_text": "Three-dimensional molecular model showing bonded atoms",
+   "source_text": "not about the source",
+   "reason": "In a card set titled \"Water Across the Three Domains\" whose text describes a water molecule, the image shows a large ring-shaped organic molecule with sulfur and nitrogen atoms, not water, which is misleading."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: The scientific method and chemistry domains / block 4",
+   "lesson_text": "Periodic table and chemical formulas on a classroom board",
+   "source_text": "not about the source",
+   "reason": "The image for the symbolic domain is a printed color-swatch chart with no periodic table, chemical symbols or formulas, so it does not show what the card explains."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Classifying pure substances and mixtures / block 3",
+   "lesson_text": "Bottle of oil and vinegar salad dressing with visible layers and herbs",
+   "source_text": "not about the source",
+   "reason": "The image shows a bowl of chopped salad, not a dressing with separate oil, vinegar and herb layers, so it does not show the varying composition the caption claims."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Classifying pure substances and mixtures / block 4",
+   "lesson_text": "Elemental Composition of Earth",
+   "source_text": "Eleven elements make up about 99% of the earth's crust and atmosphere (Table 1.1).",
+   "reason": "The 20-bar chart of Earth's elements sits in a concept about classifying matter, but no text says what it shows about classification or why students should look at it."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 1",
+   "lesson_text": "You can chain multiple conversion factors together sequentially.",
+   "source_text": "not about the source",
+   "reason": "Objective 5 asks students to use conversion factors in multi-step problems, but no exercise asks them to build or use a conversion factor; every Concept 7 exercise is a temperature-scale conversion."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 3",
+   "lesson_text": "round up or down so that the retained digit is **even**",
+   "source_text": "not about the source",
+   "reason": "No exercise asks students to count significant figures (leading, captive or trailing zeros), apply the addition and subtraction rule, or use the round-to-even rule; Exercise 6.1 only checks one division."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 2.1: Predict mass changes during open chemical reactions / block 3",
+   "lesson_text": "burning the candle converts wax and oxygen into new substances (mainly carbon dioxide and water vapor)",
+   "source_text": "not about the source",
+   "reason": "The grading expects students to name combustion products, but combustion and chemical change are only taught later in Concept 4."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 4.1: Infer extensive versus intensive properties from oil / block 3",
+   "lesson_text": "A scientist measures the density of two samples of olive oil.",
+   "source_text": "not about the source",
+   "reason": "The exercise asks students to judge density as an intensive property, but density is not defined until Concept 5."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 2.2: Distinguish states of matter, mass, and weight / block 3",
+   "lesson_text": "State how each example connects to the law of conservation of matter, showing that matter is not lost or gained during these changes.",
+   "source_text": "not about the source",
+   "reason": "The astronaut and balloon examples do not show conservation of matter (the balloon even gains mass as air is added), so the grading asks for connections the examples cannot support."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.1: Classify statements as hypothesis, law, or theory / block 3",
+   "lesson_text": "Macroscopic",
+   "source_text": "not about the source",
+   "reason": "Each question about hypothesis, law or theory includes a chemistry domain (Macroscopic, Symbolic, Microscopic) as an option, which is an obviously wrong kind of answer."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.2: Derive chemistry domains from water examples / block 2",
+   "lesson_text": "The student knows the water is still water after freezing and melting. Which domain would describe water as $$\\text{H}_2\\text{O}$$?",
+   "source_text": "not about the source",
+   "reason": "The question itself names the formula, which gives the answer away, and the option \"Scientific method\" is not a domain at all."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 7.1: Reconstruct multi-step dimensional analysis unit conversions / block 3",
+   "lesson_text": "Change 86.0 °F to Celsius first",
+   "source_text": "not about the source",
+   "reason": "This option says the same thing as the keyed answer \"Convert 86.0 °F to Celsius first\", so the question has two correct answers."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 7.2: Decode linear temperature conversion equations and scales / block 3",
+   "lesson_text": "In the equations above, what does $$T_{\\text{\\degree F}}$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The symbol's own subscript (°F, °C, K) names the answer, so the questions can be answered without any understanding."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.2: Reconstruct accuracy and precision from dispenser data / block 3",
+   "lesson_text": "What is the most useful first step to explain how the solution classifies the dispensers?",
+   "source_text": "not about the source",
+   "reason": "\"Calculate average for each\" is as defensible a first step as the keyed \"Compare the sets of values\", and the next question itself treats averaging as an early step."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 7.1: Reconstruct multi-step dimensional analysis unit conversions",
+   "lesson_text": "Reconstruct multi-step dimensional analysis unit conversions",
+   "source_text": "not about the source",
+   "reason": "The title promises a dimensional-analysis unit conversion, but the exercise is a Fahrenheit-to-kelvin temperature conversion."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.1: Predict mass changes during open chemical reactions",
+   "lesson_text": "Predict mass changes during open chemical reactions",
+   "source_text": "not about the source",
+   "reason": "The title says \"open\", but the setup covers the candle with a jar and the grading calls it a closed system, so the title misleads."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: The scientific method and chemistry domains / block 3",
+   "summary": "Water described as liquid/ice/gas, as H2O molecules, and as H2O with (g), (s), (l)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: The scientific method and chemistry domains / block 4",
+   "summary": "Icebergs, ocean and clouds; a water molecule; the H2O formula",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 1",
+   "summary": "Balloon inflates because gas takes up space",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 1",
+   "summary": "Plasma in stars, lightning, TV screens and plasma torches",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 1",
+   "summary": "Sand poured like a liquid; clouds as mixtures of air and water",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 3",
+   "summary": "Car needs more force to accelerate than a bicycle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 3",
+   "summary": "Astronaut keeps her mass on the moon but weighs one-sixth",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 3",
+   "summary": "Brewing beer: glucose to ethanol and carbon dioxide with no mass change",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 3",
+   "summary": "Lead-acid car battery conserves matter",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Physical states and conservation of matter / block 4",
+   "summary": "Digesting food conserves matter but is hard to measure",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Classifying pure substances and mixtures / block 1",
+   "summary": "Sucrose is always 42.1% C, 6.5% H, 51.4% O by mass",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Classifying pure substances and mixtures / block 1",
+   "summary": "Mercury(II) oxide broken down by heat; water split by electric current",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Classifying pure substances and mixtures / block 1",
+   "summary": "Table salt formed from sodium and chlorine",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Classifying pure substances and mixtures / block 1",
+   "summary": "Italian dressing, cookies, granite vs sports drink, air, maple syrup, gasoline, salt water",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Classifying pure substances and mixtures / block 1",
+   "summary": "Molecules H2, O2, P4, S8 and H2O, CO2, glucose",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Classifying pure substances and mixtures / block 3",
+   "summary": "Gold, sucrose, sports drink and Italian dressing cards",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 1",
+   "summary": "Physical changes: melting wax, condensing steam, sugar in coffee, magnetizing, grinding",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 1",
+   "summary": "Iron rusts but chromium does not; nitroglycerin vs neon",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 1",
+   "summary": "Chemical changes: rusting, burning match, copper with nitric acid, cooking meat, ripening banana",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 2",
+   "summary": "Cards: melting wax, condensing steam, rusting iron, burning match",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 3",
+   "summary": "Gallon vs cup of milk: mass and volume differ, temperature stays 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 3",
+   "summary": "Drop vs pot of hot oil: same temperature, different heat",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Physical, chemical, extensive, and intensive properties / block 5",
+   "summary": "NFPA 704 hazard diamond",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: SI units, prefixes, and density calculations / block 1",
+   "summary": "Boeing 777-200ER takeoff weight and mosquito mass in scientific notation",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: SI units, prefixes, and density calculations / block 1",
+   "summary": "2-liter bottle holds twice 1 liter",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: SI units, prefixes, and density calculations / block 2",
+   "summary": "Phenobarbital dose of \"100\" without units",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: SI units, prefixes, and density calculations / block 5",
+   "summary": "Lead cube 2.00 cm, 90.7 g gives 11.3 g/cm3",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: SI units, prefixes, and density calculations / block 5",
+   "summary": "Iron block 31.48 g raising water from 25.5 to 29.5 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 1",
+   "summary": "Counting eggs and defined equalities as exact numbers",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 1",
+   "summary": "Graduated cylinder read as 21.6 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 1",
+   "summary": "Quarter weighed as 6.72 g and 6.723 g",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 2",
+   "summary": "1,300 g written in scientific notation",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 3",
+   "summary": "1.0023 g + 4.383 g, 486 g - 421.23 g, 0.6238 cm x 6.6 cm, 421.23 g / 486 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 3",
+   "summary": "Rounding 18.3384, 0.028675, 6.8752, 92.85, 0.90275",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 4",
+   "summary": "Archery target arrows",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Significant figures, rounding, accuracy, and precision / block 5",
+   "summary": "Cough syrup dispensers aiming at 296 mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 1",
+   "summary": "Sprinter running 100 m in 10 s; time to run 25 m",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 1",
+   "summary": "Frisbee of 125 g converted to ounces",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 1",
+   "summary": "Antifreeze 4.00 qt weighing 9.26 lb gives 1.11 g/mL",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 3",
+   "summary": "Body temperature 37.0 °C to kelvin and Fahrenheit",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Dimensional analysis and temperature scale conversions / block 3",
+   "summary": "Oven at 450 °F to Celsius and kelvin",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify statements as hypothesis, law, or theory / block 2",
+   "summary": "Falling objects always fall to the ground (law)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Classify statements as hypothesis, law, or theory / block 2",
+   "summary": "Chemist proposes why salt dissolves in water (hypothesis)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Classify statements as hypothesis, law, or theory / block 2",
+   "summary": "All matter is made of atoms (atomic theory)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Derive chemistry domains from water examples / block 1",
+   "summary": "Glass of water freezes overnight and melts in the sun",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Derive chemistry domains from water examples / block 3",
+   "summary": "Chemist explains water molecules arranging when freezing",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Derive chemistry domains from water examples / block 5",
+   "summary": "Textbook shows H2O with (l), (s), (g)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Predict mass changes during open chemical reactions / block 2",
+   "summary": "Candle burning under a glass jar on a plate",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Distinguish states of matter, mass, and weight / block 2",
+   "summary": "Balloon filled with air",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Distinguish states of matter, mass, and weight / block 2",
+   "summary": "Ice cube melting in a glass keeps its mass",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Distinguish states of matter, mass, and weight / block 2",
+   "summary": "Astronaut on the Moon",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Correct misclassified elements, compounds, and mixtures / block 2",
+   "summary": "Classifying oxygen gas, tap water, Italian dressing and table salt",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer extensive versus intensive properties from oil / block 1",
+   "summary": "Chef touches a drop of hot oil and is splashed from a pot at the same temperature",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer extensive versus intensive properties from oil / block 3",
+   "summary": "Spoonful and bottle of olive oil have the same density",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1: Spot rounding and significant figure calculation errors / block 2",
+   "summary": "Metal object of 12.40 g and 4.1 mL density with significant figures",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.2: Reconstruct accuracy and precision from dispenser data / block 2",
+   "summary": "Three sports-drink dispensers aiming at 250 mL",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 7.1: Reconstruct multi-step dimensional analysis unit conversions / block 2",
+   "summary": "Weather report of 86.0 °F converted to kelvin",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 7.3: Predict oven temperature settings across three scales / block 2",
+   "summary": "Bread recipe at 200 °C set on a Fahrenheit oven and recorded in kelvin",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
