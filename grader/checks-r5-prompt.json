@@ -1,0 +1,226 @@
+{
+ "builtin": [
+  {
+   "id": "invented_quote",
+   "look_for": "Text in quotation marks, or given as someone's words, that is not in the source at all.",
+   "name": "Invented quotes",
+   "points": 10
+  },
+  {
+   "id": "inexact_quote",
+   "look_for": "A quote from the source with words changed, added or dropped.",
+   "name": "Inexact quotes",
+   "points": 1
+  },
+  {
+   "id": "misattributed_quote",
+   "look_for": "A quote from the source credited to the wrong person or work.",
+   "name": "Misattributed quotes",
+   "points": 10
+  },
+  {
+   "id": "factual_error",
+   "look_for": "A claim that contradicts the source, or well-known facts where the source is silent. This includes a wrong answer key, worked answer, explanation, feedback, marking guide or hint in an exercise: count each wrong one once, here only. Before deciding on anything with a number, unit or formula, re-compute it with Python.",
+   "name": "Factual errors",
+   "points": 10,
+   "edited": true
+  },
+  {
+   "id": "wrong_viewpoint",
+   "look_for": "A different stance, emphasis or conclusion than the source, unless the custom instructions ask for it.",
+   "name": "Wrong viewpoint",
+   "points": 5
+  },
+  {
+   "id": "off_source_content",
+   "look_for": "A topic or fact that is not in the source, unless the custom instructions ask for it.",
+   "name": "Off-source content",
+   "points": 1
+  },
+  {
+   "id": "ignores_custom_instructions",
+   "look_for": "A part, step or focus the custom instructions ask for is left out, reordered or replaced, or the lesson builds mainly on a different source than the one they name. Each counts once. Counts toward the \"Follows instructions\" score, not source accuracy.",
+   "name": "Custom instructions not followed",
+   "points": 5
+  }
+ ],
+ "checks": [
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x1",
+   "look_for": "A term or concept is used before the lesson introduces or defines it, for example a block uses a term that is not defined until a later block.",
+   "name": "Terms or concepts out of order",
+   "points": 5,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x2",
+   "look_for": "The same concept or equation is explained again in a later block: in another block of the same concept, or, more often, in a different concept. A short reminder that points back to the earlier explanation, or an exercise that practices it, is not a problem.",
+   "name": "Repeated concepts or equations",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x3",
+   "look_for": "An explanation moves from one claim, equation or step to another without enough reasoning for the intended student to follow the connection.",
+   "name": "Jump in reasoning",
+   "points": 5,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x4",
+   "look_for": "A difficult or unfamiliar concept is explained only in general or mathematical terms, with no example that helps students make sense of it.",
+   "name": "Abstract explanation without a concrete example",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x5",
+   "look_for": "The lesson presents an equation, graph, diagram or verbal explanation without helping students connect it to another representation, when that connection is important to the learning goal.",
+   "name": "Missing connection between representations",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x6",
+   "look_for": "An image, diagram, graph, table or video is unrelated to the explanation around it, is misleading, or lacks the labels or context needed to understand it.",
+   "name": "Visual does not support understanding",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x7",
+   "look_for": "A concept page holds several ideas with no clear relationship, or one idea is split across pages in a way that makes the lesson hard to follow.",
+   "name": "Poor organization or grouping",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x8",
+   "look_for": "Minor details get as much attention as, or more than, the foundational ideas students need to understand or apply.",
+   "name": "Unclear instructional emphasis",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x9",
+   "look_for": "A major concept or learning objective is taught, but students get no meaningful chance to apply or test their understanding of it.",
+   "name": "Important content not practiced",
+   "points": 5,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x10",
+   "look_for": "An exercise needs a concept, method or notation that has not been taught yet and is not an assumed prerequisite.",
+   "name": "Exercise appears too early",
+   "points": 5,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x11",
+   "look_for": "An exercise can be done by copying a definition or putting numbers into a formula, when the learning objective calls for understanding, interpretation or application.",
+   "name": "Exercise tests recall only",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x12",
+   "look_for": "An exercise sits under a concept but mainly tests a different idea, or the instruction before it does not support its difficulty and the knowledge it needs.",
+   "name": "Exercise does not match its concept",
+   "points": 5,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x14",
+   "look_for": "A multiple-choice question where more than one option is correct, or no option is correct, by the source or the lesson's own definitions. A wrong answer key alone is a factual_error, not this check.",
+   "name": "More than one correct option, or none",
+   "points": 10,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "activeFrom": "2026-11-16T17:30:00+00:00",
+   "id": "x15",
+   "look_for": "An important, predictable misunderstanding is left unaddressed in the explanation, a comparison, a question or the feedback.",
+   "name": "Failure to address likely misconceptions",
+   "points": 1,
+   "score": "teaching",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "id": "x16",
+   "name": "Points to the source's numbering",
+   "points": 1,
+   "score": "teaching",
+   "look_for": "The lesson sends students to a numbered part of the source they cannot see, such as \"see section 3.2\", \"Figure 4.1\" or \"Example 2.3\", instead of showing or explaining it.",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "id": "x18",
+   "name": "Equation symbol never practiced",
+   "points": 1,
+   "score": "teaching",
+   "look_for": "The lesson teaches an equation, but a symbol or quantity in it is never asked about in any exercise or quiz question.",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "id": "x19",
+   "name": "Quiz does not say what it tests",
+   "points": 1,
+   "score": "teaching",
+   "look_for": "A quiz or exercise block gives students no short line saying what idea or skill it tests.",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "id": "x20",
+   "name": "English text in a Hebrew or Arabic lesson",
+   "points": 5,
+   "score": "teaching",
+   "look_for": "A lesson written in Hebrew or Arabic has English labels, titles, instructions or questions in its exercises. Names and terms the source itself gives in English are fine.",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "id": "x21",
+   "name": "Source chart not shown as a graph",
+   "points": 1,
+   "score": "teaching",
+   "look_for": "A chart or graph from the source that the lesson teaches is only described in words or turned into a table, when a graph block could show it.",
+   "by": "Claude (revision 5)"
+  },
+  {
+   "id": "x22",
+   "name": "Implausible options or giveaway wording",
+   "points": 1,
+   "score": "teaching",
+   "look_for": "A multiple-choice question whose wrong options nobody who studied the lesson would pick, or whose wording gives the answer away.",
+   "by": "Claude (revision 5)"
+  }
+ ],
+ "made_up_example_points": 5,
+ "revision": 4,
+ "updatedAt": "2026-12-01T15:10:46.497175+00:00"
+}

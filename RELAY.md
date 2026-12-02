@@ -1,8 +1,8 @@
 # Prompt Lab relay
 
-Claude runs these steps on every relay check: hourly, plus follow-ups it schedules itself.
+Claude runs these steps on every relay check: every 6 hours, plus follow-ups it schedules itself.
 While any try is queued, committed or running, Claude keeps a follow-up check 10 minutes
-out, so a new try never waits long; when the lab is idle, the hourly check is enough.
+out, so a new try never waits long; when the lab is idle, the check every 6 hours is enough.
 The Prompt Lab page cannot reach CollageAI, so Claude carries each try from the page to the
 shared draft pull request, and carries the results back.
 
@@ -247,7 +247,7 @@ an assessment try follows "Assessments" where it differs.
 3. **Commit the next try.** One try (on #2095) can be in flight at once. When no try is
    `committed` or `running`, take the oldest `submitted` try across all people. When a
    try has just finished (`done`, `failed` or `rejected`), schedule this check 5 minutes later
-   so the next one starts after a short buffer instead of waiting for the hourly check.
+   so the next one starts after a short buffer instead of waiting for the next regular check.
    - **Build it.** In the CollageAI clone, by the try's version:
      - Live prompts: fetch `dev` and `experiment/prompt-lab`, check out
        `experiment/prompt-lab`, merge `origin/dev` (no edit), and reset every lab file to
@@ -301,7 +301,7 @@ an assessment try follows "Assessments" where it differs.
    - Rejected: `status: rejected` with the reason in `statusNote`.
 
    Write `lab/checks` with `update` pinned by `if_version` and add 1 to `revision` for each
-   applied change. Then, once for all of this hour's changes, bring every score in line with
+   applied change. Then, once for all of this check's changes, bring every score in line with
    the new checks so all tries stay comparable. Save `lab/checks` to `checks.json` first.
    - **Only names changed:** nothing more. The page reads names from `lab/checks`.
    - **Points or an extra check's `score` changed, or a check removed:** for every try with a `judge` field and every

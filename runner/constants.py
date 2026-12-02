@@ -156,3 +156,20 @@ STORED_SIDE_FILE_NAME: Final[str] = "side.json"
 STORED_ASSESSMENTS_DIR: Final[str] = "assessments"
 # A lesson id is a Mongo id, which is also safe as a folder name.
 LESSON_ID_PATTERN: Final[re.Pattern[str]] = re.compile(r"^[0-9a-f]{24}$")
+
+# Grader revision 5 (GRADER_R5.md): points by harm to the student. Critical findings get a second, independent check.
+R5_CRITICAL_POINTS: Final[int] = 10
+R5_MAJOR_POINTS: Final[int] = 5
+R5_MINOR_POINTS: Final[int] = 1
+R5_LESSON_CRITICAL: Final[frozenset[str]] = frozenset({"factual_error", "invented_quote", "misattributed_quote", "x14"})
+R5_LESSON_MAJOR: Final[frozenset[str]] = frozenset({"wrong_viewpoint", "ignores_custom_instructions", "x1", "x3", "x9", "x10", "x12", "x20"})
+R5_ASSESS_CRITICAL: Final[frozenset[str]] = frozenset({"q13", "q14", "q6", "a10"})
+R5_ASSESS_MAJOR: Final[frozenset[str]] = frozenset({"a1", "a3", "a11", "q4", "q5", "q19", "q20", "q21", "q22"})
+# Checks counted by code instead of the judge: long or missing titles (lessons) and the question mix (assessments).
+R5_TITLE_CHECK: Final[str] = "x17"
+R5_TITLE_MAX_WORDS: Final[int] = 7
+R5_MIX_CHECK: Final[str] = "a11"
+# assessment.yaml question types and the names CollageAI stores on each generated question.
+R5_STORED_QUESTION_TYPES: Final[dict[str, str]] = {
+    "multiple_choice": "MCQ", "short_answer": "SHORT_ANSWER", "open_ended": "OPEN_ENDED", "fill_in": "FILL_IN",
+}
