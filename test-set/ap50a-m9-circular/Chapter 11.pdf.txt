@@ -1,0 +1,3384 @@
+CONCEPTS
+QUANTITATIVE TOOLS
+
+11
+11.1
+
+Circular motion at constant speed
+
+11.2
+
+Forces and circular motion
+
+11.3
+
+Rotational inertia
+
+11.4
+
+Rotational kinematics
+
+11.5
+
+Angular momentum
+
+11.6
+
+Rotational inertia of extended objects
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 254
+
+Motion in a Circle
+
+19/09/13 2:32 PM
+
+11.1 Circular motion at constant speed
+
+T
+
+he motion we have been dealing with so far in this
+text is called translational motion (Figure 11.1a).
+This type of motion involves no change in an object’s orientation; in other words, all the particles in the
+object move along identical parallel trajectories. During
+rotational motion, which we begin to study in this chapter, the orientation of the object changes, and the particles
+in an object follow different circular paths centered on
+a straight line called the axis of rotation (Figure 11.1b).
+Generally, the motion of rigid objects is a combination of
+these two types of motion (Figure 11.1c), but as we shall
+see in Chapter 12 this combined motion can be broken
+down into translational and rotational parts that can be
+analyzed separately. Because we already know how to
+describe translational motion, knowing how to describe
+rotational motion will complete our description of the
+motion of rigid objects.
+As Figure 11.1b shows, each particle in a rotating object
+traces out a circular path, moving in what we call circular
+
+Figure 11.1 Translational and rotational motion of a rigid object.
+(a) Translational motion
+All points on object follow identical trajectories.
+
+255
+
+motion. We therefore begin our analysis of rotational motion by describing circular motion. Circular motion occurs
+all around us. A speck of dust stuck to a spinning CD, a
+stone being whirled around on a string, a person on a Ferris
+wheel—all travel along the perimeter of a circle, repeating
+their motion over and over. Circular motion takes place in a
+plane, and so in principle we have already developed all the
+tools required to describe it. To describe circular and rotational motion we shall follow an approach that is analogous
+to the one we followed for the description of translational
+motion. Exploiting this analogy, we can then use the same
+results and insights gained in earlier chapters to introduce a
+third conservation law.
+
+11.1 Circular motion at constant speed
+Figure 11.2 shows two examples of circular motion: a block
+
+dragged along a circle by a rotating turntable and a puck
+constrained by a string to move in a circle. The block and
+puck are said to revolve around the vertical axis through
+the center of each circular path. Note that the axis about
+which they revolve is external to the block and puck and
+perpendicular to the plane of rotation. This is the definition of revolve—to move in circular motion around an
+external center. Objects that turn about an internal axis,
+such as the turntable in Figure 11.2a, are said to rotate.
+These two types of motion are closely related because a
+rotating object can be considered as a system of an enormous number of particles, each revolving around the axis
+of rotation.
+
+Figure 11.2 Examples of circular motion.
+(b) Rotational motion
+
+(a) Block revolves on rotating turntable
+
+All points on object trace circles centered on axis of rotation.
+
+Block revolves because
+axis is external to it.
+
+Turntable rotates
+because axis is internal to it.
+
+Concepts
+
+axis of rotation
+
+axis of rotation
+
+(c) Combined translation and rotation
+Different points on object follow different trajectories.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 255
+
+(b) Tethered puck revolves on air table
+
+18/09/13 12:50 PM
+
+256
+
+Chapter 11 Motion in a Circle
+
+Figure 11.3 Average and instantaneous velocity for an object in circular
+motion.
+
+Figure 11.5 The rotational coordinate specifies the location of an ­object
+on a circle.
+
+S
+
+Average velocity points in same direction as displacement ∆r.
+
+(a) Relationship between rotational coordinate and polar angle
+rotational coordinate q
+(unitless quantity)
+
+S
+
+rf
+
+∆r
+
+S
+
+rf
+
+S
+
+ri
+
+O
+
+O
+
+S
+
+vav
+
+S
+
+∆r
+S
+
+ri
+
+S
+
+v
+
+q2 = p/4
+u2 = 45°
+
+S
+
+r
+
+O
+
+As time interval approaches zero, average velocity approaches
+instantaneous velocity, which is tangent to circular trajectory.
+
+u4 = 180°
+q4 = p
+
+Figure 11.3 shows an overhead view of a puck moving
+counterclockwise along the arc of a circle. The puck’s average velocity points in the same direction as the puck’s disS
+placement ∆ r , which points from the puck’s initial position
+to its final position. As we consider the motion for increasingly smaller time intervals, the angle between the position
+S
+S
+vectors ri and rf measured from the center of the circular
+S
+trajectory approaches zero and ∆ r becomes tangent to the
+circular trajectory. This is true all along the trajectory, and
+so we can say:
+S
+
+Concepts
+
+The instantaneous velocity v of an object in circular moS
+tion is always perpendicular to the object’s position r
+measured from the center of the circular trajectory.
+
+In the first part of this chapter, we study only objects in
+circular motion at constant speed; that is to say, the magnitude of their instantaneous velocity doesn’t change.
+Because the motion lies entirely in a plane, we can use
+Cartesian coordinates to describe the puck’s position and velocity at any instant. In Figure 11.4a, for example, the puck’s
+position is specified by (x1, y1) at instant t1 and by (x2, y2)
+at instant t2. However, because the magnitude of the posiS
+tion vector r is always equal to the radius of the circle, we
+can also give the magnitude r and the direction of this vector to specify the puck’s position, as indicated by the angles
+u1 and u2 in Figure 11.4b. To specify the direction, we define the puck’s rotational coordinate, which is a unitless
+number that increases by 2p for each circle completed by
+the ­revolving puck.* The rotational coordinate is denoted
+Figure 11.4 The position of an object in circular motion can be given in
+Cartesian or polar coordinates.
+(a) Cartesian (x, y) coordinates
+
+y
+
+y
+
+S
+
+S
+
+r2
+
+O
+
+(b) Polar (r, u) coordinates
+
+v2
+
+y2
+y1
+
+q3 = p/2
+u3 = 90°
+
+S
+
+vav
+
+S
+
+S
+
+v2
+
+r2
+
+S
+
+v1
+S
+
+r1
+
+u2
+
+x2
+
+x1
+
+x
+
+S
+
+r1
+u1
+
+O
+
+q1 = 0
+u1 = 0°
+
+q
+
+(b) Symbol used in this text to specify rotational coordinate system
+arrow tail placed at origin (q = 0)
+dot = rotation axis
+q
+q increases:
+
+counterclockwise
+
+q
+clockwise
+
+by the Greek letter q (script theta); for example, q = p refers to the position of the puck half a revolution after starting
+from the origin. The rotational coordinate is related to
+polar angle u as shown in Figure 11.5a. Unlike the rotational
+coordinate, however, the polar angle is not a unitless number but rather expressed in units of revolutions, degrees, or
+radians.
+To measure q we need to choose a direction of increasing q and a zero, just as we need to specify a direction of
+increasing x and an origin to measure position along an
+axis. We shall indicate our choice of rotational coordinate
+system, which will generally be dictated by the motion
+under consideration, by drawing a curved arrow around
+the axis of rotation, as shown in Figure 11.5b.
+Exercise 11.1 Rotational coordinates
+Determine the rotational coordinate of the following objects for
+the indicated choices of rotational coordinate system. (a) The tip
+of the hour hand of a clock at 4:30 p.m., when zero is at noon on
+the same day and q increases in the clockwise direction. (b) A
+faucet after being turned 3>4 of a turn in a clockwise direction,
+starting from zero and with q increasing in the counterclockwise
+direction. (c) The object in Figure 11.4 if u = 78.3°, when zero is
+at u = 0° and q increases in the counterclockwise direction.
+Solution (a) The angle between noon and 4:30 p.m. is 135°,
+
+v1
+
+* The adjective rotational is used for both rotation and revolution.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 256
+
+polar angle u (expressed in
+degrees, radians, or revolutions)
+
+x
+
+which is (135°)/(360°) = 0.375 of one revolution. Because the
+rotation takes place in the positive direction and because q increases by 2p for each revolution, q = (2p)(+0.375) = +2.36.
+Note that there are no units because q is a unitless quantity. ✔
+
+(b) q = (2p)( - 3>4) = - 32 p. ✔
+(c) q = (2p)(+78.3°)>(360°) = +1.37. ✔
+
+11/6/13 4:49 PM
+
+257
+
+11.1 Circular motion at constant speed
+Figure 11.6 Two pucks in circular motion at constant speed can have
+different speeds even though their rotational velocity (the rate at which q
+changes) is the same.
+
+Figure 11.7 Instantaneous and rotational velocities for points on a
+rotating disk.
+S
+
+v1
+S
+
+v2
+S
+
+v4
+
+To sweep out same angle ∆q in
+same time interval, pucks must
+∆q move at different speeds.
+
+S
+
+v1
+
+S
+
+v3
+
+S
+
+v6
+
+q
+
+S
+
+v2
+
+∆q
+
+S
+
+v5
+
+Each point on disk has a
+S
+different velocity v c
+cbut all have same rotational
+velocity vq because all complete
+a revolution in the same time
+interval.
+
+q
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 257
+
+The velocity of an object in circular motion constantly
+changes direction. As Figure 11.8a shows, even though the
+initial and final speeds of the object are the same (indicated
+by the equal magnitudes of the velocity vectors), the vectors
+S
+S
+vi and vf point in different directions. The object therefore
+S
+undergoes a change in velocity ∆v, which, by our definition
+of acceleration, means that the object accelerates.
+Objects in circular motion have a nonzero acceleration even if they are moving at constant speed.
+S
+
+S
+
+S
+
+Because r and v are always perpendicular, when r roS
+tates through an angle u, v rotates through the same angle,
+Figure 11.8 Average and instantaneous acceleration of an object in
+­circular motion.
+(a)
+
+(b)
+
+Puck accelerates because its
+velocity changes direction.
+
+To find puck’s average acceleration:
+Shaded triangles are similar.
+
+S
+
+vf
+S
+
+S
+
+aav has same direction
+as change in velocity
+S
+S
+S
+∆v = vf − vi.
+
+S
+
+rf
+
+vf
+
+u
+
+S
+
+vi
+
+S
+
+∆v
+S
+
+u
+
+S
+
+vi
+
+S
+
+ri
+
+u
+
+−vi
+
+S
+
+∆v
+aav =
+∆t
+S
+
+q
+
+Concepts
+
+We shall represent the rate at which an object’s rotational
+coordinate changes by vq (Greek omega). The subscript q
+indicates that the sign of this quantity depends on our
+choice of direction for increasing q, just as the sign of vx
+(the rate at which an object’s x coordinate changes) depends
+on our choice of x axis. Indeed, just as vx is the component
+S
+of a velocity vector v, vq is a component of a rotational
+S
+velocity vector v, which we shall discuss in Chapter 12. For
+convenience we shall refer to vq as the rotational velocity,
+S
+although strictly speaking it is the q component of v.
+The magnitude of the rotational velocity is the rotational speed, which we denote by v just as v denotes speed:
+S
+v = v  = vq . The time interval it takes an object in
+circular motion at constant speed to complete one revolution is called the period and is denoted by the letter T.
+For example, if the puck in Figure 11.4 completes three revolutions in the negative q direction in 2.0 s, its average rotational
+velocity for those three revolutions (∆q = - 3(2p) = - 6p)
+is vq,av = ∆q> ∆t = ( - 6p)>(2.0 s) = - 9.4 s-1; its average
+rotational speed is 9.4 s-1; and its period is T = (2.0 s)>3 =
+0.67 s. Note that the units of rotational velocity and rotational
+speed are s-1 (inverse second).
+The rotational coordinate of an object in circular motion at
+constant speed increases linearly with time. If it takes a puck
+in circular motion at constant speed 1.0 s to go from q = 0
+to q = +0.80, then it also takes the puck 1.0 s to go from
+q = +0.80 to q = +1.6, and the object’s rotational velocity is constant at vq = (+1.6 − 0.80)>(1.0 s) = +0.80 s-1.
+What is the relationship between an object’s speed and
+its rotational velocity? Figure 11.6 shows two pucks in circular motion. The rotational coordinate of both pucks changes
+by the same amount ∆q during a time interval ∆t, and so
+both have the same rotational velocity. Their speeds, however, are not the same because the puck that moves along
+the larger circle travels a greater distance along its trajectory than does the puck that moves along the smaller circle.
+The advantage of using rotational velocity to describe roS
+tational motion over using the ordinary velocity v becomes
+clear when we look at the rotating disk in Figure 11.7. As the
+S
+velocity vectors v show, each point on the disk has a different
+S
+velocity v, with points farther from the axis of revolution having a greater speed than points closer to the axis. Yet all points
+on the disk execute the same number of revolutions per unit
+time, and so they all have the same rotational velocity vq.
+
+(c)
+As time interval approaches zero, average acceleration approaches
+instantaneous acceleration.
+S
+
+vf
+S
+
+vf
+
+S
+
+aav
+
+S
+
+aav
+
+S
+
+vi
+
+O
+
+O
+
+S
+
+vi
+
+S
+
+a
+
+S
+
+v
+
+O
+S
+
+Instantaneous acceleration is perpendicular to v.
+
+11/6/13 4:49 PM
+
+258
+
+Chapter 11 Motion in a Circle
+
+which means the shaded triangles in Figure 11.8b are simiS
+S
+S
+lar. To determine the change in velocity ∆v = vf − vi, we
+S
+S
+slide vi and vf along their tangents until their tails meet, as
+S
+shown in Figure 11.8b, then reverse vi (dashed vector) and
+S
+add the reversed vector to vf .
+S
+Note that the vector ∆v we obtain in this way points
+toward the center of the circle. The average acceleration
+S
+S
+aav K ∆v > ∆t therefore also points toward the center. As we
+let the time interval ∆t approach zero, as in Figure 11.8c,
+S
+we see that the (instantaneous) acceleration a is perpenS
+dicular to the velocity v. Because the speed of the object is
+constant, the magnitude of the acceleration is constant too.
+An object executing circular motion at constant
+speed has an acceleration of constant magnitude that
+is directed toward the center of its circular path.
+
+This acceleration is called the centripetal acceleration
+(centripetal is Latin for “center-seeking”).
+In Chapter 10 we saw that the component of the acceleration parallel to an object’s instantaneous velocity causes the
+speed of the object to change, and the perpendicular component causes the direction of the instantaneous velocity to
+change. For circular motion at constant speed, there is only
+a perpendicular component of acceleration (the centripetal
+­acceleration we just described), and so only the direction of
+the velocity changes. Nothing pushes or pulls the object in
+the direction of motion, and so its speed doesn’t change.
+Exercise 11.2 Accelerations
+Determine the direction of the average acceleration in each of
+the following situations: (a) A car goes over the top of a hill at
+constant speed. (b) A runner slows down after crossing a finish
+line on level ground. (c) A cyclist makes a left turn while coasting at constant speed on a horizontal road. (d) A roller-coaster
+car is pulled up a straight incline at constant speed.
+
+Concepts
+
+Solution For each situation I make a before-and-after sketch
+showing the initial and final velocities (Figure 11.9). The acceleration is nonzero if the direction of the velocity or the magnitude of the velocity changes.
+
+Figure 11.9
+
+The average acceleration points in the same direction as the
+S
+change in velocity ∆v. To determine the direction of this vector,
+S
+S
+I draw the vectors vi and vf with their tails together. The change
+S
+S
+in velocity then points from the tip of vi to the tip of vf , as shown
+in Figure 11.10. For each situation, the direction of the average
+S
+acceleration is given by the direction of ∆v. ✔
+Figure 11.10
+
+To describe circular motion it is convenient to choose a
+coordinate system that rotates around with the object under
+consideration, as illustrated in Figure 11.11. The radial axis,
+denoted by the letter r, points in the direction of the radius
+of the circular trajectory, away from the axis of rotation. The
+tangential axis, denoted by the letter t, points in the direction
+of increasing q, tangent to the trajectory. Because the tangent to a circle is perpendicular to the radius drawn to the
+point of contact of the tangent, the r and t axes are always
+perpendicular to each other. Often we’ll need a third axis,
+denoted by the letter z, to describe the direction of forces
+exerted on the object. This axis is chosen perpendicular to
+the plane of motion (and therefore perpendicular to both
+the r and t axes).
+With this choice of coordinate system, the velocity of an
+object executing circular motion at constant speed is always
+directed along the t axis and the acceleration of the object is
+always directed inward along the r axis.
+
+11.1 Suppose the object in Figure 11.8 is in accelerated
+S
+S
+circular motion, so that vf  7 vi . In which direction does the
+object’s average acceleration point?
+Figure 11.11 Rotating coordinate system used to describe circular motion.
+Tangential axis points in direction of increasing q.
+Radial axis points away from axis of rotation.
+z axis is perpendicular to plane of motion.
+z
+r
+
+q
+z
+
+t
+t
+
+r
+r and t axes change direction
+as they rotate with object.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 258
+
+11/6/13 4:49 PM
+
+11.2 Forces and circular motion
+
+11.2 Forces and circular motion
+The centripetal acceleration of an object in circular motion
+at constant speed tells us that the vector sum of the forces
+exerted on the object must be directed toward the center
+of the circle, continuously adjusting the object’s direction.
+Without this inward-pointing vector sum of forces, the
+object would move in a straight line.
+An object that executes circular motion at constant
+speed is subject to a force (or vector sum of forces) of
+constant magnitude directed toward the center of the
+circular trajectory.
+
+But wait! Aren’t you pushed outward when a car makes
+a sharp turn? Say you are in a car that takes a right turn as
+illustrated in Figure 11.12. Even though the center of the
+arc describing the car’s trajectory is on the right, there is no
+denying that your left shoulder is pressed against the left
+door! Don’t forget, however, that because the direction of
+the car’s velocity is changing, it has a nonzero acceleration,
+and so the reference frame of the car is noninertial.
+In Chapter 6 we discussed how things are different in
+noninertial reference frames. Riding in a car that is traveling
+on a straight road when it makes an emergency stop, you feel
+as if you are being pushed forward. There is no force pushing
+you forward, however. Instead, the “push” you think you feel
+is nothing more than your body obeying the law of inertia
+and continuing at its original velocity. As your body tries to
+continue, it collides with the seat belt because the belt, being
+part of the car, begins to slow down. You exert a forward force
+on the belt, but it exerts a rearward force on you. Likewise,
+when a car initially traveling straight ahead makes a sharp
+right turn, your body has a tendency to continue in a straight
+line. As the car begins to curve rightward, the force exerted
+by the left door on you forces your body into the turn. So
+even though you feel
+you are being pushed outward, an inS
+ward contact force F ccp is exerted by the car on you, as illustrated in Figure 11.12. The feeling of being pushed outward
+
+259
+
+(leftward) arises only from the noninertial nature of the car’s
+reference frame; in reality, your body simply tends to continue moving in a straight line. The moral is:
+Avoid analyzing forces from a rotating frame of
+reference because such a frame is accelerating and
+therefore noninertial.
+
+The force required to make an object go around a curve
+can be a push, a pull, or a combination of the two. For example, the puck in Figure 11.2b is pulled inward by the string; in
+Figure 11.12, the person is pushed inward by the car.
+The magnitude of the force required to make an object
+move in circular motion at constant speed depends on the
+speed of the object and the radius of the trajectory. To see
+how this force depends on speed, refer to Figure 11.8b. By
+S
+S
+mentally increasing the magnitude of the vectors vi and vf
+(which is equivalent to increasing the speed of the revolvS
+S
+ing object), youS see how the vectors ∆v and a also get lonS
+ger. Because g F = ma, an object traveling at higher speed
+­requires a larger inward force.
+To see how the inward force depends on radius, look at
+Figure 11.13, which shows two pucks moving at the same
+speed along circles of different radii. During a given time
+interval, the rotational coordinate q of the puck moving
+along the larger circle changes less than that of the puck
+moving along the smaller circle. Consequently the puck
+on the larger circle has a smaller change in velocity and a
+smaller centripetal acceleration. Because force is directly
+proportional to acceleration, we can say that the larger the
+radius, the smaller the force required to make the object go
+
+Figure 11.13 Change in velocity for pucks moving along circles of
+different radius.
+(a)
+
+S
+
+vf
+
+Figure 11.12 As you round a curve in a car, are you pushed inward or
+outward?
+
+S
+
+vf
+
+path of person in
+absence of forces
+
+S
+
+Concepts
+
+When two pucks move at same speed on circles of different radius c
+
+S
+
+vi
+
+vi
+
+q
+
+S
+
+c
+F cp
+
+Car exerts force on person that points
+toward center of circular trajectory.
+
+Car’s centripetal acceleration means
+car’s reference frame is not inertial.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 259
+
+(b)
+cpuck on smaller
+circle has larger
+change in velocity in
+given time interval.
+
+S
+
+∆v
+
+S
+
+∆v
+S
+
+vi
+S
+
+vf
+
+S
+
+S
+
+vf
+
+vi
+
+19/09/13 2:32 PM
+
+260
+
+Chapter 11 Motion in a Circle
+
+Figure 11.14 The smaller the radius, the sharper the curve and the larger
+the force required to make the object follow the curve.
+S
+
+ΣFp = 0
+S
+
+ΣFp
+
+S
+
+ΣFp
+S
+
+ΣFp
+in a circle (Figure 11.14). As the radius approaches infinity,
+the object goes in a straight line and no force is required to
+change the direction of its velocity.
+The inward force required to make an object move in
+circular motion increases with increasing speed and
+decreases with increasing radius.
+Example 11.3 Cube on turntable
+A cube lies on a turntable initially rotating at constant speed. The
+rotational speed of the turntable is slowly increased, and at some
+instant the cube slides off the turntable. Explain why this happens.
+❶ Getting started I’m not given much information, so I
+
+begin by making a sketch of the situation (Figure 11.15a). As
+the turntable rotates, the cube executes a circular motion. My
+task is to explain why the cube does not remain on the turntable
+as the turntable rotates faster.
+Figure 11.15
+
+direction add to zero. Thus the vector sum of the forces exerted
+on the cube equals the force of static friction.
+As the rotational speed increases, the magnitude of the
+centripetal acceleration of the cube also increases. This means
+that the magnitude of the force of static friction must get larger. At
+some instant, this force reaches its maximum value and so can no
+longer increase even though the rotational speed continues to
+increase. Consequently, the vector sum of the forces exerted
+on the cube is no longer large enough to give it the centripetal
+acceleration required for its circular trajectory. When this happens,
+the distance between the cube and the axis of rotation increases
+until the cube slides off the edge. ✔
+❹ Evaluate result What makes the cube slide off the turntable
+is its tendency to continue in a straight line (that is, on a trajectory
+tangent to its circular trajectory). Up to a certain speed the force
+of static friction is large enough to overcome this tendency and
+keep the cube moving in a circle. Once the force of static friction
+reaches its maximum value, the cube begins to slide.
+
+It is all too easy to think that there must be an outward
+force pushing the cube off the turntable as the rotational
+velocity increases in Example 11.3. As in a car rounding a
+corner, this thought arises because, without realizing it, you
+tend to view the situation from the rotating frame of the
+turntable. Because this is an easy mistake to make in situations involving rotation, you must always make sure you
+choose an inertial frame of reference.
+If you can’t imagine the cube moving off the turntable
+without being pushed off, try the following: Put some
+­object—an eraser or your keys will do—on top and near
+the edge of a book as in Figure 11.16a and then gently,
+Figure 11.16 The eraser in (b) falls off the book because of inertia, not
+because of a force “pushing” it off the book.
+(a)
+
+Book accelerates slowly.
+
+Static friction accelerates
+eraser along with book.
+
+Concepts
+
+S
+
+❷ Devise plan Because the cube executes circular motion, it
+has a centripetal acceleration, and so the vector sum of the forces
+exerted on it must point toward the center of the turntable. I
+therefore need to make a free-body diagram that reflects this
+combination of forces and determine how the forces change as
+the rotational speed of the turntable increases.
+❸ Execute plan To draw my free-body diagram, I must
+answer the question
+What are the forces exerted on the cube?
+S
+First there is F GEc, the gravitational force exerted by Earth. This
+force is directed vertically downward and so cannot contribute
+to a force directed toward the
+turntable’s center. The only other
+S
+force exerted on the cube is F csc, the contact forceSexerted by the
+surface of the turntable. The normal
+component F nsc of this force
+S
+G
+must be equal in magnitude to F Ec because the cube does not
+accelerate in the vertical direction. TheShorizontal component,
+which is the force of static friction F ssc, is what forces the
+cube toward the center of its circular path. I therefore draw
+the free-body diagram shown in Figure 11.15b. Because the
+vertical component of the acceleration is zero, the forces in that
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 260
+
+a
+
+(b)
+
+Book accelerates quickly.
+
+S
+
+a
+
+Static friction is too weak to accelerate eraser along
+with book, so book slides out from under eraser.
+
+11/6/13 4:49 PM
+
+11.2 Forces and circular motion
+
+without touching the object, push the book along the surface of a table. The object moves along because it is being
+pushed forward by the force of static friction exerted by
+the book on it. If you give the book a hard shove, however, the object lags behind and falls off the rear edge of
+the book. Did it get pushed off? Someone moving along
+with the book might claim it did—just as someone in
+an accelerating car feels “pushed backward”—but such
+a person is not in an inertial reference frame. From the
+point of view of someone in the Earth reference frame,
+the book got yanked from under the object. The force
+of static friction exerted by the book on the object is not
+large enough to give the object the same acceleration as
+the book, and so the object falls off the rear edge without anything physically pushing it off. If you mark its
+starting position, you will notice that the object always
+ends up in front of its starting position, as shown in
+Figure 11.16b. This observation tells you that, even
+though it falls off the rear edge of the book, the object
+must have been pushed in the forward direction. It falls off
+the book not because it has been pushed off, but because
+the forward push exerted by the book on the object is not
+
+261
+
+large enough for the object to keep up with the accelerating book.
+The same is true for the cube on the turntable: It falls off
+the edge not because it is pushed off but because the force
+of static friction between turntable and cube is not large
+enough to force the cube to go around in a circle.
+11.2 Suppose I have two cubes on a turntable at equal
+distances from the axis of rotation. The inertia of cube 1 is twice
+that of cube 2. Do both cubes begin sliding at the same instant if
+I slowly increase the rotational velocity?
+Figure 11.17 shows free-body diagrams for three objects
+moving in circular motion at constant speed. In each case
+the vector sum of the forces exerted on the object points
+toward the center of the circular trajectory.
+
+11.3 (a) Does a bicycle always have to lean into a curve
+as illustrated in Figure 11.17a? (b) The rope holding the bucket
+in Figure 11.17b makes a small angle with the horizontal. Is it
+possible to swing the bucket around so that the rope is exactly
+horizontal?
+
+Figure 11.17 Free-body diagrams for three objects in circular motion at constant speed.
+Motion
+
+Free-body diagram
+
+Centripetal acceleration
+supplied by:
+z
+
+S
+
+c
+F sb
+
+S
+
+n
+F sb
+
+S
+
+ΣFb
+(a)
+
+r
+
+S
+
+s
+F sb
+
+horizontal component of contact
+force exerted by road surface
+(static friction)
+
+S
+
+a
+S
+
+z
+
+S
+
+c
+F sb
+
+(b)
+
+S
+
+ΣFb
+
+S
+
+c
+F sb
+r
+
+Concepts
+
+G
+F Eb
+
+S
+
+c
+F sb
+z
+
+horizontal component of force
+exerted by string
+
+r
+
+S
+
+S
+
+a
+
+G
+F Eb
+
+z
+S
+
+c
+F wp
+
+S
+
+s
+F wp
+
+S
+
+(c)
+
+ΣFb
+r
+
+S
+
+n
+F wp
+S
+
+a
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 261
+
+horizontal component of contact
+force exerted by wall (normal force)
+
+S
+
+G
+F Ep
+
+18/09/13 12:50 PM
+
+262
+
+Chapter 11 Motion in a Circle
+
+Concepts
+
+11.3 Rotational inertia
+Having established the principles of circular motion at constant speed, let us now examine changes in rotational velocity. Imagine two identical pucks A and B on a horizontal air
+table (Figure 11.18). Puck B is initially at rest and fastened
+to a vertical post in the middle of the table by a short string
+that constrains the puck’s motion to a circle of radius rB.
+Suppose we give puck A a shove so that it strikes stationary
+puck B at speed v, as illustrated in Figure 11.18a. The two
+pucks collide elastically, and so immediately after the collision puck A is at rest and puck B has speed v. Puck B then
+begins to move around the post in circular motion at constant speed v. If the change in its rotational coordinate during a time interval ∆t is ∆qB, then its rotational velocity
+after the collision is vB q = ∆qB > ∆t.
+Now suppose we shove puck A at the same initial
+speed v toward a third identical puck C initially at rest and
+­attached to a string of length rC 7 rB, as in Figure 11.18b. As
+before, puck A comes to rest after the collision and puck C
+moves away with speed v. Because both pucks B and C have
+the same speed v after the collision, they travel the same
+arc length in the same time interval ∆t. However, their
+­rotational speeds are different because the radii of their trajectories are different. The magnitude of the change ∆qC
+in the rotational coordinate of C during the time interval ∆t is smaller than that of B, and C’s rotational speed,
+vC = ∆qC > ∆t , is therefore smaller than that of B.
+If puck C is to attain the same final rotational velocity as
+B, it needs to be struck by a considerably faster moving puck
+A. Put differently, it is more difficult to change the rotational velocity of C than it is to change that of B. Note that C
+and B have the same inertia. If it weren’t for the presence
+of the strings of different lengths, we would not be able to
+distinguish them: Once hit by A, both C and B would move
+off in a straight line with the same speed v. Apparently an
+object’s tendency to resist a change in rotational velocity,
+its rotational inertia, is not given by simply the object’s
+inertia—the object’s tendency to resist a change in velocity as
+we defined it in Chapter 4. (The inertia surely plays a role: If I
+
+increase the inertia of puck B, its rotational speed after the collision is lower and so is its change in rotational velocity.) That
+the longer string on C causes C’s rotational velocity to change
+less than B’s suggests that an object’s rotational inertia depends
+on its location relative to the axis of rotation. The greater the
+distance between the bulk of an object’s material and the axis
+of rotation, the larger its rotational inertia. You can easily verify this using a hammer (Figure 11.19). If you hold the hammer
+near its head, it is easily rotated. If you hold the hammer at the
+handle, as you would normally, it is more difficult to rotate.
+There are many examples of the effect of rotational
+­inertia. Skaters reduce their rotational inertia, and therefore
+spin more easily, by holding their arms close to their bodies;
+you run faster with your legs bent than with them extended.
+Conversely, when trying to keep your balance on a beam,
+you spread out your arms. This action moves more of your
+inertia away from the rotation axis and so increases your
+rotational inertia, which in turn increases your resistance
+to rotating off the beam. Tightrope walkers use a long pole
+for the same reason: The pole puts more inertia farther from
+the rotation axis and so increases the walkers’ rotational
+inertia and gives them more time to adjust their balance.
+One final important point: Unlike inertia, which has
+a single value, rotational inertia depends on the location
+of the rotation axis. An object can have a small rotational
+inertia about one axis and a large rotational inertia about
+another axis—just think of the hammer in Figure 11.19.
+Therefore the value of rotational inertia cannot be determined unless you specify the axis of rotation.
+11.4 About which axis is the rotational inertia of a pencil (a) largest and (b) smallest: (1) a lengthwise axis through
+the core of the pencil; (2) an axis perpendicular to the pencil’s
+length and passing through its midpoint; (3) an axis perpendicular to the pencil’s length and passing through its tip?
+Figure 11.19 The rotational inertia of a hammer—its resistance to rotational motion—depends on the location of the axis of rotation.
+Most of hammer’s mass is in head.
+
+Figure 11.18 When a moving puck strikes a stationary puck attached to a
+string, the rotational velocity of the puck on the string depends on string length.
+(a)
+
+(b)
+center of mass
+
+Moving at speed v, puck A strikes
+identical, stationary pucks B and C.
+After collision, puck A is at rest.
+S
+
+S
+
+v
+
+v
+
+A
+B
+
+Axis of rotation far from center of mass:
+Hammer is hard to rotate (has high rotational inertia).
+
+A
+rB
+∆qB
+
+C
+
+q
+
+B
+
+rC
+
+∆qC
+
+q
+
+S
+
+v
+
+Collision causes pucks B and C to
+move at same speed v but at different
+rotational speeds v = 0 ∆q/∆t 0 .
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 262
+
+C
+S
+
+v
+
+Axis of rotation at center of mass:
+Hammer is easy to rotate (has low rotational inertia).
+
+11/6/13 4:49 PM
+
+263
+
+	Self-quiz
+
+Self-quiz
+1. Which of the following is in translational equilibrium? (a) An object whose center of mass is undergoing
+circular motion at constant speed. (b) A wheel spinning about an axis through its center of mass.
+S
+S
+2. Figure 11.20 shows the velocities vi and vf of a point on the rim of an object at two instants ti and tf
+S
+for four different motions. For each case, determine the change in velocity ∆v and the direction of
+the average acceleration during the time interval between ti and tf .
+Figure 11.20
+(a)
+
+(b)
+
+S
+
+vi
+
+S
+
+vi
+
+(c)
+
+S
+
+vi
+
+(d)
+
+S
+
+vi
+
+S
+
+vf
+
+S
+
+vf
+
+S
+
+vf
+
+S
+
+vf
+
+3. Why doesn’t the acceleration in question 2 point toward the center of the circle in all cases?
+4. Describe the interaction responsible for providing a centripetal acceleration for (a) a car rounding a level curve, (b) a car rounding a banked curve, (c) a coin rotating along with a turntable,
+(d) a ball swung through a horizontal circle by a string that sweeps out a cone, (e) the Moon orbiting
+Earth, ( f ) clothes spinning in a dryer, ( g) a marble rolling along the inside of a horizontal hoop,
+and (h) a ball on a string rolling in a horizontal circle.
+5. A ball attached to a string (the far end of which is fixed) rolls in a horizontal circle. Under which
+conditions is the string more likely to break: (a) when the speed of the ball is increased for a given
+radius or (b) when the length of the string is increased for a given speed?
+Answers
+1. (a) An object undergoing circular motion at constant speed is accelerated because the direction of its center-ofmass velocity changes continuously. If it is accelerated, the vector sum of the forces exerted on the object is not
+zero, and the object cannot be in translational equilibrium. (b) If the center of mass of a spinning wheel is fixed,
+acm = 0 and so the object is in translational equilibrium.
+2. For each case, ∆v = vf − vi and the average acceleration is parallel to ∆v (Figure 11.21).
+S
+
+S
+
+S
+
+S
+
+Figure 11.21
+
+3. Notice that as the object travels around the circle in parts b and c, its speed changes. To change the speed, there
+must be a tangential component to the acceleration as well as a centripetal component. The tangential component requires that the acceleration not point directly toward the center.
+
+5. In case a, for a given radius, a greater speed means the ball travels through a larger angle during a specific
+S
+S
+time interval. If the angle is larger, the magnitude of ∆v is larger. A larger magnitude of ∆v requires that the
+acceleration and force also be larger. The force providing the acceleration is due to the tension in the string.
+Therefore, the greater speed requires more tension and the string is more likely to break. In case b, for a given
+speed, a larger radius means that the ball travels through a smaller angle in a specific time interval. If the angle
+S
+S
+is smaller, the magnitude of ∆v is smaller. A smaller ∆v requires a smaller acceleration and a smaller force.
+Therefore, a large radius requires a smaller tension in the string and the string is less likely to break.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 263
+
+self-quiz
+
+4. (a) Force of static friction exerted by road on car, (b) horizontal component of contact force exerted by road on
+car, (c) force of static friction exerted by turntable on coin, (d) horizontal component of tensile force exerted by
+string on ball, (e) gravitational force exerted by Earth on the Moon, ( f ) centripetal component of contact force
+exerted by drum of dryer on clothes, (g) contact force exerted by hoop on marble, and (h) tensile force exerted
+by string on ball.
+
+18/09/13 12:50 PM
+
+264
+
+Chapter 11 Motion in a Circle
+
+Figure 11.22 Relationships between rotational
+coordinate q, radius r, and arc length s.
+(a)
+
+y
+
+11.4 Rotational kinematics
+The rotational coordinate of an object moving along a circle of radius r is defined
+as the length of the arc s over which the object has moved divided by the radius:
+
+Rotational coordinate q is defined in
+terms of radius r and arc length s.
+
+s
+qK .
+r
+
+q K rs
+
+The sign and magnitude of s (and therefore the sign and magnitude of q)
+­depend on our choice of rotational coordinate system. With the choice of
+­rotational ­coordinate system shown in Figure 11.22 a, s is measured along the
+perimeter of the circle, beginning at the positive x axis and ending at the location
+of the object, and the counterclockwise direction is taken to be positive. Because
+the rotational coordinate q is a ratio of two lengths, it is a unitless quantity. In
+contrast, the polar angle u swept out by the revolving object can be expressed in
+radians (rad), degrees (°), or revolutions (rev). The relationship between these
+units is
+
+r
+
+s
+
+u
+
+x
+
+q
+
+Rotational coordinate indicates that s
+is measured from x axis and increases
+counterclockwise.
+
+2p rad = 360° = 1 rev.
+
+(b)
+
+y
+
+Relationship of ∆q to difference in
+arc lengths ∆s = sf − si.
+qf
+∆s
+
+r
+
+sf
+
+qi
+
+si
+q
+
+x
+
+(11.1)
+
+(11.2)
+
+Note that, unlike the units for length, time, and inertia, no physical standard is
+required to specify the units for polar angle.
+Rotational coordinate and polar angle are directly related to each other. After
+one revolution, the arc length s traveled by the object is equal to the circumference of the circle, and so s = 2pr. Substituting this value for s in Eq. 11.1
+yields q = 2p after one revolution. Knowing from Eq. 11.2 that 2p rad = 1 rev,
+we see that the rotational coordinate corresponds to the number of radians in
+the polar angle: q = u>(1 rad).* In other words, given the polar angle u of the
+­object’s position, we can obtain its rotational coordinate by expressing the polar
+angle in radians and dividing by 1 rad.
+The change in the rotational coordinate of an object, the object’s final rotational coordinate minus its initial rotational coordinate, is
+∆q K qf − qi.
+
+(11.3)
+
+This quantity is positive for a rotation in the direction of increasing q and negative for a rotation in the direction of decreasing q. Combining this expression
+with Eq. 11.1 allows us to express ∆q as a difference in arc lengths:
+∆q = qf − qi =
+
+sf
+si
+∆s
+− =
+,
+r
+r
+r
+
+(11.4)
+
+Quantitative tools
+
+where ∆s is defined as the length of the arc between the final and initial locations of the object, as shown in Figure 11.22b.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 264
+
+11.5 Starting from a position with rotational coordinate zero, an object moves in
+the positive q direction at a constant speed of 3.0 m>s along the perimeter of a circle
+of radius 2.0 m. (a) What is the object’s rotational coordinate after 1.5 s? (b) How long
+does it take the object to complete one revolution? (c) What is its rotational coordinate
+1.0 s after passing a point on the circle whose polar angle is 90°?
+
+*The reason for this division by 1 rad is to cancel out the units of radian. The rotational coordinate q
+is unitless, but the polar angle u has units of radians. So for an object that has rotated to an angle of
+6.1 rad, the rotational coordinate is (6.1 rad)>(1 rad) = 6.1; for an object that has rotated to an angle
+of 265°, the rotational coordinate is (265°)(2p rad>360°)>(1 rad) = 4.63.
+
+18/09/13 12:50 PM
+
+11.4 Rotational kinematics
+
+265
+
+In analogy to the definition of average velocity, we can define average
+r­ otational velocity vq,av as being equal to the change in the rotational coordinate
+divided by the time interval during which this change takes place:
+vq,av K
+
+∆q
+.
+∆t
+
+(11.5)
+
+The SI unit of average rotational velocity is s-1 (inverse second). The subscript q
+is there to remind us that the average rotational velocity is a signed quantity
+that can be positive or negative, depending on the choice of positive direction of
+­rotation for q.
+The rotational velocity vq is obtained by letting the time interval during
+which the change in the rotational coordinate is measured approach zero:
+vq K lim
+S
+∆t
+
+0
+
+∆q
+dq
+=
+.
+∆t
+dt
+
+(11.6)
+
+The instantaneous rotational velocity is equal to the time derivative of the rotational coordinate just as the instantaneous velocity is equal to the time derivative
+of position. The rotational speed is the absolute value of the rotational velocity:
+v = vq .
+
+(11.7)
+
+The relationship between instantaneous rotational velocity and instantaneous
+velocity can be obtained by substituting Eq. 11.4 into Eq. 11.5:
+vq =
+
+dq
+1 ds
+=
+.
+r dt
+dt
+
+(11.8)
+
+Because the rate at which the arc length s is swept out is the tangential component of the velocity of the object, vt = ds>dt, we have
+vt
+r
+
+(11.9)
+
+vt = rvq.
+
+(11.10)
+
+vq =
+or
+
+Both the tangential component of the velocity vt and the rotational velocity vq
+are signed quantities that are positive for motion in the direction of increasing q
+and negative in the direction of decreasing q. We can also express Eq. 11.10 in
+terms of speeds:
+v = rv.
+
+(11.11)
+
+∆vq
+dvq
+d2q
+=
+= 2.
+0 ∆t
+dt
+dt
+
+aq K lim
+S
+∆t
+
+(11.12)
+
+The rotational acceleration has SI units s−2 (inverse seconds squared). It is a
+measure of the rate at which the rotational velocity increases.
+For circular motion at constant speed, the rotational speed v = v>r is constant, and so the rotational acceleration is zero. How can rotational acceleration
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 265
+
+Quantitative tools
+
+In words, the speed of an object in circular motion equals its rotational speed
+multiplied by the radius of the circular path. As we concluded when we analyzed
+Figure 11.6, the speed increases with increasing radius.
+We can also define a rotational acceleration aq (Greek letter alpha):
+
+18/09/13 12:50 PM
+
+266
+
+Chapter 11 Motion in a Circle
+
+Figure 11.23 Change in the direction of the
+S
+S
+position r and the velocity v for an object
+moving in a circle at constant speed.
+S
+
+∆v
+S
+
+vf
+
+be zero if, as we saw in Section 11.1, circular motion at constant speed requires
+a nonzero centripetal acceleration? The answer is that rotational acceleration
+S
+measures the change in the magnitude of the velocity v with which an object
+travels around a circle, while centripetal acceleration measures the change in
+S
+the direction of v. Even if the object’s speed v is constant, meaning its rotational
+S
+­acceleration is zero, the changing direction of v means there is a nonzero centripetal acceleration.
+To obtain the magnitude of the centripetal acceleration, remember that if the
+S
+position vector of a revolving object sweeps out an angle u, the velocity vector v
+sweeps out the same angle, as illustrated in Figure 11.23. This means that the two
+shaded triangles in Figure 11.23 are similar and so
+
+u vS
+i
+
+S
+
+S
+
+∆ r 
+∆v 
+=
+r
+v
+
+(11.13)
+
+S
+
+rf
+S
+
+∆r
+u
+
+S
+
+ri
+
+S
+
+vi
+
+or, rearranging terms and dividing left and right by the time interval ∆t during
+which the change in velocity direction took place,
+
+q
+
+S
+
+S
+
+∆v 
+v ∆ r 
+=
+.
+r ∆t
+∆t
+
+(11.14)
+
+S
+
+In the limit for ∆t S 0, the term  ∆v  > ∆t approaches the magnitude of the
+S
+(centripetal) acceleration, which we shall denote by ac , and the term  ∆ r  > ∆t
+approaches the speed v, and so the magnitude of the centripetal acceleration is
+ac =
+
+v2
+r
+
+(circular motion).
+
+(11.15)
+
+This is the acceleration required to keep an object moving at speed v along
+the perimeter of a circle of radius r. As we saw in Section 11.1, the centripetal a­ cceleration of an object executing a circular motion at constant speed is
+­directed radially inward.
+Although we derived Eq. 11.15 for circular motion at constant speed, any
+­object constrained to move along a circle or part of a circle of radius r is subject to a radially inward acceleration of the magnitude given by Eq. 11.15.
+­Because we defined the radial axis to be directed outward from the rotation axis
+(Figure 11.11), we can write
+
+Quantitative tools
+
+ar = -
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 266
+
+v2
+r
+
+(any motion along arc of radius r).
+
+(11.16)
+
+When the object’s speed is not constant, we have, in addition to this radial
+component of the acceleration, a component parallel to the velocity (see Checkpoint 11.1). This component is called the tangential acceleration because it is
+always tangent to the trajectory:
+at =
+
+dv
+.
+dt
+
+(11.17)
+
+The tangential component is positive when the speed increases and negative
+when it decreases.
+Figure 11.24 summarizes a number of important facts about circular motion.
+Figure 11.24a illustrates circular motion at constant speed and Figure 11.24b
+accelerated circular motion. Note that the velocity is always tangential to the
+
+11/6/13 4:49 PM
+
+267
+
+11.4 Rotational kinematics
+
+trajectory: that is, the radial component of the velocity is always zero. This is
+true for any type of circular motion, be it at constant speed or accelerated:
+vr = 0
+
+(any type of circular motion).
+
+(circular motion at constant speed).
+
+(a) Circular motion at constant speed
+
+(11.18)
+
+When the circular motion is at constant speed, the radial component of the
+acceleration is nonzero (Eq. 11.16) and the tangential acceleration is zero:
+at = 0
+
+Figure 11.24 Circular motion and acceleration.
+
+2pr
+2p
+=
+v
+v
+
+(circular motion at constant speed),
+
+S
+
+ar
+
+(11.20)
+
+(11.21)
+
+(11.22)
+
+q
+
+(b) Circular motion at increasing speed
+Constant tangential
+acceleration c
+
+S
+
+v
+S
+
+at
+
+ccauses
+speed to
+increase.
+
+S
+
+S
+
+S
+
+v
+
+at
+
+sf = si + vt,i ∆t + 12 at(∆t)2
+
+(11.24)
+
+vt,f = vt,i + at ∆t.
+
+(11.25)
+
+qf = qi + vq,i ∆t + 12 aq(∆t)2
+vq,f = vq,i + aq ∆t
+
+(constant rotational acceleration)
+
+(11.26)
+
+(constant rotational acceleration). (11.27)
+
+Table 11.2 gives an overview of the correspondence between translational and
+rotational kinematic quantities and equations.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 267
+
+S
+
+v
+
+S
+
+a
+
+t
+
+S
+
+ar
+
+S
+
+at
+
+r
+
+Table 11.1
+
+s = rq
+vt = rvq
+at = raq
+
+(11.1)
+(11.10)
+(11.23)
+
+Quantitative tools
+
+Dividing both sides of each of these equations by r and substituting the
+expressions from Table 11.1, we obtain the equivalent kinematics equations for
+rotational motion:
+
+at
+
+(c) Acceleration during circular motion
+
+Thus tangential acceleration is related to rotational acceleration in the same way
+that velocity and rotational velocity are related (Eq. 11.10) and, similarly, arc
+length and rotational coordinate (Eq. 11.1). For all three we can write (Table 11.1):
+
+If at is constant (and so the rotational acceleration is constant too), then the
+arc length traveled and the tangential velocity are given by the kinematics equations for motion at constant acceleration (Eqs. 3.8 and 3.4):
+
+S
+
+S
+
+ar
+
+Radial acceleration also increases.
+
+(11.23)
+
+translational motion quantity = r * rotational motion quantity.
+
+S
+
+ar
+
+ar
+
+Noting that dvq >dt is the rotational acceleration aq (Eq. 11.12), we can write
+Eq. 11.22 in the form
+at = raq.
+
+S
+
+v
+
+S
+
+ar
+
+S
+
+v
+
+When the tangential acceleration is nonzero, the rotational acceleration is
+nonzero too. To relate these two quantities, we substitute Eq. 11.10 for vt:
+dvt
+dvq
+=r
+.
+at =
+dt
+dt
+
+S
+
+ar
+
+(11.19)
+
+where we have used Eq. 11.11 relating the speed v to the rotational speed v.
+If the object speeds up or slows down, both components of the acceleration
+are nonzero. The acceleration no longer points to the center of the circle, as
+shown in Figure 11.24c, and the magnitude of the acceleration is
+a = 2a2r + a2t .
+
+S
+
+v
+
+Speed is
+constant.
+
+In that case, the period T (the time interval it takes the object to complete one
+revolution) is
+T=
+
+r
+
+t
+
+18/09/13 12:50 PM
+
+268
+
+Chapter 11 Motion in a Circle
+
+Table 11.2 Translational and rotational kinematics
+
+Translational motion
+(constant acceleration)
+
+Rotational motion
+(constant rotational acceleration)
+
+x
+∆x = xf − xi
+dx
+vx =
+dt
+
+coordinate        	
+x component of displacement
+x component of velocity 	
+x component of acceleration
+
+ax =
+
+dvx
+d2x
+= 2
+dt
+dt
+
+rotational coordinate  	
+change in rotational coordinate
+rotational velocity  	
+rotational acceleration
+
+q
+∆q = qf − qi
+dq
+vq =
+dt
+aq =
+
+dvq
+d2q
+= 2
+dt
+dt
+
+kinematics relationships (constant ax):		
+rotational kinematics relationships (constant aq):
+vx,f = vx,i + ax ∆t		
+vq,f = vq,i + aq ∆t
+xf = xi + vx,i ∆t + 12 ax(∆t)2		
+
+qf = qi + vq,i ∆t + 12 aq(∆t)2
+ar = -
+
+		
+
+radial acceleration
+
+		
+
+tangential acceleration
+
+v2
+= - rv2
+r
+
+at = 0
+
+Example 11.4 Leaning into a curve
+A woman is rollerblading to work and, running late, rounds a corner at full speed, sharply leaning into the curve (Figure 11.25). If,
+during the turn, she goes along the arc of a circle of radius 4.5 m
+at a constant speed of 5.0 m>s, what angle u must her body make
+with the vertical in order to round the curve without falling?
+
+Figure 11.26
+
+Quantitative tools
+
+Figure 11.25 Example 11.4.
+
+❶ Getting started As she rounds the circular arc at constant
+speed, the woman executes circular motion at constant speed. She
+must therefore undergo a centripetal acceleration as a result of
+the forces exerted on her. To help me determine the forces exerted on her, I draw a free-body diagram (Figure 11.26). The
+S
+forces exerted on the
+rollerblader are the gravitational force F GEp
+S
+and a contact force F csp exerted by the surface of the road. Now I
+see why she must lean into the turn: When she stands straight,
+the contact force is directed straight up, but as she leans, this
+force develops a component that pushes her toward the center
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 268
+
+of the circular arc and provides the necessary centripetal acceleration. I indicate the direction of this centripetal acceleration
+in my drawing and choose a set of axes—the x axis in the direction of the centripetal acceleration and the y axis upward. (Note
+that the resulting free-body diagram is similar to that for the
+S
+bicyclist in Figure 11.17a.) I must determine the angle u that F csp
+makes with the vertical.
+❷ Devise plan From my free-body diagram, I can draw two
+conclusions. First, the forces in the y direction must add to zero:
+gFy = 0. Second, the x component of the contact force provides
+the centripetal acceleration given by Eq. 11.15. This gives me
+two equations from which I should be able to determine u.
+❸ Execute plan Substituting the centripetal acceleration from
+Eq. 11.15 into the equation of motion in the x direction, I get
+gFx = max = m(+ac) = +m
+
+v2
+,
+r
+
+(1)
+
+where m is the inertia of the rollerblader. (The rollerblader’s inertia is not given, but I hope it will drop out and I won’t need it.)
+From my diagram, I see that
+gFx = F csp x = F csp sin u.
+
+(2)
+
+4/30/14 6:17 PM
+
+11.5 Angular momentum
+
+In the y direction I have F csp y = F csp cos u and F GEp y = -mg. The
+equation of motion in the y direction then yields
+gFy = F csp y + F GEp y = F csp cos u − mg = 0.
+
+Solving this equation for F csr and substituting the result into Eq. 2,
+I get
+gFx = F csp sin u = a
+
+mg
+cos u
+
+b sin u = mg tan u.
+
+Substituting this result into Eq. 1 then yields
+
+mg tan u = m
+
+tan u =
+
+269
+
+v2
+r
+
+(5.0 m>s)2
+v2
+=
+= 0.57.
+gr
+(9.8 m>s2)(4.5 m)
+
+This gives an angle u = tan−1(0.57) = 0.52 rad, or about
+30°. ✔
+➍ Evaluate result The angle of the skater in Figure 11.25 is
+about 30°, and so my answer appears to be reasonable.
+
+11.6 Estimate the maximum speed with which you could take the curve in
+­Example 11.4. [Hint: What is the maximum coefficient of static friction?]
+
+11.5 Angular momentum
+Let us now return to the experiment discussed in Section 11.3: A stationary
+puck C fastened to a string of length r is struck by an identical puck A initially
+moving at speed v. For simplicity we’ll ignore the pucks’ extent and treat them as
+particles. After the elastic collision, the puck C moves in circular motion at constant speed v. Calling this puck’s inertia m, we can say that its kinetic energy is
+K = 12 mv2.
+
+(11.28)
+
+Substituting the expression given by Eq. 11.10 for v, we can rewrite this kinetic
+energy in the form
+K = 12 mv2 = 12 m(rv)2 = 12 (mr2)v2
+
+(11.29)
+
+or, defining the term in parentheses as the rotational inertia I of puck C about
+the axis of rotation
+I K mr2
+we get
+
+(particle),
+
+Krot = 12 Iv2.
+
+(11.30)
+(11.31)
+
+11.7 Suppose that in Figure 11.18 rC = 2rB. (a) What is the ratio of the rotational
+velocity of B to that of C? (b) What is the ratio of the rotational inertia of B to that
+of C?
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 269
+
+Quantitative tools
+
+The rotational inertia of an object about an axis opposes a change in rotational
+motion about that axis just as inertia opposes a change in translational motion.
+The SI unit of rotational inertia is kg # m2 . Because the SI unit of v is s−1, we get,
+from Eq. 11.31 SI units of kg # m2 >s2 for the kinetic energy, which is the joule.
+Note the remarkable similarity between Eqs. 11.31 and 11.28—inertia m and
+speed v of Eq. 11.28 are replaced by their rotational equivalents, rotational inertia I and rotational speed v. The main advantage of writing the kinetic energy in
+the form of Eq. 11.31 will become clear when we deal with rotating extended objects in Section 11.6: The rotational velocity is the same in all parts of a rotating
+object, whereas the speed depends on the distance to the axis of rotation (recall
+Figure 11.7). Because the kinetic energy in Eq. 11.31 is due to rotational motion,
+it is called the rotational kinetic energy of the object.
+
+18/09/13 12:50 PM
+
+270
+
+Chapter 11 Motion in a Circle
+
+The answers to this checkpoint might surprise you. That the rotational inertia
+of B is only one-fourth that of C means that B has only one-fourth the tendency
+to resist a change in its rotational motion. So why, when the same force is exerted,
+is B’s rotational velocity only twice as large as C’s rather than four times as much?
+The reason the rotational velocity of B is not as great as you might expect
+is that the rotational velocity an object acquires depends on how far from the
+rotation axis it is struck. Increasing the string’s length in Figure 11.18 not only
+increases the puck’s rotational inertia but also increases the effectiveness of the
+blow from the incoming puck. Doubling r for puck C quadruples C’s rotational
+inertia because of the factor r2 in Eq. 11.30 but also increases puck A’s ability to
+set C in rotational motion. As a result, B’s rotational velocity is only twice that of
+C rather than four times as much.
+Figure 11.27 shows two collisions between a bar that is free to rotate about
+its right end and a puck. In Figure 11.27a the puck strikes the end of the rod; in
+­Figure 11.27b the rod is struck closer to the axis. Although the rotational inertia
+of the rod is fixed and although the puck has the same initial momentum, the
+rod rotates more slowly when struck closer to the rotation axis. (In the extreme
+case that it is hit right on the axis, the rod doesn’t move at all.) So the incoming
+puck’s ability to set other objects in rotational motion depends not only on its
+momentum but also on how far from the axis it strikes the other object.
+Returning to the collision of Section 11.3, we have seen that substituting v for v
+and I for m in the expression 12 mv2 yields the final kinetic energy of the struck puck
+(C in our case), which is equal to the initial kinetic energy of the incoming puck (A):
+1
+1
+1
+2
+2
+2 v
+2 mv S 2 Iv = 2 1mr 2a b
+
+r
+
+2
+
+= 12 mv2.
+
+(11.32)
+
+This relationship tells us that the elastic collision causes all the (translational)
+kinetic energy initially in puck A to be converted to the rotational kinetic energy
+of puck C. The sum of the kinetic energy of puck A and the rotational kinetic energy of puck C (that is to say, the kinetic energy of the two-puck system) remains
+constant, as it should.
+What happens if we make the same m S I, v S v substitution in mv, the
+magnitude of the momentum of puck A? Let’s try it:
+v
+mv S Iv = (mr2)a b = rmv.
+r
+
+(11.33)
+
+The result is different this time: The quantity Iv is not equal to the magnitude
+mv of the momentum of the incoming puck A. Instead Iv is equal to the product of mv and the distance r from A to the axis of rotation at the instant of impact. This “rotational momentum” Iv thus represents precisely what we called
+the “ability to set in rotational motion” a moment ago: The greater the distance r
+
+Quantitative tools
+
+Figure 11.27 A rod free to rotate about one end is struck by an incoming puck at different d
+­ istances
+from its axis of rotation.
+(a) Puck strikes rod far from rotation axis
+
+(b) Puck strikes rod closer to rotation axis
+S
+
+S
+
+vi
+
+vi
+
+Impact halts puck
+S
+
+S
+
+S
+
+vf
+
+Puck
+rebounds
+
+vf = 0
+
+q
+
+Rod rotates
+
+q
+
+S
+
+vf
+
+Rod rotates more slowly
+
+S
+
+vf
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 270
+
+19/09/13 2:32 PM
+
+11.5 Angular momentum
+
+271
+
+between the location of impact and the axis of rotation, the larger rmv and the
+easier it is for puck A to make puck C rotate.
+The quantity Iv plays a fundamental role in physics. The larger the value of
+Iv for a moving object, the more easily the object can set another object in rotational motion. Because of the analogy to momentum, which measures an object’s capacity to set other objects in motion along a straight line, this quantity is
+called the angular momentum and is denoted by the letter L:
+Lq K Ivq.
+
+(11.34)
+
+The SI units of angular momentum are kg # m2 >s. As before, the subscript q
+means that the angular momentum, like the rotational velocity, is a signed quantity
+that can be positive or negative, depending on the choice of the positive direction
+of rotation for q. Substituting Eqs. 11.10 and 11.30 into Eq. 11.34, we get
+vt
+Lq K Ivq = (mr2)a b = rmvt .
+r
+
+(11.35)
+
+An object does not need to rotate or revolve in order to possess a nonzero
+angular momentum. For example, even though it moves in a straight line, the
+incoming puck A in Figure 11.18 has a nonzero angular momentum—it has
+the ability to set another puck in rotational motion. You can use Eqs. 11.34 and
+11.35 to calculate the angular momentum of objects in circular motion, but what
+is the angular momentum of an object that moves along a straight line? The first
+thing to note is that it doesn’t make sense to talk about the angular momentum
+of an object unless we specify an axis of rotation. Figure 11.28 shows how to determine the angular momentum for a particle moving along a straight line. For
+a given axis of rotation (real or imagined), the value of r in Eq. 11.35 is given by
+the perpendicular distance r ⊥ between the axis of rotation and the straight line
+defined by the momentum of the object (the radius of the circle for which this
+line, called the line of action of the momentum, is a tangent; see Figure 11.28),
+while the value of vt is the speed of the object. The distance r ⊥ is called the lever
+arm distance, or simply lever arm, of the momentum relative to the axis of rotation. The magnitude of the angular momentum of a particle that moves along a
+straight line is thus
+L = r ⊥ mv
+
+(particle).
+
+Figure 11.28 Relative to an axis of rotation, a
+particle of inertia m moving along a straight line
+has an angular momentum of magnitude r ⊥ mv,
+where r ⊥ is the lever arm distance and v is the
+speed of the object.
+particle of inertia m
+S
+
+p
+S
+
+line of action of p
+
+rotation
+axis
+
+r#
+
+q
+
+(11.36)
+
+lever arm: perpendicular distance
+from rotation axis to line of action
+
+The sign of the angular momentum is determined by the choice of the positive
+direction of rotation for q. For example, the rotational coordinate of the particle
+in Figure 11.28 is increasing as it moves along its straight trajectory, and so the
+angular momentum of the particle is positive.
+Exercise 11.5 Angular momenta
+
+S
+
+A
+
+vA
+
+B
+S
+
+vB
+
+Solution (a) Object A: The lever arm distance relative to axis 1 is the long side of the
+rectangle: r ⊥ = 2.0 m. The angular momentum is therefore
+
+2.0 m
+
+LAq = +(2.0 m)(2.0 kg)(0.60 m>s) = +2.4 kg # m2 >s.
+
+The plus sign indicates that the rotational coordinate of A relative to axis 1 increases. ✔
+Object B: B’s line of motion is the diagonal of the rectangle and so goes through axis 1.
+Therefore r ⊥ = 0 and thus LBq = 0. ✔
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 271
+
+q
+axis 1
+
+Quantitative tools
+
+Determine the angular momenta of objects A and B in Figure 11.29 relative to (a) axis 1
+and (b) axis 2. The inertia of the objects are mA = 2.0 kg and mB = 0.50 kg, and their
+speeds are vA = 0.60 m>s and vB = 1.0 m>s. The tall side of the rectangle is 2.0 m long
+and object B travels along the diagonal, which makes an angle of 30° with the long side
+of the rectangle.
+
+Figure 11.29 Exercise 11.5.
+
+q
+axis 2
+
+11/6/13 4:49 PM
+
+272
+
+Chapter 11 Motion in a Circle
+
+Figure 11.30
+
+(b) Object A: The lever arm distance relative to axis 2 is the long side of the rectangle:
+r ⊥ = 2.0 m. The angular momentum is therefore LAq = -(2.0 m)(2.0 kg)(0.60 m>s) =
+-2.4 kg # m2 >s. The minus sign indicates that the rotational coordinate of A relative to
+axis 2 decreases. ✔
+
+Object B: To determine r ⊥ relative to axis 2, I draw a straight line perpendicular to
+B’s line of motion (Figure 11.30). Using trigono­metry, I see that sin 30° = r ⊥ >(2.0 m),
+or r ⊥ = (0.5)(2.0 m) = 1.0 m, and so LB q = +(1.0 m)(0.50 kg)(1.0 m>s) =
++0.50 kg # m2 >s. The plus sign indicates that the rotational coordinate of B relative to
+axis 2 increases. ✔
+
+Going back to the experiment we discussed in Section 11.3, if we substitute
+the values of m, r ⊥ , and v for puck A in Figure 11.18 just before impact, we obtain a value for the angular momentum of puck A just before the impact that is
+the same as that of puck B after the impact:
+LAq,i = LBq,f = +rBmv.
+
+Figure 11.31 Tangential forces change the
+angular momentum.
+
+S
+
+F
+
+S
+
+Fr
+
+t
+
+S
+
+Ft
+
+r
+Radial component
+causes centripetal
+acceleration.
+
+Quantitative tools
+
+Tangential component
+changes speed and
+angular momentum.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 272
+
+(11.37)
+
+Because puck A comes to rest after the impact, the change in its angular momentum is ∆LAq = LAq,f − LAq,i = 0 − rBmv = - rBmv. The change in the angular
+momentum of puck B is ∆LBq = LBq,f − LBq,i = +rBmv − 0 = +rBmv. As you
+can readily verify, angular momentum is an extensive quantity (see ­Section 4.4),
+and so we can define the angular momentum of the system comprising both
+pucks as Lq = LAq + LBq. Because the change in the angular momentum of one
+puck is compensated for by the change in the angular momentum of the other
+puck, the angular momentum of the system does not change in the impact:
+∆Lq = 0.
+This observation suggests that angular momentum, like momentum, is a
+conserved quantity. Indeed, if it weren’t for friction, objects in circular motion
+would tend to continue their circular motion, just as objects in translational motion tend to continue to move along a straight line (see Section 4.1). The more
+we reduce friction, the longer a spinning wheel keeps turning. In the absence
+of friction, it would keep turning forever and its angular momentum would
+be constant. Consider, for example, the particle
+in circular motion shown in
+S
+Figure 11.31. The particle is subject to a force F that has both a radial and a tangential component. The radial component keeps the particle moving in circular
+motion. The tangential component, which is tangent to the circular trajectory
+and points in the direction opposite the direction of motion, causes the particle
+to slow down. In the absence of any tangential forces, however, the angular momentum remains constant.
+Strictly speaking, the fact that the angular momentum of the colliding
+pucks in Figure 11.18 remains constant is a consequence of conservation of
+­momentum—the change in the momentum of B is compensated for by a change
+in the momentum of A. It turns out, however, that conservation of angular momentum is just as fundamental as conservation of momentum and conservation
+of energy. We can generalize this new conservation law to situations where it
+cannot be deduced from other conservation principles, which tells us that
+conservation of angular momentum is a fundamental law of physics:
+Angular momentum can be transferred from one object to another, but it
+cannot be created or destroyed.
+
+This means that whenever the angular momentum of an object changes, there
+must be a compensating change of the opposite sign in the environment.
+The angular momentum of an object or system on which no tangential forces
+are exerted is therefore constant:
+∆Lq = 0
+
+(no tangential forces).
+
+(11.38)
+
+18/09/13 12:50 PM
+
+11.5 Angular momentum
+
+273
+
+Exercise 11.6 Spinning faster
+Divers increase their spin by tucking in their arms and legs
+(Figure 11.32). Suppose the outstretched body of a diver rotates
+at 1.2 revolutions per second before he pulls his arms and knees
+
+into his chest, reducing his rotational inertia from 9.4 kg # m2 to
+3.1 kg # m2. What is his rotational velocity after he tucks in his
+arms and legs?
+Solution Once the diver is off the board, the only force exerted
+
+on his is the gravitational force exerted by Earth. This force does
+not affect the angular momentum of the diver (dropped objects
+do not spontaneously start to rotate), and so his angular momentum must remain constant. If his angular momentum before
+he tucks is Lq,i and that after is Lq,f , then
+
+Figure 11.32 Exercise 11.6.
+
+Lq,f = Lq,i
+and so, from Eq. 11.34,
+vq,f =
+
+=
+
+If vq,f = Iivq,i
+
+Ii
+v
+If q,i
+9.4 kg # m2
+3.1 kg # m2
+
+(1.2 s-1) = 3.6 s-1. ✔
+
+11.8 Does the rotational kinetic energy of the diver in Exercise 11.6 change as
+he pulls her arms in? Explain.
+
+Example 11.7 Dumbbell collision
+In Figure 11.33, two identical pucks B and C, each of inertia m,
+are connected by a rod of negligible inertia and length / that is
+free to rotate about a fixed axis through its center. A third identical puck A, initially moving at speed vi, strikes the combination as shown. After the elastic collision, what are the rotational
+­velocity of the dumbbell and the velocity of puck A?
+
+to bounce back and move in the negative x direction after the
+collision, as my after-collision sketch shows.
+Figure 11.34
+
+Figure 11.33 Example 11.7
+
+A
+S
+
+vi
+
+C
+rotation axis
+
+❶ Getting started I begin with a two-part sketch
+(Figure 11.34), choosing an x axis in the direction of A’s initial
+motion and choosing counterclockwise as the positive direction
+of rotation (this is the direction in which I expect the dumbbell to rotate after the collision. Because A hits B head-on and
+because the inertia of the dumbbell is twice that of A, I expect A
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 273
+
+❷ Devise plan In elastic collisions the kinetic energy of the
+system remains constant (see Section 5.5). In this collision I
+need to consider the kinetic energy of puck A and the rotational kinetic energy of the dumbbell. Because there are two
+unknowns—A’s final velocity and the dumbbell’s final rotational
+velocity—I need an additional law to determine both. To this
+end I apply conservation of angular momentum (Eq. 11.38) to
+the system comprising puck A and the dumbbell.
+(Continued)
+
+Quantitative tools
+
+B
+
+11/6/13 4:49 PM
+
+274
+
+Chapter 11 Motion in a Circle
+
+❸ Execute plan The initial kinetic energy of the system is
+that of puck A, 12 mv2i. The final kinetic energy is the sum of the
+(translational) final kinetic energy of A and the rotational k­ inetic
+energy of the dumbbell, Kf = 12 mv2f + 12Iv2f , where I is the rotational inertia of the dumbbell. Ignoring the negligible inertia of
+the rod, I can say that each puck in the dumbbell contributes a
+rotational inertia m(/>2)2 given by Eq. 11.30, so that the rotational inertia of the dumbbell is
+I = 2m(/>2)2 = 12 m/2.
+
+The initial angular momentum of the dumbbell Ldq,i about the
+rotation axis is zero; its final angular momentum about this axis
+is, from Eq. 11.34, Ldq,f = Ivq,f. The change in the dumbbell’s
+angular momentum is thus
+∆Ldq = Ivq,f − 0 = 12 m/2vq,f .
+Because the system is isolated, its angular momentum doesn’t
+change (Eq. 11.38), and so
+
+(1)
+
+∆Lq = ∆LAq + ∆Ldq
+
+Because the collision is elastic, the final kinetic energy must
+equal the initial kinetic energy, and so
+or
+
+1
+1
+1
+1
+1 1
+2
+2
+2
+2
+2
+2
+2 mvi = 2 mvf + 2 Ivf = 2 mvf + 2 12 m/ 2vf ,
+
+where I have substituted for I the expression I obtained in
+Eq. 1. Dividing both sides by 12m gives v2i = v2f + 12 /2v2f . Because
+puck A moves along the x axis, v2i = v2x,i and v2f = v2x,f . Because
+v2f = v2q,f I get
+v2x,i = v2x,f + 12 /2v2q,f .
+
+∆LAq = LAq,f − LAq,i = (/>2)mvx,f − (/>2)mvx,i
+
+Figure 11.35 Procedure for determining the
+rotational inertia of an extended object.
+(a)
+
+To determine rotational inertia of an
+extended object c
+
+vx,i = vx,f + /vq,f .
+
+(3)
+
+Solving Eq. 3 for vx,f , substituting the result into Eq. 2, and using
+the quadratic equation to solve for the rotational velocity of the
+dumbbell, I get
+vq,f =
+
+(2)
+
+Next I turn to conservation of angular momentum. The
+change in A’s angular momentum is, from Eq. 11.36,
+
+= (/>2)m(vx,f − vx,i).
+
+= (/>2)m(vx,f − vx,i) + 12 m/2vq,f = 0
+
+4vx,i
+3/
+
+=+
+
+4vi
+.✔
+3/
+
+Substituting this result back into Eq. 3, I obtain for the final
+velocity of puck A vx,f = - 13 vx,i = - 13 vi. ✔
+➍ Evaluate result The final rotational velocity is positive,
+indicating that the dumbbell in Figure 11.34 rotates counterclockwise, in agreement with my drawing. The x component of
+the final velocity of puck A is negative, indicating that it bounces
+back, as I expected.
+
+11.9 (a) Follow the line of reasoning used in working from Eq. 11.28 to Eq. 11.31
+to verify that the rotational inertia of the dumbbell in Example 11.7 is indeed 12 m/2.
+(b) Does the momentum of the system remain constant in the collision of Figure 11.33?
+
+11.6 Rotational inertia of extended objects
+We can apply the concept of rotational inertia to extended rigid objects. Consider,
+for example, the rotating object in Figure 11.35. If you imagine breaking down the
+object into many small segments of equal inertia dm, each segment has a different
+S
+velocity v, but all move in circles about the axis at the same rotational speed v.
+The rotational kinetic energy of the rotating object is the sum of the kinetic
+energies of the segments:
+
+axis
+
+Quantitative tools
+
+(b)
+
+cdivide object into small segments of
+inertia dm and add up their rotational
+inertias.
+S
+v1
+
+r1
+
+r2
+S
+
+dm2 v2
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 274
+
+dm1
+
+Krot = 12 dm1v21 + 12 dm2v22 + g = a 112 dmnv2n2.
+n
+
+(11.39)
+
+Because each segment has a different velocity, it is difficult to evaluate this expression. Substituting Eq. 11.11, however, we obtain
+Krot = a 3 12 dmn(vrn)2 4 = 12 c a dmnr2n d v2 ,
+n
+
+n
+
+(11.40)
+
+where rn measures the distance from segment n to the rotation axis. Because
+
+18/09/13 12:51 PM
+
+11.6 Rotational inertia of extended objects
+
+275
+
+dmn r2n is the rotational inertia In of segment n (Eq. 11.30), we can write this expression in the form
+Krot = 12 c a In d v2 = 12 Iv2 ,
+
+(11.41)
+
+n
+
+where I is the rotational inertia of the entire object. So, once we know the object’s
+rotational inertia, it is straightforward to calculate its rotational kinetic energy.
+Equations 11.40 and 11.41 show that the rotational inertia of an extended object can be obtained by dividing the object into small segments and computing
+the sum of the contributions of the small segment:
+I = a dmnr2n.
+
+(11.42)
+
+n
+
+To evaluate this sum for the extended object, we take the limit of this expression
+as dmn S 0. In this limit, the sum becomes an integral:
+dmnr2n K 3 r2dm
+I = lim
+S a
+0
+
+dmn
+
+(extended object).
+
+n
+
+(11.43)
+
+This integral is difficult to evaluate for an arbitrarily shaped object. As the next
+few examples will show, however, the integral is relatively easy to calculate for
+objects that exhibit some symmetry and are uniform (that is to say, the inertia is
+uniformly distributed over the volume of the object). Table 11.3 lists the results
+of additional calculations.
+Table 11.3 Rotational inertia of uniform objects of inertia M about axes through their center of mass
+Rotation axes oriented so that object could roll on surface: For these axes, rotational inertia has the form cMR 2, where c = I/MR 2 is called
+the shape factor. The farther the object’s material from the rotation axis, the larger the shape factor and hence the rotational inertia.
+thin-walled cylinder or hoop
+
+solid cylinder
+/
+
+/
+
+hollow-core cylinder
+
+R
+R
+
+Rinner
+
+R
+
+R
+
+solid sphere
+
+/
+
+Shape
+R
+
+thin-walled hollow
+sphere
+
+Router
+1
+2
+2
+2 M(R outer + R inner)
+
+Rotational inertia
+
+MR 2
+
+1
+2
+2 MR
+
+Shape factor c = I/MR 2
+
+1
+
+1
+2
+
+Rinner
+1
+b
+2 c1 + a
+Router
+
+thin-walled hoop
+
+solid cylinder
+
+thin rod
+
+2
+
+d
+
+2
+2
+3 MR
+
+2
+2
+5 MR
+
+2
+3
+
+2
+5
+
+Other axis orientations
+
+/
+
+Shape
+
+R
+
+/
+R
+
+Rotational inertia
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 275
+
+1
+2
+2 MR
+
+1
+1
+2
+2
+4 MR + 12 M/
+
+1
+2
+12 M/
+
+a
+
+b
+
+1
+2
+2
+12 M(a + b )
+
+Quantitative tools
+
+rectangular plate
+
+18/09/13 12:51 PM
+
+276
+
+Chapter 11 Motion in a Circle
+
+Example 11.8 Rotational inertia of a hoop about an axis through its center
+Calculate the rotational inertia of a hoop of inertia m and radius R
+about an axis perpendicular to the plane of the hoop and passing
+through its center.
+❶ Getting started I begin by drawing the hoop and a coordinate system (Figure 11.36). Because the axis goes through the
+center of the hoop, I let the origin be at that location. The axis of
+rotation is perpendicular to the plane of the drawing and passes
+through the origin.
+
+❷ Devise plan Equation 11.43 gives the rotational inertia of an
+object as the sum of the contributions from many small segments.
+If I divide the hoop into infinitesimally small segments each of
+inertia dm, I see that each segment lies the same distance
+r = R from the rotation axis (one such segment is shown in
+Figure 11.36). This means I can pull the constant r2 = R2 out of
+the integral in Eq. 11.43, making it easy to calculate.
+❸ Execute plan Substituting r = R in Eq. 11.43, I obtain
+I = 3 r2 dm = R2 3 dm = mR2. ✔
+
+Figure 11.36
+
+➍ Evaluate result This result makes sense because all the
+material contained in the hoop lies at the same distance R from
+the rotation axis. Therefore the rotational inertia of the hoop is
+the same as that of a particle of inertia m located a distance R
+from the rotation axis, which I know from Eq. 11.30: I = mR2.
+
+For objects in which not all the material is the same distance from the rotation
+axis, we need to express dm in terms of either Cartesian or polar coordinates
+in order to evaluate the integral in Eq. 11.43. For uniform one-dimensional
+objects, we place the object along a positive x axis and introduce a new quantity:
+inertia per unit length l K dm>dx. Each small segment dm of the object can
+then be written as the product of l and an infinitesimal length dx: dm = l dx.
+Equation 11.43 thus becomes, after substituting x for r,
+I = l 3 x2dx
+
+(uniform one-dimensional object),
+
+(11.44)
+
+where the integration is carried out over the length of the object.
+Likewise, for a uniform two-dimensional object, we convert dm to a surface
+area by defining an inertia per unit area s K dm>dA, so that Eq. 11.43 becomes
+I = s 3 r2dA
+
+(uniform two-dimensional object),
+
+(11.45)
+
+where the integration is carried out over the surface area of the object.
+For a uniform three-dimensional object, we introduce an inertia per unit
+­volume r K dm>dV, so that Eq. 11.43 becomes
+I = r 3 r2dV
+
+(uniform three-dimensional object),
+
+(11.46)
+
+Quantitative tools
+
+where the integration is carried out over the volume of the object.
+Example 11.9 Rotational inertia of a rod about an axis through its center
+Calculate the rotational inertia of a uniform solid rod of
+inertia m and length / about an axis perpendicular to the long
+axis of the rod and passing through its center.
+❶ Getting started I begin with a sketch of the rod. For this
+one-dimensional object, I choose an x axis that lies along the
+rod’s long axis, and because the rotation being analyzed is about
+a rotation axis located through the rod’s center, I choose this
+point for the origin of my x axis (Figure 11.37).
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 276
+
+Figure 11.37
+
+❷ Devise plan Because the rod is a uniform one-dimensional
+object, I can use Eq. 11.44 to calculate its rotational inertia. First
+
+11/6/13 4:49 PM
+
+11.6 Rotational inertia of extended objects
+
+I determine the inertia per unit length l. Then I carry out the
+integration from one end of the rod (x = -/>2) to the other
+(x = +/>2).
+❸ Execute plan The inertia per unit length is l = m>/.
+Substituting this expression and the integration boundaries into
+Eq. 11.44, I get
+I = l 3 x2dx =
+
+277
+
+➍ Evaluate result If I approximate each half of the rod
+as a particle located a distance />4 from the origin I chose in
+Figure 11.37, the rotational inertia of the rod would be, from
+1
+Eq. 11.30, 2112 m2114 /22 = 16
+m/2. This is not too far from the
+value I obtained, so my answer appears to be reasonable.
+
+m
+m x3 +/>2
+1
+2
+x
+dx
+=
+c d
+= 12
+m/2. ✔
+/ 3-/>2
+/ 3 -/>2
++/>2
+
+11.10 Calculate the rotational inertia of the rod in Example 11.9 about an axis
+perpendicular to the long axis of the rod and passing through one end.
+Example 11.10 Rotational inertia of hollow-core cylinder
+Calculate the rotational inertia of a uniform hollow-core cylinder
+of inner radius Rinner, outer radius Router, length /, and inertia m
+about an axis parallel to the cylinder’s length and passing through
+its center, as in Figure 11.38.
+
+Figure 11.39
+
+Figure 11.38 Example 11.10.
+
+/
+
+volume of the shell. To determine r = m>V for the cylinder, I
+divide its inertia m by its volume V. The volume of the solid part
+of the cylinder plus the empty space that forms its core is pR2outer/
+and that of the core is pR2inner/. So the volume of the cylinder is
+V = p(R2outer − R2inner)/, and r = m>p(R2outer − R2inner)/.
+R inner
+Router
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 277
+
+I = r 3 r2dV = r 3
+
+Router
+
+Rinner
+
+r2(2pr/)dr = 2pr/ 3
+
+Router
+
+Rinner
+
+r3dr.
+
+Working out the integral, I get
+I = 2pr/c
+
+=
+
+r4 Router pr/(R4outer − R4inner)
+d
+=
+4 Rinner
+2
+
+p/(R4outer − R4inner)
+m
+.
+2
+p/(R2outer − R2inner)
+
+2
+), I
+Factoring R4outer − R4inner = (R2outer + R2inner)(R2outer − Rinner
+get for the rotational inertia of the hollow-core cylinder
+
+Ihollow@core cylinder = 12 m(R2outer + R2inner). ✔
+➍ Evaluate result In the limit Rinner = Router , the cylinder
+becomes a thin-walled cylindrical shell of radius Router, and my
+result becomes I = mR2outer , as I expect for an object that has all
+its material a distance R from the axis of rotation.
+
+Quantitative tools
+
+❶ Getting started As in Example 11.9, I will divide this cylinder into segments and integrate the contributions of all the
+segments over the volume of the cylinder. There are many ways
+to divide the cylinder into small segments dm, but I can simplify
+the integration by exploiting the cylindrical symmetry. Starting
+at the inner face of the wall, at Rinner, and moving toward the
+outer face, at Router, I divide the wall into a series of many thinwalled cylindrical shells, each of thickness dr and length / and
+all concentric with the original cylinder, as shown in my topdown sketch of the cylinder (Figure 11.39). Because each shell is
+infinitely thin, all the material in each shell is the same distance r
+from the axis of rotation, which simplifies the calculation.
+❷ Devise plan The hollow-core cylinder is a uniform, three-­
+dimensional object, so I should use Eq. 11.46. First, I must
+­determine the inertia per unit volume, m>V, for it. Next, I must
+express the infinitesimal volume dV of each shell in terms of
+r and dr. Finally, I should carry out the integration for values of
+r from Rinner to Router.
+❸ Execute plan Each thin-walled shell has an inertia
+dm = r dV, where r is inertia per unit volume and dV is the
+
+Each shell has an outer surface area of 2pr/ and thickness dr,
+and so its volume is dV = 2pr/ dr. The rotational inertia of the
+entire cylinder is thus
+
+11/6/13 4:49 PM
+
+278
+
+Chapter 11 Motion in a Circle
+
+The result from Example 11.10 allows us to determine the rotational inertia
+of a solid cylinder by setting Rinner equal to zero and Router equal to the radius R
+of the cylinder. About the long axis of the cylinder, we have
+Isolid cylinder = 12 mR2.
+
+(11.47)
+
+11.11 Note in Example 11.10 that the rotational inertia of a thick cylindrical
+shell is 12 m(R2outer + R2inner) while that of a solid cylinder is 12 mR2outer. Does the fact that
+the factor R2outer + R2inner is larger than the factor R2outer mean that you can increase the
+rotational inertia of a solid cylinder by drilling a hole through it?
+Figure 11.40 The parallel-axis theorem relates
+the rotational inertia about an axis through the
+center of mass to the rotational inertia about
+other parallel axes.
+axis through
+center of mass
+
+(a)
+
+parallel
+axis
+
+segment with
+inertia dmn
+
+d
+
+rcm,n
+
+rP,n
+
+Because rotational inertia depends on the location of the rotation axis, tables
+such as Table 11.3 may seem to be of limited utility. However, there is a simple relationship between the rotational inertia of an object about an axis through its center
+of mass and its rotational inertia about any axis parallel to the center-of-mass axis.
+Consider the object shown in Figure 11.40. Let us derive an expression relating the
+rotational inertia of the object about an axis through its center of mass to the rotational inertia about a parallel axis through an arbitrary point P.
+According to Eq. 11.42, the rotational inertia of the object about an axis
+through its center of mass is
+
+P
+
+Icm = a dmn r2cm,n = a dmn (x2n + y2n),
+n
+
+(b)
+
+n
+
+(11.48)
+
+where I have used the Pythagorean theorem for the shaded right triangle in
+Figure 11.40b to substitute for r2cm,n. The rotational inertia about a parallel axis
+through P a distance d away from the center of mass is
+
+dmn
+
+yn
+
+S
+
+xn
+
+rcm,n
+
+dy
+
+S
+
+rP,n
+
+dx
+
+I = a dmn r2P,n = a dmn[(dx + xn)2 + (dy + yn)2],
+n
+
+P
+
+n
+
+(11.49)
+
+where now the Pythagorean substituting comes from the right triangle in
+Figure 11.40c. Working out the right side, I obtain
+(c)
+
+I = a dmn(d2x + 2dxxn + x2n + d2y + 2dyyn + y2n).
+n
+
+dmn
+
+dy + yn
+
+S
+
+rcm,n
+
+From the definition of the center of mass (Eq. 6.24), I know that if the center of
+mass is at the origin, then
+
+S
+
+rP,n
+
+dx + xn
+
+(11.50)
+
+a dmn xn = a dmn yn = 0,
+
+P
+
+n
+
+n
+
+(11.51)
+
+Quantitative tools
+
+and because dx and dy are constant, the terms that contain 2dxxn and 2dyyn drop
+out of Eq. 11.50, leaving me with
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 278
+
+I = a dmn[(d2x + d2y) + (x2n + y2n)] = a dmnd2 + Icm.
+n
+
+n
+
+(11.52)
+
+The factor d2 can be pulled out of the summation, and so we see that the rotational inertia about the parallel axis is
+I = Icm + md2.
+
+(11.53)
+
+This relationship is called the parallel-axis theorem.
+
+18/09/13 12:51 PM
+
+11.6 Rotational inertia of extended objects
+
+279
+
+Example 11.11 Rotational inertia of a rod about an axis through one end
+Use the parallel-axis theorem to calculate the rotational inertia
+of a uniform solid rod of inertia m and length / about an axis
+perpendicular to the length of the rod and passing through one
+end.
+❶ Getting started I first make a sketch of the rod, showing its center of mass and the location of the rotational axis
+(­Figure 11.41). Because I am told to use the parallel-axis theorem, I know I have to work with the rod’s center of mass. I know
+that for a uniform rod, the center of mass coincides with the geometric center, and so I mark that location in my sketch.
+
+❷ Devise plan In Example 11.9, I determined that the rotational inertia about an axis through the rod’s center is
+1
+I = 12
+m/2. For a uniform rod, the center of mass coincides with
+the geometric center, so I can use Eq. 11.53 to determine the
+rotational inertia about a parallel axis through one end.
+❸ Execute plan The distance between the rotation axis and
+1
+the center of mass is d = 12/, and so, with Icm = 12
+m/2 from Example 11.9, Eq. 11.53 yields
+
+Figure 11.41 A solid rod of length / rotating about an axis at one end.
+
+➍ Evaluate result I obtained the same answer in Checkpoint 11.10 by directly working out the integral.
+
+/ 2
+1
+m/2 + m a b = 13 m/2. ✔
+I = Icm + md2 = 12
+2
+
+11.12 About what axis is the rotational inertia of an extended object smallest?
+
+Quantitative tools
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 279
+
+11/6/13 4:49 PM
+
+280
+
+Chapter 11 Motion in a Circle
+
+Chapter Glossary
+SI units of physical quantities are given in parentheses.
+
+Angular momentum Lq (kg # m2 >s) The capacity of an object to make other objects rotate:
+Lq K Ivq.
+
+(11.34)
+
+Centripetal acceleration ac (m>s2) The acceleration required to make an object go around a circular trajectory.
+An object going at speed v through an arc of radius r has a
+radially inward acceleration of magnitude
+ac =
+
+v2
+r
+
+(circular motion).
+
+(11.15)
+
+Circular motion at constant speed Motion at constant
+speed along a circular path. Any object in circular motion
+at constant speed is subject to a force (or vector sum of
+forces) directed toward the center of the circular path.
+Conservation of angular momentum Angular momentum can be transferred from one object to another, but it
+cannot be created or destroyed.
+Lever arm distance r ⊥ (m) The perpendicular distance between an axis of rotation and the line of action of a vector.
+Parallel-axis theorem The relationship between the rotational inertia of an object about an axis through its center
+of mass and its rotational inertia about any parallel axis a
+distance d away:
+
+s
+qK .
+r
+
+(11.1)
+
+Rotational inertia I (kg # m2) A scalar that is a measure of
+an object’s tendency to resist changes in rotational velocity.
+For a particle of inertia m, the rotational inertia about an
+axis a distance r from the particle is
+I K mr2
+
+(particle).
+
+(11.30)
+
+(object).
+
+(11.43)
+
+For an extended object,
+I K 3r2dm
+
+Rotational kinetic energy Krot (J) The kinetic energy associated with rotational motion. For an object of rotational
+inertia I with a rotational speed v:
+Krot = 12 Iv2.
+
+(11.31)
+
+Rotational motion The type of motion for which the
+particles in an object follow different circular paths centered on a straight line called the axis of rotation.
+
+(11.53)
+
+Rotational speed v (s-1) The magnitude of the rotational
+velocity, v = vq .
+
+Period T (s) The time interval it takes an object to complete one revolution:
+
+Rotational velocity vq (s-1) The rate at which an object’s
+rotational coordinate changes:
+
+I = Icm + md2.
+
+T=
+
+chapter glossary
+
+Rotational coordinate q (unitless) A scalar that specifies
+the position of an object on a circle. It is defined as the length
+of arc s measured from the positive x axis divided by the
+radius r of the circle:
+
+2pr 2p
+=
+(circular motion at constant speed). (11.20)
+v
+v
+
+Rotational acceleration aq (s-2) The rate at which an
+object’s rotational velocity changes:
+aq =
+
+dvq
+d 2q
+= 2.
+dt
+dt
+
+(11.12)
+
+The rotational acceleration changes the speed of an object
+moving in a circle of radius r. It is related to the tangential
+acceleration by
+at = raq.
+
+M11_MAZU0930_PRIN_Ch11_pp254-280.indd 280
+
+(11.23)
+
+vq =
+
+dq
+.
+dt
+
+(11.6)
+
+For an object moving along a circle of radius r, the rotational
+velocity vq and the tangential velocity vt are related by
+vt = rvq.
+
+(11.10)
+
+Tangential acceleration The component of the acceleration parallel to a circular trajectory; for circular motion at
+constant speed, at = 0.
+Translational motion The type of motion that involves no
+change in an object’s orientation. For such motion, all the particles in the object move along identical parallel trajectories.
+
+18/09/13 12:51 PM
+
+

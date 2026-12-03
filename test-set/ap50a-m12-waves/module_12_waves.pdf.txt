@@ -1,0 +1,1613 @@
+CHAPTER 16
+
+Waves
+
+FIGURE 16.1 From the world of renewable energy sources comes the electric power-generating buoy. Although there are many versions,
+this one converts the up-and-down motion, as well as side-to-side motion, of the buoy into rotational motion in order to turn an electric
+generator, which stores the energy in batteries.
+
+CHAPTER OUTLINE
+16.1 Traveling Waves
+16.2 Mathematics of Waves
+16.3 Wave Speed on a Stretched String
+16.4 Energy and Power of a Wave
+16.5 Interference of Waves
+16.6 Standing Waves and Resonance
+INTRODUCTION In this chapter, we study the physics of wave motion. We concentrate on mechanical waves, which
+are disturbances that move through a medium such as air or water. Like simple harmonic motion studied in the
+preceding chapter, the energy transferred through the medium is proportional to the amplitude squared. Surface
+water waves in the ocean are transverse waves in which the energy of the wave travels horizontally while the water
+oscillates up and down due to some restoring force. In the picture above, a buoy is used to convert the awesome
+power of ocean waves into electricity. The up-and-down motion of the buoy generated as the waves pass is
+converted into rotational motion that turns a rotor in an electric generator. The generator charges batteries, which
+are in turn used to provide a consistent energy source for the end user. This model was successfully tested by the US
+Navy in a project to provide power to coastal security networks and was able to provide an average power of 350 W.
+The buoy survived the difhcult ocean environment, including operation off the New Jersey coast through Hurricane
+Irene in 2011.
+The concepts presented in this chapter will be the foundation for many interesting topics, from the transmission of
+information to the concepts of quantum mechanics.
+
+752
+
+16 • Waves
+
+16.1 Traveling Waves
+LEARNING OBJECTIVES
+By the end of this section, you will be able to:
+• Describe the basic characteristics of wave motion
+• Dehne the terms wavelength, amplitude, period, frequency, and wave speed
+• Explain the difference between longitudinal and transverse waves, and give examples of each type
+• List the different types of waves
+We saw in Oscillations that oscillatory motion is an important type of behavior that can be used to model a wide
+range of physical phenomena. Oscillatory motion is also important because oscillations can generate waves, which
+are of fundamental importance in physics. Many of the terms and equations we studied in the chapter on oscillations
+apply equally well to wave motion (Figure 16.2).
+
+FIGURE 16.2 An ocean wave is probably the hrst picture that comes to mind when you hear the word “wave.” Although this breaking wave,
+and ocean waves in general, have apparent similarities to the basic wave characteristics we will discuss, the mechanisms driving ocean
+waves are highly complex and beyond the scope of this chapter. It may seem natural, and even advantageous, to apply the concepts in this
+chapter to ocean waves, but ocean waves are nonlinear, and the simple models presented in this chapter do not fully explain them. (credit:
+Steve Jurvetson)
+
+Types of Waves
+A wave is a disturbance that propagates, or moves from the place it was created. There are three basic types of
+waves: mechanical waves, electromagnetic waves, and matter waves.
+Basic mechanical waves are governed by Newton’s laws and require a medium. A medium is the substance
+mechanical waves propagate through, and the medium produces an elastic restoring force when it is deformed.
+Mechanical waves transfer energy and momentum, without transferring mass. Some examples of mechanical waves
+are water waves, sound waves, and seismic waves. The medium for water waves is water; for sound waves, the
+medium is usually air. (Sound waves can travel in other media as well; we will look at that in more detail in Sound.)
+For surface water waves, the disturbance occurs on the surface of the water, perhaps created by a rock thrown into
+a pond or by a swimmer splashing the surface repeatedly. For sound waves, the disturbance is a change in air
+pressure, perhaps created by the oscillating cone inside a speaker or a vibrating tuning fork. In both cases, the
+disturbance is the oscillation of the molecules of the fluid. In mechanical waves, energy and momentum transfer
+with the motion of the wave, whereas the mass oscillates around an equilibrium point. (We discuss this in Energy
+and Power of a Wave.) Earthquakes generate seismic waves from several types of disturbances, including the
+disturbance of Earth’s surface and pressure disturbances under the surface. Seismic waves travel through the solids
+and liquids that form Earth. In this chapter, we focus on mechanical waves.
+
+Access for free at openstax.org
+
+16.1 • Traveling Waves
+
+Electromagnetic waves are associated with oscillations in electric and magnetic helds and do not require a medium.
+Examples include gamma rays, X-rays, ultraviolet waves, visible light, infrared waves, microwaves, and radio waves.
+Electromagnetic waves can travel through a vacuum at the speed of light,
+For
+example, light from distant stars travels through the vacuum of space and reaches Earth. Electromagnetic waves
+have some characteristics that are similar to mechanical waves; they are covered in more detail in Electromagnetic
+Waves (http://openstax.org/books/university-physics-volume-2/pages/16-introduction).
+Matter waves are a central part of the branch of physics known as quantum mechanics. These waves are associated
+with protons, electrons, neutrons, and other fundamental particles found in nature. The theory that all types of
+matter have wave-like properties was hrst proposed by Louis de Broglie in 1924. Matter waves are discussed in
+Photons and Matter Waves (http://openstax.org/books/university-physics-volume-3/pages/6-introduction).
+
+Mechanical Waves
+Mechanical waves exhibit characteristics common to all waves, such as amplitude, wavelength, period, frequency,
+and energy. All wave characteristics can be described by a small set of underlying principles.
+The simplest mechanical waves repeat themselves for several cycles and are associated with simple harmonic
+motion. These simple harmonic waves can be modeled using some combination of sine and cosine functions. For
+example, consider the simplihed surface water wave that moves across the surface of water as illustrated in Figure
+16.3. Unlike complex ocean waves, in surface water waves, the medium, in this case water, moves vertically,
+oscillating up and down, whereas the disturbance of the wave moves horizontally through the medium. In Figure
+16.3, the waves causes a seagull to move up and down in simple harmonic motion as the wave crests and troughs
+(peaks and valleys) pass under the bird. The crest is the highest point of the wave, and the trough is the lowest part
+of the wave. The time for one complete oscillation of the up-and-down motion is the wave’s period T. The wave’s
+frequency is the number of waves that pass through a point per unit time and is equal to
+The period can be
+expressed using any convenient unit of time but is usually measured in seconds; frequency is usually measured in
+hertz (Hz), where
+The length of the wave is called the wavelength and is represented by the Greek letter lambda
+, which is
+measured in any convenient unit of length, such as a centimeter or meter. The wavelength can be measured
+between any two similar points along the medium that have the same height and the same slope. In Figure 16.3, the
+wavelength is shown measured between two crests. As stated above, the period of the wave is equal to the time for
+one oscillation, but it is also equal to the time for one wavelength to pass through a point along the wave’s path.
+The amplitude of the wave (A) is a measure of the maximum displacement of the medium from its equilibrium
+position. In the hgure, the equilibrium position is indicated by the dotted line, which is the height of the water if
+there were no waves moving through it. In this case, the wave is symmetrical, the crest of the wave is a distance
+above the equilibrium position, and the trough is a distance
+below the equilibrium position. The units for the
+amplitude can be centimeters or meters, or any convenient unit of distance.
+
+FIGURE 16.3 An idealized surface water wave passes under a seagull that bobs up and down in simple harmonic motion. The wave has a
+
+753
+
+754
+
+16 • Waves
+
+wavelength , which is the distance between adjacent identical parts of the wave. The amplitude A of the wave is the maximum
+displacement of the wave from the equilibrium position, which is indicated by the dotted line. In this example, the medium moves up and
+down, whereas the disturbance of the surface propagates parallel to the surface at a speed v.
+
+The water wave in the hgure moves through the medium with a propagation velocity The magnitude of the wave
+velocity is the distance the wave travels in a given time, which is one wavelength in the time of one period, and the
+wave speed is the magnitude of wave velocity. In equation form, this is
+16.1
+
+This fundamental relationship holds for all types of waves. For water waves, v is the speed of a surface wave; for
+sound, v is the speed of sound; and for visible light, v is the speed of light.
+
+Transverse and Longitudinal Waves
+We have seen that a simple mechanical wave consists of a periodic disturbance that propagates from one place to
+another through a medium. In Figure 16.4(a), the wave propagates in the horizontal direction, whereas the medium
+is disturbed in the vertical direction. Such a wave is called a transverse wave. In a transverse wave, the wave may
+propagate in any direction, but the disturbance of the medium is perpendicular to the direction of propagation. In
+contrast, in a longitudinal wave or compressional wave, the disturbance is parallel to the direction of propagation.
+Figure 16.4(b) shows an example of a longitudinal wave. The size of the disturbance is its amplitude A and is
+completely independent of the speed of propagation v.
+
+FIGURE 16.4 (a) In a transverse wave, the medium oscillates perpendicular to the wave velocity. Here, the spring moves vertically up and
+down, while the wave propagates horizontally to the right. (b) In a longitudinal wave, the medium oscillates parallel to the propagation of
+the wave. In this case, the spring oscillates back and forth, while the wave propagates to the right.
+
+A simple graphical representation of a section of the spring shown in Figure 16.4(b) is shown in Figure 16.5. Figure
+16.5(a) shows the equilibrium position of the spring before any waves move down it. A point on the spring is marked
+with a blue dot. Figure 16.5(b) through (g) show snapshots of the spring taken one-quarter of a period apart,
+sometime after the end of` the spring is oscillated back and forth in the x-direction at a constant frequency. The
+disturbance of the wave is seen as the compressions and the expansions of the spring. Note that the blue dot
+oscillates around its equilibrium position a distance A, as the longitudinal wave moves in the positive x-direction
+with a constant speed. The distance A is the amplitude of the wave. The y-position of the dot does not change as the
+wave moves through the spring. The wavelength of the wave is measured in part (d). The wavelength depends on
+the speed of the wave and the frequency of the driving force.
+
+Access for free at openstax.org
+
+16.1 • Traveling Waves
+
+FIGURE 16.5 (a) This is a simple, graphical representation of a section of the stretched spring shown in Figure 16.4(b), representing the
+spring’s equilibrium position before any waves are induced on the spring. A point on the spring is marked by a blue dot. (b–g) Longitudinal
+waves are created by oscillating the end of the spring (not shown) back and forth along the x-axis. The longitudinal wave, with a wavelength
+, moves along the spring in the +x-direction with a wave speed v. For convenience, the wavelength is measured in (d). Note that the point
+on the spring that was marked with the blue dot moves back and forth a distance A from the equilibrium position, oscillating around the
+equilibrium position of the point.
+
+Waves may be transverse, longitudinal, or a combination of the two. Examples of transverse waves are the waves on
+stringed instruments or surface waves on water, such as ripples moving on a pond. Sound waves in air and water are
+longitudinal. With sound waves, the disturbances are periodic variations in pressure that are transmitted in fluids.
+Fluids do not have appreciable shear strength, and for this reason, the sound waves in them are longitudinal waves.
+Sound in solids can have both longitudinal and transverse components, such as those in a seismic wave.
+Earthquakes generate seismic waves under Earth’s surface with both longitudinal and transverse components
+(called compressional or P-waves and shear or S-waves, respectively). The components of seismic waves have
+important individual characteristics—they propagate at different speeds, for example. Earthquakes also have
+surface waves that are similar to surface waves on water. Ocean waves also have both transverse and longitudinal
+components.
+
+EXAMPLE 16.1
+Wave on a String
+A student takes a 30.00-m-long string and attaches one end to the wall in the physics lab. The student then holds
+the free end of the rope, keeping the tension constant in the rope. The student then begins to send waves down the
+string by moving the end of the string up and down with a frequency of 2.00 Hz. The maximum displacement of the
+end of the string is 20.00 cm. The hrst wave hits the lab wall 6.00 s after it was created. (a) What is the speed of the
+wave? (b) What is the period of the wave? (c) What is the wavelength of the wave?
+Strategy
+a. The speed of the wave can be derived by dividing the distance traveled by the time.
+b. The period of the wave is the inverse of the frequency of the driving force.
+c. The wavelength can be found from the speed and the period
+
+755
+
+756
+
+16 • Waves
+
+Solution
+a. The hrst wave traveled 30.00 m in 6.00 s:
+
+b. The period is equal to the inverse of the frequency:
+
+c. The wavelength is equal to the velocity times the period:
+
+SigniKcance
+The frequency of the wave produced by an oscillating driving force is equal to the frequency of the driving force.
+
+CHECK YOUR UNDERSTANDING 16.1
+When a guitar string is plucked, the guitar string oscillates as a result of waves moving through the string. The
+vibrations of the string cause the air molecules to oscillate, forming sound waves. The frequency of the sound waves
+is equal to the frequency of the vibrating string. Is the wavelength of the sound wave always equal to the wavelength
+of the waves on the string?
+
+EXAMPLE 16.2
+Characteristics of a Wave
+A transverse mechanical wave propagates in the positive x-direction through a spring (as shown in Figure 16.4(a))
+with a constant wave speed, and the medium oscillates between
+and
+around an equilibrium position. The
+graph in Figure 16.6 shows the height of the spring (y) versus the position (x), where the x-axis points in the
+direction of propagation. The hgure shows the height of the spring versus the x-position at
+as a dotted
+line and the wave at
+as a solid line. Assume the wave has not traveled more than 1 wavelength in this
+time. (a) Determine the wavelength and amplitude of the wave. (b) Find the propagation velocity of the wave. (c)
+Calculate the period and frequency of the wave.
+
+FIGURE 16.6 A transverse wave shown at two instants of time.
+
+Strategy
+a. The amplitude and wavelength can be determined from the graph.
+b. Since the velocity is constant, the velocity of the wave can be found by dividing the distance traveled by the
+
+Access for free at openstax.org
+
+16.2 • Mathematics of Waves
+
+wave by the time it took the wave to travel the distance.
+c. The period can be found from
+and the frequency from
+Solution
+a. Read the wavelength from the graph, looking at the purple arrow in Figure 16.7. Read the amplitude by
+looking at the green arrow. The wavelength is
+and the amplitude is
+
+FIGURE 16.7 Characteristics of the wave marked on a graph of its displacement.
+
+b. The distance the wave traveled from time
+to time
+can be seen in the graph. Consider the
+red arrow, which shows the distance the crest has moved in 3 s. The distance is
+The velocity is
+
+c. The period is
+
+and the frequency is
+
+SigniKcance
+Note that the wavelength can be found using any two successive identical points that repeat, having the same height
+and slope. You should choose two points that are most convenient. The displacement can also be found using any
+convenient point.
+
+CHECK YOUR UNDERSTANDING 16.2
+The propagation velocity of a transverse or longitudinal mechanical wave may be constant as the wave disturbance
+moves through the medium. Consider a transverse mechanical wave: Is the velocity of the medium also constant?
+
+16.2 Mathematics of Waves
+LEARNING OBJECTIVES
+By the end of this section, you will be able to:
+• Model a wave, moving with a constant wave velocity, with a mathematical expression
+• Calculate the velocity and acceleration of the medium
+• Show how the velocity of the medium differs from the wave velocity (propagation velocity)
+In the previous section, we described periodic waves by their characteristics of wavelength, period, amplitude, and
+wave speed of the wave. Waves can also be described by the motion of the particles of the medium through which
+the waves move. The position of particles of the medium can be mathematically modeled as wave functions, which
+can be used to hnd the position, velocity, and acceleration of the particles of the medium of the wave at any time.
+
+757
+
+758
+
+16 • Waves
+
+Pulses
+A pulse can be described as wave consisting of a single disturbance that moves through the medium with a constant
+amplitude. The pulse moves as a pattern that maintains its shape as it propagates with a constant wave speed.
+Because the wave speed is constant, the distance the pulse moves in a time
+is equal to
+(Figure 16.8).
+
+FIGURE 16.8 The pulse at time
+is centered on
+with amplitude A. The pulse moves as a pattern with a constant shape, with a
+constant maximum value A. The velocity is constant and the pulse moves a distance
+in a time
+The distance traveled is
+measured with any convenient point on the pulse. In this hgure, the crest is used.
+
+Modeling a One-Dimensional Sinusoidal Wave using a Wave Function
+Consider a string kept at a constant tension
+where one end is hxed and the free end is oscillated between
+and
+by a mechanical device at a constant frequency. Figure 16.9 shows snapshots of the wave at
+an interval of an eighth of a period, beginning after one period
+
+Access for free at openstax.org
+
+16.2 • Mathematics of Waves
+
+FIGURE 16.9 Snapshots of a transverse wave moving through a string under tension, beginning at time
+
+and taken at intervals of
+
+Colored dots are used to highlight points on the string. Points that are a wavelength apart in the x-direction are highlighted with the same
+color dots.
+
+Notice that each select point on the string (marked by colored dots) oscillates up and down in simple harmonic
+motion, between
+and
+with a period T. The wave on the string is sinusoidal and is translating in the
+positive x-direction as time progresses.
+At this point, it is useful to recall from your study of algebra that if f(x) is some function, then
+is the same
+function translated in the positive x-direction by a distance d. The function
+is the same function translated
+in the negative x-direction by a distance d. We want to dehne a wave function that will give the y-position of each
+segment of the string for every position x along the string for every time t.
+Looking at the hrst snapshot in Figure 16.9, the y-position of the string between
+and
+can be modeled as
+a sine function. This wave propagates down the string one wavelength in one period, as seen in the last snapshot.
+The wave therefore moves with a constant wave speed of
+Recall that a sine function is a function of the angle , oscillating between
+and
+, and repeating every
+radians (Figure 16.10). However, the y-position of the medium, or the wave function, oscillates between
+, and repeats every wavelength .
+
+and
+
+759
+
+760
+
+16 • Waves
+
+FIGURE 16.10 A sine function oscillates between
+
+and
+
+every
+
+radians.
+
+To construct our model of the wave using a periodic function, consider the ratio of the angle and the position,
+
+Using
+
+and multiplying the sine function by the amplitude A, we can now model the y-position of the string
+
+as a function of the position x:
+
+The wave on the string travels in the positive x-direction with a constant velocity v, and moves a distance vt in a time
+t. The wave function can now be dehned by
+
+It is often convenient to rewrite this wave function in a more compact form. Multiplying through by the ratio
+leads to the equation
+
+The value
+
+is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters,
+
+16.2
+
+Recall from Oscillations that the angular frequency is dehned as
+
+The second term of the wave function
+
+becomes
+
+The wave function for a simple harmonic wave on a string reduces to
+
+where A is the amplitude,
+
+is the wave number,
+
+is the angular frequency, the minus sign is for waves
+
+moving in the positive x-direction, and the plus sign is for waves moving in the negative x-direction. The velocity of
+the wave is equal to
+16.3
+
+Think back to our discussion of a mass on a spring, when the position of the mass was modeled as
+The angle is a phase shift, added to allow for the fact that the mass may have initial
+
+Access for free at openstax.org
+
+16.2 • Mathematics of Waves
+
+conditions other than
+and
+For similar reasons, the initial phase is added to the wave function. The
+wave function modeling a sinusoidal wave, allowing for an initial phase shift
+is
+16.4
+The value
+16.5
+is known as the phase of the wave, where is the initial phase of the wave function. Whether the temporal term
+is negative or positive depends on the direction of the wave. First consider the minus sign for a wave with an initial
+phase equal to zero
+The phase of the wave would be
+Consider following a point on a wave,
+such as a crest. A crest will occur when
+, that is, when
+for any integral
+value of n. For instance, one particular crest occurs at
+also increase to keep the phase equal to
+
+x-direction. Using the plus sign,
+
+As the wave moves, time increases and x must
+
+Therefore, the minus sign is for a wave moving in the positive
+As time increases, x must decrease to keep the phase equal to
+
+The plus sign is used for waves moving in the negative x-direction. In summary,
+models a wave moving in the positive x-direction and
+negative x-direction.
+
+models a wave moving in the
+
+Equation 16.4 is known as a simple harmonic wave function. A wave function is any function such that
+Later in this chapter, we will see that it is a solution to the linear wave equation. Note that
+works equally well because it corresponds to a different phase shift
+
+PROBLEM-SOLVING STRATEGY
+Finding the Characteristics of a Sinusoidal Wave
+1. To hnd the amplitude, wavelength, period, and frequency of a sinusoidal wave, write down the wave function
+in the form
+2. The amplitude can be read straight from the equation and is equal to A.
+3. The period of the wave can be derived from the angular frequency
+4. The frequency can be found using
+5. The wavelength can be found using the wave number
+
+EXAMPLE 16.3
+Characteristics of a Traveling Wave on a String
+A transverse wave on a taut string is modeled with the wave function
+
+Find the amplitude, wavelength, period, and speed of the wave.
+Strategy
+All these characteristics of the wave can be found from the constants included in the equation or from simple
+combinations of these constants.
+Solution
+1. The amplitude, wave number, and angular frequency can be read directly from the wave equation:
+
+761
+
+762
+
+16 • Waves
+
+2. The wave number can be used to hnd the wavelength:
+
+3. The period of the wave can be found using the angular frequency:
+
+4. The speed of the wave can be found using the wave number and the angular frequency. The direction of the
+wave can be determined by considering the sign of
+: A negative sign suggests that the wave is moving
+in the positive x-direction:
+
+SigniKcance
+All of the characteristics of the wave are contained in the wave function. Note that the wave speed is the speed of
+the wave in the direction parallel to the motion of the wave. Plotting the height of the medium y versus the position x
+for two times
+and
+can provide a graphical visualization of the wave (Figure 16.11).
+
+FIGURE 16.11 A graph of height of the wave y as a function of position x for snapshots of the wave at two times. The dotted line represents
+the wave at time
+and the solid line represents the wave at
+Since the wave velocity is constant, the distance the wave
+travels is the wave velocity times the time interval. The black dots indicate the points used to measure the displacement of the wave. The
+medium moves up and down, whereas the wave moves to the right.
+
+There is a second velocity to the motion. In this example, the wave is transverse, moving horizontally as the medium
+oscillates up and down perpendicular to the direction of motion. The graph in Figure 16.12 shows the motion of the
+medium at point
+as a function of time. Notice that the medium of the wave oscillates up and down
+between
+and
+every period of 4.0 seconds.
+
+Access for free at openstax.org
+
+16.2 • Mathematics of Waves
+
+FIGURE 16.12 A graph of height of the wave y as a function of time t for the position
+The medium oscillates between
+and
+every period. The period represented picks two convenient points in the oscillations to measure the period.
+The period can be measured between any two adjacent points with the same amplitude and the same velocity,
+The velocity can be
+found by looking at the slope tangent to the point on a y-versus-t plot. Notice that at times
+and
+the heights and the
+velocities are the same and the period of the oscillation is 4.00 s.
+
+CHECK YOUR UNDERSTANDING 16.3
+The wave function above is derived using a sine function. Can a cosine function be used instead?
+
+Velocity and Acceleration of the Medium
+As seen in Example 16.4, the wave speed is constant and represents the speed of the wave as it propagates through
+the medium, not the speed of the particles that make up the medium. The particles of the medium oscillate around
+an equilibrium position as the wave propagates through the medium. In the case of the transverse wave propagating
+in the x-direction, the particles oscillate up and down in the y-direction, perpendicular to the motion of the wave.
+The velocity of the particles of the medium is not constant, which means there is an acceleration. The velocity of the
+medium, which is perpendicular to the wave velocity in a transverse wave, can be found by taking the partial
+derivative of the position equation with respect to time. The partial derivative is found by taking the derivative of the
+function, treating all variables as constants, except for the variable in question. In the case of the partial derivative
+with respect to time t, the position x is treated as a constant. Although this may sound strange if you haven’t seen it
+before, the object of this exercise is to hnd the transverse velocity at a point, so in this sense, the x-position is not
+changing. We have
+
+The magnitude of the maximum velocity of the medium is
+
+. This may look familiar from the
+
+Oscillations and a mass on a spring.
+We can hnd the acceleration of the medium by taking the partial derivative of the velocity equation with respect to
+time,
+
+The magnitude of the maximum acceleration is
+
+The particles of the medium, or the mass elements,
+
+763
+
+764
+
+16 • Waves
+
+oscillate in simple harmonic motion for a mechanical wave.
+
+The Linear Wave Equation
+We have just determined the velocity of the medium at a position x by taking the partial derivative, with respect to
+time, of the position y. For a transverse wave, this velocity is perpendicular to the direction of propagation of the
+wave. We found the acceleration by taking the partial derivative, with respect to time, of the velocity, which is the
+second time derivative of the position:
+
+Now consider the partial derivatives with respect to the other variable, the position x, holding the time constant. The
+hrst derivative is the slope of the wave at a point x at a time t,
+
+The second partial derivative expresses how the slope of the wave changes with respect to position—in other words,
+the curvature of the wave, where
+
+The ratio of the acceleration and the curvature leads to a very important relationship in physics known as the linear
+wave equation. Taking the ratio and using the equation
+yields the linear wave equation (also known simply
+as the wave equation or the equation of a vibrating string),
+
+16.6
+
+Equation 16.6 is the linear wave equation, which is one of the most important equations in physics and engineering.
+We derived it here for a transverse wave, but it is equally important when investigating longitudinal waves. This
+relationship was also derived using a sinusoidal wave, but it successfully describes any wave or pulse that has the
+form
+These waves result due to a linear restoring force of the medium—thus, the name linear
+wave equation. Any wave function that satishes this equation is a linear wave function.
+An interesting aspect of the linear wave equation is that if two wave functions are individually solutions to the linear
+wave equation, then the sum of the two linear wave functions is also a solution to the wave equation. Consider two
+transverse waves that propagate along the x-axis, occupying the same medium. Assume that the individual waves
+can be modeled with the wave functions
+and
+which are solutions to the
+linear wave equations and are therefore linear wave functions. The sum of the wave functions is the wave function
+
+Consider the linear wave equation:
+
+This has shown that if two linear wave functions are added algebraically, the resulting wave function is also linear.
+This wave function models the displacement of the medium of the resulting wave at each position along the x-axis.
+
+Access for free at openstax.org
+
+16.2 • Mathematics of Waves
+
+If two linear waves occupy the same medium, they are said to interfere. If these waves can be modeled with a linear
+wave function, these wave functions add to form the wave equation of the wave resulting from the interference of
+the individual waves. The displacement of the medium at every point of the resulting wave is the algebraic sum of
+the displacements due to the individual waves.
+Taking this analysis a step further, if wave functions
+and
+are solutions to
+the linear wave equation, then
+where A and B are constants, is also a solution to the linear
+wave equation. This property is known as the principle of superposition. Interference and superposition are covered
+in more detail in Interference of Waves.
+
+EXAMPLE 16.4
+Interference of Waves on a String
+Consider a very long string held taut by two students, one on each end. Student A oscillates the end of the string
+producing a wave modeled with the wave function
+and student B oscillates the string
+producing at twice the frequency, moving in the opposite direction. Both waves move at the same speed
+The
+two waves interfere to form a resulting wave whose wave function is
+
+Find the
+
+velocity of the resulting wave using the linear wave equation
+Strategy
+First, write the wave function for the wave created by the second student. Note that the angular frequency of the
+second wave is twice the frequency of the hrst wave
+, and since the velocity of the two waves are the same, the
+wave number of the second wave is twice that of the hrst wave
+Next, write the wave equation for the resulting
+wave function, which is the sum of the two individual wave functions. Then hnd the second partial derivative with
+respect to position and the second partial derivative with respect to time. Use the linear wave equation to hnd the
+velocity of the resulting wave.
+Solution
+1. Write the wave function of the second wave:
+2. Write the resulting wave function:
+3. Find the partial derivatives:
+
+4. Use the wave equation to hnd the velocity of the resulting wave:
+
+SigniKcance
+The speed of the resulting wave is equal to the speed of the original waves
+
+We will show in the next
+
+section that the speed of a simple harmonic wave on a string depends on the tension in the string and the mass per
+
+765
+
+766
+
+16 • Waves
+
+length of the string. For this reason, it is not surprising that the component waves as well as the resultant wave all
+travel at the same speed.
+
+CHECK YOUR UNDERSTANDING 16.4
+The wave equation
+
+works for any wave of the form
+
+In the previous
+
+section, we stated that a cosine function could also be used to model a simple harmonic mechanical wave. Check if
+the wave
+
+is a solution to the wave equation.
+Any disturbance that complies with the wave equation can propagate as a wave moving along the x-axis with a wave
+speed v. It works equally well for waves on a string, sound waves, and electromagnetic waves. This equation is
+extremely useful. For example, it can be used to show that electromagnetic waves move at the speed of light.
+
+16.3 Wave Speed on a Stretched String
+LEARNING OBJECTIVES
+By the end of this section, you will be able to:
+• Determine the factors that affect the speed of a wave on a string
+• Write a mathematical expression for the speed of a wave on a string and generalize these concepts for
+other media
+The speed of a wave depends on the characteristics of the medium. For example, in the case of a guitar, the strings
+vibrate to produce the sound. The speed of the waves on the strings, and the wavelength, determine the frequency
+of the sound produced. The strings on a guitar have different thickness but may be made of similar material. They
+have different linear densities, where the linear density is dehned as the mass per length,
+16.7
+
+In this chapter, we consider only strings with a constant linear density. If the linear density is constant, then the
+mass
+of a small length of string
+is
+For example, if the string has a length of 2.00 m and a
+mass of 0.06 kg, then the linear density is
+mass of the 1.00-mm length is
+
+If a 1.00-mm section is cut from the string, the
+The guitar also has a method
+
+to change the tension of the strings. The tension of the strings is adjusted by turning spindles, called the tuning
+pegs, around which the strings are wrapped. For the guitar, the linear density of the string and the tension in the
+string determine the speed of the waves in the string and the frequency of the sound produced is proportional to the
+wave speed.
+
+Wave Speed on a String under Tension
+To see how the speed of a wave on a string depends on the tension and the linear density, consider a pulse sent
+down a taut string (Figure 16.13). When the taut string is at rest at the equilibrium position, the tension in the string
+is constant. Consider a small element of the string with a mass equal to
+The mass element is at rest
+and in equilibrium and the force of tension of either side of the mass element is equal and opposite.
+
+FIGURE 16.13 Mass element of a string kept taut with a tension
+
+Access for free at openstax.org
+
+. The mass element is in static equilibrium, and the force of tension
+
+16.3 • Wave Speed on a Stretched String
+
+acting on either side of the mass element is equal in magnitude and opposite in direction.
+
+If you pluck a string under tension, a transverse wave moves in the positive x-direction, as shown in Figure 16.14.
+The mass element is small but is enlarged in the hgure to make it visible. The small mass element oscillates
+perpendicular to the wave motion as a result of the restoring force provided by the string and does not move in the
+x-direction. The tension
+in the string, which acts in the positive and negative x-direction, is approximately
+constant and is independent of position and time.
+
+FIGURE 16.14 A string under tension is plucked, causing a pulse to move along the string in the positive x-direction.
+
+Assume that the inclination of the displaced string with respect to the horizontal axis is small. The net force on the
+element of the string, acting parallel to the string, is the sum of the tension in the string and the restoring force. The
+x-components of the force of tension cancel, so the net force is equal to the sum of the y-components of the force.
+The magnitude of the x-component of the force is equal to the horizontal force of tension of the string
+as shown
+in Figure 16.14. To obtain the y-components of the force, note that
+
+and
+
+The
+
+is
+
+equal to the slope of a function at a point, which is equal to the partial derivative of y with respect to x at that point.
+Therefore,
+
+is equal to the negative slope of the string at
+
+and
+
+is equal to the slope of the string at
+
+The net force on the small mass element can be written as
+
+Using Newton’s second law, the net force is equal to the mass times the acceleration. The linear density of the string
+is the mass per length of the string, and the mass of the portion of the string is
+,
+
+Dividing by
+
+and taking the limit as
+
+approaches zero,
+
+767
+
+768
+
+16 • Waves
+
+Recall that the linear wave equation is
+
+Therefore,
+
+Solving for v, we see that the speed of the wave on a string depends on the tension and the linear density.
+
+SPEED OF A WAVE ON A STRING UNDER TENSION
+The speed of a pulse or wave on a string under tension can be found with the equation
+16.8
+where
+
+is the tension in the string and
+
+is the mass per length of the string.
+
+EXAMPLE 16.5
+The Wave Speed of a Guitar String
+On a six-string guitar, the high E string has a linear density of
+
+and the low E string has
+
+a linear density of
+(a) If the high E string is plucked, producing a wave in the string,
+what is the speed of the wave if the tension of the string is 56.40 N? (b) The linear density of the low E string is
+approximately 20 times greater than that of the high E string. For waves to travel through the low E string at the
+same wave speed as the high E, would the tension need to be larger or smaller than the high E string? What would
+be the approximate tension? (c) Calculate the tension of the low E string needed for the same wave speed.
+Strategy
+a. The speed of the wave can be found from the linear density and the tension
+b. From the equation
+
+if the linear density is increased by a factor of almost 20, the tension would
+
+need to be increased by a factor of 20.
+c. Knowing the velocity and the linear density, the velocity equation can be solved for the force of tension
+Solution
+a. Use the velocity equation to hnd the speed:
+
+b. The tension would need to be increased by a factor of approximately 20. The tension would be slightly less
+
+Access for free at openstax.org
+
+16.4 • Energy and Power of a Wave
+
+than 1128 N.
+c. Use the velocity equation to hnd the actual tension:
+This solution is within
+
+of the approximation.
+
+SigniKcance
+The standard notes of the six string (high E, B, G, D, A, low E) are tuned to vibrate at the fundamental frequencies
+(329.63 Hz, 246.94Hz, 196.00Hz, 146.83Hz, 110.00Hz, and 82.41Hz) when plucked. The frequencies depend on
+the speed of the waves on the string and the wavelength of the waves. The six strings have different linear densities
+and are “tuned” by changing the tensions in the strings. We will see in Interference of Waves that the wavelength
+depends on the length of the strings and the boundary conditions. To play notes other than the fundamental notes,
+the lengths of the strings are changed by pressing down on the strings.
+
+CHECK YOUR UNDERSTANDING 16.5
+The wave speed of a wave on a string depends on the tension and the linear mass density. If the tension is doubled,
+what happens to the speed of the waves on the string?
+
+Speed of Compression Waves in a Fluid
+The speed of a wave on a string depends on the square root of the tension divided by the mass per length, the linear
+density. In general, the speed of a wave through a medium depends on the elastic property of the medium and the
+inertial property of the medium.
+
+The elastic property describes the tendency of the particles of the medium to return to their initial position when
+perturbed. The inertial property describes the tendency of the particle to resist changes in velocity.
+The speed of a longitudinal wave through a liquid or gas depends on the density of the fluid and the bulk modulus of
+the fluid,
+16.9
+
+Here the bulk modulus is dehned as
+
+where
+
+the ratio of the change in volume to the initial volume, and
+
+is the change in the pressure and the denominator is
+is the mass per unit volume. For example, sound
+
+is a mechanical wave that travels through a fluid or a solid. The speed of sound in air with an atmospheric pressure
+of
+and a temperature of
+is
+Because the density depends on temperature,
+the speed of sound in air depends on the temperature of the air. This will be discussed in detail in Sound.
+
+16.4 Energy and Power of a Wave
+LEARNING OBJECTIVES
+By the end of this section, you will be able to:
+• Explain how energy travels with a pulse or wave
+• Describe, using a mathematical expression, how the energy in a wave depends on the amplitude of the
+wave
+All waves carry energy, and sometimes this can be directly observed. Earthquakes can shake whole cities to the
+ground, performing the work of thousands of wrecking balls (Figure 16.15). Loud sounds can pulverize nerve cells in
+the inner ear, causing permanent hearing loss. Ultrasound is used for deep-heat treatment of muscle strains. A laser
+
+769
+
+770
+
+16 • Waves
+
+beam can burn away a malignancy. Water waves chew up beaches.
+
+FIGURE 16.15 The destructive effect of an earthquake is observable evidence of the energy carried in these waves. The Richter scale rating
+of earthquakes is a logarithmic scale related to both their amplitude and the energy they carry.
+
+In this section, we examine the quantitative expression of energy in waves. This will be of fundamental importance
+in later discussions of waves, from sound to light to quantum mechanics.
+
+Energy in Waves
+The amount of energy in a wave is related to its amplitude and its frequency. Large-amplitude earthquakes produce
+large ground displacements. Loud sounds have high-pressure amplitudes and come from larger-amplitude source
+vibrations than soft sounds. Large ocean breakers churn up the shore more than small ones. Consider the example
+of the seagull and the water wave earlier in the chapter (Figure 16.3). Work is done on the seagull by the wave as the
+seagull is moved up, changing its potential energy. The larger the amplitude, the higher the seagull is lifted by the
+wave and the larger the change in potential energy.
+The energy of the wave depends on both the amplitude and the frequency. If the energy of each wavelength is
+considered to be a discrete packet of energy, a high-frequency wave will deliver more of these packets per unit time
+than a low-frequency wave. We will see that the average rate of energy transfer in mechanical waves is proportional
+to both the square of the amplitude and the square of the frequency. If two mechanical waves have equal
+amplitudes, but one wave has a frequency equal to twice the frequency of the other, the higher-frequency wave will
+have a rate of energy transfer a factor of four times as great as the rate of energy transfer of the lower-frequency
+wave. It should be noted that although the rate of energy transport is proportional to both the square of the
+amplitude and square of the frequency in mechanical waves, the rate of energy transfer in electromagnetic waves is
+proportional to the square of the amplitude, but independent of the frequency.
+
+Power in Waves
+Consider a sinusoidal wave on a string that is produced by a string vibrator, as shown in Figure 16.16. The string
+vibrator is a device that vibrates a rod up and down. A string of uniform linear mass density is attached to the rod,
+and the rod oscillates the string, producing a sinusoidal wave. The rod does work on the string, producing energy
+that propagates along the string. Consider a mass element of the string with a mass
+, as seen in Figure 16.16. As
+the energy propagates along the string, each mass element of the string is driven up and down at the same
+frequency as the wave. Each mass element of the string can be modeled as a simple harmonic oscillator. Since the
+string has a constant linear density
+each mass element of the string has the mass
+
+Access for free at openstax.org
+
+16.4 • Energy and Power of a Wave
+
+FIGURE 16.16 A string vibrator is a device that vibrates a rod. A string is attached to the rod, and the rod does work on the string, driving
+the string up and down. This produces a sinusoidal wave in the string, which moves with a wave velocity v. The wave speed depends on the
+tension in the string and the linear mass density of the string. A section of the string with mass
+oscillates at the same frequency as the
+wave.
+
+The total mechanical energy of the wave is the sum of its kinetic energy and potential energy. The kinetic energy
+of each mass element of the string of length
+is
+as the mass element oscillates
+perpendicular to the direction of the motion of the wave. Using the constant linear mass density, the kinetic energy
+of each mass element of the string with length
+is
+
+A differential equation can be formed by letting the length of the mass element of the string approach zero,
+
+Since the wave is a sinusoidal wave with an angular frequency
+the position of each mass element may be
+modeled as
+Each mass element of the string oscillates with a velocity
+The kinetic energy of each mass element of the string becomes
+
+The wave can be very long, consisting of many wavelengths. To standardize the energy, consider the kinetic energy
+associated with a wavelength of the wave. This kinetic energy can be integrated over the wavelength to hnd the
+energy associated with each wavelength of the wave:
+
+There is also potential energy associated with the wave. Much like the mass oscillating on a spring, there is a
+conservative restoring force that, when the mass element is displaced from the equilibrium position, drives the
+mass element back to the equilibrium position. The potential energy of the mass element can be found by
+considering the linear restoring force of the string, In Oscillations, we saw that the potential energy stored in a
+spring with a linear restoring force is equal to
+where the equilibrium position is dehned as
+When a mass attached to the spring oscillates in simple harmonic motion, the angular frequency is equal to
+As each mass element oscillates in simple harmonic motion, the spring constant is equal to
+The potential energy of the mass element is equal to
+
+Note that
+
+is the spring constant and not the wave number
+
+This equation can be used to hnd the energy
+
+over a wavelength. Integrating over the wavelength, we can compute the potential energy over a wavelength:
+
+771
+
+772
+
+16 • Waves
+
+The potential energy associated with a wavelength of the wave is equal to the kinetic energy associated with a
+wavelength.
+The total energy associated with a wavelength is the sum of the potential energy and the kinetic energy:
+
+The time-averaged power of a sinusoidal mechanical wave, which is the average rate of energy transfer associated
+with a wave as it passes a point, can be found by taking the total energy associated with the wave divided by the
+time it takes to transfer the energy. If the velocity of the sinusoidal wave is constant, the time for one wavelength to
+pass by a point is equal to the period of the wave, which is also constant. For a sinusoidal mechanical wave, the
+time-averaged power is therefore the energy associated with a wavelength divided by the period of the wave. The
+wavelength of the wave divided by the period is equal to the velocity of the wave,
+16.10
+
+Note that this equation for the time-averaged power of a sinusoidal mechanical wave shows that the power is
+proportional to the square of the amplitude of the wave and to the square of the angular frequency of the wave.
+Recall that the angular frequency is equal to
+, so the power of a mechanical wave is equal to the square of
+the amplitude and the square of the frequency of the wave.
+
+EXAMPLE 16.6
+Power Supplied by a String Vibrator
+Consider a two-meter-long string with a mass of 70.00 g attached to a string vibrator as illustrated in Figure 16.16.
+The tension in the string is 90.0 N. When the string vibrator is turned on, it oscillates with a frequency of 60 Hz and
+produces a sinusoidal wave on the string with an amplitude of 4.00 cm and a constant wave speed. What is the
+time-averaged power supplied to the wave by the string vibrator?
+Strategy
+The power supplied to the wave should equal the time-averaged power of the wave on the string. We know the mass
+of the string
+, the length of the string
+, and the tension
+in the string. The speed of the wave on the
+string can be derived from the linear mass density and the tension. The string oscillates with the same frequency as
+the string vibrator, from which we can hnd the angular frequency.
+Solution
+1. Begin with the equation of the time-averaged power of a sinusoidal wave on a string:
+
+The amplitude is given, so we need to calculate the linear mass density of the string, the angular frequency of
+the wave on the string, and the speed of the wave on the string.
+2. We need to calculate the linear density to hnd the wave speed:
+
+3. The wave speed can be found using the linear mass density and the tension of the string:
+
+Access for free at openstax.org
+
+16.4 • Energy and Power of a Wave
+
+4. The angular frequency can be found from the frequency:
+
+5. Calculate the time-averaged power:
+
+SigniKcance
+The time-averaged power of a sinusoidal wave is proportional to the square of the amplitude of the wave and the
+square of the angular frequency of the wave. This is true for most mechanical waves. If either the angular frequency
+or the amplitude of the wave were doubled, the power would increase by a factor of four. The time-averaged power
+of the wave on a string is also proportional to the speed of the sinusoidal wave on the string. If the speed were
+doubled, by increasing the tension by a factor of four, the power would also be doubled.
+
+CHECK YOUR UNDERSTANDING 16.6
+Is the time-averaged power of a sinusoidal wave on a string proportional to the linear density of the string?
+The equations for the energy of the wave and the time-averaged power were derived for a sinusoidal wave on a
+string. In general, the energy of a mechanical wave and the power are proportional to the amplitude squared and to
+the angular frequency squared (and therefore the frequency squared).
+Another important characteristic of waves is the intensity of the waves. Waves can also be concentrated or spread
+out. Waves from an earthquake, for example, spread out over a larger area as they move away from a source, so they
+do less damage the farther they get from the source. Changing the area the waves cover has important effects. All
+these pertinent factors are included in the dehnition of intensity (I) as power per unit area:
+16.11
+
+where P is the power carried by the wave through area A. The dehnition of intensity is valid for any energy in transit,
+including that carried by waves. The SI unit for intensity is watts per square meter (W/m2). Many waves are
+spherical waves that move out from a source as a sphere. For example, a sound speaker mounted on a post above
+the ground may produce sound waves that move away from the source as a spherical wave. Sound waves are
+discussed in more detail in the next chapter, but in general, the farther you are from the speaker, the less intense the
+sound you hear. As a spherical wave moves out from a source, the surface area of the wave increases as the radius
+increases
+The intensity for a spherical wave is therefore
+16.12
+
+If there are no dissipative forces, the energy will remain constant as the spherical wave moves away from the
+source, but the intensity will decrease as the surface area increases.
+In the case of the two-dimensional circular wave, the wave moves out, increasing the circumference of the wave as
+the radius of the circle increases. If you toss a pebble in a pond, the surface ripple moves out as a circular wave. As
+the ripple moves away from the source, the amplitude decreases. The energy of the wave spreads around a larger
+circumference and the intensity decreases proportional to
+which is also the same in the case of a spherical wave,
+since intensity is proportional to the amplitude squared.
+
+773
+
+774
+
+16 • Waves
+
+16.5 Interference of Waves
+LEARNING OBJECTIVES
+By the end of this section, you will be able to:
+• Explain how mechanical waves are reflected and transmitted at the boundaries of a medium
+• Dehne the terms interference and superposition
+• Find the resultant wave of two identical sinusoidal waves that differ only by a phase shift
+Up to now, we have been studying mechanical waves that propagate continuously through a medium, but we have
+not discussed what happens when waves encounter the boundary of the medium or what happens when a wave
+encounters another wave propagating through the same medium. Waves do interact with boundaries of the medium,
+and all or part of the wave can be reflected. For example, when you stand some distance from a rigid cliff face and
+yell, you can hear the sound waves reflect off the rigid surface as an echo. Waves can also interact with other waves
+propagating in the same medium. If you throw two rocks into a pond some distance from one another, the circular
+ripples that result from the two stones seem to pass through one another as they propagate out from where the
+stones entered the water. This phenomenon is known as interference. In this section, we examine what happens to
+waves encountering a boundary of a medium or another wave propagating in the same medium. We will see that
+their behavior is quite different from the behavior of particles and rigid bodies. Later, when we study modern
+physics, we will see that only at the scale of atoms do we see similarities in the properties of waves and particles.
+
+Re4ection and Transmission
+When a wave propagates through a medium, it reflects when it encounters the boundary of the medium. The wave
+before hitting the boundary is known as the incident wave. The wave after encountering the boundary is known as
+the reflected wave. How the wave is reflected at the boundary of the medium depends on the boundary conditions;
+waves will react differently if the boundary of the medium is hxed in place or free to move (Figure 16.17). A Kxed
+boundary condition exists when the medium at a boundary is hxed in place so it cannot move. A free boundary
+condition exists when the medium at the boundary is free to move.
+
+FIGURE 16.17 (a) One end of a string is hxed so that it cannot move. A wave propagating on the string, encountering this hxed boundary
+condition, is reflected
+out of phase with respect to the incident wave. (b) One end of a string is tied to a solid ring of negligible
+mass on a frictionless lab pole, where the ring is free to move. A wave propagating on the string, encountering this free boundary condition,
+is reflected in phase
+with respect to the wave.
+
+Part (a) of the Figure 16.17 shows a hxed boundary condition. Here, one end of the string is hxed to a wall so the end
+of the string is hxed in place and the medium (the string) at the boundary cannot move. When the wave is reflected,
+
+Access for free at openstax.org
+
+16.5 • Interference of Waves
+
+the amplitude of the reflected wave is exactly the same as the amplitude of the incident wave, but the reflected
+wave is reflected
+out of phase with respect to the incident wave. The phase change can be explained
+using Newton’s third law: Recall that Newton’s third law states that when object A exerts a force on object B, then
+object B exerts an equal and opposite force on object A. As the incident wave encounters the wall, the string exerts
+an upward force on the wall and the wall reacts by exerting an equal and opposite force on the string. The reflection
+at a hxed boundary is inverted. Note that the hgure shows a crest of the incident wave reflected as a trough. If the
+incident wave were a trough, the reflected wave would be a crest.
+Part (b) of the hgure shows a free boundary condition. Here, one end of the string is tied to a solid ring of negligible
+mass on a frictionless pole, so the end of the string is free to move up and down. As the incident wave encounters
+the boundary of the medium, it is also reflected. In the case of a free boundary condition, the reflected wave is in
+phase with respect to the incident wave. In this case, the wave encounters the free boundary applying an upward
+force on the ring, accelerating the ring up. The ring travels up to the maximum height equal to the amplitude of the
+wave and then accelerates down towards the equilibrium position due to the tension in the string. The hgure shows
+the crest of an incident wave being reflected in phase with respect to the incident wave as a crest. If the incident
+wave were a trough, the reflected wave would also be a trough. The amplitude of the reflected wave would be equal
+to the amplitude of the incident wave.
+In some situations, the boundary of the medium is neither hxed nor free. Consider Figure 16.18(a), where a lowlinear mass density string is attached to a string of a higher linear mass density. In this case, the reflected wave is
+out of phase with respect to the incident wave. There is also a transmitted wave that is in phase with respect to the
+incident wave. Both the transmitted and the reflected waves have amplitudes less than the amplitude of the
+incident wave. If the tension is the same in both strings, the wave speed is higher in the string with the lower linear
+mass density.
+
+FIGURE 16.18 Waves traveling along two types of strings: a thick string with a high linear density and a thin string with a low linear density.
+Both strings are under the same tension, so a wave moves faster on the low-density string than on the high-density string. (a) A wave
+moving from a low-density to a high-density medium results in a reflected wave that is
+out of phase with respect to the
+incident pulse (or wave) and a transmitted wave that is in phase with the incident wave. (b) When a wave moves from a high-density
+medium to a low-density medium, both the reflected and transmitted wave are in phase with respect to the incident wave.
+
+Part (b) of the hgure shows a high-linear mass density string is attached to a string of a lower linear density. In this
+case, the reflected wave is in phase with respect to the incident wave. There is also a transmitted wave that is in
+phase with respect to the incident wave. Both the incident and the reflected waves have amplitudes less than the
+
+775
+
+776
+
+16 • Waves
+
+amplitude of the incident wave. Here you may notice that if the tension is the same in both strings, the wave speed
+is higher in the string with the lower linear mass density.
+
+Superposition and Interference
+Most waves do not look very simple. Complex waves are more interesting, even beautiful, but they look formidable.
+Most interesting mechanical waves consist of a combination of two or more traveling waves propagating in the same
+medium. The principle of superposition can be used to analyze the combination of waves.
+Consider two simple pulses of the same amplitude moving toward one another in the same medium, as shown in
+Figure 16.19. Eventually, the waves overlap, producing a wave that has twice the amplitude, and then continue on
+unaffected by the encounter. The pulses are said to interfere, and this phenomenon is known as interference.
+
+FIGURE 16.19 Two pulses moving toward one another experience interference. The term interference refers to what happens when two
+waves overlap.
+
+To analyze the interference of two or more waves, we use the principle of superposition. For mechanical waves, the
+principle of superposition states that if two or more traveling waves combine at the same point, the resulting
+position of the mass element of the medium, at that point, is the algebraic sum of the position due to the individual
+waves. This property is exhibited by many waves observed, such as waves on a string, sound waves, and surface
+water waves. Electromagnetic waves also obey the superposition principle, but the electric and magnetic helds of
+the combined wave are added instead of the displacement of the medium. Waves that obey the superposition
+principle are linear waves; waves that do not obey the superposition principle are said to be nonlinear waves. In this
+chapter, we deal with linear waves, in particular, sinusoidal waves.
+The superposition principle can be understood by considering the linear wave equation. In Mathematics of a Wave,
+we dehned a linear wave as a wave whose mathematical representation obeys the linear wave equation. For a
+transverse wave on a string with an elastic restoring force, the linear wave equation is
+
+Access for free at openstax.org
+
+16.5 • Interference of Waves
+
+Any wave function
+where the argument of the function is linear
+is a solution to the
+linear wave equation and is a linear wave function. If wave functions
+and
+are solutions to the linear
+wave equation, the sum of the two functions
+is also a solution to the linear wave equation.
+Mechanical waves that obey superposition are normally restricted to waves with amplitudes that are small with
+respect to their wavelengths. If the amplitude is too large, the medium is distorted past the region where the
+restoring force of the medium is linear.
+Waves can interfere constructively or destructively. Figure 16.20 shows two identical sinusoidal waves that arrive at
+the same point exactly in phase. Figure 16.20(a) and (b) show the two individual waves, Figure 16.20(c) shows the
+resultant wave that results from the algebraic sum of the two linear waves. The crests of the two waves are precisely
+aligned, as are the troughs. This superposition produces constructive interference. Because the disturbances add,
+constructive interference produces a wave that has twice the amplitude of the individual waves, but has the same
+wavelength.
+Figure 16.21 shows two identical waves that arrive exactly
+out of phase, producing destructive interference.
+Figure 16.21(a) and (b) show the individual waves, and Figure 16.21(c) shows the superposition of the two waves.
+Because the troughs of one wave add the crest of the other wave, the resulting amplitude is zero for destructive
+interference—the waves completely cancel.
+
+FIGURE 16.20 Constructive interference of two identical waves produces a wave with twice the amplitude, but the same wavelength.
+
+777
+
+778
+
+16 • Waves
+
+FIGURE 16.21 Destructive interference of two identical waves, one with a phase shift of
+complete cancellation.
+
+, produces zero amplitude, or
+
+When linear waves interfere, the resultant wave is just the algebraic sum of the individual waves as stated in the
+principle of superposition. Figure 16.22 shows two waves (red and blue) and the resultant wave (black). The
+resultant wave is the algebraic sum of the two individual waves.
+
+Access for free at openstax.org
+
+16.5 • Interference of Waves
+
+FIGURE 16.22 When two linear waves in the same medium interfere, the height of resulting wave is the sum of the heights of the individual
+waves, taken point by point. This plot shows two waves (red and blue) added together, along with the resulting wave (black). These graphs
+represent the height of the wave at each point. The waves may be any linear wave, including ripples on a pond, disturbances on a string,
+sound, or electromagnetic waves.
+
+The superposition of most waves produces a combination of constructive and destructive interference, and can vary
+from place to place and time to time. Sound from a stereo, for example, can be loud in one spot and quiet in another.
+Varying loudness means the sound waves add partially constructively and partially destructively at different
+locations. A stereo has at least two speakers creating sound waves, and waves can reflect from walls. All these
+waves interfere, and the resulting wave is the superposition of the waves.
+We have shown several examples of the superposition of waves that are similar. Figure 16.23 illustrates an example
+of the superposition of two dissimilar waves. Here again, the disturbances add, producing a resultant wave.
+
+FIGURE 16.23 Superposition of nonidentical waves exhibits both constructive and destructive interference.
+
+779
+
+780
+
+16 • Waves
+
+At times, when two or more mechanical waves interfere, the pattern produced by the resulting wave can be rich in
+complexity, some without any readily discernable patterns. For example, plotting the sound wave of your favorite
+music can look quite complex and is the superposition of the individual sound waves from many instruments; it is
+the complexity that makes the music interesting and worth listening to. At other times, waves can interfere and
+produce interesting phenomena, which are complex in their appearance and yet beautiful in simplicity of the
+physical principle of superposition, which formed the resulting wave. One example is the phenomenon known as
+standing waves, produced by two identical waves moving in different directions. We will look more closely at this
+phenomenon in the next section.
+
+INTERACTIVE
+Engage the Phet simulation (https://openstax.org/l/21waveinterfer) to make waves with a dripping faucet, audio
+speaker, or laser! Add a second source or a pair of slits to create an interference pattern. You can observe one
+source or two sources. Using two sources, you can observe the interference patterns that result from varying the
+frequencies and the amplitudes of the sources.
+
+Superposition of Sinusoidal Waves that Differ by a Phase Shift
+Many examples in physics consist of two sinusoidal waves that are identical in amplitude, wave number, and angular
+frequency, but differ by a phase shift:
+
+When these two waves exist in the same medium, the resultant wave resulting from the superposition of the two
+individual waves is the sum of the two individual waves:
+
+The resultant wave can be better understood by using the trigonometric identity:
+
+where
+
+and
+
+. The resulting wave becomes
+
+This equation is usually written as
+16.13
+
+The resultant wave has the same wave number and angular frequency, an amplitude of
+
+and
+
+a phase shift equal to half the original phase shift. Examples of waves that differ only in a phase shift are shown in
+Figure 16.24. The red and blue waves each have the same amplitude, wave number, and angular frequency, and
+differ only in a phase shift. They therefore have the same period, wavelength, and frequency. The green wave is the
+result of the superposition of the two waves. When the two waves have a phase difference of zero, the waves are in
+phase, and the resultant wave has the same wave number and angular frequency, and an amplitude equal to twice
+the individual amplitudes (part (a)). This is constructive interference. If the phase difference is
+the waves
+interfere in destructive interference (part (c)). The resultant wave has an amplitude of zero. Any other phase
+difference results in a wave with the same wave number and angular frequency as the two incident waves but with a
+phase shift of
+and an amplitude equal to
+Examples are shown in parts (b) and (d).
+
+Access for free at openstax.org
+
+16.6 • Standing Waves and Resonance
+
+FIGURE 16.24 Superposition of two waves with identical amplitudes, wavelengths, and frequency, but that differ in a phase shift. The red
+wave is dehned by the wave function
+and the blue wave is dehned by the wave function
+. The black line shows the result of adding the two waves. The phase difference between the two waves are
+(a)
+(b)
+(c)
+and (d)
+.
+
+16.6 Standing Waves and Resonance
+LEARNING OBJECTIVES
+By the end of this section, you will be able to:
+• Describe standing waves and explain how they are produced
+• Describe the modes of a standing wave on a string
+• Provide examples of standing waves beyond the waves on a string
+Throughout this chapter, we have been studying traveling waves, or waves that transport energy from one place to
+another. Under certain conditions, waves can bounce back and forth through a particular region, effectively
+becoming stationary. These are called standing waves.
+Another related effect is known as resonance. In Oscillations, we dehned resonance as a phenomenon in which a
+small-amplitude driving force could produce large-amplitude motion. Think of a child on a swing, which can be
+modeled as a physical pendulum. Relatively small-amplitude pushes by a parent can produce large-amplitude
+swings. Sometimes this resonance is good—for example, when producing music with a stringed instrument. At other
+times, the effects can be devastating, such as the collapse of a building during an earthquake. In the case of
+standing waves, the relatively large amplitude standing waves are produced by the superposition of smaller
+amplitude component waves.
+
+781
+
+782
+
+16 • Waves
+
+Standing Waves
+Sometimes waves do not seem to move; rather, they just vibrate in place. You can see unmoving waves on the
+surface of a glass of milk in a refrigerator, for example. Vibrations from the refrigerator motor create waves on the
+milk that oscillate up and down but do not seem to move across the surface. Figure 16.25 shows an experiment you
+can try at home. Take a bowl of milk and place it on a common box fan. Vibrations from the fan will produce circular
+standing waves in the milk. The waves are visible in the photo due to the reflection from a lamp. These waves are
+formed by the superposition of two or more traveling waves, such as illustrated in Figure 16.26 for two identical
+waves moving in opposite directions. The waves move through each other with their disturbances adding as they go
+by. If the two waves have the same amplitude and wavelength, then they alternate between constructive and
+destructive interference. The resultant looks like a wave standing in place and, thus, is called a standing wave.
+
+FIGURE 16.25 Standing waves are formed on the surface of a bowl of milk sitting on a box fan. The vibrations from the fan causes the
+surface of the milk to oscillate. The waves are visible due to the reflection of light from a lamp. (credit: David Chelton)
+
+Access for free at openstax.org
+
+16.6 • Standing Waves and Resonance
+
+FIGURE 16.26 Time snapshots of two sine waves. The red wave is moving in the −x-direction and the blue wave is moving in the
++x-direction. The resulting wave is shown in black. Consider the resultant wave at the points
+and notice
+that the resultant wave always equals zero at these points, no matter what the time is. These points are known as hxed points (nodes). In
+between each two nodes is an antinode, a place where the medium oscillates with an amplitude equal to the sum of the amplitudes of the
+individual waves.
+
+Consider two identical waves that move in opposite directions. The hrst wave has a wave function of
+and the second wave has a wave function
+. The waves
+interfere and form a resultant wave
+
+783
+
+784
+
+16 • Waves
+
+This can be simplihed using the trigonometric identity
+
+where
+
+and
+
+, giving us
+
+which simplihes to
+16.14
+Notice that the resultant wave is a sine wave that is a function only of position, multiplied by a cosine function that is
+a function only of time. Graphs of y(x,t) as a function of x for various times are shown in Figure 16.26. The red wave
+moves in the negative x-direction, the blue wave moves in the positive x-direction, and the black wave is the sum of
+the two waves. As the red and blue waves move through each other, they move in and out of constructive
+interference and destructive interference.
+Initially, at time
+the two waves are in phase, and the result is a wave that is twice the amplitude of the
+individual waves. The waves are also in phase at the time
+In fact, the waves are in phase at any integer
+multiple of half of a period:
+
+At other times, the two waves are
+happens at
+
+out of phase, and the resulting wave is equal to zero. This
+
+Notice that some x-positions of the resultant wave are always zero no matter what the phase relationship is. These
+positions are called nodes. Where do the nodes occur? Consider the solution to the sum of the two waves
+
+Finding the positions where the sine function equals zero provides the positions of the nodes.
+
+There are also positions where y oscillates between
+considering which values of x result in
+.
+
+. These are the antinodes. We can hnd them by
+
+What results is a standing wave as shown in Figure 16.27, which shows snapshots of the resulting wave of two
+identical waves moving in opposite directions. The resulting wave appears to be a sine wave with nodes at integer
+multiples of half wavelengths. The antinodes oscillate between
+due to the cosine term,
+, which
+oscillates between
+.
+The resultant wave appears to be standing still, with no apparent movement in the x-direction, although it is
+
+Access for free at openstax.org
+
+16.6 • Standing Waves and Resonance
+
+composed of one wave function moving in the positive, whereas the second wave is moving in the negative
+x-direction. Figure 16.27 shows various snapshots of the resulting wave. The nodes are marked with red dots while
+the antinodes are marked with blue dots.
+
+FIGURE 16.27 When two identical waves are moving in opposite directions, the resultant wave is a standing wave. Nodes appear at integer
+multiples of half wavelengths. Antinodes appear at odd multiples of quarter wavelengths, where they oscillate between
+The nodes
+are marked with red dots and the antinodes are marked with blue dots.
+
+A common example of standing waves are the waves produced by stringed musical instruments. When the string is
+plucked, pulses travel along the string in opposite directions. The ends of the strings are hxed in place, so nodes
+appear at the ends of the strings—the boundary conditions of the system, regulating the resonant frequencies in the
+strings. The resonance produced on a string instrument can be modeled in a physics lab using the apparatus shown
+in Figure 16.28.
+
+FIGURE 16.28 A lab setup for creating standing waves on a string. The string has a node on each end and a constant linear density. The
+length between the hxed boundary conditions is L. The hanging mass provides the tension in the string, and the speed of the waves on the
+string is proportional to the square root of the tension divided by the linear mass density.
+
+The lab setup shows a string attached to a string vibrator, which oscillates the string with an adjustable frequency f.
+The other end of the string passes over a frictionless pulley and is tied to a hanging mass. The magnitude of the
+tension in the string is equal to the weight of the hanging mass. The string has a constant linear density (mass per
+length)
+
+and the speed at which a wave travels down the string equals
+
+Equation 16.7. The
+
+symmetrical boundary conditions (a node at each end) dictate the possible frequencies that can excite standing
+waves. Starting from a frequency of zero and slowly increasing the frequency, the hrst mode
+appears as
+shown in Figure 16.29. The hrst mode, also called the fundamental mode or the hrst harmonic, shows half of a
+wavelength has formed, so the wavelength is equal to twice the length between the nodes
+. The
+fundamental frequency, or hrst harmonic frequency, that drives this mode is
+
+where the speed of the wave is
+second harmonic or the
+
+Keeping the tension constant and increasing the frequency leads to the
+
+mode. This mode is a full wavelength
+
+and the frequency is twice the
+
+785
+
+786
+
+16 • Waves
+
+fundamental frequency:
+
+FIGURE 16.29 Standing waves created on a string of length L. A node occurs at each end of the string. The nodes are boundary conditions
+that limit the possible frequencies that excite standing waves. (Note that the amplitudes of the oscillations have been kept constant for
+visualization. The standing wave patterns possible on the string are known as the normal modes. Conducting this experiment in the lab
+would result in a decrease in amplitude as the frequency increases.)
+
+The next two modes, or the third and fourth harmonics, have wavelengths of
+frequencies of
+
+and
+
+and
+
+driven by
+
+All frequencies above the frequency
+
+are known as the
+
+overtones. The equations for the wavelength and the frequency can be summarized as:
+16.15
+
+16.16
+
+The standing wave patterns that are possible for a string, the hrst four of which are shown in Figure 16.29, are
+known as the normal modes, with frequencies known as the normal frequencies. In summary, the hrst frequency to
+produce a normal mode is called the fundamental frequency (or hrst harmonic). Any frequencies above the
+fundamental frequency are overtones. The second frequency of the
+normal mode of the string is the hrst
+overtone (or second harmonic). The frequency of the
+normal mode is the second overtone (or third harmonic)
+and so on.
+The solutions shown as Equation 16.15 and Equation 16.16 are for a string with the boundary condition of a node on
+each end. When the boundary condition on either side is the same, the system is said to have symmetric boundary
+conditions. Equation 16.15 and Equation 16.16 are good for any symmetric boundary conditions, that is, nodes at
+both ends or antinodes at both ends.
+
+EXAMPLE 16.7
+Standing Waves on a String
+Consider a string of
+attached to an adjustable-frequency string vibrator as shown in Figure 16.30. The
+waves produced by the vibrator travel down the string and are reflected by the hxed boundary condition at the
+pulley. The string, which has a linear mass density of
+is passed over a frictionless pulley of a
+
+Access for free at openstax.org
+
+16.6 • Standing Waves and Resonance
+
+negligible mass, and the tension is provided by a 2.00-kg hanging mass. (a) What is the velocity of the waves on the
+string? (b) Draw a sketch of the hrst three normal modes of the standing waves that can be produced on the string
+and label each with the wavelength. (c) List the frequencies that the string vibrator must be tuned to in order to
+produce the hrst three normal modes of the standing waves.
+
+FIGURE 16.30 A string attached to an adjustable-frequency string vibrator.
+
+Strategy
+a. The velocity of the wave can be found using
+
+The tension is provided by the weight of the hanging
+
+mass.
+b. The standing waves will depend on the boundary conditions. There must be a node at each end. The hrst
+mode will be one half of a wave. The second can be found by adding a half wavelength. That is the shortest
+length that will result in a node at the boundaries. For example, adding one quarter of a wavelength will result
+in an antinode at the boundary and is not a mode which would satisfy the boundary conditions. This is shown
+in Figure 16.31.
+c. Since the wave speed velocity is the wavelength times the frequency, the frequency is wave speed divided by
+the wavelength.
+
+FIGURE 16.31 (a) The hgure represents the second mode of the string that satishes the boundary conditions of a node at each end
+of the string. (b)This hgure could not possibly be a normal mode on the string because it does not satisfy the boundary conditions.
+There is a node on one end, but an antinode on the other.
+
+Solution
+a. Begin with the velocity of a wave on a string. The tension is equal to the weight of the hanging mass. The linear
+mass density and mass of the hanging mass are given:
+
+b. The hrst normal mode that has a node on each end is a half wavelength. The next two modes are found by
+adding a half of a wavelength.
+
+787
+
+788
+
+16 • Waves
+
+c. The frequencies of the hrst three modes are found by using
+
+SigniKcance
+The three standing modes in this example were produced by maintaining the tension in the string and adjusting the
+driving frequency. Keeping the tension in the string constant results in a constant velocity. The same modes could
+have been produced by keeping the frequency constant and adjusting the speed of the wave in the string (by
+changing the hanging mass.)
+
+INTERACTIVE
+Engage the Phet simulation (https://openstax.org/l/21normalmodes)to play with a 1D or 2D system of coupled
+mass-spring oscillators. Vary the number of masses, set the initial conditions, and watch the system evolve. See the
+spectrum of normal modes for arbitrary motion. See longitudinal or transverse modes in the 1D system.
+
+CHECK YOUR UNDERSTANDING 16.7
+The equations for the wavelengths and the frequencies of the modes of a wave produced on a string:
+
+were derived by considering a wave on a string where there were symmetric boundary conditions of a node at each
+end. These modes resulted from two sinusoidal waves with identical characteristics except they were moving in
+opposite directions, conhned to a region L with nodes required at both ends. Will the same equations work if there
+were symmetric boundary conditions with antinodes at each end? What would the normal modes look like for a
+medium that was free to oscillate on each end? Don’t worry for now if you cannot imagine such a medium, just
+consider two sinusoidal wave functions in a region of length L, with antinodes on each end.
+The free boundary conditions shown in the last Check Your Understanding may seem hard to visualize. How can
+there be a system that is free to oscillate on each end? In Figure 16.32 are shown two possible conhguration of a
+metallic rods (shown in red) attached to two supports (shown in blue). In part (a), the rod is supported at the ends,
+and there are hxed boundary conditions at both ends. Given the proper frequency, the rod can be driven into
+
+Access for free at openstax.org
+
+16.6 • Standing Waves and Resonance
+
+resonance with a wavelength equal to length of the rod, with nodes at each end. In part (b), the rod is supported at
+positions one quarter of the length from each end of the rod, and there are free boundary conditions at both ends.
+Given the proper frequency, this rod can also be driven into resonance with a wavelength equal to the length of the
+rod, but there are antinodes at each end. If you are having trouble visualizing the wavelength in this hgure,
+remember that the wavelength may be measured between any two nearest identical points and consider Figure
+16.33.
+
+FIGURE 16.32 (a) A metallic rod of length L (red) supported by two supports (blue) on each end. When driven at the proper frequency, the
+rod can resonate with a wavelength equal to the length of the rod with a node on each end. (b) The same metallic rod of length L (red)
+supported by two supports (blue) at a position a quarter of the length of the rod from each end. When driven at the proper frequency, the
+rod can resonate with a wavelength equal to the length of the rod with an antinode on each end.
+
+FIGURE 16.33 A wavelength may be measure between the nearest two repeating points. On the wave on a string, this means the same
+height and slope. (a) The wavelength is measured between the two nearest points where the height is zero and the slope is maximum and
+positive. (b) The wavelength is measured between two identical points where the height is maximum and the slope is zero.
+
+Note that the study of standing waves can become quite complex. In Figure 16.32(a), the
+mode of the
+standing wave is shown, and it results in a wavelength equal to L. In this conhguration, the
+mode would also
+have been possible with a standing wave equal to 2L. Is it possible to get the
+mode for the conhguration
+shown in part (b)? The answer is no. In this conhguration, there are additional conditions set beyond the boundary
+conditions. Since the rod is mounted at a point one quarter of the length from each side, a node must exist there,
+and this limits the possible modes of standing waves that can be created. We leave it as an exercise for the reader to
+consider if other modes of standing waves are possible. It should be noted that when a system is driven at a
+frequency that does not cause the system to resonate, vibrations may still occur, but the amplitude of the vibrations
+will be much smaller than the amplitude at resonance.
+A held of mechanical engineering uses the sound produced by the vibrating parts of complex mechanical systems to
+troubleshoot problems with the systems. Suppose a part in an automobile is resonating at the frequency of the car’s
+engine, causing unwanted vibrations in the automobile. This may cause the engine to fail prematurely. The
+engineers use microphones to record the sound produced by the engine, then use a technique called Fourier
+analysis to hnd frequencies of sound produced with large amplitudes and then look at the parts list of the
+automobile to hnd a part that would resonate at that frequency. The solution may be as simple as changing the
+
+789
+
+790
+
+16 • Waves
+
+composition of the material used or changing the length of the part in question.
+There are other numerous examples of resonance in standing waves in the physical world. The air in a tube, such as
+found in a musical instrument like a flute, can be forced into resonance and produce a pleasant sound, as we
+discuss in Sound.
+At other times, resonance can cause serious problems. A closer look at earthquakes provides evidence for
+conditions appropriate for resonance, standing waves, and constructive and destructive interference. A building may
+vibrate for several seconds with a driving frequency matching that of the natural frequency of vibration of the
+building—producing a resonance resulting in one building collapsing while neighboring buildings do not. Often,
+buildings of a certain height are devastated while other taller buildings remain intact. The building height matches
+the condition for setting up a standing wave for that particular height. The span of the roof is also important. Often it
+is seen that gymnasiums, supermarkets, and churches suffer damage when individual homes suffer far less damage.
+The roofs with large surface areas supported only at the edges resonate at the frequencies of the earthquakes,
+causing them to collapse. As the earthquake waves travel along the surface of Earth and reflect off denser rocks,
+constructive interference occurs at certain points. Often areas closer to the epicenter are not damaged, while areas
+farther away are damaged.
+
+Access for free at openstax.org
+
+
