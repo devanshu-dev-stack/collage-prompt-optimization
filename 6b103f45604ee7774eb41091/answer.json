@@ -1,0 +1,426 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Verifying whether a given wave function satisfies the linear wave equation and identifying sign or derivative errors / block 4",
+   "lesson_text": "Step 1: Incorrect sign; the second derivative with respect to $$x$$ should be $$-0.10 \\times 4.00^2 \\sin(4.00 x - 2.00 t) = -1.60 \\sin(4.00 x - 2.00 t)$$, which is correct, but must check units and amplitude handling.",
+   "source_text": "not in source",
+   "reason": "Recomputed with Python: -0.10 × 4.00² = -1.60, so Step 1 of the flawed solution is correct, yet the marking guide gives 25% of the credit for finding an 'incorrect sign' there, rewarding an error that does not exist. [Second pass kept it: Python gives -0.10 x 4.00^2 = -1.60, so Step 1 of the flawed solution is correct, yet the rubric awards 25% for spotting an 'incorrect sign' there and even admits 'which is correct', rewarding a non-existent error.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Calculating time-averaged power on a string and determining wave intensity as energy spreads from a source / block 2",
+   "lesson_text": "The formula is $$P_{\\text{ave}} = \\frac{1}{2}\\mu A^2 \\omega^2 v$$. Plugging in the values gives $$27$$ W.",
+   "source_text": "For a sinusoidal mechanical wave, the time-averaged power is therefore the energy associated with a wavelength divided by the period of the wave.",
+   "reason": "Recomputed with Python: 0.5 × 0.025 × 0.030² × 40² × 60 = 1.08 W, so the answer key of 27 W is wrong (and none of the four options is correct). [Second pass kept it: Python gives 0.5 x 0.025 x 0.030^2 x 40^2 x 60 = 1.08 W (even reading 40 as f gives 42.6 W), so the keyed 27 W is wrong and no option is correct.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Calculating time-averaged power on a string and determining wave intensity as energy spreads from a source / block 2",
+   "lesson_text": "For circular waves, intensity is $$I = \\frac{P}{2\\pi r}$$. Substituting $$P = 80$$ W and $$r = 5$$ m gives $$I = \\frac{80}{2\\pi \\times 5} \\approx 2.55$$ W/m².",
+   "source_text": "In the case of the two-dimensional circular wave, the wave moves out, increasing the circumference of the wave as the radius of the circle increases.",
+   "reason": "Python gives 80/(2π × 5) = 2.546, but power divided by a circumference (a length) has units W/m, not W/m², so the answer key's unit is wrong and clashes with the lesson's own I = P/A_area definition. [Second pass kept it: Python gives 80/(2*pi*5) = 2.546, but power divided by a circumference is W/m, not the W/m^2 the source and lesson define for intensity (power per unit area), so the keyed unit is dimensionally wrong.]"
+  },
+  {
+   "check": "x1",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "lesson_text": "When a system is driven at a frequency that does not match one of its allowed normal modes, vibrations still occur, but with much smaller amplitudes than at resonance.",
+   "source_text": "not about the source",
+   "reason": "Resonance is used here but is only defined in the next block (block 5 card description)."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+   "lesson_text": "Allowed wavelengths and normal-mode frequencies for a string of length L with symmetric boundary conditions (nodes at both ends, or antinodes at both ends).",
+   "source_text": "not about the source",
+   "reason": "The term 'normal mode', which names the concept and the table, is used without ever being defined as the set of standing-wave patterns a system allows."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 2: Mathematical Wave Functions and the Linear Wave Equation / block 4",
+   "lesson_text": "Do not confuse wave propagation velocity with medium particle velocity.",
+   "source_text": "not about the source",
+   "reason": "This callout re-explains the same warning already given in Concept 1 block 5 ('Do not confuse the wave speed ($$v$$) with the motion of the medium itself') instead of pointing back to it."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 1",
+   "lesson_text": "**Kinetic energy per wavelength:** $$K_{\\lambda} = \\frac{1}{4}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The lesson jumps from 'each mass element is a simple harmonic oscillator' straight to the 1/4 μA²ω²λ results with no step (½Δm v_y², adding up over a wavelength), so students cannot see where the factor 1/4 comes from."
+  },
+  {
+   "check": "x4",
+   "location": "Concept 2: Mathematical Wave Functions and the Linear Wave Equation / block 5",
+   "lesson_text": "Any wave or pulse of the form y(x, t) = f(x ∓ vt), including cosine functions, satisfies this equation.",
+   "source_text": "EXAMPLE 16.4 Interference of Waves on a String ... Find the velocity of the resulting wave using the linear wave equation",
+   "reason": "The linear wave equation is given only in symbols, with no worked case of substituting a specific wave function into it, even though Exercise 2.2 then asks students to do exactly that."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 2",
+   "lesson_text": "A central concept in quantum mechanics proposed by Louis de Broglie in 1924, matter waves describe the wave-like behavior of fundamental particles such as electrons, protons, and neutrons.",
+   "source_text": "not about the source",
+   "reason": "The Matter Waves card shows an ordinary optical light microscope, which works with light (an electromagnetic wave), so the picture can mislead students about what matter waves are."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 5: Boundary Interactions, Superposition, and Interference / block 3",
+   "lesson_text": "the **principle of superposition** states that when two or more traveling waves combine at the same point, the resulting displacement of the medium is the algebraic sum of the displacements of the individual waves",
+   "source_text": "not about the source",
+   "reason": "Superposition and constructive, destructive and phase-shifted interference (learning objective 4) are never practiced: Exercises 5.1 and 5.2 both test only reflection at boundaries."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 3.1: Predicting how changes in string tension and linear mass density affect transverse wave speed / block 2",
+   "lesson_text": "If the tension is doubled (without changing the string), what happens to the speed of the wave pulse?",
+   "source_text": "not about the source",
+   "reason": "Concept 3 block 5 already states 'doubling the tension $$F_T$$ on a string increases the wave speed by a factor of $$\\sqrt{2}$$', so the 'prediction' can be copied rather than reasoned (and Exercise 3.2 question 1 asks it again)."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 5.2: Applying the principle of superposition to reconstruct resultant waves from constructive, destructive, and phase-shifted sinusoidal interference / block 2",
+   "lesson_text": "A sinusoidal wave of amplitude 1.5 cm travels along a string toward a boundary where the string is tied firmly to a wall (fixed boundary).",
+   "source_text": "not about the source",
+   "reason": "The exercise is titled as superposition and interference practice but only tests fixed-boundary reflection, which Exercise 5.1 already covers."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 4.1: Identifying how mechanical wave energy and time-averaged power scale with wave amplitude and frequency / block 6",
+   "lesson_text": "Based on both examples, what is the single underlying principle that connects them? State the general rule in your own words.",
+   "source_text": "not about the source",
+   "reason": "The two examples show two different ideas (power grows with amplitude squared; intensity falls with distance squared), so there is no single principle to find, and the frequency scaling named in the exercise title is never tested."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 4",
+   "lesson_text": "v = \\frac{\\lambda}{T} = \\lambda f",
+   "source_text": "not about the source",
+   "reason": "The period T in this equation is never asked about in any exercise; Exercise 1.2 only uses v, λ and f."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Mathematical Wave Functions and the Linear Wave Equation / block 3",
+   "lesson_text": "$$a_y(x, t) = \\frac{\\partial v_y(x, t)}{\\partial t} = \\frac{\\partial^2 y(x, t)}{\\partial t^2} = -A\\omega^2 \\sin(kx - \\omega t + \\phi)$$",
+   "source_text": "not about the source",
+   "reason": "The transverse acceleration a_y and its maximum Aω² are never asked about, although learning objective 2 names the acceleration of the medium."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 1",
+   "lesson_text": "$$E_{\\lambda} = U_{\\lambda} + K_{\\lambda} = \\frac{1}{2}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The energy per wavelength E_λ (and K_λ, U_λ) is never asked about; the exercises only ask about power and intensity."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 5: Boundary Interactions, Superposition, and Interference / block 4",
+   "lesson_text": "y_R(x, t) = \\left[2A \\cos\\left(\\frac{\\phi}{2}\\right)\\right] \\sin\\left(kx - \\omega t + \\frac{\\phi}{2}\\right)",
+   "source_text": "not about the source",
+   "reason": "The resultant amplitude 2A cos(φ/2) and the phase difference φ in this equation are never asked about in any exercise."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 5: Boundary Interactions, Superposition, and Interference / block 3",
+   "lesson_text": "**Constructive interference:** When two identical waves of amplitude $$A$$ arrive **in phase** (crest aligns with crest and trough aligns with trough), their displacements add together.",
+   "source_text": "Figure 16.20 shows two identical sinusoidal waves that arrive at the same point exactly in phase.",
+   "reason": "The source's graphs of two waves and their sum (constructive, destructive and phase-shifted cases) are only described in words, though a graph block could show the point-by-point sum."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+   "lesson_text": "First Four Normal Modes on a String Fixed at Both Ends",
+   "source_text": "The standing wave patterns that are possible for a string, the hrst four of which are shown in Figure 16.29, are known as the normal modes, with frequencies known as the normal frequencies.",
+   "reason": "The source's picture of the first four standing-wave shapes is turned into a table, so students never see where the nodes and antinodes sit."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves and distinguishing transverse from longitudinal disturbances / block 3",
+   "lesson_text": "When a guitar string is plucked, a transverse mechanical wave travels along the string.",
+   "source_text": "not about the source",
+   "reason": "Each example card states the answer outright (transverse mechanical, longitudinal mechanical, electromagnetic) before the questions ask for it, and options such as 'Mechanical electromagnetic wave' are implausible."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.1: Identifying how mechanical wave energy and time-averaged power scale with wave amplitude and frequency / block 2",
+   "lesson_text": "When the amplitude is doubled to 0.060 m (with all other factors unchanged), the measured power increases by a factor of four.",
+   "source_text": "not about the source",
+   "reason": "The example text gives away the answer to the question that follows, since only one option says the power increases fourfold."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 5.2: Applying the principle of superposition to reconstruct resultant waves from constructive, destructive, and phase-shifted sinusoidal interference / block 3",
+   "lesson_text": "What is the most useful first step to reconstruct how the reflected wave behaves at the fixed boundary?",
+   "source_text": "not about the source",
+   "reason": "The question already names the fixed boundary, and only one option ('Fixed boundary, inverted reflection') mentions it, so the wording gives the answer away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 6.1: Identifying nodes, antinodes, and resonance conditions in standing waves across musical instruments and physical structures / block 3",
+   "lesson_text": "Seismic waves match roof's natural frequency, causing large oscillations",
+   "source_text": "not about the source",
+   "reason": "The correct option repeats the card's wording ('Seismic waves matching the natural standing-wave frequencies of a wide-span roof ... leading to large oscillations'), while distractors like 'Flat roof shape causes resonance in all cases' are implausible."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 2: Mathematical Wave Functions and the Linear Wave Equation",
+   "lesson_text": "Mathematical Wave Functions and the Linear Wave Equation",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.1",
+   "lesson_text": "Classifying waves as mechanical, electromagnetic, or matter waves and distinguishing transverse from longitudinal disturbances",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 14 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Relating wavelength, period, frequency, amplitude, and wave speed for periodic traveling waves",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 12 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.1",
+   "lesson_text": "Interpreting parameters of the one-dimensional sinusoidal wave function and distinguishing wave propagation velocity from medium particle velocity and acceleration",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 19 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Verifying whether a given wave function satisfies the linear wave equation and identifying sign or derivative errors",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 17 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Predicting how changes in string tension and linear mass density affect transverse wave speed",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 14 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Calculating wave speed on a stretched string and for longitudinal compression waves in a fluid using elastic and inertial properties",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 20 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Identifying how mechanical wave energy and time-averaged power scale with wave amplitude and frequency",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 14 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Calculating time-averaged power on a string and determining wave intensity as energy spreads from a source",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predicting phase shifts, reflection, and transmission of mechanical waves at fixed, free, and density-changing boundaries",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Applying the principle of superposition to reconstruct resultant waves from constructive, destructive, and phase-shifted sinusoidal interference",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Identifying nodes, antinodes, and resonance conditions in standing waves across musical instruments and physical structures",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.2",
+   "lesson_text": "Calculating wavelengths and frequencies of fundamental and harmonic normal modes for systems with symmetric boundary conditions",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 1",
+   "summary": "Transverse, longitudinal and combined wave examples (guitar string, pond ripples, S- and P-waves, sound, ocean waves)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 2",
+   "summary": "Examples of mechanical, electromagnetic and matter waves (water, sound, seismic; light, radio, X-rays; electrons, protons)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 4",
+   "summary": "30.00 m string, wave reaches wall in 6.00 s, 2.00 Hz: v = 5.00 m/s, T = 0.50 s, λ = 2.50 m",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves and distinguishing transverse from longitudinal disturbances / block 2",
+   "summary": "Plucked guitar string as a transverse mechanical wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves and distinguishing transverse from longitudinal disturbances / block 2",
+   "summary": "Ringing bell producing longitudinal sound waves in air (source uses a speaker cone or tuning fork)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves and distinguishing transverse from longitudinal disturbances / block 2",
+   "summary": "Sunlight crossing the vacuum to Earth (source uses light from distant stars)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 2: Mathematical Wave Functions and the Linear Wave Equation / block 1",
+   "summary": "Reading A, k, ω from y = 0.20 m sin(6.28x - 1.57t): λ = 1.0 m, T = 4.0 s, v = 0.25 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Mathematical Wave Functions and the Linear Wave Equation / block 2",
+   "summary": "Snapshot graph of the same 0.20 m, 1.0 m wavelength wave at t = 0",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed and Medium Properties / block 3",
+   "summary": "Speed of sound in air at 1.013 × 10^5 Pa and 20 °C is about 343 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed and Medium Properties / block 4",
+   "summary": "High E guitar string, 56.40 N and 3.09 × 10^-4 kg/m, wave speed 427.23 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed and Medium Properties / block 5",
+   "summary": "Doubling tension raises speed by √2; low E string with 20× linear density needs about 20× tension",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Predicting how changes in string tension and linear mass density affect transverse wave speed / block 2",
+   "summary": "Guitar string at 56.40 N with tension doubled",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 2",
+   "summary": "String vibrator at 60 Hz, 0.040 m amplitude, 50.71 m/s, 0.035 kg/m delivers about 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 3",
+   "summary": "Speaker sound as a spherical wave and pond ripples as a circular wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 4",
+   "summary": "Graph of intensity versus distance for a 125.7 W spherical source",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Identifying how mechanical wave energy and time-averaged power scale with wave amplitude and frequency / block 1",
+   "summary": "String oscillator at 50 Hz, 0.030 m amplitude, 0.040 kg/m, 40 m/s; doubling amplitude gives 4× power (source has its own 60 Hz string vibrator case making the same point)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Identifying how mechanical wave energy and time-averaged power scale with wave amplitude and frequency / block 3",
+   "summary": "100 W speaker heard at 2 m and 4 m, intensity drops from 2.0 to 0.5 W/m²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Interactions, Superposition, and Interference / block 1",
+   "summary": "String tied to a wall (fixed end) and to a frictionless ring on a pole (free end); light string joined to a heavy string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Interactions, Superposition, and Interference / block 3",
+   "summary": "Sound from two stereo speakers reflecting off walls",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Predicting phase shifts, reflection, and transmission of mechanical waves at fixed, free, and density-changing boundaries / block 2",
+   "summary": "Pulse on a light string tied to a heavier string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Applying the principle of superposition to reconstruct resultant waves from constructive, destructive, and phase-shifted sinusoidal interference / block 2",
+   "summary": "1.5 cm wave reflecting inverted from a string tied to a wall",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "summary": "Metallic rod supported a quarter of its length from each end cannot form the n = 1 mode",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Musical instruments (guitar string, flute) resonating at normal-mode frequencies",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Engineers using microphones and Fourier analysis to find a car part resonating with the engine",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Earthquakes resonating with buildings of a certain height and wide-span roofs of gymnasiums and supermarkets",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Identifying nodes, antinodes, and resonance conditions in standing waves across musical instruments and physical structures / block 2",
+   "summary": "Guitar string fixed at both ends with nodes at the ends",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Identifying nodes, antinodes, and resonance conditions in standing waves across musical instruments and physical structures / block 2",
+   "summary": "Metal rod supported at quarter points",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Identifying nodes, antinodes, and resonance conditions in standing waves across musical instruments and physical structures / block 2",
+   "summary": "Wide-span roof supported at its edges resonating during an earthquake",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

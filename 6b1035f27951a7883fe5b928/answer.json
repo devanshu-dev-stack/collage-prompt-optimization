@@ -1,0 +1,470 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Analyzing how kinetic energy, potential energy, and time-averaged power depend on amplitude, frequency, and wave speed. / block 7",
+   "lesson_text": "$$P_{\\text{ave}} = \\frac{1}{2} \\times 0.025 \\times (0.030)^2 \\times (314)^2 \\times 40 = 4.44$$ W.",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python, 0.5 x 0.025 x 0.030^2 x 314^2 x 40 = 44.37 W, so the answer key and worked answer of 4.44 W are wrong by a factor of 10. [Second pass kept it: Python gives 0.5 x 0.025 x 0.030^2 x 314^2 x 40 = 44.37 W, so the keyed answer and worked line of 4.44 W are off by a factor of 10.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Analyzing how kinetic energy, potential energy, and time-averaged power depend on amplitude, frequency, and wave speed. / block 7",
+   "lesson_text": "$$P_{\\text{ave}} = \\frac{1}{2} \\times 0.020 \\times (0.025)^2 \\times (400)^2 \\times 50 = 5.00$$ W.",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python, 0.5 x 0.020 x 0.025^2 x 400^2 x 50 = 50.00 W, so the answer key and worked answer of 5.00 W are wrong by a factor of 10. [Second pass kept it: Python gives 0.5 x 0.020 x 0.025^2 x 400^2 x 50 = 50.00 W, so the keyed answer and worked line of 5.00 W are off by a factor of 10.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.3: Reconstructing resonant frequencies, wavelengths, and node or antinode positions for normal modes on a stretched string. / block 2",
+   "lesson_text": "The third normal mode (n = 3) has a wavelength of 0.8 m, a resonant frequency of 120 Hz, and four nodes (including both ends) with three antinodes.",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python, f3 = 3 x 48/(2 x 1.2) = 60 Hz (also v/lambda = 48/0.8 = 60 Hz), so the given solution and the block 3 marking guide step ('= 120 Hz') are wrong. [Second pass kept it: Python gives f3 = 3 x 48/(2 x 1.2) = 60 Hz and v/lambda = 48/0.8 = 60 Hz (lambda = 2/3 x 1.2 = 0.8 m is right), so the stated 120 Hz in the solution and the Step 3 marking criterion is wrong by the lesson's own formula f_n = n v/(2L).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Relating wavelength, amplitude, period, frequency, and wave speed in traveling mechanical waves. / block 5",
+   "lesson_text": "Not quite. Try multiplying the original speed by the new frequency.",
+   "source_text": "not in source",
+   "reason": "The hint is wrong: with v = lambda f the new speed is the wavelength times the new frequency, while multiplying a speed by a frequency gives m/s^2 and a wrong number. [Second pass kept it: The incorrect-answer hint tells students to multiply the original speed by the new frequency, which by v = lambda f is dimensionally wrong (m/s x Hz = m/s^2) and gives a wrong number; the right step is wavelength times new frequency (or speed times the factor 2).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.2: Calculating wave speed on stretched strings from tension and linear mass density, and in fluids from bulk modulus and volume density. / block 2",
+   "lesson_text": "Suppose a gas is compressed so its bulk modulus doubles, but its volume density stays the same.",
+   "source_text": "is the mass per unit volume",
+   "reason": "Compressing a fixed amount of gas shrinks its volume, so its density (mass per unit volume) must rise; the scenario contradicts the definition the lesson itself teaches. [Second pass kept it: The source defines density as mass per unit volume and bulk modulus via a pressure change over a fractional volume change, so compressing a fixed amount of gas must shrink its volume and raise its density; a compressed gas with unchanged density is physically contradictory.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Exercise 5.2: Applying the principle of superposition to evaluate constructive, destructive, and phase-shifted interference of linear waves. / block 2",
+   "lesson_text": "Explains how phase difference arises from different path lengths",
+   "source_text": "A stereo has at least two speakers creating sound waves, and waves can reflect from walls. All these waves interfere, and the resulting wave is the superposition of the waves.",
+   "reason": "The source never links phase difference to path-length difference; the marking guide requires this new idea."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+   "lesson_text": "only discrete wavelengths and resonant frequencies called normal modes can form",
+   "source_text": "not about the source",
+   "reason": "'Resonant frequencies' is used here, but resonance is only defined two blocks later in the block 4 callout."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 2: Sinusoidal Wave Functions and the Linear Wave Equation / block 1",
+   "lesson_text": "we map one full wavelength $$\\lambda$$ to $$2\\pi$$ radians and one period $$T$$ to $$2\\pi$$ radians. This gives the general **simple harmonic wave function**:",
+   "source_text": "not about the source",
+   "reason": "The lesson jumps from 'map lambda and T to 2 pi' straight to y = A sin(kx - wt + phi), skipping the steps (A sin(2 pi x / lambda), then replacing x with x - vt) that show students where k and omega come from."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 1",
+   "lesson_text": "Because the waves alternate between constructive interference (at $$t = n\\frac{T}{2}$$) and destructive interference (at $$t = n\\frac{T}{4}$$ for odd $$n$$), energy remains confined to the region rather than traveling down the medium.",
+   "source_text": "not about the source",
+   "reason": "The claim that energy stays in place does not follow from the alternation between constructive and destructive interference, and no reasoning (such as equal energy flowing both ways) connects the two."
+  },
+  {
+   "check": "x4",
+   "location": "Concept 2: Sinusoidal Wave Functions and the Linear Wave Equation / block 4",
+   "lesson_text": "The linear wave equation relates the spatial curvature of the wave (left side) to its transverse acceleration (right side) through the wave speed v = ω/k.",
+   "source_text": "not about the source",
+   "reason": "The linear wave equation is given only as an abstract equation, and the concept has no worked case showing a function being checked against it (the source has Example 16.4)."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 3",
+   "lesson_text": "**Amplitude (A):** The maximum displacement of the medium from its equilibrium position. On a symmetrical wave, the **crest** (highest point) is a distance A above equilibrium and the **trough** (lowest point) is a distance A below equilibrium.",
+   "source_text": "not about the source",
+   "reason": "Amplitude, crest, trough and wavelength are defined only in words, with no labeled wave diagram to connect the terms to a wave's shape."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 2",
+   "lesson_text": "Transverse waves oscillate perpendicular to propagation (like guitar strings), whereas longitudinal waves oscillate parallel to propagation (like a compressed spring).",
+   "source_text": "not about the source",
+   "reason": "The card image is a still photo of a coil spring with no wave, arrows or labels, so it cannot show the difference between transverse and longitudinal motion."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 2",
+   "lesson_text": "Describe the quantum-mechanical wave behavior of subatomic particles such as electrons, protons, and neutrons.",
+   "source_text": "not about the source",
+   "reason": "The matter-wave card shows an ordinary light microscope, which works with light rather than matter waves, so the picture is misleading."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "lesson_text": "A string vibrator and hanging mass setup produces crisp normal modes on a taut string, while vibrations from a fan can form circular standing waves on a bowl of milk.",
+   "source_text": "not about the source",
+   "reason": "The image shows ripples spreading outward on a lake, which are traveling waves, not a standing wave or a lab setup, so it misleads students about the concept the card describes."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "lesson_text": "Driving any system at one of its natural resonant frequencies produces resonance, where even a small-amplitude driving force builds up large-amplitude oscillations.",
+   "source_text": "not about the source",
+   "reason": "Resonance is part of objective 5, but no exercise or question asks students to apply or explain it; Exercise 6.1 names resonance in its title but only asks about nodes and standing waves."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 5.2: Applying the principle of superposition to evaluate constructive, destructive, and phase-shifted interference of linear waves. / block 2",
+   "lesson_text": "Explains how phase difference arises from different path lengths",
+   "source_text": "not about the source",
+   "reason": "The open question's marking guide expects students to explain path-length differences, which the lesson never teaches."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.3: Reconstructing resonant frequencies, wavelengths, and node or antinode positions for normal modes on a stretched string. / block 3",
+   "lesson_text": "Before calculating wavelength or frequency, what does setting $$n = 3$$ accomplish in this situation?",
+   "source_text": "not about the source",
+   "reason": "'It sets the number of nodes' is also correct by the lesson's own table (mode n has n + 1 nodes), so two options are right. [Second pass kept it: By the lesson's own table (mode n has n + 1 nodes, n = 3 gives 4 nodes) the distractor 'It sets the number of nodes' is also true, so the question has two correct options.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.3: Reconstructing resonant frequencies, wavelengths, and node or antinode positions for normal modes on a stretched string. / block 3",
+   "lesson_text": "Correct! Calculating the wavelength is needed before finding frequency or node positions.",
+   "source_text": "not about the source",
+   "reason": "'Calculate the frequency' is an equally valid next step, because f_n = n v/(2L) needs no wavelength (Python: 3 x 48/2.4 = 60 Hz directly), so two options are correct. [Second pass kept it: Python gives f3 = 3 x 48/2.4 = 60 Hz with no wavelength needed, since the lesson's own formula f_n = n v/(2L) is independent of lambda, so 'Calculate the frequency' is equally valid and the feedback's claim that wavelength must come before frequency is false.]"
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.2: Relating wavelength, amplitude, period, frequency, and wave speed in traveling mechanical waves. / block 5",
+   "lesson_text": "If the frequency $$f$$ of a wave doubles but the wavelength $$\\lambda$$ stays the same, what happens to the wave speed $$v$$?",
+   "source_text": "not about the source",
+   "reason": "The question supports the common belief that raising frequency speeds up a wave, and nothing in the question or feedback says that in a given medium the speed is fixed by the medium and the wavelength changes instead."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 2.1: Interpreting wave number, angular frequency, phase shift, and propagation direction in one-dimensional sinusoidal wave functions. / block 5",
+   "lesson_text": "If the angular frequency $$\\omega$$ of a wave increases while $$k$$ remains constant, what happens to the wave speed $$v$$?",
+   "source_text": "not about the source",
+   "reason": "Like Exercise 1.2, this supports the misconception that frequency controls wave speed, without noting that this can only happen if the medium changes."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.3: Calculating wave speed, frequency, period, wavelength, and amplitude from wave descriptions and displacement graphs. / block 2",
+   "lesson_text": "Radio waves travel from a transmitter to a receiver through empty space. What type of wave are radio waves?",
+   "source_text": "not about the source",
+   "reason": "'Transverse wave' is marked wrong although electromagnetic waves are transverse, and the lesson never addresses this, so students learn that 'transverse' and 'electromagnetic' exclude each other."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 6.1: Explaining how opposing identical waves form standing waves with fixed nodes and oscillating antinodes, and relating this to resonance. / block 2",
+   "lesson_text": "A single wave travels and reflects back",
+   "source_text": "The waves produced by the vibrator travel down the string and are reflected by the fixed boundary condition at the pulley.",
+   "reason": "On a string driven from one end, the opposing wave is the reflected wave, but the lesson never explains this and marks the reflection option wrong with no feedback on the link."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Sinusoidal Wave Functions and the Linear Wave Equation / block 3",
+   "lesson_text": "$$a_y(x, t) = \\frac{\\partial v_y(x, t)}{\\partial t} = -A\\omega^2 \\sin(kx - \\omega t + \\phi)$$",
+   "source_text": "not about the source",
+   "reason": "The transverse acceleration a_y (and its maximum A omega^2) is taught but never asked about in any exercise."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 1",
+   "lesson_text": "**Total mechanical energy per wavelength:** $$E_{\\lambda} = K_{\\lambda} + U_{\\lambda} = \\frac{1}{2}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The energies per wavelength K_lambda, U_lambda and E_lambda are never asked about, even though Exercise 4.1's title names kinetic and potential energy."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 2: Sinusoidal Wave Functions and the Linear Wave Equation / block 1",
+   "lesson_text": "$$y(x, t) = 0.20\\text{ m} \\sin(6.28\\text{ m}^{-1}x - 1.57\\text{ s}^{-1}t)$$",
+   "source_text": "FIGURE 16.11 A graph of height of the wave y as a function of position x for snapshots of the wave at two times.",
+   "reason": "The source graphs this worked example (y versus x snapshots and y versus t), but the lesson gives it only in words and equations when a graph block could show it."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 5: Boundary Interactions, Superposition, and Wave Interference / block 5",
+   "lesson_text": "Most real-world interference falls between pure constructive and pure destructive interference.",
+   "source_text": "FIGURE 16.24 Superposition of two waves with identical amplitudes, wavelengths, and frequency, but that differ in a phase shift.",
+   "reason": "The source's graphs of two waves and their sum at phase differences 0, pi/2, pi and 3pi/2 are taught only in words and equations, although a graph block could show them."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+   "lesson_text": "Wavelengths, frequencies, and node/antinode counts for a string of length L fixed at both ends.",
+   "source_text": "FIGURE 16.29 Standing waves created on a string of length L. A node occurs at each end of the string.",
+   "reason": "The source's plot of the first four normal-mode shapes is turned into a table, so students never see where the nodes and antinodes sit."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves, and distinguishing transverse from longitudinal wave motion. / block 3",
+   "lesson_text": "The air molecules oscillate back and forth in the same direction as the wave propagates.",
+   "source_text": "not about the source",
+   "reason": "Each example card states the defining feature outright ('same direction', 'does not require any medium', 'perpendicular'), which gives away the answers to quiz questions 1 to 3."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 2: Sinusoidal Wave Functions and the Linear Wave Equation",
+   "lesson_text": "Sinusoidal Wave Functions and the Linear Wave Equation",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.1",
+   "lesson_text": "Classifying waves as mechanical, electromagnetic, or matter waves, and distinguishing transverse from longitudinal wave motion.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Relating wavelength, amplitude, period, frequency, and wave speed in traveling mechanical waves.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 12 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.3",
+   "lesson_text": "Calculating wave speed, frequency, period, wavelength, and amplitude from wave descriptions and displacement graphs.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 14 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.1",
+   "lesson_text": "Interpreting wave number, angular frequency, phase shift, and propagation direction in one-dimensional sinusoidal wave functions.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Distinguishing constant wave propagation speed from the oscillating transverse velocity and acceleration of medium particles.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.3",
+   "lesson_text": "Verifying whether a given wave function satisfies the linear wave equation and applying partial derivatives to determine wave speed.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 19 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Connecting mechanical wave speed to the elastic and inertial properties of stretched strings and fluids.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Calculating wave speed on stretched strings from tension and linear mass density, and in fluids from bulk modulus and volume density.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 21 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Analyzing how kinetic energy, potential energy, and time-averaged power depend on amplitude, frequency, and wave speed.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Predicting how wave intensity changes with distance from a source in spherical and circular wave geometries.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predicting reflection phase inversions and transmission behavior at fixed, free, and density-changing boundaries.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 13 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Applying the principle of superposition to evaluate constructive, destructive, and phase-shifted interference of linear waves.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Explaining how opposing identical waves form standing waves with fixed nodes and oscillating antinodes, and relating this to resonance.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 19 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.2",
+   "lesson_text": "Identifying valid normal modes and correcting errors in applying symmetric boundary conditions to standing waves.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 15 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.3",
+   "lesson_text": "Reconstructing resonant frequencies, wavelengths, and node or antinode positions for normal modes on a stretched string.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 1",
+   "summary": "Examples of mechanical (water, sound, seismic), electromagnetic (radio to gamma) and matter waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 1",
+   "summary": "Transverse (guitar string, surface water), longitudinal (sound, spring) and combined (ocean, seismic) waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 3",
+   "summary": "Student sends 2.00 Hz waves down a 30.00 m string; v = 5.00 m/s, T = 0.50 s, lambda = 2.50 m",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Fundamental Characteristics of Traveling Waves / block 5",
+   "summary": "Guitar string and the sound wave it makes share frequency but differ in wavelength",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sinusoidal Wave Functions and the Linear Wave Equation / block 1",
+   "summary": "Reading y = 0.20 m sin(6.28x - 1.57t): lambda = 1.00 m, T = 4.00 s, v = 0.25 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Stretched Strings and Fluids / block 3",
+   "summary": "High E guitar string at 56.40 N carries waves at 427.23 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Stretched Strings and Fluids / block 3",
+   "summary": "Speed of sound in air at atmospheric pressure and 20 C is about 343 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 1",
+   "summary": "Earthquakes, loud sounds damaging the inner ear, ocean breakers reshaping beaches",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 3",
+   "summary": "String vibrator power: 2.00 m, 0.070 kg string, 90.0 N, 60 Hz, 0.040 m amplitude gives 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 4",
+   "summary": "Speaker sound spreading as a spherical wave; pebble ripples in a pond as a circular wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Mechanical Waves / block 5",
+   "summary": "Graph of intensity versus distance for a 125.7 W spherical source",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Interactions, Superposition, and Wave Interference / block 1",
+   "summary": "String tied to a wall (fixed end) and string tied to a ring on a frictionless pole (free end)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Interactions, Superposition, and Wave Interference / block 5",
+   "summary": "Two waves differing by pi/2 or 3pi/2 give a resultant amplitude of about 1.41A",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Interactions, Superposition, and Wave Interference / block 5",
+   "summary": "Stereo speakers and wall reflections make loud and quiet spots in a room",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "summary": "Metallic rod supported L/4 from each end cannot have the n = 1 mode",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Guitar strings and flute air columns as standing waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Automotive engineers use Fourier analysis to find resonating parts",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Buildings of certain heights and wide roofs resonating in earthquakes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "String vibrator with hanging mass; bowl of milk on a box fan",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves, and distinguishing transverse from longitudinal wave motion. / block 2",
+   "summary": "Loudspeaker making sound waves in air",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves, and distinguishing transverse from longitudinal wave motion. / block 2",
+   "summary": "Flashlight light crossing a dark room as an electromagnetic wave",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Classifying waves as mechanical, electromagnetic, or matter waves, and distinguishing transverse from longitudinal wave motion. / block 2",
+   "summary": "Person shaking a rope up and down to make a transverse wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Connecting mechanical wave speed to the elastic and inertial properties of stretched strings and fluids. / block 1",
+   "summary": "Music teacher's guitar A string at 70.0 N with 5.00e-4 kg/m",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.1: Connecting mechanical wave speed to the elastic and inertial properties of stretched strings and fluids. / block 3",
+   "summary": "Scientist finds sound faster in helium than air and slower in cooled air",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Explaining how opposing identical waves form standing waves with fixed nodes and oscillating antinodes, and relating this to resonance. / block 1",
+   "summary": "Student drives a 1 m string with a vibrator and finds still points 0.5 m apart",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1: Explaining how opposing identical waves form standing waves with fixed nodes and oscillating antinodes, and relating this to resonance. / block 3",
+   "summary": "Flute air column vibrating in one, two or more segments for different notes",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

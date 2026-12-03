@@ -1,0 +1,521 @@
+{
+ "problems": [
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 1: The Science of How People Learn: Brain Plasticity, Memory, and Learning Myths / block 1",
+   "lesson_text": "Rather than labeling AI as simply good or bad for learning, we will develop a nuanced, evidence-based framework for evaluating how any tool, policy, or process aligns with the science of learning and development. This approach empowers you to make informed, context-sensitive judgments.",
+   "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero). What do learners think they know about AI and human development, and what puzzles them? Link: https://pz.harvard.edu/sites/default/files/2026-05/Think,%20Puzzle,%20Explore.pdf",
+   "reason": "The requested Think, Puzzle, Explore thinking routine that should follow the hook is left out entirely; the lesson goes straight from the hook to brain-plasticity cards."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 1.2: Applying principles of experience-dependent brain plasticity, synaptic pruning, and active memory reconstruction across diverse developmental stages and learning environments. / block 2",
+   "lesson_text": "Baby Milo's vocabulary expands rapidly as he interacts with caregivers, illustrating experience-dependent neuroplasticity and synaptic pruning during early development.",
+   "source_text": "include content about Baby Milo and relevancy to the slides as the architecture ... Baby Milo and relationships",
+   "reason": "There is no 'Baby Milo and relationships' section; Baby Milo appears only in passing in two exercise items, never introduced or taught as the instructions require."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity / block 1",
+   "lesson_text": "the central design question is no longer whether AI is *good* or *bad* for learning. Rather, it is how to **keep the loop human**.",
+   "source_text": "The framework: keep the loop human, 14 domains, 8 stages, the map",
+   "reason": "Only 'keep the loop human' is covered; the 14 domains, the 8 stages and the map itself are never presented, so the framework step is largely left out."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity / block 3",
+   "lesson_text": "2. Preview: Six Human-Centered Practices",
+   "source_text": "Knowledge check covering this week's ideas",
+   "reason": "After the six-practices preview the lesson moves straight to the closing judgment and journal; there is no knowledge check covering the week's ideas anywhere in the lesson."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity / block 3",
+   "lesson_text": "Evaluate a short real-world case (such as an AI essay-feedback platform or automated triage policy). Decide whether to adopt as-is, adapt with human-in-the-loop safeguards, or reject—justifying your recommendation using the science of learning and developmental fit.",
+   "source_text": "Closing judgment: adopt, adapt, or reject for a short case",
+   "reason": "The closing judgment is only a card instruction with no case; the one adopt/adapt/reject case (Exercise 6.1) hands students the verdict ('Recommend adapting the AI tool with safeguards') to reverse-engineer and comes after the journal card, so the step is replaced and out of order."
+  },
+  {
+   "check": "inexact_quote",
+   "location": "Concept 2: Motivation, Self-Regulation, and Cultural Context Across the Life Span / block 1",
+   "lesson_text": "\"Self-regulation is the interplay of the will to invest in learning, curiosity and a willingness to explore what one does not know, and the skills to pursue a deeper understanding of content.\"",
+   "source_text": "In one formulation, self-regulation is described as the interplay of the will to invest in learning, curiosity and a willingness to explore what one does not know, and the skills to pursue a deeper understanding of content (Hattie and Donoghue, 2016).",
+   "reason": "The quote drops 'described as', turning one reported formulation into a flat definition inside quotation marks."
+  },
+  {
+   "check": "factual_error",
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation / block 4",
+   "lesson_text": "Higher fluid reasoning ability protected against faulty AI in untimed settings—improving error detection and reducing adoption of wrong AI advice—and predicted greater offloading over surrender across studies. However, under severe time pressure (Study 2), fluid IQ alone did not predict resisting faulty AI.",
+   "source_text": "Among System 3 engaged trials, Trust in AI strongly predicted following AI (β = 0.92, ...), while NFC (...) and Fluid IQ did not (β = 0.09, SE = 0.12, z = 0.71, p = 0.478). Time Pressure did not significantly interact with Trust in AI (...), NFC (...), or Fluid IQ (β = 0.13, SE = 0.17, z = 0.74, p = 0.457).",
+   "reason": "In Study 2 fluid IQ failed to predict following faulty AI in the untimed control as well, with no time-pressure interaction, so the lesson's claim that it protects in untimed settings but not under time pressure contradicts the source. [Second pass kept it: The source's Study 2 shows Fluid IQ did not predict following AI (beta 0.09, recomputed OR about 1.09, z about 0.75) and did not interact with Time Pressure (beta 0.13, z about 0.76, p about 0.45), so the null held across conditions, and the lesson's 'However, under severe time pressure' contrast wrongly blames time pressure for removing a protection the source never found in Study 2's untimed control.]"
+  },
+  {
+   "check": "wrong_viewpoint",
+   "location": "Concept 2: Motivation, Self-Regulation, and Cultural Context Across the Life Span / block 1",
+   "lesson_text": "Executive function develops rapidly in early childhood, continues maturing into young adulthood, and is a stronger predictor of school readiness and academic achievement than general intelligence.",
+   "source_text": "recent research suggests that executive function (indicated by behaviors such as paying attention and following rules, for example) may be a better predictor of school readiness and academic achievement than general intelligence is",
+   "reason": "The source presents this as a tentative finding ('suggests', 'may be'), while the lesson states it as settled fact."
+  },
+  {
+   "check": "wrong_viewpoint",
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity / block 4",
+   "lesson_text": "Furthermore, a large randomized trial across 132 schools (Dynarski et al., 2007) found that the exact same reading and math software produced positive gains in some schools and negative impacts in others—proving that \"single solution\" tools fail without curriculum alignment, educator support, and attention to local context.",
+   "source_text": "Findings such as these show that education policy makers are wise to be cautious about the promise of “single solution” technologies and avoid making major investments in a technology without identifying concrete benchmarks for success",
+   "reason": "The source draws a cautionary conclusion (be wary of the promise), while the lesson claims the trial 'proves' such tools fail, a stronger conclusion than the source gives."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "lesson_text": "A school district adopts an AI-powered tutoring system that instantly supplies correct answers and explanations to students' math problems. After several months, teachers observe that students are less able to solve new problems without AI support. Which cognitive process best explains this outcome?",
+   "source_text": "not about the source",
+   "reason": "The keyed answer 'Cognitive surrender' and the distractor 'Cognitive offloading' are only defined in Concept 4, after this exercise."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "lesson_text": "If an AI voice agent models vocabulary for Baby Milo but cannot replace caregiver attachment, what is the main developmental domain that AI fails to support?",
+   "source_text": "not about the source",
+   "reason": "The short-answer key 'Social relationships' assumes a named set of developmental domains, but the lesson never teaches the domains, so students cannot know the expected term."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "lesson_text": "Lacks emotional empathy for patients",
+   "source_text": "not about the source",
+   "reason": "By the lesson's own 'What AI cannot do' list ('Possess genuine understanding or affect: AI is emotion-neutral'), this distractor is also a correct fundamental limitation, so two options are correct. [Second pass kept it: The question asks for 'a fundamental limitation', and both the lesson ('AI is emotion-neutral', no affect) and the source ('System 3 may lack affect, situational judgment, and normative reasoning'; Table 1 'Emotion-neutral') make 'Lacks emotional empathy for patients' a true limitation too, so the single-answer item has two defensible correct options.]"
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "lesson_text": "A generative AI system is used to draft medical reports for physicians. What is a fundamental limitation of this AI in open-ended, ethically charged cases?",
+   "source_text": "not about the source",
+   "reason": "The stem copies 'open-ended ... ethically charged' from the lesson bullet headed 'Exercise situational or normative judgment', giving the keyed answer away by word matching."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 5.2: Analyzing empirical relationships between contextual moderators, learner dispositions, and susceptibility to cognitive surrender in reasoning tasks. / block 2",
+   "lesson_text": "What learner trait is associated with resisting cognitive surrender and favoring override of faulty AI recommendations?",
+   "source_text": "whereas Need for Cognition (OR = 0.46, 95% CI [0.33, 0.64], p = 3.12 × 10-6) and Fluid IQ (OR = 0.37, 95% CI [0.26, 0.51], p = 4.23 × 10-9) predicted greater resistance to surrender and more offloading.",
+   "reason": "The short-answer key accepts only 'Need for Cognition', but by the source and the lesson's own Fluid IQ card ('predicted greater offloading over surrender across studies') fluid intelligence is also a correct answer. [Second pass kept it: The source's synthesis says both Need for Cognition (OR 0.46) and Fluid IQ (OR 0.37, a stronger effect, recomputed 0.37 < 0.46) predicted greater resistance to surrender and more offloading, and in Study 1 only Fluid IQ cut following of faulty AI (beta -1.49, OR about 0.23) while NFC did not (beta -0.30, OR about 0.74, p about 0.41), so a key that accepts only 'Need for Cognition' rejects an equally correct answer the lesson itself lists as a learner trait.]"
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.2: Analyzing empirical relationships between contextual moderators, learner dispositions, and susceptibility to cognitive surrender in reasoning tasks. / block 2",
+   "lesson_text": "In Study 2, what was the approximate accuracy (%) for AI-Users on faulty AI trials under time pressure?",
+   "source_text": "not about the source",
+   "reason": "The key 12.1% matches the source, but the item only asks students to recall one statistic, while the objective asks them to evaluate how situational conditions shape reliance on AI."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "lesson_text": "Name the system in Tri-System Theory that operates outside the human brain and produces reasoning through automated, data-driven processes.",
+   "source_text": "not about the source",
+   "reason": "The item can be answered by copying the System 3 definition, while the objective calls for analyzing how AI works alongside human thinking."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 4.1: Distinguishing cognitive surrender, cognitive offloading, recursive hybrid routes, and autopilot by analyzing patterns of internal deliberation, override behavior, and decision confidence. / block 3",
+   "lesson_text": "One student, pressed for time, clicks \"Show Answer\" for each question and immediately enters the AI's response without reading the explanation or thinking through the problem.",
+   "source_text": "not about the source",
+   "reason": "By the lesson's own definitions this matches autopilot ('immediate adoption of an AI output with zero internal engagement'), yet the key says cognitive surrender and autopilot is not offered, so the predictable surrender-versus-autopilot confusion is reinforced, not addressed."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 1: The Science of How People Learn: Brain Plasticity, Memory, and Learning Myths / block 3",
+   "lesson_text": "Memory is reconstructive, influenced by context, cues, and prior knowledge.",
+   "source_text": "not about the source",
+   "reason": "The myths table repeats almost word for word what the cards in block 2 just said (memory as reconstruction shaped by cues, context and prior knowledge; learning styles and fixed intelligence refuted)."
+  },
+  {
+   "check": "x7",
+   "location": "Concept 1: The Science of How People Learn: Brain Plasticity, Memory, and Learning Myths / block 1",
+   "lesson_text": "## Opening Prompt: Is AI Good or Bad for Learning?",
+   "source_text": "not about the source",
+   "reason": "The opening prediction, course welcome and hook sit inside a concept titled for brain plasticity, memory and learning myths, grouping unrelated orientation content with the brain science."
+  },
+  {
+   "check": "x4",
+   "location": "Concept 2: Motivation, Self-Regulation, and Cultural Context Across the Life Span / block 3",
+   "lesson_text": "**Third Spaces:** Co-constructing shared classroom environments where students' personal experiences and discourses bridge into conventional academic concepts.",
+   "source_text": "In one study of cultural modeling, Lee (2006) investigated how African American students can be encouraged to apply their understanding of everyday narratives with which they were familiar (e.g., rap lyrics) to their reading of material being taught in class.",
+   "reason": "Cultural modeling and third spaces are given only as abstract definitions with no concrete case, although the source offers one."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Motivation, Self-Regulation, and Cultural Context Across the Life Span / block 4",
+   "lesson_text": "Fluid reasoning—the ability to quickly manipulate novel factual information—peaks in early adulthood and gradually begins to decline.",
+   "source_text": "not about the source",
+   "reason": "Development across the life span is a required topic, but no exercise asks students to apply it; Exercise 2.2's title promises age-group differences in fluid reasoning and knowledge, yet its setup involves only adolescents."
+  },
+  {
+   "check": "x8",
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation / block 1",
+   "lesson_text": "**Baseline impairment**: On Brain-Only probe trials without AI access, time pressure dropped accuracy from 46.9% to 32.6%. Among **Independents** (learners who used AI once or never), accuracy similarly fell from 51.5% to 34.0%.",
+   "source_text": "not about the source",
+   "reason": "A whole concept of dozens of study percentages for education leaders gets more space than the course's required framework ideas (14 domains, 8 stages, the map), which get none."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 4: Cognitive Pathways in Human–AI Interaction: Surrender, Offloading, and Autopilot / block 3",
+   "lesson_text": "- **Brain-Only baseline:** 45.8% accuracy\n- **AI-Accurate trials:** 71.0% accuracy (+25.2 percentage points above baseline)\n- **AI-Faulty trials:** 31.5% accuracy (-14.3 percentage points below baseline)",
+   "source_text": "Figure 3. System 3 facilitates cognitive surrender",
+   "reason": "The source's bar chart of the core cognitive-surrender result is given only as a bullet list, when a graph block would show the swing above and below baseline at a glance."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation / block 2",
+   "lesson_text": "71.3% vs. 12.1% (AI buffers deadline cost only when accurate)",
+   "source_text": "Figure 6. System 3 can avert time pressure performance declines",
+   "reason": "The source's charts of accuracy by condition and trial type (Figures 5 to 9) are turned into a dense table instead of a graph."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: The Science of How People Learn: Brain Plasticity, Memory, and Learning Myths / block 2",
+   "lesson_text": "Memory as Reconstruction",
+   "source_text": "not about the source",
+   "reason": "The card image is a branded puzzle plaque with the unrelated motto 'Thanks to your sacrifices better days are ahead.', which does nothing to show memory reconstruction and may distract."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 4: Cognitive Pathways in Human–AI Interaction: Surrender, Offloading, and Autopilot / block 5",
+   "lesson_text": "+11.7% Confidence Gain",
+   "source_text": "access to AI increased confidence by 11.7 percentage points (AI-Assisted: M = 77.0%, ...; Brain-Only: M = 65.3%, ...)",
+   "reason": "Recomputed: 77.0 - 65.3 = 11.7 percentage points, which is a 17.9% relative gain, so the mind-map label '+11.7%' mislabels the unit and can mislead."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation / block 4",
+   "lesson_text": "Learners high in Need for Cognitive Closure (Study 1) were more likely to adopt AI answers once engaged, whereas strong self-regulators pause to verify.",
+   "source_text": "not about the source",
+   "reason": "Need for Cognitive Closure is used here and in the mind map but is never defined anywhere in the lesson."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.1: Deriving how self-regulation, metacognition, mastery versus performance goal orientations, and asset-based cultural models shape learner engagement across the life span. / block 4",
+   "lesson_text": "Seminar met in the afternoon, so students were more alert",
+   "source_text": "not about the source",
+   "reason": "This option, like 'Grades were curved, so students felt less pressure', refers to nothing in the scenario, so no one who read it would pick it."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 6.1: Evaluating an educational AI tool, policy, or practice to judge its developmental fit—specifying its capabilities, limitations, affected developmental domains, and whether it builds or replaces learner capacity. / block 3",
+   "lesson_text": "Roll out the tool districtwide",
+   "source_text": "not about the source",
+   "reason": "Distractors such as rolling out districtwide or 'Train IT staff for troubleshooting' are obviously not judgment steps, leaving only one plausible answer."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 1: The Science of How People Learn: Brain Plasticity, Memory, and Learning Myths",
+   "lesson_text": "The Science of How People Learn: Brain Plasticity, Memory, and Learning Myths",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 12 words."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 2: Motivation, Self-Regulation, and Cultural Context Across the Life Span",
+   "lesson_text": "Motivation, Self-Regulation, and Cultural Context Across the Life Span",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 9 words."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 3: How Today's AI Works and Tri-System Theory (System 1, System 2, and System 3)",
+   "lesson_text": "How Today's AI Works and Tri-System Theory (System 1, System 2, and System 3)",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 14 words."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 4: Cognitive Pathways in Human–AI Interaction: Surrender, Offloading, and Autopilot",
+   "lesson_text": "Cognitive Pathways in Human–AI Interaction: Surrender, Offloading, and Autopilot",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 9 words."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation",
+   "lesson_text": "Situational and Individual Moderators of AI Reliance and Deliberation",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 9 words."
+  },
+  {
+   "check": "x17",
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity",
+   "lesson_text": "Designing Human-in-the-Loop AI Practices for Learner Agency and Equity",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 9 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.1",
+   "lesson_text": "Evaluating and correcting flawed claims about dominant learning styles, passive memory storage, and fixed intelligence using empirical evidence on neuroplasticity, synaptic pruning, and reconstructive memory.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 25 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Applying principles of experience-dependent brain plasticity, synaptic pruning, and active memory reconstruction across diverse developmental stages and learning environments.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 19 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.1",
+   "lesson_text": "Deriving how self-regulation, metacognition, mastery versus performance goal orientations, and asset-based cultural models shape learner engagement across the life span.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 20 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Predicting how stereotype threat, motivational beliefs, and the divergence of fluid reasoning and accumulated knowledge influence learning outcomes and strategy selection across age groups.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 24 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3).",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 27 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Reconstructing how an external, automated, dynamic System 3 agent interacts with internal human intuition (System 1) and deliberation (System 2) within a triadic cognitive ecology.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 25 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Distinguishing cognitive surrender, cognitive offloading, recursive hybrid routes, and autopilot by analyzing patterns of internal deliberation, override behavior, and decision confidence.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 21 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Identifying and correcting flawed interpretations of human-AI interaction that conflate strategic cognitive offloading with uncritical cognitive surrender or overlook confidence inflation after AI errors.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 24 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predicting how situational conditions (time pressure, performance incentives, and item-level diagnostic feedback) and individual differences (trust in AI, need for cognition, fluid intelligence, and self-regulation) shift System 3 reliance and deliberativ",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 31 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Analyzing empirical relationships between contextual moderators, learner dispositions, and susceptibility to cognitive surrender in reasoning tasks.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 16 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Evaluating an educational AI tool, policy, or practice to judge its developmental fit—specifying its capabilities, limitations, affected developmental domains, and whether it builds or replaces learner capacity.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 27 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.2",
+   "lesson_text": "Applying a human-in-the-loop mapping framework, Universal Design for Learning, technology affordances, and digital inclusion principles to redesign an educational AI practice with safeguards for learner agency and equity.",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 28 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 2: Motivation, Self-Regulation, and Cultural Context Across the Life Span / block 3",
+   "summary": "Early social deprivation in institutional rearing stunts brain growth",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: How Today's AI Works and Tri-System Theory (System 1, System 2, and System 3) / block 5",
+   "summary": "AI-assisted endoscopy deskilling (Budzyń et al., 2025)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: How Today's AI Works and Tri-System Theory (System 1, System 2, and System 3) / block 5",
+   "summary": "AutoTutor and agents that stage disagreements",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Cognitive Pathways in Human–AI Interaction: Surrender, Offloading, and Autopilot / block 1",
+   "summary": "Learner asks AI to summarize perspectives or generate hypotheses, then evaluates them (offloading)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 4: Cognitive Pathways in Human–AI Interaction: Surrender, Offloading, and Autopilot / block 3",
+   "summary": "Shaw & Nave Study 1 CRT experiment with AI-Accurate and AI-Faulty trials",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation / block 1",
+   "summary": "Study 2: 30-second time pressure condition",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Situational and Individual Moderators of AI Reliance and Deliberation / block 1",
+   "summary": "Study 3: $0.20 incentives plus item-level feedback",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity / block 4",
+   "summary": "41 percent of U.S. schools lacked adequate broadband; affluent vs less-privileged technology use",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Designing Human-in-the-Loop AI Practices for Learner Agency and Equity / block 4",
+   "summary": "Dynarski et al. 132-school software trial with mixed results",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Evaluating and correcting flawed claims about dominant learning styles, passive memory storage, and fixed intelligence using empirical evidence on neuroplasticity, synaptic pruning, and reconstructive memory. / block 2",
+   "summary": "Administrator reviewing an AI tutoring platform built on learning styles and fixed intelligence",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Applying principles of experience-dependent brain plasticity, synaptic pruning, and active memory reconstruction across diverse developmental stages and learning environments. / block 2",
+   "summary": "Baby Milo's vocabulary growth with caregivers (the course case named in the custom instructions)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Applying principles of experience-dependent brain plasticity, synaptic pruning, and active memory reconstruction across diverse developmental stages and learning environments. / block 2",
+   "summary": "Adult learns piano, showing lifelong plasticity (source has the juggling-training study)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Applying principles of experience-dependent brain plasticity, synaptic pruning, and active memory reconstruction across diverse developmental stages and learning environments. / block 2",
+   "summary": "Student recalls a historical event differently after class discussion (source has gist-based false-memory studies)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.1: Deriving how self-regulation, metacognition, mastery versus performance goal orientations, and asset-based cultural models shape learner engagement across the life span. / block 1",
+   "summary": "Fifth-grade teacher's goal-setting and reflection routine builds persistence",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Deriving how self-regulation, metacognition, mastery versus performance goal orientations, and asset-based cultural models shape learner engagement across the life span. / block 3",
+   "summary": "University seminar draws on a student's family agricultural practices (source has Lee's cultural modeling study and funds of knowledge)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Predicting how stereotype threat, motivational beliefs, and the divergence of fluid reasoning and accumulated knowledge influence learning outcomes and strategy selection across age groups. / block 2",
+   "summary": "Adolescents under public ranking and stereotype threat using an AI math tutor",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "summary": "District AI tutor supplies answers; students later less able without AI (source has endoscopy deskilling and CRT surrender data)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "summary": "Generative AI drafting medical reports in ethically charged cases",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Analyzing what statistical, data-driven AI systems can and cannot do across developmental stages and classifying cognitive processes within Tri-System Theory (System 1, System 2, and System 3). / block 2",
+   "summary": "AI voice agent models vocabulary for Baby Milo but cannot replace attachment (course case named in the custom instructions)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Reconstructing how an external, automated, dynamic System 3 agent interacts with internal human intuition (System 1) and deliberation (System 2) within a triadic cognitive ecology. / block 2",
+   "summary": "High school AI writing tutor: polished drafts, weak oral explanations",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Distinguishing cognitive surrender, cognitive offloading, recursive hybrid routes, and autopilot by analyzing patterns of internal deliberation, override behavior, and decision confidence. / block 1",
+   "summary": "Graduate student verifies and integrates AI summaries (offloading; source has calculator/GPS offloading and CRT override cases)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Distinguishing cognitive surrender, cognitive offloading, recursive hybrid routes, and autopilot by analyzing patterns of internal deliberation, override behavior, and decision confidence. / block 3",
+   "summary": "Middle-school student clicks Show Answer and submits wrong AI answers (surrender; source has CRT AI-Faulty following)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Distinguishing cognitive surrender, cognitive offloading, recursive hybrid routes, and autopilot by analyzing patterns of internal deliberation, override behavior, and decision confidence. / block 5",
+   "summary": "University student questions chatbot in debate and retrains intuition (hybrid route)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Identifying and correcting flawed interpretations of human-AI interaction that conflate strategic cognitive offloading with uncritical cognitive surrender or overlook confidence inflation after AI errors. / block 2",
+   "summary": "Instructor misreads a student's uncritical acceptance of AI essay output as offloading",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Predicting how situational conditions (time pressure, performance incentives, and item-level diagnostic feedback) and individual differences (trust in AI, need for cognition, fluid intelligence, and self-regulation) shift System 3 reliance and deliberativ / block 2",
+   "summary": "Students answer reasoning items untimed, then with 30-second limit, cash reward and feedback (source manipulations)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Analyzing empirical relationships between contextual moderators, learner dispositions, and susceptibility to cognitive surrender in reasoning tasks. / block 2",
+   "summary": "AI writing assistant with a 20-minute deadline group (source has Study 2 time pressure)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.2: Analyzing empirical relationships between contextual moderators, learner dispositions, and susceptibility to cognitive surrender in reasoning tasks. / block 2",
+   "summary": "Per-item financial rewards and immediate feedback on faulty AI trials (Study 3)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Evaluating an educational AI tool, policy, or practice to judge its developmental fit—specifying its capabilities, limitations, affected developmental domains, and whether it builds or replaces learner capacity. / block 2",
+   "summary": "District weighs an AI essay feedback tool: adopt, adapt or reject",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Applying a human-in-the-loop mapping framework, Universal Design for Learning, technology affordances, and digital inclusion principles to redesign an educational AI practice with safeguards for learner agency and equity. / block 2",
+   "summary": "AI essay feedback platform requires students to explain revisions first",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Applying a human-in-the-loop mapping framework, Universal Design for Learning, technology affordances, and digital inclusion principles to redesign an educational AI practice with safeguards for learner agency and equity. / block 2",
+   "summary": "AI math practice app with uncertainty cues and Universal Design features",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Applying a human-in-the-loop mapping framework, Universal Design for Learning, technology affordances, and digital inclusion principles to redesign an educational AI practice with safeguards for learner agency and equity. / block 2",
+   "summary": "District AI tutoring policy pairing broadband and teacher coaching with creation tasks (source has the ConnectED broadband-plus-teacher-preparation plan)",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
