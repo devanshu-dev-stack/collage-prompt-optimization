@@ -1,0 +1,351 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 7,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 1,
+    "x11": 0,
+    "x12": 0,
+    "x14": 0,
+    "x15": 0,
+    "x16": 0,
+    "x17": 5,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 1
+  },
+  "examples_total": 21,
+  "examples_from_source": 18,
+  "made_up_examples": 3,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 85,
+  "score": 86,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 95,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.1: Distinguish rotating and revolving objects from examples / block 2",
+      "lesson_text": "questions[1].correctAnswers[1]: Rotational motion ... The child moves in rotational motion because they follow a circular path around the axis of rotation.",
+      "source_text": "(a) Block revolves on rotating turntable ... This is the definition of revolve—to move in circular motion around an [external center]",
+      "reason": "By the source's and the lesson's own definitions, a child carried around by a merry-go-round revolves around an external axis (like the block on the turntable); the platform rotates, so the answer key is wrong. [Second pass kept it: By the lesson's own Concept 1 definitions and the source's 'Block revolves on rotating turntable' example, a seated child carried around the merry-go-round's central post revolves around an external center, so keying 'rotational motion' with an explanation that describes revolution teaches the wrong distinction in an exercise built to tell the two apart.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.1: Distinguish rotating and revolving objects from examples / block 6",
+      "lesson_text": "Names how the principle appears in Example 1: the child rotates about the platform's internal axis.",
+      "source_text": "(a) Block revolves on rotating turntable",
+      "reason": "The marking guide rewards calling the seated child's motion rotation about an internal axis, which contradicts the revolve/rotate definition taught in Concept 1. [Second pass kept it: The marking guide rewards saying the child 'rotates about the platform's internal axis', which contradicts the lesson's and the source's definitions (the platform rotates; a body carried on it revolves about an external center, like the block on the turntable).]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.3: Compute centripetal and tangential acceleration magnitudes / block 2",
+      "lesson_text": "$$a_t$$ increases, because the disk's speed increases as it spins faster",
+      "source_text": "not in source",
+      "reason": "Since a_t = r·alpha, a disk that is speeding up has a positive tangential acceleration, not an increasing one (with constant alpha it stays constant), so the keyed answer confuses speed increasing with acceleration increasing. [Second pass kept it: a_t = r*alpha, so a disk that is speeding up has a positive tangential acceleration that need not increase (it stays constant for constant alpha, as the lesson's own Concept 2 states), so the keyed answer confuses increasing speed with increasing acceleration.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 6",
+      "lesson_text": "When you push near the hinges, the mass is closer to the axis of rotation, so the rotational inertia is lower and the door is harder to turn with the same force.",
+      "source_text": "rotational inertia depends on the location of the rotation axis",
+      "reason": "Where you push does not move the door's mass or change its rotational inertia about the hinges; the door is harder to turn because of the shorter lever arm, and lower rotational inertia would make it easier, not harder, to turn. [Second pass kept it: Where you push does not change the door's mass distribution or its rotational inertia about the hinges (the source says it depends on the axis location, not on where a force is applied), and lower rotational inertia would make turning easier, so the keyed explanation is physically wrong; the real cause is the shorter lever arm.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 8",
+      "lesson_text": "Identifies how the door demonstrates the principle: mass farther from the hinges (axis) makes it easier to swing the door, showing the effect of mass distribution.",
+      "source_text": "The greater the distance between the bulk of an object's material and the axis of rotation, the larger its rotational inertia.",
+      "reason": "The marking guide says mass farther from the axis makes the door easier to swing, which is the opposite of the principle that more distant mass increases rotational inertia. [Second pass kept it: The door's ease of turning depends on the lever arm of the push, not on mass being farther from the hinges, and by the source more distant mass raises rotational inertia and makes turning harder, so the criterion rewards a wrong account of the principle.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "lesson_text": "Object A still has $$r_\\perp = 2.0\\text{ m}$$, but moving leftward now decreases $$\\vartheta$$ (clockwise) around axis 2",
+      "source_text": "The lever arm distance relative to axis 2 is the long side of the rectangle: r ⊥ = 2.0 m. The angular momentum is therefore LAq = -(2.0 m)(2.0 kg)(0.60 m>s) = -2.4 kg # m2 >s.",
+      "reason": "The lesson added its own layout (A moving left along the top edge, axes at the bottom corners). A Python cross-product check gives +1.2 (counterclockwise) about both bottom corners, so in the lesson's layout A's angular momentum about axis 2 is +2.4, not -2.4. [Second pass kept it: In the lesson's stated layout (A moving left along the top edge, 2.0 m above both bottom corners) a Python cross product gives L = +2.4 kg*m^2/s (counterclockwise) about both axis 1 and axis 2, so the lesson's claim of clockwise, -2.4 about axis 2 is wrong for its own geometry; the source's -2.4 depends on a figure layout the lesson did not reproduce.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Reconstruct a puck and dumbbell collision solution / block 2",
+      "lesson_text": "A puck A of mass m slides on a frictionless table at speed v toward the center of a dumbbell made of two identical pucks B and C",
+      "source_text": "A third identical puck A, initially moving at speed vi, strikes the combination as shown. ... Because A hits B head-on",
+      "reason": "A puck moving toward the dumbbell's center has zero lever arm and no angular momentum about the axis, so it could not set the dumbbell rotating at 4v/(3ℓ); the setup contradicts the given solution (which Python confirms only for a hit at distance ℓ/2: v' = -v/3, ω = 4v/3ℓ). [Second pass kept it: A puck moving toward the dumbbell's center has zero lever arm about the axis and so cannot start it rotating, while the given solution (Python check: v = v' + l*omega and v^2 = v'^2 + 0.5*l^2*omega^2 give v' = -v/3, omega = 4v/(3l)) requires A to hit B at distance l/2 from the axis, so the setup contradicts the solution.]"
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 4",
+      "lesson_text": "Pulling her arms in brings mass closer to the axis, reducing rotational inertia and allowing her to spin faster (if angular momentum is conserved).",
+      "source_text": "not about the source",
+      "reason": "Explaining why the skater spins faster needs conservation of angular momentum, which is not taught until Concept 6."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Rotational Inertia of Extended Objects / block 1",
+      "lesson_text": "If the string is longer, the puck has a larger radius $$r$$ and sweeps out a smaller angle in a given time interval, meaning its rotational speed is lower. In general, the farther an object's material is located from the axis of rotation, the larger its rotational inertia",
+      "source_text": "That the longer string on C causes C's rotational velocity to change less than B's suggests that an object's rotational inertia depends on its location relative to the axis of rotation.",
+      "reason": "The lesson jumps from 'lower rotational speed' to 'larger rotational inertia' without the source's key step that the same strike changes the rotational velocity less, which is what links the two."
+    },
+    {
+      "check": "x9",
+      "location": "Exercise 4.2: Calculate rotational inertia using integration and parallel axes / block 2",
+      "lesson_text": "Answer the questions below covering how to calculate rotational inertia using integration and the parallel-axis theorem.",
+      "source_text": "not about the source",
+      "reason": "Objective 3 asks students to calculate rotational inertia using integration, but no exercise asks them to set up or do an integral; they only recall formulas."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 3",
+      "lesson_text": "cards[2].caption: The horizontal component of string tension pulls the bucket inward.",
+      "source_text": "not about the source",
+      "reason": "The image shows a woman drinking from a wooden bucket, with no bucket being swung in a circle, so it does not support the explanation."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 3",
+      "lesson_text": "cards[3].caption: The normal force from the wall pushes the rider toward the center.",
+      "source_text": "not about the source",
+      "reason": "The image is a swing carousel, where chain tension (not a wall's normal force) supplies the inward force, so it misleads students about the example."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 3",
+      "lesson_text": "cards[1].caption: Static friction from the road pushes the cyclist inward.",
+      "source_text": "not about the source",
+      "reason": "The photo shows an upright cyclist on a straight road with no curve, lean or force labels, so it does not show what the caption describes."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.2: Calculate rotational kinetic energy and particle angular momentum / block 2",
+      "lesson_text": "questions[2].options: 1.0 kg·m/s; 0.50 m; 1.0 kg·m²/s; 1.0 kg",
+      "source_text": "not about the source",
+      "reason": "Only one option has angular momentum units, and 0.50 m and 1.0 kg are just the given values, so the answer can be picked without calculating anything."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 6: Conservation of Angular Momentum in Interactions / block 1",
+      "lesson_text": "Because angular momentum is an extensive quantity, the total angular momentum of a two-object system is the sum of each object's angular momentum",
+      "source_text": "angular momentum is an extensive quantity (see Section 4.4)",
+      "reason": "The term 'extensive quantity' is used as the reason for the step but is never defined in the lesson."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.3",
+      "lesson_text": "Reconstruct the lean angle of a turning skater",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.2",
+      "lesson_text": "Calculate rotational inertia using integration and parallel axes",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Interpret variables in the straight-line angular momentum formula",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.2",
+      "lesson_text": "Calculate rotational kinetic energy and particle angular momentum",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1",
+      "lesson_text": "Predict spin rate changes when tucking arms inward",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Rotational Coordinates and Circular Motion / block 2",
+      "summary": "Hour hand of a clock at 4:30 p.m., rotational coordinate 2.36",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Rotational Coordinates and Circular Motion / block 3",
+      "summary": "Puck makes 3 revolutions in 2.0 s, average rotational velocity -9.4 s^-1",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Distinguish rotating and revolving objects from examples / block 1",
+      "summary": "Child on a spinning merry-go-round",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Distinguish rotating and revolving objects from examples / block 3",
+      "summary": "Planet orbiting the Sun as revolving motion",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 1",
+      "summary": "Feeling pushed against the left door as a car turns right",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 3",
+      "summary": "Turning cyclist, swung bucket, rider against spinning wall, cube on turntable as sources of inward force",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 4",
+      "summary": "Cube sliding off a speeding turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Analyzing Forces in Circular Motion / block 4",
+      "summary": "Inline skater leaning on a 4.5 m curve at 5.0 m/s, about 30 degrees",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia of Extended Objects / block 1",
+      "summary": "Tethered puck on a longer string; hammer held near head versus handle",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia of Extended Objects / block 1",
+      "summary": "Uniform rod about its center, I = (1/12)mℓ^2 by integration",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia of Extended Objects / block 3",
+      "summary": "Hollow-core cylinder by cylindrical shells; rod about one end by parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia of Extended Objects / block 5",
+      "summary": "Skaters pulling arms in, beam and tightrope pole, hammer, bent legs when running",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 1",
+      "summary": "Gymnast on a beam holding a long rod",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 3",
+      "summary": "Figure skater pulling arms in spins faster",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 5",
+      "summary": "Door harder to swing when pushed near the hinges",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "summary": "Objects A and B near a rectangle, angular momentum about two axes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "summary": "Puck striking a pivoted rod farther from the axis sets it spinning faster",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Interactions / block 1",
+      "summary": "Puck A strikes tethered puck B elastically, transferring angular momentum",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Interactions / block 3",
+      "summary": "Diver tucks from 9.4 to 3.1 kg·m^2, spin rises from 1.2 to 3.6 s^-1",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Interactions / block 3",
+      "summary": "Puck strikes a pivoted dumbbell elastically, ω = 4v/3ℓ, puck bounces back at v/3",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Predict spin rate changes when tucking arms inward / block 2",
+      "summary": "Diver tucking arms and legs while airborne",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 7,
+    "major": 7,
+    "minor": 9
+  },
+  "second_pass": {
+    "checked": 8,
+    "dropped": 1
+  },
+  "critical_in_practice": 6
+}

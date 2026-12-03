@@ -1,0 +1,317 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.3: Correct errors in angular momentum conservation steps / block 4",
+   "lesson_text": "Step 1: Uses $$r = 0.50\\ \\text{m}$$ for both objects, but the disk's center is at the axis, so its $$r = 0$$; only the puck's initial angular momentum is $$0.50 \\times 2.0 \\times 4.0 = 4.0\\ \\text{kg} \\cdot \\text{m}^2/\\text{s}$$.",
+   "source_text": "not about the source",
+   "reason": "The marking guide flags Step 1 as an error, but Step 1 is correct (Python: 0.50*2.0*4.0 = 4.0 kg·m²/s, the same value the guide gives), and the guide also treats 0.50 m as the disk's radius although the problem never gives the disk's radius; its other numbers (0.875 kg·m², 4.0/0.875 = 4.57 ≈ 4.6) check out in Python only under that unstated assumption. [Second pass kept it: Python gives 0.50*2.0*4.0 = 4.0 kg·m²/s, so the flawed solution's Step 1 is correct, yet the marking guide marks it as an error with a made-up reason (r used 'for both objects'); its later numbers (0.5+0.375 = 0.875, 4.0/0.875 = 4.57) also only work if 0.50 m is assumed to be the disk's radius, which the problem never states.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Explain each term in the parallel-axis theorem / block 5",
+   "lesson_text": "Rotational inertia increases by four times $$md^2$$, because $$d$$ is squared",
+   "source_text": "not about the source",
+   "reason": "When d doubles, I goes from I_cm + md² to I_cm + 4md², so I increases by 3md², not by four times md²; the keyed answer and its explanation (\"I increases by four times the added term\") are wrong. [Second pass kept it: Python: (I_cm + m(2d)²) - (I_cm + md²) = 3md², so I increases by 3md² (the added term becomes four times larger), not by four times md² as the keyed answer and explanation say.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Explain each term in the parallel-axis theorem / block 3",
+   "lesson_text": "$$m$$ is the object's mass, not its inertia or a distance.",
+   "source_text": "For a single particle of inertia m moving in a circle of radius r ... (the source and the lesson's own Concept 4 block 4 call m \"the object's inertia\")",
+   "reason": "The feedback says m is \"not its inertia\", which contradicts the source and the lesson itself, both of which call m the object's inertia. [Second pass kept it: The source repeatedly calls m the object's 'inertia' (e.g. 'particle of inertia m', 'two identical pucks B and C, each of inertia m'), and the lesson's own Concept 4 does too, so the feedback saying m is 'not its inertia' contradicts both.]"
+  },
+  {
+   "check": "x1",
+   "location": "Exercise 6.3: Correct errors in angular momentum conservation steps / block 2",
+   "lesson_text": "Assume no external torques act.",
+   "source_text": "not in source (the word torque does not appear in Chapter 11)",
+   "reason": "Torque is never introduced in the lesson (or this chapter), which states the condition as \"no tangential forces\"; the exercise also uses \"moment of inertia\", a term the lesson never uses."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 5.2: Trace energy transfer during an elastic collision / block 3",
+   "lesson_text": "It gives the speed, because $$I$$ is velocity",
+   "source_text": "not about the source",
+   "reason": "Wrong options such as \"I is velocity\" and \"I relates to force\" are implausible to anyone who studied the lesson, and the keyed option is much longer and more detailed than the rest."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 2",
+   "lesson_text": "The merry-go-round has more mass farther from its axis, so rotational inertia is larger",
+   "source_text": "not about the source",
+   "reason": "A bicycle wheel is the classic hoop-like object with its mass at the rim (the lesson's own table gives c = 1 for a hoop vs 1/2 for a solid cylinder), so attributing the difference to mass distribution rather than the merry-go-round's much larger size invites the misconception that a solid disk spreads mass farther out than a hoop."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 3",
+   "lesson_text": "A cyclist leaning sideways while riding around a curve on a road.",
+   "source_text": "not about the source",
+   "reason": "The image shows an upright cyclist riding straight toward the camera, not leaning into a curve, so it does not show the inward contact force the card describes."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 3",
+   "lesson_text": "A bucket attached to a rope being swung in a horizontal circle.",
+   "source_text": "not about the source",
+   "reason": "The image shows a woman drinking from a wooden bucket, with no circular motion or tilted string, so it is unrelated to the card's force explanation."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 3",
+   "lesson_text": "A person standing against the inner wall of a spinning cylindrical amusement ride.",
+   "source_text": "not about the source",
+   "reason": "The image shows a chain-swing tower ride at night, not a rider pinned to a cylinder wall, so it misrepresents which force (wall normal force) supplies the inward force."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Angular momentum and its conservation law / block 4",
+   "lesson_text": "A diver tucked tightly in midair during a spin",
+   "source_text": "not about the source",
+   "reason": "The image shows a man doing a handstand on a pier, not a tucked diver, so it does not show the reduced rotational inertia the card explains."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Angular momentum and its conservation law / block 4",
+   "lesson_text": "A hockey puck sliding in a straight line across ice",
+   "source_text": "not about the source",
+   "reason": "The image shows a stationary air-hockey puck and mallet with no line of motion, axis or lever arm, so it gives no help with the straight-line angular momentum idea."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 2: Centripetal and tangential acceleration in circles / block 2",
+   "lesson_text": "a_c = \\frac{v^2}{r}, \\quad a_r = -\\frac{v^2}{r} = -r\\omega^2",
+   "source_text": "not about the source",
+   "reason": "Block 1 only argues that the acceleration points inward, and the magnitude v²/r is then stated with no reasoning linking the changing velocity vectors to this formula."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 2: Centripetal and tangential acceleration in circles / block 1",
+   "lesson_text": "whenever $$\\vec{r}$$ rotates through an angle $$\\theta$$, $$\\vec{v}$$ rotates through the same angle. As the time interval $$\\Delta t$$ approaches zero, the instantaneous acceleration $$\\vec{a}$$ becomes perpendicular to $$\\vec{v}$$",
+   "source_text": "not about the source",
+   "reason": "The vector argument for inward acceleration and the radial-tangential axes are given only in words, with no diagram of the velocity vectors or axes to connect them to."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 2",
+   "lesson_text": "Taking the limit as the segments become infinitesimally small ($$\\delta m_n \\to 0$$), this sum becomes an integral over the entire object",
+   "source_text": "not about the source",
+   "reason": "Objective 3 asks students to calculate rotational inertia using integration, but no exercise asks them to set up or evaluate the integral; they only recall or plug into finished formulas."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 2",
+   "lesson_text": "Define inertia per unit length $$\\lambda \\equiv dm/dx$$, giving $$I = \\lambda \\int x^2 \\, dx$$.",
+   "source_text": "not about the source",
+   "reason": "The density symbols λ, σ and ρ in the integral formulas are never asked about in any exercise."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Centripetal and tangential acceleration in circles / block 3",
+   "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+   "source_text": "not about the source",
+   "reason": "The rotational position-time equation is taught but no exercise asks for a final rotational coordinate ϑ_f or uses this equation."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Predict when a sliding block leaves a turntable",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Translational, rotational, and circular motion basics / block 2",
+   "summary": "Train on straight tracks as translational motion",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Translational, rotational, and circular motion basics / block 2",
+   "summary": "Ferris wheel cabin revolving around external axle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Translational, rotational, and circular motion basics / block 2",
+   "summary": "Turntable rotating about its own center",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify everyday revolving and rotating motions / block 2",
+   "summary": "Child on merry-go-round, Earth orbiting Sun, potter's wheel",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Decode variables in rotational speed and radius / block 7",
+   "summary": "Wheel point at 0.5 m with omega 4; child 1.2 m at 3.6 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate rotational coordinates, speeds, and periods / block 2",
+   "summary": "Disk of radius 0.25 m at 4.0 s^-1, speed and period",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Derive inward acceleration from changing velocity vectors / block 1",
+   "summary": "Car at 20 m/s on 50 m circular track",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.1: Derive inward acceleration from changing velocity vectors / block 3",
+   "summary": "Ball swung on a string in a horizontal circle",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Fix mistakes in radial and tangential acceleration / block 2",
+   "summary": "Bicycle wheel speeding up from rest to 4.0 m/s in 2.0 s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Solve constant rotational acceleration circular motion problems / block 2",
+   "summary": "Wheel from rest with alpha 2.0 s^-2 for 3.0 s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 1",
+   "summary": "Car making a sharp right turn; cube sliding off a turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 3",
+   "summary": "Cyclist leaning, bucket on rope, rider against spinning wall",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 4",
+   "summary": "Rollerblader on 4.5 m curve at 5.0 m/s leaning about 30 degrees",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Predict when a sliding block leaves a turntable / block 2",
+   "summary": "Block on a speeding-up turntable held by static friction",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Identify inward forces in circular motion diagrams / block 2",
+   "summary": "Cyclist, bucket on string, rider against wall",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Reconstruct leaning angle from road contact forces / block 2",
+   "summary": "Cyclist on 6.0 m curve at 4.5 m/s leaning about 20 degrees",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 1",
+   "summary": "Pucks on short and long strings struck by identical pucks",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 1",
+   "summary": "Hammer, skaters, balance beam and tightrope walker",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 2",
+   "summary": "Integrations for hoop, rod and hollow-core cylinder",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 4",
+   "summary": "Rod about an axis through one end gives (1/3)ml^2",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 1",
+   "summary": "Merry-go-round versus bicycle wheel of similar mass",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 3",
+   "summary": "Gymnast on a beam spreading arms and holding a long pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Explain each term in the parallel-axis theorem / block 7",
+   "summary": "2 kg, 1 m rod about one end; 3 kg cylinder about axis 0.2 m away",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3: Calculate rotational inertia of rods and cylinders / block 2",
+   "summary": "Solid cylinder 2.0 kg, radius 0.50 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational kinetic energy in elastic collisions / block 4",
+   "summary": "Incoming puck strikes tethered puck elastically; puck striking pivoted rod or dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Compare translational and rotational kinetic energy formulas / block 7",
+   "summary": "Disk with I 0.40 at 5.0 s^-1; rod with I 0.25 and 2.0 J",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Trace energy transfer during an elastic collision / block 2",
+   "summary": "0.50 kg puck at 2.0 m/s hits tethered puck on 0.80 m string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Angular momentum and its conservation law / block 3",
+   "summary": "Diver tucking from 9.4 to 3.1 kg m^2 at 1.2 rev/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Compute angular momentum using lever arm distances / block 2",
+   "summary": "Puck striking a rod; particles passing an axis at given lever arms",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1: Compute angular momentum using lever arm distances / block 2",
+   "summary": "Diver tucking, question 5",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Predict spin rate when a diver tucks / block 2",
+   "summary": "Diver tucking from 9.4 to 3.1 kg m^2",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.3: Correct errors in angular momentum conservation steps / block 2",
+   "summary": "2.0 kg puck sticks to a 3.0 kg disk free to rotate",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.1: Explain how amplitude and frequency affect wave power / block 7",
+   "lesson_text": "$$P_{\\text{ave}} = \\frac{1}{2} \\times 0.040 \\times (0.025)^2 \\times (250)^2 \\times 35 = 21.9$$ W.",
+   "source_text": "not about the source",
+   "reason": "Recomputed in Python: 0.5*0.040*0.025^2*250^2*35 = 27.3 W, so the answer key 21.9 W is wrong. [Second pass kept it: Python gives 0.5*0.040*0.025^2*250^2*35 = 27.34 W, so the answer key of 21.9 W is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Correct errors in superposing phase-shifted sinusoidal waves / block 4",
+   "lesson_text": "Step 3: Multiplies by 2 \\times 3.0 = 6.0 instead of 2 \\times 3.0 = 6.0, but then does not apply the cosine to the amplitude",
+   "source_text": "not about the source",
+   "reason": "The marking guide marks Steps 3 and 4 of the flawed solution as errors though they are correct (it even says '6.0 instead of 6.0' and '+0.6 instead of +0.6'); the only real error is the 4.8 cm amplitude. [Second pass kept it: Steps 3 and 4 of the flawed solution are correct (2*3.0 = 6.0, and the phase 1.2/2 = 0.6), yet the marking guide marks them as errors with nonsense wording ('6.0 instead of 6.0'); the only real error is the 4.8 cm amplitude.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Correct errors in superposing phase-shifted sinusoidal waves / block 4",
+   "lesson_text": "correct amplitude is $$6.0 \\cos(0.6) = 4.9$$ cm (rounded to one decimal place).",
+   "source_text": "not about the source",
+   "reason": "Recomputed in Python: 6.0*cos(0.6) = 4.952 cm, which rounds to 5.0 cm, not 4.9 cm. [Second pass kept it: Python gives 6.0*cos(0.6) = 4.952 cm, which rounds to 5.0 cm, not 4.9 cm.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.2: Determine string tension from measured standing wave frequencies / block 2",
+   "lesson_text": "standing waves are observed at frequencies of 13.5 Hz, 27.0 Hz, and 40.5 Hz. Solution: The tension in the string is 11.8 N",
+   "source_text": "not about the source",
+   "reason": "Recomputed in Python: f1 = 13.5 Hz on a 1.50 m string gives v = 40.5 m/s and F_T = 0.0040*40.5^2 = 6.56 N, while a 1.20 kg mass gives 11.76 N (which would mean f1 = 18.1 Hz), so the situation and solution contradict each other. [Second pass kept it: Python gives v = 2*1.50*13.5 = 40.5 m/s and F_T = 0.0040*40.5^2 = 6.56 N, while 1.20 kg*9.8 = 11.76 N would need f1 = 18.07 Hz, so the stated 11.8 N contradicts the measured frequencies.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.2: Determine string tension from measured standing wave frequencies / block 3",
+   "lesson_text": "or $$F_T = 0.0040\\ \\text{kg/m} \\times (57.15\\ \\text{m/s})^2 = 13.1\\ \\text{N}$$ (if using all three frequencies and averaging, accept 11.8 N as rounded)",
+   "source_text": "not about the source",
+   "reason": "Averaging the three frequencies cannot give 57.15 m/s (that is the source's other example), 0.0040*57.15^2 = 13.06 N (Python), and 13.1 N does not round to 11.8 N, so the marking guide is wrong. [Second pass kept it: Averaging 13.5/27.0/40.5 Hz still gives f1 = 13.5 Hz and v = 40.5 m/s; 57.15 m/s comes from the source's other example, 0.0040*57.15^2 = 13.06 N (Python), and 13.1 N cannot be 'rounded' to 11.8 N.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Reconstruct a wave function from two displacement snapshots / block 2",
+   "lesson_text": "At time t = 0.00 s, the displacement graph y vs. x shows a crest at x = 0.40 m. ... The wave function is y(x, t) = 0.15 m sin(6.28 m⁻¹ x - 1.57 s⁻¹ t).",
+   "source_text": "not about the source",
+   "reason": "Recomputed in Python: this function with no phase puts the t = 0 crest at x = (π/2)/6.28 = 0.25 m, not 0.40 m, so the given solution omits the needed initial phase. [Second pass kept it: Python gives the t = 0 crest of 0.15 sin(6.28x) at x = (pi/2)/6.28 = 0.25 m, not 0.40 m, so the given wave function lacks the initial phase needed to match the situation.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.3: Derive resonance conditions from vibrating structure examples / block 3",
+   "lesson_text": "Engineers find that the building's height matches the wavelength of the seismic waves that caused the shaking.",
+   "source_text": "The building height matches the condition for setting up a standing wave for that particular height.",
+   "reason": "The source says the height matches a standing-wave condition, not that it equals the seismic wavelength. [Second pass kept it: The source (line 1603) says the building height matches the condition for setting up a standing wave, not that it equals the seismic wavelength, and the lesson's own quiz explanation uses the standing-wave condition.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Concept 6: Wave reflection, superposition, and interference / block 3",
+   "lesson_text": "typically with amplitudes small compared to their wavelengths so the medium's restoring force stays linear",
+   "source_text": "Waves that obey the superposition principle are linear waves; waves that do not obey the superposition principle are said to be nonlinear waves.",
+   "reason": "The small-amplitude condition for linear waves is not in the source."
+  },
+  {
+   "check": "off_source_content",
+   "location": "Exercise 7.3: Derive resonance conditions from vibrating structure examples / block 5",
+   "lesson_text": "The vibration stops when the wind changes direction, even though the wind speed stays about the same.",
+   "source_text": "not in source",
+   "reason": "Wind-driven roof resonance and its dependence on wind direction are not in the source, and the question's key rests on this unsupported claim."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 2.2: Reconstruct a wave function from two displacement snapshots / block 3",
+   "lesson_text": "After identifying the amplitude, wavelength, and wave speed, what step comes next in reconstructing the wave function?",
+   "source_text": "not about the source",
+   "reason": "'Measure the period' is also a valid next step, and the lesson's own marking guide finds the period (4.0 s) before computing ω, so two options are correct. [Second pass kept it: The lesson's own marking guide gets omega from the period (T = lambda/v = 1.0/0.25 = 4.0 s by Python), so finding the period is also a valid next step and the question has two defensible answers.]"
+  },
+  {
+   "check": "x3",
+   "location": "Concept 4: Wave speed in strings and fluids / block 1",
+   "lesson_text": "Applying Newton's second law to this mass element and matching the result to the linear wave equation shows that $$\\frac{1}{v^2} = \\frac{\\mu}{F_T}$$.",
+   "source_text": "not about the source",
+   "reason": "The key result is stated in one sentence with no derivation steps a student could follow."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 3: Medium velocity, acceleration, and wave equation / block 3",
+   "lesson_text": "Rearranging this ratio produces the **linear wave equation**.",
+   "source_text": "not about the source",
+   "reason": "The linear wave equation, slope and curvature are never used in any exercise; Exercise 3.2 only restates it."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 6: Wave reflection, superposition, and interference / block 1",
+   "lesson_text": "A boundary can also occur where two media with different **linear mass densities** meet",
+   "source_text": "not about the source",
+   "reason": "Reflection and transmission between media of different density is taught but never practiced; Exercise 6.1 covers only a fixed end."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Medium velocity, acceleration, and wave equation / block 1",
+   "lesson_text": "The magnitude of the maximum transverse acceleration of the medium is $$|a_{y\\text{max}}| = A\\omega^2$$.",
+   "source_text": "not about the source",
+   "reason": "Transverse acceleration a_y is never asked about in any exercise."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.1: Decode parameters and direction in a wave function / block 3",
+   "lesson_text": "In the equation $$y(x, t) = A \\sin(kx - \\omega t + \\phi)$$, what does the symbol $$A$$ represent?",
+   "source_text": "not about the source",
+   "reason": "All six questions can be answered by copying the symbol list in the equation block just above them."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.1: Explain how amplitude and frequency affect wave power / block 3",
+   "lesson_text": "In the equation above, what does $$P_{\\text{ave}}$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The five questions repeat the variable definitions given in the equation block right above them."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from motion examples / block 2",
+   "lesson_text": "In the rope scenario above, the rope moves up and down while the wave travels horizontally.",
+   "source_text": "not about the source",
+   "reason": "The question gives the answer away, and the 'randomly' and 'circular' options are not plausible."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from motion examples / block 4",
+   "lesson_text": "the air molecules move back and forth in the same direction as the sound.",
+   "source_text": "not about the source",
+   "reason": "The question says the answer ('same direction') before asking for the relationship."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.1",
+   "lesson_text": "Distinguish transverse and longitudinal waves from motion examples",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Calculate wave speed from wavelength, period, and frequency",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.1",
+   "lesson_text": "Decode parameters and direction in a wave function",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Reconstruct a wave function from two displacement snapshots",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Find mistakes in calculating maximum medium particle velocity",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Contrast constant wave speed with oscillating particle motion",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Predict string wave speed changes when tension quadruples",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Compute wave speeds in taut strings and fluids",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Explain how amplitude and frequency affect wave power",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Predict pulse reflection at fixed and free boundaries",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 7.1",
+   "lesson_text": "Identify nodes, antinodes, and harmonics in vibrating strings",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 7.2",
+   "lesson_text": "Determine string tension from measured standing wave frequencies",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and characteristics of traveling waves / block 1",
+   "summary": "String and pond (transverse), sound (longitudinal), seismic P/S waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and characteristics of traveling waves / block 2",
+   "summary": "Cards: water waves, visible light, matter waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and characteristics of traveling waves / block 3",
+   "summary": "30.00 m string, 2.00 Hz, 6.00 s worked example",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Modeling sinusoidal waves with wave functions / block 4",
+   "summary": "y = 0.2 sin(6.28x - 1.57t) string wave and snapshots",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave speed in strings and fluids / block 1",
+   "summary": "2.00 m string of 0.06 kg linear density",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave speed in strings and fluids / block 3",
+   "summary": "High E and low E guitar strings at 56.40 N",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave speed in strings and fluids / block 3",
+   "summary": "Speed of sound in air 343 m/s at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Energy, power, and intensity of waves / block 1",
+   "summary": "Seagull lifted by a water wave; erosion, earthquakes, ultrasound",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Energy, power, and intensity of waves / block 3",
+   "summary": "2.00 m, 70.00 g string on a 60 Hz vibrator, power 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Energy, power, and intensity of waves / block 3",
+   "summary": "Speaker spherical waves, pebble circular ripples",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Wave reflection, superposition, and interference / block 3",
+   "summary": "Stereo speakers and wall reflections for partial interference",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 1",
+   "summary": "Refrigerator milk glass and box fan milk bowl",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 3",
+   "summary": "Metallic rod supported a quarter length from each end",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 4",
+   "summary": "2.00 m string, 2.00 kg hanging mass, first three modes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 5",
+   "summary": "Instruments, car part resonance, building heights, large-span roofs",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from motion examples / block 1",
+   "summary": "Student shaking a rope on the floor",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from motion examples / block 3",
+   "summary": "Hand clap heard across a room",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Contrast constant wave speed with oscillating particle motion / block 2",
+   "summary": "Flicked rope (card 1)",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Contrast constant wave speed with oscillating particle motion / block 2",
+   "summary": "Loudspeaker sound and pebble pond ripples (cards 2-3)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1: Identify nodes, antinodes, and harmonics in vibrating strings / block 2",
+   "summary": "Guitar string fundamental mode",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1: Identify nodes, antinodes, and harmonics in vibrating strings / block 2",
+   "summary": "Jump rope in the second harmonic",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 7.1: Identify nodes, antinodes, and harmonics in vibrating strings / block 2",
+   "summary": "Suspension bridge resonating in an earthquake",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 7.3: Derive resonance conditions from vibrating structure examples / block 1",
+   "summary": "Plucked guitar string pattern",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.3: Derive resonance conditions from vibrating structure examples / block 3",
+   "summary": "Building of a certain height shaking in an earthquake",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.3: Derive resonance conditions from vibrating structure examples / block 5",
+   "summary": "Gymnasium roof vibrating in a storm, stops when wind changes direction",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
