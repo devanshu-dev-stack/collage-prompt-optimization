@@ -11,6 +11,12 @@ shared draft pull request, and carries the results back.
 - **Page:** https://claude.ai/artifact/ChCNUJdV5WYRCZVVJK5mZy (its data is read and written with the ArtifactData tool)
 - **Runs:** this repo's "Run experiment" workflow, started by a "Prompt try:" issue.
   Results land in `runs/<issue>/summary.json` on the `results` branch.
+- **Test material:** each shared test case's source files are in this repo, in `test-set/<case>/`
+  next to its `case.yaml` (and `assessment.yaml`): the PDFs, plus a `.pdf.txt` text copy of each.
+  Today's comparison with Current dev uses `ap50a-m9-circular` (Module 9, `Chapter 11.pdf`),
+  `ap50a-m12-waves` (Module 12, `module_12_waves.pdf`) and `dbd-week1` (Design by Doing week 1,
+  three PDFs); assessments use the first two. A person's own material (`test-set/own-*`) is never
+  in the repo; it is built from the page as "Own material" says.
 
 ### Prompt versions
 
@@ -231,13 +237,12 @@ an assessment try follows "Assessments" where it differs.
    `{judged_at, baselines: {dev, start}, cases: <its cases>}` to the try's `judge` field with
    `update`, then `status: done`, and save each lesson to the store ("Stored lessons"). If an answer fails the check, run that lesson's judge once
    more; if it fails again, leave that lesson out and say so in `statusNote`.
-   **Where runs happen.** Test cases whose source files are not in the repo (their PDFs are
-   kept out by `.gitignore`) cannot run in GitHub Actions; today that is every test case.
-   Run the try in this session instead of opening an issue: two lessons at the same time,
+   **Where runs happen.** The shared test cases' source files are in the repo ("Test material"
+   under "Where things are"). Run the try in this session instead of opening an issue: two lessons at the same time,
    `python -m runner --target pr-<the version's pull request> --run-name try-1 --case <case folder>` and
    the same with `--run-name try-2`. If one stops because the test site dropped the
    connection, make it again on its own. Judge with `--case-dir <case folder>` as above. If
-   the source files are missing here, ask Devanshu for them. A try with `material` runs only on
+   a case's source files are missing here, pull this branch; if they are still missing, ask Devanshu. A try with `material` runs only on
    its own case, and is compared as "Own material" says.
 2. **Start the run for a deployed try.** For the try with `status: committed`, read its
    version's pull request (#2095 for Live prompts, #2361 for `pr2325`).
