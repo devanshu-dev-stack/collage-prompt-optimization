@@ -6,6 +6,18 @@ out, so a new try never waits long; when the lab is idle, the check every 6 hour
 The Prompt Lab page cannot reach CollageAI, so Claude carries each try from the page to the
 shared draft pull request, and carries the results back.
 
+## Who runs the graders
+
+Every grader runs through the Anthropic API with the team key, never as an agent or helper
+inside a Claude chat: a helper bills the person's own Claude usage. Wherever this file says
+"judge agent", "second-grader agent" or "one judge agent each", run
+`python grader/api_judge.py <judge|second|assess> --prompt <prompt.md> --out <answer.json>`
+(lesson and summative judges add `--images <the prompt's image folder>`) with this repo's
+requirements installed. It reads the key from the `PROMPT_LAB_TEAM_ANTHROPIC_KEY` environment
+variable. If that variable is missing, stop and ask the person to add it to their environment;
+never paste the key into a file, a commit, a command or a chat. It uses the same model and
+rules as before (numbers re-computed in code, only the source text files the prompt names).
+
 ## Where things are
 
 - **Page:** https://claude.ai/artifact/ChCNUJdV5WYRCZVVJK5mZy (its data is read and written with the ArtifactData tool)
@@ -183,10 +195,11 @@ gets its own change log entry under its author's name. Grading follows GRADER_R5
    `try-<case>-1`. Lessons with fewer than 3 exercises per concept mean the site is on the wrong
    commit: stop and check the deploy.
 2. **Grade each lesson.** `python -m runner.judge prompt --checks grader/checks-r5-prompt.json`
-   builds the judge's prompt. One judge agent per lesson, on the session's own model, with the
-   brief in `grader/BRIEF-judge.md` (replace NAME and WORKDIR). Then
-   `python -m runner.grader_r5 verify-prompt lesson`; when it reports critical findings, one
-   second-grader agent with `grader/BRIEF-second.md`. Then
+   builds the judge's prompt. Grade it with `python grader/api_judge.py judge --prompt <prompt.md>
+   --out <NAME-answer.json> --images <NAME-prompt-images>` ("Who runs the graders"). Then
+   `python -m runner.grader_r5 verify-prompt lesson`; when it reports critical findings,
+   `python grader/api_judge.py second --prompt <NAME-verify-prompt.md> --out <NAME-verify-answer.json>`.
+   Then
    `python -m runner.grader_r5 finalize-lesson --checks grader/checks-r5.json`.
    Save each lesson to the store ("Stored lessons") with its `-final.json` as the judgement and
    `--used-by changelog/try-<try id>`, then commit and push the store.
@@ -393,6 +406,7 @@ an assessment try follows "Assessments" where it differs.
 
 ## Never
 
+- Run a grader as an agent or helper inside a Claude chat, or put the team key in any file, commit or command.
 - Merge, close or force-push #2095, #2099, #2100 or #2361, or push to `dev`.
 - Commit to #2325's own branch (`staging/feature/wizard-quality`).
 - Commit to `experiment/prompt-lab-2097-base`.
