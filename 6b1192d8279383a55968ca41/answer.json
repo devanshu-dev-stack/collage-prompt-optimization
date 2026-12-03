@@ -1,0 +1,492 @@
+{
+ "problems": [
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Whole lesson (start)",
+   "lesson_text": "Evaluating whether an educational practice or technological tool genuinely supports human development requires separating empirically grounded cognitive science from persistent neuromyths.",
+   "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+   "reason": "The lesson opens straight into neuromyths; there is no opening prediction prompt for learners to revisit later."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Whole lesson",
+   "lesson_text": "not in lesson",
+   "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+   "reason": "There is no welcome section explaining the course, the 12 weeks and the capstone."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Whole lesson",
+   "lesson_text": "not in lesson",
+   "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero). What do learners think they know about AI and human development, and what puzzles them? Link: https://pz.harvard.edu/sites/default/files/2026-05/Think,%20Puzzle,%20Explore.pdf",
+   "reason": "The Think, Puzzle, Explore routine and its link are left out."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 1.2: Derive neural pruning principles from lifespan cases / block 1",
+   "lesson_text": "A preschool child, Baby Milo, is exposed to a rich variety of spoken language daily from caregivers and peers.",
+   "source_text": "Baby Milo and relationships",
+   "reason": "The requested 'Baby Milo and relationships' section is replaced by a single made-up language-pruning exercise that is not about relationships."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Whole lesson",
+   "lesson_text": "Note that the course outline names these components without listing or defining the individual domains, stages, questions, or practices; in your mapping work, you will pair this structure with the empirical mechanisms established in *Tri-System Theory* (Shaw & Nave, 2026) and *How People Learn II*",
+   "source_text": "The docx file is the main lesson structure - include content about Baby Milo and relevancy to the slides as the architecture, with the other two sources being supplemental (informing \"did you know\" callouts and extra gaps in the lesson).",
+   "reason": "The lesson is built mainly on the two supplemental sources (How People Learn II and Shaw & Nave) instead of the named main structure."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concepts 5-7",
+   "lesson_text": "Concept 5: Evidence-based strategies, motivation, and asset pedagogies; Concept 6: Formative assessment, learning progressions, and design; Concept 7: Learning technology affordances and universal design",
+   "source_text": "What AI does to thinking\nThe framework: keep the loop human, 14 domains, 8 stages, the map",
+   "reason": "Three long concepts not in the requested structure are inserted between 'What AI does to thinking' and 'The framework', breaking the required order."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 8: Mapping AI tools for human agency / block 1",
+   "lesson_text": "the principle that **no tool has a fixed spot**, **the six questions**, and **the six practices** (previewed for later weeks)",
+   "source_text": "The six practices, as a preview",
+   "reason": "The six practices are only named, never previewed, and the six questions are never given."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Whole lesson (end)",
+   "lesson_text": "not in lesson",
+   "source_text": "Knowledge check covering this week's ideas",
+   "reason": "There is no end-of-week knowledge check covering the week's ideas."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 8: Mapping AI tools for human agency / block 4",
+   "lesson_text": "Evaluate a short case against the science of learning and development. Diagnose whether the implementation fosters cognitive offloading or induces cognitive surrender by age and stage, then formulate an actionable recommendation to adopt, adapt (with specific human-in-the-loop redesigns), or reject.",
+   "source_text": "Closing judgment: adopt, adapt, or reject for a short case",
+   "reason": "The closing judgment is only described on a card; no short case is given and no activity asks for the adopt/adapt/reject decision."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Derive neural pruning principles from lifespan cases / block 3",
+   "lesson_text": "Neuroimaging reveals that the sensory cortex area corresponding to those fingers becomes larger and more responsive, while unused areas shrink. This tuning enables the violinist to perform with precision, but makes it harder to learn new finger movements unrelated to violin playing.",
+   "source_text": "brain activity in the sensory cortex of violinists as their fingers were lightly ... (greater sensory cortex representation for the left-hand fingers; nothing on shrinking areas or harder learning of other movements)",
+   "reason": "The claims that unused areas shrink and that violinists find unrelated finger movements harder to learn are not in the source or established research, yet the answer key and explanation rely on them. [Second pass kept it: No numbers to compute; the source (How People Learn II, Elbert et al. 1995) only reports greater sensory-cortex activity for violinists' left-hand fingers, and neither it nor established research says neuroimaging shows unused areas shrinking or that violinists find unrelated finger movements harder to learn, yet the lesson presents these as findings and builds the answer key, explanation and grading criteria on them.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Exercise 2.1: Predict causal reasoning across cultural contexts / block 2",
+   "lesson_text": "Tongan children have frequent exposure to ocean environments, German and Chinese children have more schooling in physics concepts.",
+   "source_text": "Beller and colleagues (2009) asked German, Chinese, and Tongan participants ... This is an area of research that has barely been explored",
+   "reason": "The source studied participants (not children) and gives no ocean-exposure or physics-schooling explanation; these causes are invented and the grading rewards them."
+  },
+  {
+   "check": "off_source_content",
+   "location": "Exercise 1.1: Critique flawed claims about dominant learning styles / block 4",
+   "lesson_text": "Note that multimodal instruction benefits all learners and that restricting modes is not supported by research.",
+   "source_text": "learning styles do not exist as described by the concept's proponents",
+   "reason": "The source only debunks learning styles; the blanket claim that multimodal instruction benefits all learners is not in it."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 4: Cognitive surrender, offloading, and decision moderators / block 2",
+   "lesson_text": "baseline Brain-Only 45.8%, AI-Accurate 71.0%, AI-Faulty 31.5%; ... Study 3 per-item confidence 82.2% AI-Assisted vs. 77.5% Brain-Only) -> Wait: keep cell text concise!",
+   "source_text": "not about the source",
+   "reason": "The table is broken: one header cell holds a long dump of numbers plus a leftover generation note, and there are no data rows, so students cannot read the key findings."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 4: Cognitive surrender, offloading, and decision moderators / block 2",
+   "lesson_text": "Accuracy: Brain-Only vs. AI-Accurate vs. AI-Faulty",
+   "source_text": "Figure 7. Incentives and feedback reduce cognitive surrender to faulty System 3",
+   "reason": "Shaw and Nave's accuracy and override charts, central to the concept, are not shown as graphs (only crammed into a broken table cell)."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 3: Tri-system cognition and artificial reasoning / block 5",
+   "lesson_text": "Cognitive Pathways -> Cognitive Offloading; Cognitive Surrender; Autopilot Bypass; Recursive Hybrid Routes",
+   "source_text": "not about the source",
+   "reason": "The mind map uses cognitive offloading, surrender, autopilot and hybrid routes before Concept 4 defines them."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 3.1: Evaluate System 3 affordances across reasoning tasks / block 2",
+   "lesson_text": "What term describes the process by which humans delegate cognitive operations to external algorithmic systems, as defined in Tri-System Theory?",
+   "source_text": "not about the source",
+   "reason": "The answer 'Cognitive offloading' is only defined in Concept 4, after this exercise."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 3.2: Reconstruct hybrid reasoning routes from case outcomes / block 2",
+   "lesson_text": "The district concludes that the AI tutor supports structured skill acquisition (grammar, structure) but risks cognitive surrender in open-ended tasks",
+   "source_text": "not about the source",
+   "reason": "The exercise relies on cognitive surrender, which is not taught until Concept 4."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 3.1: Evaluate System 3 affordances across reasoning tasks / block 2",
+   "lesson_text": "questions[3].correctAnswer: Cognitive offloading",
+   "source_text": "Whereas cognitive offloading is a strategic delegation of deliberation, using a tool to aid one's own reasoning, cognitive surrender is an uncritical abdication of reasoning itself.",
+   "reason": "Defining offloading as any delegation to AI drops the 'strategic, System 2 stays active' part and blurs the offloading/surrender distinction the lesson is built on."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 4.2: Diagnose cognitive surrender in flawed decision cases / block 4",
+   "lesson_text": "Step 2: Incorrectly claims high trust always raises accuracy; correct: High trust can increase surrender to faulty AI ... Step 4: ... correct: Lack of feedback sustains surrender by preventing error detection and correction.",
+   "source_text": "Individual differences revealed that higher Trust in AI increased cognitive surrender over cognitive offloading",
+   "reason": "The effect of trust and of feedback on surrender is never explained in readable lesson text (the findings table is broken), so students are graded on ideas they were not taught."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 8: Mapping AI tools for human agency / block 1",
+   "lesson_text": "- **Cognitive Offloading:** System 2 remains active and strategically delegates discrete sub-tasks to System 3 ... - **Autopilot:** ... - **Recursive or Hybrid Routes:**",
+   "source_text": "not about the source",
+   "reason": "Offloading, surrender, autopilot and hybrid routes and the System 1/2/3 setup are fully explained again after Concept 4 already did so."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 7: Learning technology affordances and universal design / block 1",
+   "lesson_text": "natural-language dialogue in AutoTutor yields its strongest gains for underachieving college students on deeper inferential reasoning, and is less suitable for high-achieving autonomous learners or perceptual, motor, and memory-based tasks.",
+   "source_text": "not about the source",
+   "reason": "The same fit limits of AutoTutor were already explained in Concept 3 block 4."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 1: Neurobiological foundations of lifespan learning / block 3",
+   "lesson_text": "Memory is not a unitary capacity, nor does it store static replicas of experience.",
+   "source_text": "not about the source",
+   "reason": "Reconstructive memory versus stored copies was already explained in block 1 ('Mental File Cabinet')."
+  },
+  {
+   "check": "x7",
+   "location": "Concept 2: Sociocultural contexts, knowledge integration, and reasoning",
+   "lesson_text": "Culture as a Dynamic System ... Physical Influences on Brain Development and Learning ... Cross-Episode Knowledge Integration ... Expertise ... Inferential Reasoning Across Childhood and Adulthood",
+   "source_text": "not about the source",
+   "reason": "One concept page mixes culture, nutrition and toxins, memory integration, expertise, bias and reasoning with no clear thread."
+  },
+  {
+   "check": "x7",
+   "location": "Concept 5: Evidence-based strategies, motivation, and asset pedagogies",
+   "lesson_text": "Strategies for Knowledge Retention ... Mindsets, Achievement Goals ... Social Identity and Stereotype Threat ... Asset-Based Pedagogies",
+   "source_text": "not about the source",
+   "reason": "Study strategies, motivation theories, stereotype threat and asset pedagogies are packed into one page with little connection."
+  },
+  {
+   "check": "x8",
+   "location": "Concept 6: Formative assessment, learning progressions, and design / block 1",
+   "lesson_text": "**Mathematics**: Proficiency comprises five interwoven, interdependent strands ... **History**: Historical reasoning treats the past as an evidentiary, interpretive enterprise.",
+   "source_text": "not about the source",
+   "reason": "Disciplinary epistemologies, assessment purposes and evidence-centered design get far more space than the week's core ideas (the framework, the map, the six questions), which are barely taught."
+  },
+  {
+   "check": "x8",
+   "location": "Concept 7: Learning technology affordances and universal design / block 5",
+   "lesson_text": "In a 2014 U.S. survey, 68 percent of adults owned smartphones, but ownership varied sharply by education (over 80 percent with a bachelor's degree versus 41 percent without high school completion) and geography (72 percent urban versus 52 percent rural)",
+   "source_text": "Smartphones, the most widely used computing devices in 2014, were owned by 68 percent of adults.",
+   "reason": "Detailed survey statistics get as much attention as the foundational ideas of judging fit and keeping the loop human."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 5: Evidence-based strategies, motivation, and asset pedagogies / block 3",
+   "lesson_text": "Learners' implicit theories of intelligence—their **mindset** (Dweck, 1999)—shape the goals they pursue",
+   "source_text": "not about the source",
+   "reason": "Motivation (mindsets, self-efficacy, self-determination, stereotype threat) is taught at length, but no exercise practices it."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 1: Neurobiological foundations of lifespan learning / block 3",
+   "lesson_text": "## Orchestrating Learning: Executive Function and Self-Regulation",
+   "source_text": "not about the source",
+   "reason": "Executive function, self-regulation, memory systems and age-related memory change are never practiced in any exercise."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Sociocultural contexts, knowledge integration, and reasoning / block 5",
+   "lesson_text": "### Divergent Lifespan Trajectories",
+   "source_text": "not about the source",
+   "reason": "Expertise, bias and the lifespan trajectory of inferential reasoning are not practiced."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 8: Mapping AI tools for human agency / block 4",
+   "lesson_text": "name the developmental domains it touches, answer the six questions, and mark where the learner is today versus where the tool moves them.",
+   "source_text": "not about the source",
+   "reason": "The activity asks learners to use the 14 domains, the six questions and the map, none of which the lesson ever defines."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 7.1: Evaluate educational apps using multimedia learning principles / block 2",
+   "lesson_text": "A university museum offers both audio and written exhibit descriptions. Which Universal Design principle does this illustrate?",
+   "source_text": "not about the source",
+   "reason": "This copies the exact example from the Universal Design table, so it tests recall rather than application."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.1: Predict causal reasoning across cultural contexts / block 2",
+   "lesson_text": "Predict how each cultural group is likely to explain the cause of floating for wood and oil.",
+   "source_text": "not about the source",
+   "reason": "Concept 2 block 4 already gives the result for each group, so the 'prediction' is recall."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 8.2: Redesign an AI workflow for human agency / block 2",
+   "lesson_text": "questions[2].options[2]: Increased patient autonomy",
+   "source_text": "not about the source",
+   "reason": "This option about patients is unrelated to the interns' skills, so no one who studied would pick it."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.2: Apply cross-episode memory integration to classroom scenarios / block 3",
+   "lesson_text": "questions[1].options[4]: Cross-episode integration",
+   "source_text": "not about the source",
+   "reason": "The exercise title and concept text name cross-episode integration, so the answer is given away."
+  },
+  {
+   "check": "x19",
+   "location": "Exercise 2.1: Predict causal reasoning across cultural contexts / block 1",
+   "lesson_text": "You are given a half-completed process. Predict what happens next and justify your reasoning.",
+   "source_text": "not about the source",
+   "reason": "The generic line does not say which idea the task tests and wrongly calls a cultural study a 'process'."
+  },
+  {
+   "check": "x19",
+   "location": "Exercise 4.1: Predict judgment accuracy under faulty AI advice / block 1",
+   "lesson_text": "You are given a half-completed process. Predict what happens next and justify your reasoning.",
+   "source_text": "not about the source",
+   "reason": "The block gives a generic template line instead of saying it tests the surrender/offloading distinction and its moderators."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Neurobiological foundations of lifespan learning / block 1",
+   "summary": "Learning styles myth and mental file cabinet metaphor",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Neurobiological foundations of lifespan learning / block 2",
+   "summary": "Vision critical period, Braille/visual cortex reuse, violinists, medical students, jugglers",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Neurobiological foundations of lifespan learning / block 3",
+   "summary": "Flashbulb memories, word lists, homebuyer vs burglar recall",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Critique flawed claims about dominant learning styles / block 2",
+   "summary": "Consultant judging a learning-styles school program",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Derive neural pruning principles from lifespan cases / block 1",
+   "summary": "Baby Milo loses unused speech sounds",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Derive neural pruning principles from lifespan cases / block 3",
+   "summary": "Adult violinist with invented shrinking areas and harder new movements",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 2: Sociocultural contexts, knowledge integration, and reasoning / block 1",
+   "summary": "Oksapmin counting, Muller-Lyer, Vanuatu imitation, Mayan observation, Romanian institutions",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sociocultural contexts, knowledge integration, and reasoning / block 3",
+   "summary": "Mauna Loa study, abacus masters, radiologists, baseball recall, hoofbeats, Kahan climate polarization",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sociocultural contexts, knowledge integration, and reasoning / block 4",
+   "summary": "Morris and Peng fish; Beller buoyancy study",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sociocultural contexts, knowledge integration, and reasoning / block 5",
+   "summary": "Architect adapting glass wall; medical experts reconstructing facts",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Predict causal reasoning across cultural contexts / block 2",
+   "summary": "Tongan, German, Chinese floating judgments (recast as children)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Apply cross-episode memory integration to classroom scenarios / block 2",
+   "summary": "Volcano and Hawaii lessons give Mauna Loa inference",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Apply cross-episode memory integration to classroom scenarios / block 2",
+   "summary": "Fractions plus recipes to adjust quantities",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Apply cross-episode memory integration to classroom scenarios / block 2",
+   "summary": "Industrial Revolution novel plus history lesson",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 3: Tri-system cognition and artificial reasoning / block 1",
+   "summary": "AI-assisted colonoscopy deskilling",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Tri-system cognition and artificial reasoning / block 4",
+   "summary": "Lifespan cards: relationships, intelligent tutors, professional judgment, older adults' digital aids",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Evaluate System 3 affordances across reasoning tasks / block 2",
+   "summary": "Hospital triage AI leads to clinician deskilling",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.1: Evaluate System 3 affordances across reasoning tasks / block 2",
+   "summary": "70-year-old uses AI scheduling assistant",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Reconstruct hybrid reasoning routes from case outcomes / block 2",
+   "summary": "District AI writing tutor lowers originality",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Cognitive surrender, offloading, and decision moderators / block 1",
+   "summary": "Calculator or GPS as offloading",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Predict judgment accuracy under faulty AI advice / block 2",
+   "summary": "Graduate students with accurate/faulty AI, 45% baseline",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.2: Diagnose cognitive surrender in flawed decision cases / block 2",
+   "summary": "Resident physician accepts faulty AI rare-disease diagnosis",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Evidence-based strategies, motivation, and asset pedagogies / block 1",
+   "summary": "Carvalho and Goldstone categories, Ionas chemistry, laptop notes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Evidence-based strategies, motivation, and asset pedagogies / block 4",
+   "summary": "Cultural modeling rap lyrics, funds of knowledge, third spaces, Digital Youth Divas",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Apply retrieval and spacing to curriculum designs / block 2",
+   "summary": "Elementary science spaced quiz app",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.1: Apply retrieval and spacing to curriculum designs / block 2",
+   "summary": "Professor's weekly cumulative quizzes",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.1: Apply retrieval and spacing to curriculum designs / block 2",
+   "summary": "AI history-essay assistant prompting recall first",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Derive asset-based pedagogy principles from classroom vignettes / block 1",
+   "summary": "Song lyrics to analyze poetic devices",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Derive asset-based pedagogy principles from classroom vignettes / block 3",
+   "summary": "Family practical skills in science class",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Formative assessment, learning progressions, and design / block 3",
+   "summary": "Earth in the solar system construct map and diagnostic item",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Reconstruct evidence-centered design from diagnostic assessment items / block 2",
+   "summary": "Why it gets dark at night item piloted with 200 students",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Correct misaligned feedback in formative assessment plans / block 2",
+   "summary": "District review of Earth-Sun formative assessment plan",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Learning technology affordances and universal design / block 1",
+   "summary": "FaCT system, classroom wikis, AutoTutor, serious games, trialogues",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Learning technology affordances and universal design / block 5",
+   "summary": "Smartphone survey, school bandwidth, 132-school software trial, SimCalc",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1: Evaluate educational apps using multimedia learning principles / block 2",
+   "summary": "Math app with topic choice; app with redundant on-screen text; museum audio/text",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.2: Apply Universal Design principles to technology barriers / block 2",
+   "summary": "Career portal, museum, error-tolerant software",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 8.1: Trace agency shifts across mapped AI implementations / block 2",
+   "summary": "12-year-olds rely on AI math feedback tool",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 8.2: Redesign an AI workflow for human agency / block 2",
+   "summary": "Hospital interns follow AI treatment plans",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 8.2: Redesign an AI workflow for human agency / block 2",
+   "summary": "High school AI writing assistant; university AI grading tool; math tutoring platform",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.3: Spot errors in converting polar angles to coordinates / block 4",
+   "lesson_text": "Step 2: Converts 210° to radians but rounds incorrectly; correct value is $$\\theta = 210^\\circ \\times \\frac{\\pi}{180} = 3.665$$ rad.",
+   "source_text": "not in source",
+   "reason": "Python gives 210*pi/180 = 3.6652, so the flawed solution's 3.67 rad is a correct rounding and the marking guide wrongly calls it an error (Step 4's 4.0 x 3.67 = 14.68 -> 14.7 m is also correct). [Second pass kept it: Python gives 210*pi/180 = 3.6652, which rounds to 3.67, so the flawed solution's Step 2 is a correct rounding and the marking guide wrongly grades it as a planted error.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.3: Reconstruct leaning angle calculations from force balance / block 2",
+   "lesson_text": "The required lean angle is $$\\theta = 29.9^\\circ$$ (rounded to one decimal place).",
+   "source_text": "not in source",
+   "reason": "Python gives tan(theta) = 8.0^2/(9.8*12) = 0.544 and atan(0.544) = 28.6 degrees, not 29.9 degrees, so the given solution and the marking guide in block 3 are wrong. [Second pass kept it: Python gives tan(theta) = 64/(9.8*12) = 0.5442 and atan(0.5442) = 28.56 degrees, so the stated 29.9 degrees in the solution and marking guide is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.3: Reconstruct leaning angle calculations from force balance / block 3",
+   "lesson_text": "contact force from the road at angle $$\\theta$$ above the horizontal",
+   "source_text": "This gives an angle u = tan−1(0.57) = 0.52 rad, or about 30°",
+   "reason": "The situation and the lesson define theta as the lean from the vertical (F cos theta = mg), so the marking guide's 'above the horizontal' contradicts its own equations. [Second pass kept it: The situation and the guide's own equations (F cos theta = mg, F sin theta = mv^2/r) define theta from the vertical, as the source does for the rollerblader, so calling it 'above the horizontal' contradicts them.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.3: Calculate post-collision velocities using angular momentum / block 2",
+   "lesson_text": "The rod's angular momentum is $$I\\omega_\\vartheta$$, with $$I = m\\ell^2/4 = 0.18\\ \\text{kg}\\cdot\\text{m}^2$$.",
+   "source_text": "not in source",
+   "reason": "The question says the rod has negligible mass, so its rotational inertia is about zero; the key uses the puck's mass (0.5*1.2^2/4 = 0.18, checked in Python) to get 4.33 rad/s, which contradicts the problem. [Second pass kept it: Python reproduces 0.5*1.2^2/4 = 0.18 and omega = (0.60+0.18)/0.18 = 4.33, but the question says the rod has negligible mass, so its rotational inertia is about zero and the key wrongly uses the puck's mass for the rod.]"
+  },
+  {
+   "check": "x1",
+   "location": "Exercise 6.3: Calculate post-collision velocities using angular momentum / block 2",
+   "lesson_text": "With no external torques, angular momentum is conserved",
+   "source_text": "not about the source",
+   "reason": "Torque is never introduced in the lesson (or this chapter), which speaks only of tangential forces."
+  },
+  {
+   "check": "x1",
+   "location": "Exercise 5.1: Reconstruct integration steps for a uniform rod / block 3",
+   "lesson_text": "what does setting $$b = m/\\ell$$ accomplish for this rod?",
+   "source_text": "not about the source",
+   "reason": "The symbol b is never defined; the lesson uses lambda for inertia per unit length."
+  },
+  {
+   "check": "x1",
+   "location": "Exercise 4.2: Compare particle rotational inertia and kinetic energy / block 2",
+   "lesson_text": "$$I$$ is the rotational inertia (also called the moment of inertia) ... $$\\omega$$ (the Greek letter omega) is the rotational speed, measured in radians per second (rad/s).",
+   "source_text": "Note that the units of rotational velocity and rotational speed are s-1 (inverse second).",
+   "reason": "New terms and units (moment of inertia, rad/s) appear without introduction and clash with the s⁻¹ unit the lesson taught."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 4",
+   "lesson_text": "What explains why the skater spins faster with her arms pulled in?",
+   "source_text": "not about the source",
+   "reason": "Explaining the faster spin needs conservation of angular momentum, which is only taught in Concept 6; lower rotational inertia alone does not make something spin faster."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Angular momentum and its conservation / block 4",
+   "lesson_text": "Solving both equations together gives the dumbbell's final rotational velocity $$\\omega_{\\vartheta,f} = +\\frac{4v_i}{3\\ell}$$",
+   "source_text": "Solving Eq. 3 for vx,f , substituting the result into Eq. 2, and using the quadratic equation to solve for the rotational velocity",
+   "reason": "The energy equation is never written and the solving steps are skipped, so students cannot follow how the result is reached."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Angular momentum and its conservation / block 5",
+   "lesson_text": "cards[3].altText: Revolving door pushed near its outer edge",
+   "source_text": "not about the source",
+   "reason": "The image shows an air-hockey table and mallet, not a revolving door or a pivoted rod, so it does not show impact distance from an axis."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Angular momentum and its conservation / block 5",
+   "lesson_text": "Even straight-line motion carries angular momentum about an off-line axis.",
+   "source_text": "not about the source",
+   "reason": "The billiard photo shows no axis, line of action or lever arm, so it does not help with the idea it illustrates."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.1: Find lever arms for straight-line moving particles / block 3",
+   "lesson_text": "The hammer's speed, because faster impacts always make more rotation",
+   "source_text": "not about the source",
+   "reason": "By L = r_⊥mv and the card's own words ('depends on the hammer's speed and how far'), speed and mass also determine the rotation, so more than one option is correct. [Second pass kept it: By L = r_perp m v (in the source and in the lesson's own card, which says the result depends on the hammer's speed and impact distance), speed also determines the rotation, so the speed option is defensibly correct and the single-answer key is flawed.]"
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 3.1: Identify inward forces across different circular paths / block 2",
+   "lesson_text": "Without enough friction, the car would slide outward and leave the curve.",
+   "source_text": "the cube slides off along a path tangent to the circle",
+   "reason": "Saying the car slides 'outward' reinforces the outward-force misconception the lesson argues against; it moves off along the tangent."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Centripetal, tangential, and rotational acceleration / block 3",
+   "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+   "source_text": "not about the source",
+   "reason": "No exercise asks for a rotational coordinate change under constant rotational acceleration, so this equation's quantities are never practiced."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.2: Decode centripetal and tangential acceleration variable relationships / block 3",
+   "lesson_text": "What does the symbol $$a_c$$ represent in the equation above?",
+   "source_text": "not about the source",
+   "reason": "The answers are copied from the equation explanation directly above, so the questions only test reading back definitions."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 4.2: Compare particle rotational inertia and kinetic energy / block 3",
+   "lesson_text": "In the equation above, what does $$K$$ represent?",
+   "source_text": "not about the source",
+   "reason": "Each answer is stated word for word in the equation block just above, so the quiz tests copying, not understanding."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and orbital periods / block 2",
+   "lesson_text": "Rotational speed increases",
+   "source_text": "not about the source",
+   "reason": "The stem says 'the rotational speed stays the same', so this option directly contradicts the question and nobody would pick it."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.3",
+   "lesson_text": "Spot errors in converting polar angles to coordinates",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Describing rotational and circular motion / block 1",
+   "summary": "Block on turntable and tethered puck revolve",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Describing rotational and circular motion / block 2",
+   "summary": "Clock hour hand at 4:30, theta = 2.36",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating objects from examples / block 1",
+   "summary": "Merry-go-round rotating",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating objects from examples / block 3",
+   "summary": "Planet revolving around the Sun",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating objects from examples / block 5",
+   "summary": "Figure skater spinning in place",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and orbital periods / block 2",
+   "summary": "Stone on string, period of 1.5 m circle at 3.0 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and orbital periods / block 2",
+   "summary": "Platform point 0.8 m at 2.5 s⁻¹",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Spot errors in converting polar angles to coordinates / block 2",
+   "summary": "Point moves 210° on 4.0 m circle",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.1: Predict acceleration direction when circular speed changes / block 2",
+   "summary": "Toy car speeding up on circle",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Decode centripetal and tangential acceleration variable relationships / block 7",
+   "summary": "Car on 50 m track and runner on 18 m curve",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Solve constant rotational acceleration kinematics problems / block 2",
+   "summary": "Wheel reaching 8.0 rad/s; ball with a_c, a_t, total a",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inertial frames and centripetal forces / block 1",
+   "summary": "Car right turn and object on shoved book",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inertial frames and centripetal forces / block 3",
+   "summary": "Cube on speeding turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inertial frames and centripetal forces / block 3",
+   "summary": "Rollerblader leaning into 4.5 m curve at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inertial frames and centripetal forces / block 4",
+   "summary": "Bicycle, bucket/puck, dryer, Moon force sources",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Identify inward forces across different circular paths / block 2",
+   "summary": "Car on curve, ball on string, Moon orbit",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Correct outward force misconceptions in turning cars / block 2",
+   "summary": "1200 kg car on 40 m curve at 18 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Reconstruct leaning angle calculations from force balance / block 2",
+   "summary": "70 kg cyclist leaning on 12 m curve at 8.0 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 4: Rotational inertia and rotational kinetic energy / block 1",
+   "summary": "Pucks B and C on strings of different length",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and rotational kinetic energy / block 2",
+   "summary": "Hammer, skaters, tightrope walkers, bent legs",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 1",
+   "summary": "Rod spun at center vs end",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 3",
+   "summary": "Skater pulling arms in",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Compare particle rotational inertia and kinetic energy / block 7",
+   "summary": "3.0 kg particle at 2.0 m, 4.0 rad/s; 5.0 kg·m² object",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Calculating rotational inertia of extended objects / block 1",
+   "summary": "Hoop and uniform rod about center",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Calculating rotational inertia of extended objects / block 3",
+   "summary": "Hollow-core cylinder and rod about one end",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Reconstruct integration steps for a uniform rod / block 2",
+   "summary": "2.0 kg, 1.2 m rod about center",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.2: Apply the parallel-axis theorem to shifted axes / block 2",
+   "summary": "2.0 kg, 1.5 m rod about one end",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.3: Predict how hollowing a cylinder changes inertia / block 2",
+   "summary": "Solid cylinder hollowed at same mass",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Angular momentum and its conservation / block 1",
+   "summary": "Pivoted rod struck near vs far from axis",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Angular momentum and its conservation / block 4",
+   "summary": "Diver tucking 9.4 to 3.1 kg·m²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Angular momentum and its conservation / block 4",
+   "summary": "Dumbbell struck by puck",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Find lever arms for straight-line moving particles / block 2",
+   "summary": "Hammer on nail, soccer ball by post, skater by pole",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.2: Predict diver spin rate after tucking limbs / block 2",
+   "summary": "Diver 9.4 to 3.1 kg·m² at 1.2 s⁻¹",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.3: Calculate post-collision velocities using angular momentum / block 2",
+   "summary": "Diver 9.0 to 3.0 kg·m²",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3: Calculate post-collision velocities using angular momentum / block 2",
+   "summary": "0.40 kg puck passing 0.25 m from axis",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3: Calculate post-collision velocities using angular momentum / block 2",
+   "summary": "0.50 kg puck strikes pivoted 1.2 m rod",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}

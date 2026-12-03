@@ -1,0 +1,490 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 2,
+    "wrong_viewpoint": 0,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 11,
+    "x1": 0,
+    "x2": 2,
+    "x3": 0,
+    "x4": 0,
+    "x5": 0,
+    "x6": 1,
+    "x7": 1,
+    "x8": 1,
+    "x9": 2,
+    "x10": 0,
+    "x11": 1,
+    "x12": 1,
+    "x14": 0,
+    "x15": 0,
+    "x16": 0,
+    "x17": 1,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 1,
+    "x22": 2
+  },
+  "examples_total": 36,
+  "examples_from_source": 20,
+  "made_up_examples": 5,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 7,
+  "points_lost": 46,
+  "score": 93,
+  "instructions_score": 45,
+  "has_custom_instructions": true,
+  "teaching_score": 96,
+  "problems": [
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Neurobiological Plasticity and Educational Learning Myths / block 1",
+      "lesson_text": "Evaluating whether an educational technology or artificial intelligence (AI) tool builds or replaces human capacity requires grounding judgment in how the brain actually learns",
+      "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+      "reason": "The lesson opens straight into neuroscience with no opening good-or-bad prediction, even though the closing journal asks learners to revisit it."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Neurobiological Plasticity and Educational Learning Myths / block 1",
+      "lesson_text": "Evaluating whether an educational technology or artificial intelligence (AI) tool builds or replaces human capacity",
+      "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+      "reason": "There is no welcome section explaining the course, the 12 weeks or the capstone."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Neurobiological Plasticity and Educational Learning Myths / block 1",
+      "lesson_text": "Evaluating whether an educational technology or artificial intelligence (AI) tool builds or replaces human capacity",
+      "source_text": "Hook: good or bad is the wrong question",
+      "reason": "The required hook reframing good-or-bad as the wrong question is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Neurobiological Plasticity and Educational Learning Myths / block 1",
+      "lesson_text": "Evaluating whether an educational technology or artificial intelligence (AI) tool builds or replaces human capacity",
+      "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero).",
+      "reason": "The Think, Puzzle, Explore routine (and its link) is never included."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 1: Neurobiological Plasticity and Educational Learning Myths / block 1",
+      "lesson_text": "the human brain is an interconnected, adaptive network shaped continuously by experience",
+      "source_text": "Baby Milo and relationships ... include content about Baby Milo and relevancy to the slides as the architecture",
+      "reason": "No Baby Milo and relationships section appears, and the lesson is built mainly on the supplementary sources rather than the named main structure."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 6: Mapping AI Tools Across Developmental Stages / block 1",
+      "lesson_text": "## Functional Capabilities and Limits of System 3",
+      "source_text": "How today's AI works: what it does and doesn't do, in plain terms, with examples across the lifespan / What AI does to thinking / Development across the life span",
+      "reason": "How AI works and development across the life span come in Concept 6, after What AI does to thinking (Concepts 3-4), so the order the instructions set is broken, and the explanation is not in plain terms."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 6: Mapping AI Tools Across Developmental Stages / block 3",
+      "lesson_text": "The course outline refers to keeping the loop human, 14 domains, 8 stages, the rule that no tool has a fixed spot, the six questions, and the six practices, but the supplied source materials do not define those specific lists",
+      "source_text": "The framework: keep the loop human, 14 domains, 8 stages, the map",
+      "reason": "The framework section (keep the loop human, 14 domains, 8 stages, the map) is left out."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 6: Mapping AI Tools Across Developmental Stages / block 3",
+      "lesson_text": "the rule that no tool has a fixed spot, the six questions",
+      "source_text": "No tool has a fixed spot, and the six questions",
+      "reason": "The six questions are never taught; only a general lifespan note stands in for this section."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 6: Mapping AI Tools Across Developmental Stages / block 4",
+      "lesson_text": "Select one AI product, policy, or process from your own educational or workplace context and analyze its developmental fit across these four steps.",
+      "source_text": "Learners choose one AI product, policy, practice, or process from their work, answer the six questions, and mark where the person is today and where the tool moves them. Sets up the Week 2 capstone scoping.",
+      "reason": "The activity swaps the six questions for four invented steps and does not set up the Week 2 capstone scoping."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Redesigning AI Integration to Preserve Deliberation / block 1",
+      "lesson_text": "Design Levers to Preserve Human Deliberation",
+      "source_text": "The six practices, as a preview",
+      "reason": "The six practices preview is missing; four self-made design levers take its place."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Redesigning AI Integration to Preserve Deliberation / block 4",
+      "lesson_text": "## Closing Judgment & Metacognitive Reflection",
+      "source_text": "Knowledge check covering this week's ideas",
+      "reason": "There is no knowledge check covering the whole week's ideas before the closing judgment; only per-concept exercises exist."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Reconstruct how incentives reactivate deliberative monitoring / block 2",
+      "lesson_text": "42.3% of participants overrode the faulty AI and answered correctly, more than double the rate in the control group (20.0%).",
+      "source_text": "on chat-engaged AI-Faulty trials, Incentives + Feedback more than doubled override rates (i.e., rejecting faulty AI advice; M = 42.3% ...) compared to Control (M = 20.0%",
+      "reason": "In the source, 42.3% is the share of chat-engaged faulty-AI trials on which advice was rejected, not the share of participants who rejected it and answered correctly. The worked solution and grading criterion 3 both state it wrongly (checked with Python: 42.3/20.0 = 2.1, so 'more than double' itself holds). [Second pass kept it: The source (Study 3, N = 450) gives 42.3% as the override rate (rejecting faulty AI advice) on chat-engaged AI-Faulty trials, not the share of participants who overrode and answered correctly, so the solution and grading criterion 3 misstate the measure; Python gives 42.3/20.0 = 2.11, so 'more than double' itself holds.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Assess AI capabilities across developmental learning domains / block 2",
+      "lesson_text": "questions[4].correctAnswer: Cognitive surrender ... A university student uses an AI to summarize articles but does not check sources.",
+      "source_text": "not about the source; the lesson's own Concept 6 table lists for Young Adulthood: \"Autopilot adoption of fluent AI outputs without checking sources\"",
+      "reason": "The answer key contradicts the lesson's own mapping, which labels exactly this behavior autopilot, so a student who learned the table is marked wrong. [Second pass kept it: The lesson's own Concept 6 table labels 'adoption of fluent AI outputs without checking sources' at the young-adult stage as autopilot, yet this short-answer key accepts only 'Cognitive surrender' for the same behavior, so a student who follows the lesson is marked wrong; the source treats both as System 3 routes and does not settle it in the key's favor.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 1.2: Derive neural plasticity principles from brain cases / block 4",
+      "lesson_text": "Interactive practice prompts compensatory recruitment and adaptation, as described by models like HAROLD and CRUNCH.",
+      "source_text": "Older adults often recruit regions bilaterally ... This pattern of bilateral recruitment tends to be associated with better task performance (i.e., the recruitment is compensatory).",
+      "reason": "The source presents bilateral recruitment as age-related compensation, not as something interactive practice causes, so the claim misuses HAROLD/CRUNCH."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 7: Redesigning AI Integration to Preserve Deliberation / block 1",
+      "lesson_text": "incentives and feedback more than doubled override rates from 20.0% in the control group to 42.3% ($$OR = 4.25$$)",
+      "source_text": "not about the source",
+      "reason": "Concept 7 explains the Study 3 incentive-and-feedback findings again (20.0% to 42.3%, 37.1% offloading, 57.9% surrender, the 44-point gap), which Concept 4 already covered in full."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 6: Mapping AI Tools Across Developmental Stages / block 1",
+      "lesson_text": "According to Shaw and Nave, System 3 is an external (*in silico*), automated, data-driven, and dynamic cognitive agent.",
+      "source_text": "not about the source",
+      "reason": "Concept 6 explains System 3's properties and its structured-versus-open-ended strengths again, which Concept 3 already did."
+    },
+    {
+      "check": "x8",
+      "location": "Concept 3: Tri-System Theory and Cognitive Surrender / block 4",
+      "lesson_text": "accuracy jumped to **71.0%** on AI-Accurate trials ($$\\text{OR} = 5.20$$, $$p = 3.79 \\times 10^{-15}$$) and fell to **31.5%** on AI-Faulty trials ($$\\text{OR} = 0.37$$, $$p = 9.84 \\times 10^{-7}$$)",
+      "source_text": "not about the source",
+      "reason": "Odds ratios and exact p-values for every finding give statistical detail as much space as the main idea that educators need to judge fit."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 5: Technology Affordances and Evidence-Based Learning Strategies / block 4",
+      "lesson_text": "## Evidence-Centered Formative Assessment and Learning Progressions",
+      "source_text": "not about the source",
+      "reason": "One concept page holds learning strategies, eight affordances, Universal Design, Mayer's principles, and assessment design (evidence-centered design and learning progressions), several loosely related ideas packed together."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Sociocultural Contexts and Asset-Based Pedagogy / block 3",
+      "lesson_text": "## Motivation, Mindsets, and Achievement Goal Orientations",
+      "source_text": "not about the source",
+      "reason": "Expectancy-value theory, mindsets and mastery versus performance goals are taught at length but never practiced in any exercise."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 5: Technology Affordances and Evidence-Based Learning Strategies / block 4",
+      "lesson_text": "Effective assessment rests on three explicitly connected elements: a **model of student cognition** in the domain, **observations** ... and an **interpretation process**",
+      "source_text": "not about the source",
+      "reason": "The assessment triangle, learning progressions and evidence-centered design are never practiced."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 5.1: Match digital affordances to retrieval and spacing / block 3",
+      "lesson_text": "explain how each of the three examples—FaCT, circuit tutor, and AutoTutor—demonstrates the alignment of technology affordances with retrieval and spacing.",
+      "source_text": "not about the source",
+      "reason": "The circuit tutor and AutoTutor are about model-based learning and self-explanation, not retrieval and spacing, so the exercise tests a different idea from its own title and question."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 3.2: Evaluate confidence calibration and individual difference data / block 2",
+      "lesson_text": "A participant in the AI-Assisted condition has a baseline accuracy of 50\\%. On AI-Accurate trials, accuracy rises to 70\\%. What is the percentage point increase in accuracy?",
+      "source_text": "not about the source",
+      "reason": "Simple subtraction (checked with Python: 70 - 50 = 20) tests arithmetic, not the objective of analyzing how System 3 access affects accuracy."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.1: Apply asset-based pedagogy to diverse classroom scenarios / block 3",
+      "lesson_text": "Discouraging discussion of rap lyrics, because it distracts from academic content",
+      "source_text": "not about the source",
+      "reason": "The wrong options are plainly deficit-based, and the correct option repeats the example's own wording ('connects cultural practice to academic reasoning'), so the answer is given away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.2: Assess AI capabilities across developmental learning domains / block 2",
+      "lesson_text": "Prior knowledge is erased, because the tool replaces existing schemas",
+      "source_text": "not about the source",
+      "reason": "No one who studied the lesson would choose such a far-fetched option."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 4: Situational Moderators of Human-AI Reasoning / block 4",
+      "lesson_text": "cards[3].altText: Person reviewing data charts and feedback on a computer monitor",
+      "source_text": "not about the source",
+      "reason": "The image shows a person typing code in an editor, not charts or feedback, so it does not match its alt text or the incentives-and-feedback card."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 3: Tri-System Theory and Cognitive Surrender / block 4",
+      "lesson_text": "Compared to the Brain-Only baseline (45.8% accuracy), accuracy jumped to **71.0%** on AI-Accurate trials ... and fell to **31.5%** on AI-Faulty trials",
+      "source_text": "Notes: Error bars indicate SEs. Asterisks reflect two-sided Wald z-tests from a logistic mixed-effects model for pairwise contrasts",
+      "reason": "The source's accuracy-by-condition chart is only described in words, though a graph block could show the gap at a glance."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1",
+      "lesson_text": "Trace how an AI tool shifts learner agency",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Hippocampus, blind and braille learners reusing visual cortex",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Literate adults and string musicians showing neural tuning",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 3",
+      "summary": "9-year-olds in adult-led activities with weaker intrinsic executive control (Barker)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 3",
+      "summary": "Homebuyer versus burglar retrieval cues (Anderson & Pichert)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1 / block 2",
+      "summary": "District considering a learning-styles AI reading platform",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2 / block 1",
+      "summary": "Preschool classroom with varied activities and digital drawing tool",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2 / block 3",
+      "summary": "Older adults in an online language program showing bilateral activation",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Muller-Lyer, causal reasoning, Aymara time, Mayan observational learning",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Word gap and culturally specific ways of fostering learning",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 2",
+      "summary": "Cultural Modeling with rap lyrics; Funds of Knowledge auto repair",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1 / block 2",
+      "summary": "English teacher analyzing rap lyrics as poetry",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1 / block 2",
+      "summary": "Science teacher using family gardening and auto repair",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1 / block 2",
+      "summary": "History class relating community oral histories to textbooks",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2 / block 2",
+      "summary": "Math class with posters of only male mathematicians",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3 / block 4",
+      "summary": "Shaw & Nave Study 1 CRT experiment with AI-Accurate and AI-Faulty trials",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1 / block 1",
+      "summary": "High school students copying AI essay outlines",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1 / block 3",
+      "summary": "Physicians relying on a clinical decision support system",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Participant following faulty AI about 80% of the time",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Hypothetical 50% to 70% accuracy calculation",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4 / block 1",
+      "summary": "Study 2 time pressure and Study 3 incentives and feedback",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1 / block 2",
+      "summary": "Timed reasoning task using Study 2 numbers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2 / block 2",
+      "summary": "450 participants with $0.20 incentives and feedback (Study 3)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / block 1",
+      "summary": "AutoTutor gains for underachieving college students",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / block 2",
+      "summary": "FaCT/MoFaCTS, circuit tutors, Knowledge Forum, WISE",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / block 4",
+      "summary": "Ordered multiple-choice items on Earth in the solar system",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / block 5",
+      "summary": "132-school software trial and SimCalc",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "FaCT, circuit tutor and AutoTutor cards",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2 / block 2",
+      "summary": "Flawed photosynthesis multimedia lesson design",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 1",
+      "summary": "AI-assisted endoscopy deskilling; first-generation students' cultural mismatch",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1 / block 2",
+      "summary": "Middle school AI writing feedback tool reducing independent revision",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "AI reading tutor for 6-year-olds without adult guidance",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "Step-by-step AI workplace training for older adults",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "University student summarizing articles with AI without checking sources",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7 / block 4",
+      "summary": "Timed AI writing assistant case for closing judgment",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1 / block 2",
+      "summary": "University AI grading assistant with strict time limits",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.2 / block 2",
+      "summary": "Redesigned AI feedback system with goal prompts",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 2,
+    "major": 19,
+    "minor": 11
+  },
+  "second_pass": {
+    "checked": 4,
+    "dropped": 2
+  },
+  "critical_in_practice": 2
+}

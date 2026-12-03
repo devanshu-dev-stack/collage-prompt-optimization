@@ -1,0 +1,253 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Calculate rotational kinetic energy and angular momentum / block 2",
+   "lesson_text": "questions[1].correctAnswers[1]: 24 J",
+   "source_text": "not in source",
+   "reason": "Recomputed with Python: I = 0.5 x 3.0 x 0.50^2 = 0.375 kg·m², K = 0.5 x 0.375 x 8.0^2 = 12 J, so the key 24 J is wrong (the explanation itself says 'The correct option should be 12 J'). [Second pass kept it: Recomputed I = 0.5*3.0*0.50^2 = 0.375 kg·m² and K = 0.5*0.375*8.0^2 = 12.0 J, so the keyed 24 J is wrong and the lesson's own explanation says 12 J.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Calculate rotational kinetic energy and angular momentum / block 2",
+   "lesson_text": "questions[4].correctAnswer: 4.99 J",
+   "source_text": "not in source",
+   "reason": "Recomputed with Python: K = 0.5 x 0.40 x 5.0^2 = 5.0 J exactly (0.5 x 0.144 x (5/0.6)^2 = 5.00 J); 4.99 J comes from rounding omega to 8.33 mid-calculation, so a student with the exact answer may be marked wrong. [Second pass kept it: Recomputed K = 0.5*0.40*5.0^2 = 5.0 J (also 0.5*0.144*(5/0.6)^2 = 5.00 J); 4.99 J only comes from rounding omega to 8.33 (gives 4.996), so the answer key states an incorrect value.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.2: Fix conservation errors in a puck-dumbbell collision / block 4",
+   "lesson_text": "however, the value should be 1.5 kg·m^2 because the calculation should use 2 x 2.0 kg x (0.75 m)^2 = 3.0 x 0.5625 = 1.6875 kg·m^2, rounded to 1.7 kg·m^2.",
+   "source_text": "Its rotational inertia is I = 2m(ℓ/2)^2 (lesson Concept 5); not in source with these numbers",
+   "reason": "Recomputed with Python: 2 x 2.0 x 0.75^2 = 2.25 kg·m², so Step 1 of the flawed solution is correct and the marking guide's claimed correction (1.5 or 1.7 kg·m²) is wrong and self-contradictory, while the real Step 4 error (v_x,f = 3.0 - ω_f) is not marked. [Second pass kept it: Recomputed 2*2.0*0.75^2 = 2.25 kg·m², so Step 1 is correct and the marking guide's claim that it should be 1.5 or 1.7 kg·m² is wrong and self-contradictory (correct results are omega_f = 4*3/(3*1.5) = 2.67 s⁻¹, v_f = -1.0 m/s).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Correct a flawed rotating-frame force diagram / block 2",
+   "lesson_text": "A 2.0 kg box rests on a flat, frictionless turntable that spins at a constant speed.",
+   "source_text": "static friction ... reaches its maximum value and so can no longer",
+   "reason": "On a frictionless turntable nothing can supply the inward force, yet the marking guide says the correct answer is 'the real inward force of friction has magnitude 22.5 N' (2.0 x 3.0^2 / 0.80 = 22.5 N recomputed), so the exercise contradicts itself. [Second pass kept it: The situation says the turntable is frictionless, yet the marking guide says friction supplies the 22.5 N inward force (recomputed 2.0*3.0^2/0.80 = 22.5 N), which contradicts the setup and the source's point that static friction supplies the inward force.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.1: Derive centripetal acceleration from turning velocity vectors / block 1",
+   "lesson_text": "She feels herself pressed against the horse, as if something is pulling her toward the center of the circle.",
+   "source_text": "your left shoulder presses against the left door, making it feel as though an outward force is pushing you",
+   "reason": "A rider on a turning platform feels pushed outward, not pulled toward the center, as the source and the lesson's own Concept 2 say. [Second pass kept it: The source (line ~691-715) says a person in a turn feels pushed outward while the real contact force pushes inward; the lesson says the child feels as if pulled toward the center, misdescribing the sensation and reinforcing the confusion in its quiz.]"
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.1: Derive centripetal acceleration from turning velocity vectors / block 2",
+   "lesson_text": "questions[2].correctAnswers[1]: Centripetal force pulls inward",
+   "source_text": "not about the source",
+   "reason": "Keying 'centripetal force' as the cause reinforces the common misconception that centripetal force is its own kind of force, which the lesson later says it is not, and the feedback never names the real force (the horse's contact force)."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 1.1: Derive centripetal acceleration from turning velocity vectors / block 6",
+   "lesson_text": "so an inward (centripetal) acceleration and force are needed",
+   "source_text": "not about the source",
+   "reason": "The exercise asks about inward forces and steering forces before Concept 2 introduces forces in circular motion."
+  },
+  {
+   "check": "x2",
+   "location": "Exercise 2.1: Identify inward forces across diverse circular motions / block 1",
+   "lesson_text": "This inward force is not a special kind of force, but is provided by familiar forces such as friction, tension, contact (normal) force, or gravity, depending on the situation.",
+   "source_text": "not about the source",
+   "reason": "This paragraph re-explains the whole of Concept 2 (Newton's second law, inward net force, which forces supply it) instead of pointing back to it."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 4: Rotational Kinetic Energy and Angular Momentum / block 3",
+   "lesson_text": "Object B ($$m_B = 0.50\\text{ kg}$$) moves down and left along the diagonal from the top-right corner to the bottom-left corner at $$v_B = 1.0\\text{ m/s}$$, making a 30° angle with the right vertical side.",
+   "source_text": "Figure 11.29 Exercise 11.5.",
+   "reason": "The worked example depends on rectangle geometry, axes at corners and lever arms, but gives no diagram, so students must picture the figure to follow the signs and the sin 30° step."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 5: Conservation of Angular Momentum / block 3",
+   "lesson_text": "Solving these two equations together gives the dumbbell's final rotational velocity $$\\omega_{\\vartheta,\\text{f}} = +\\frac{4v_\\text{i}}{3\\ell}$$",
+   "source_text": "not about the source",
+   "reason": "The algebra that combines the energy and angular-momentum equations is skipped, even though Exercise 5.2 then asks students to find errors in exactly that algebra."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 3: Rotational Inertia and Mass Distribution / block 3",
+   "lesson_text": "Dividing the wall into thin concentric cylindrical shells of volume $$dV = 2\\pi r\\ell\\,dr$$ and integrating from $$R_{\\text{inner}}$$ to $$R_{\\text{outer}}$$ yields $$I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$$.",
+   "source_text": "not about the source",
+   "reason": "It jumps from the shell volume to the result without showing the density substitution or the integral, so the student cannot follow how the result is obtained."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 3: Rotational Inertia and Mass Distribution / block 1",
+   "lesson_text": "$$I \\equiv \\int r^2\\,dm$$",
+   "source_text": "not about the source",
+   "reason": "Objective 3 names integration, but no exercise asks students to compute a rotational inertia by integration (all exercises use the table or the parallel-axis theorem)."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 1: Rotational Kinematics and Circular Acceleration / block 1",
+   "lesson_text": "$$\\vartheta = \\frac{s}{r}$$",
+   "source_text": "not about the source",
+   "reason": "The rotational coordinate (and the period T and the constant-acceleration position equation) are taught but never asked about in any exercise, though objective 1 lists calculating the rotational coordinate."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.3: Calculate rotational velocity and acceleration on circular paths / block 2",
+   "lesson_text": "questions[1].options[2]: 8.0 rad",
+   "source_text": "not about the source",
+   "reason": "Three of four options (8.0 rad, 0.375 m/s, 2.0 rad/s) have the wrong units for an acceleration, so the only m/s² option gives the answer away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.1: Interpret lever arm distance in straight-line angular momentum / block 3",
+   "lesson_text": "questions[3].question: In the equation $$L = r_\\perp m v$$, what does $$m$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The symbol letters give the answers away (m is Mass, v is Speed), and the equation block just above lists each meaning, so the wrong options would not be picked."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.3",
+   "lesson_text": "Calculate rotational velocity and acceleration on circular paths",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Interpret lever arm distance in straight-line angular momentum",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict diver spin rate after tucking arms inward",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.3",
+   "lesson_text": "Trace angular momentum transfer during an elastic collision",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Rotational Kinematics and Circular Acceleration / block 1",
+   "summary": "Block on rotating turntable and puck whirled on string (revolve vs rotate)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Derive centripetal acceleration from turning velocity vectors / block 1",
+   "summary": "Child on merry-go-round, one turn every 4 s, 2 m from center",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Derive centripetal acceleration from turning velocity vectors / block 3",
+   "summary": "Car on 50 m radius track at 10 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 2: Forces Driving Circular Motion / block 1",
+   "summary": "Passenger pressed against left door in a right turn",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Forces Driving Circular Motion / block 2",
+   "summary": "Cube sliding off a speeding turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Forces Driving Circular Motion / block 3",
+   "summary": "Static friction, tension, normal force in drum, Moon's gravity as inward forces",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Forces Driving Circular Motion / block 5",
+   "summary": "Rollerblader leaning into 4.5 m turn at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Identify inward forces across diverse circular motions / block 2",
+   "summary": "Car on level curve, ball on string, Moon orbiting Earth",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Rotational Inertia and Mass Distribution / block 1",
+   "summary": "Two tethered pucks on strings of different length",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Rotational Inertia and Mass Distribution / block 1",
+   "summary": "Hammer held near head vs end; skaters, runners' bent legs; beam and tightrope pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Rotational Inertia and Mass Distribution / block 3",
+   "summary": "Hoop, rod and hollow-core cylinder integrations; rod about its end via parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Kinetic Energy and Angular Momentum / block 3",
+   "summary": "Objects A and B on a rectangle, angular momentum about two corner axes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Conservation of Angular Momentum / block 1",
+   "summary": "Puck A strikes tethered puck B, angular momentum transfer",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Conservation of Angular Momentum / block 3",
+   "summary": "Diver tucks from 9.4 to 3.1 kg·m², spin 1.2 to 3.6 s⁻¹",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Conservation of Angular Momentum / block 3",
+   "summary": "Puck A elastic collision with rotating dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Correct a flawed rotating-frame force diagram / block 2",
+   "summary": "2.0 kg box on turntable at 3.0 m/s, 0.80 m from center",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.1: Predict which axis gives greater rotational resistance / block 2",
+   "summary": "Solid cylinder about center axis vs rim axis",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Predict diver spin rate after tucking arms inward / block 2",
+   "summary": "Diver 9.4 to 3.1 kg·m² at 1.2 s⁻¹",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Fix conservation errors in a puck-dumbbell collision / block 2",
+   "summary": "2.0 kg pucks, 1.5 m dumbbell, 3.0 m/s puck",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}

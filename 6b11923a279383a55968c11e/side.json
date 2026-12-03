@@ -1,0 +1,348 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 6,
+    "wrong_viewpoint": 0,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 0,
+    "x1": 2,
+    "x2": 5,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 1,
+    "x11": 0,
+    "x12": 0,
+    "x14": 0,
+    "x15": 1,
+    "x16": 0,
+    "x17": 1,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 17,
+  "examples_from_source": 5,
+  "made_up_examples": 11,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 116,
+  "score": 81,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 95,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Find particle velocity and acceleration at a point / block 2",
+      "lesson_text": "$$a_y = -0.10 \\times (2\\pi)^2 \\times -1 = 0.10 \\times 4\\pi^2 = 1.26\\ \\text{m/s}^2$$ (rounded to two decimal places).",
+      "source_text": "not in source",
+      "reason": "Recomputed with Python: -0.10*(2*pi)^2*sin(-pi/2) = 0.10*4*pi^2 = 3.95 m/s^2, so the answer key 1.26 m/s^2 (which equals 0.4*pi) is wrong even though the working shows the right expression. [Second pass kept it: Python gives -0.10*(2pi)^2*sin(-pi/2) = 3.948 m/s^2, while the keyed 1.26 m/s^2 equals 0.4*pi = 1.257, so the answer key and the final step of the worked solution are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Predict node locations on a vibrating string / block 3",
+      "lesson_text": "including that the fundamental mode has nodes at the ends and one in the center, while the second harmonic has nodes at the ends and two additional nodes equally spaced.",
+      "source_text": "The resulting wave appears to be a sine wave with nodes at integer multiples of half wavelengths.",
+      "reason": "Computed with Python: for L = 1.2 m the fundamental (lambda = 2.4 m) has nodes only at 0 and 1.2 m, and the second harmonic (lambda = 1.2 m) has one extra node at 0.6 m, so the marking guide describes the third harmonic's pattern and is wrong. [Second pass kept it: Python node positions for L = 1.2 m: fundamental [0, 1.2], second harmonic [0, 0.6, 1.2], third harmonic [0, 0.4, 0.8, 1.2], so the grading criterion (center node for the fundamental, two extra nodes for the second harmonic) describes the wrong modes and contradicts the source's nodes at multiples of half wavelengths.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 4",
+      "lesson_text": "Number of wave cycles per unit length",
+      "source_text": "is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters,",
+      "reason": "k = 2pi/lambda is radians per unit length, not cycles per unit length (that is 1/lambda); the same wrong meaning is repeated in the cards, Exercise 2.1 and its quiz answer. [Second pass kept it: The lesson itself defines k = 2pi/lambda in rad/m, which is 2pi times the cycles per unit length (1/lambda; e.g. lambda = 1 m gives k = 6.28 rad/m, not 1 cycle/m), so 'number of wave cycles per unit length' is wrong by well-established physics and is repeated as a keyed quiz answer; the source only says k has units of inverse meters.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 3: Factors Affecting Wave Speed on Strings / block 4",
+      "lesson_text": "Values are from the supplied source.",
+      "source_text": "The tension would be slightly less than 1128 N. ... the high E string is plucked ... if the tension of the string is 56.40 N",
+      "reason": "The source says 1128 N is only an upper estimate and the actual low E tension is slightly less, yet the table gives 1128 N and invented densities (5.0e-4 and 1.0e-2 kg/m, giving 336 m/s by Python) while claiming they are the source's values. [Second pass kept it: The source says 1128 N is only an approximation and the actual low E tension is slightly less, while the table's densities (ratio exactly 20, giving 335.86 m/s for both strings by Python) are not the source's (OpenStax uses about 3.09e-4 and 5.78e-3 kg/m, ratio 18.7, speed about 427 m/s, true tension about 1054 N), so the caption's claim that the values come from the source is false.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Calculate energy carried by a wave / block 2",
+      "lesson_text": "A string vibrates with a larger amplitude but the same frequency as before. What happens to the time-averaged power carried by the wave?",
+      "source_text": "The time-averaged power of a sinusoidal mechanical wave ... is proportional to the square of the amplitude",
+      "reason": "The question never says the amplitude doubles, so the keyed answer \"Power increases fourfold\" is not justified; only \"power increases\" follows. [Second pass kept it: The question only says 'a larger amplitude' without saying it doubles, so since P is proportional to A^2 the keyed 'Power increases fourfold' does not follow; only that power increases.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Analyze power dependence on amplitude / block 5",
+      "lesson_text": "A student increases the angular frequency $$\\omega$$ of a wave while keeping amplitude and other variables constant. How does this affect $$P_{\\text{avg}}$$?",
+      "source_text": "not about the source",
+      "reason": "No size of increase is given, so the keyed answer \"It increases by four times\" does not follow from the question. [Second pass kept it: The question gives no size for the increase in omega, yet keys 'increases by four times' (true only for doubling, since P is proportional to omega^2) while 'increases by two times' is offered as a wrong option, so the key does not follow from the question.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 6.2: Reconstruct resonance conditions for a tube / block 2",
+      "lesson_text": "A tube that is open at one end and closed at the other has a length of 0.85 m.",
+      "source_text": "The air in a tube, such as found in a musical instrument like a flute, can be forced into resonance and produce a pleasant sound, as we discuss in Sound.",
+      "reason": "The source only mentions air in tubes in passing and defers it to a later chapter; the closed-open tube, quarter-wavelength rule and its resonance conditions are not in the source."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 6.2: Reconstruct resonance conditions for a tube / block 3",
+      "lesson_text": "the length of the tube equals one-quarter of the wavelength, so the wavelength is 4 × 0.85 m = 3.4 m.",
+      "source_text": "not about the source",
+      "reason": "The lesson only teaches strings fixed at both ends, so students have never seen why a closed-open tube holds a quarter wavelength."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 5",
+      "lesson_text": "This gives $$v_y(x, t) = \\frac{\\partial y}{\\partial t}$$ and $$a_y(x, t) = \\frac{\\partial^2 y}{\\partial t^2}$$.",
+      "source_text": "not about the source",
+      "reason": "The lesson never works out the derivatives (-A omega cos and -A omega^2 sin), yet Exercise 2.2 expects students to calculate particle velocity and acceleration from them."
+    },
+    {
+      "check": "x15",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 5",
+      "lesson_text": "To find the velocity or acceleration of a point on the medium, take the first or second partial derivative of the wave function with respect to time.",
+      "source_text": "not about the source",
+      "reason": "The lesson never warns that the particle's velocity changes over time and is different from the constant wave speed v, a common confusion."
+    },
+    {
+      "check": "x1",
+      "location": "Exercise 1.3: Calculate wavelength and frequency for sound / block 2",
+      "lesson_text": "What is the term for the distance between two consecutive compressions in a sound wave?",
+      "source_text": "not about the source",
+      "reason": "The term \"compressions\" is never defined in the lesson before this question."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 6: Formation of Standing Waves and Resonance / block 3",
+      "lesson_text": "Wavelength $$\\lambda_1 = 2L$$, frequency $$f_1 = \\frac{v}{2L}$$.",
+      "source_text": "not about the source",
+      "reason": "The symbol L is used without ever being defined as the string length."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 1: Fundamental Properties of Mechanical Waves / block 4",
+      "lesson_text": "The speed $$v$$ of a wave equals its wavelength $$\\lambda$$ multiplied by its frequency $$f$$.",
+      "source_text": "not about the source",
+      "reason": "v = lambda f was already given in block 1 of the same concept."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 4",
+      "lesson_text": "cells.r4:c2.text: $$v = f\\lambda$$ ... cells.r5:c2.text: $$T = \\frac{1}{f}$$",
+      "source_text": "not about the source",
+      "reason": "The table re-explains wave speed and period from Concept 1 and k from blocks 1-3 of the same concept."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 4: Energy and Power in Mechanical Waves / block 3",
+      "lesson_text": "If you double the amplitude or the frequency of a wave on a string, the time-averaged power increases by a factor of four",
+      "source_text": "not about the source",
+      "reason": "Repeats the same statement made in block 1, and the cards and table that follow repeat it again."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 6: Formation of Standing Waves and Resonance / block 2",
+      "lesson_text": "y(x, t) = 2A \\sin(kx) \\cos(\\omega t)",
+      "source_text": "not about the source",
+      "reason": "The same standing wave equation and its symbols were just explained in block 1."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 5: Wave Interactions and Superposition Principle / block 2",
+      "lesson_text": "The principle of superposition states that when two or more waves overlap in a medium, the resulting displacement is the algebraic sum of the individual displacements.",
+      "source_text": "not about the source",
+      "reason": "Restates the superposition definition given in block 1, and block 4 states it a third time."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Formation of Standing Waves and Resonance / block 3",
+      "lesson_text": "Fundamental Mode (First Harmonic) / Second Harmonic (First Overtone) / Third Harmonic (Second Overtone)",
+      "source_text": "FIGURE 16.27 ... Nodes appear at integer multiples of half wavelengths.",
+      "reason": "The images are stock photos of a guitar head and loose ropes and show no node and antinode pattern for any mode."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 5: Wave Interactions and Superposition Principle / block 5",
+      "lesson_text": "Constructive Interference / Destructive Interference",
+      "source_text": "not about the source",
+      "reason": "The images are a pond ripple and an abstract glitch pattern, neither showing two waves adding or cancelling."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 3",
+      "lesson_text": "Wave Number ($$k$$)",
+      "source_text": "not about the source",
+      "reason": "The image is a wall of unrelated physics equations and does not show wavelength or wave number."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Identify wave properties from water ripple / block 4",
+      "lesson_text": "questions[1].options[2]: Electromagnetic wave ... questions[1].options[3]: Matter wave",
+      "source_text": "not about the source",
+      "reason": "No student would call a shaken rope an electromagnetic or matter wave, so only two options are plausible."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.1: Analyze power dependence on amplitude / block 5",
+      "lesson_text": "It increases by four times, since power depends on frequency squared",
+      "source_text": "not about the source",
+      "reason": "Only the correct option in questions 2 and 3 carries a reason clause, which gives the answer away."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.2",
+      "lesson_text": "Find particle velocity and acceleration at a point",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Exercise 1.1: Identify wave properties from water ripple / block 1",
+      "summary": "Pebble in a pond, crests 10 cm apart, passing every 0.5 s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Identify wave properties from water ripple / block 3",
+      "summary": "Rope shaken by hand, crests 0.8 m apart, 5 crests in 2 s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Classify waves as transverse or longitudinal / block 2",
+      "summary": "Stretched string, speaker sound in air, ripples on a pond",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.3: Calculate wavelength and frequency for sound / block 2",
+      "summary": "Sound at 340 m/s and 170 Hz, find wavelength",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1: Interpret variables in a wave function / block 7",
+      "summary": "Read amplitude and angular frequency from given wave functions",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2: Find particle velocity and acceleration at a point / block 2",
+      "summary": "Particle acceleration and velocity from y = 0.10 sin(pi x - 2 pi t) and y = 0.08 sin(2x - 3t)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Factors Affecting Wave Speed on Strings / block 3",
+      "summary": "Tuning a guitar string and a thicker bass string",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Factors Affecting Wave Speed on Strings / block 4",
+      "summary": "High E and low E guitar strings with matching wave speed",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Explain how tension affects wave speed / block 7",
+      "summary": "String with 100 N and 0.005 kg/m; string at 200 m/s with 80 N",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Predict wave speed after changing string density / block 2",
+      "summary": "String at 50 N replaced by one twice as dense",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy and Power in Mechanical Waves / block 1",
+      "summary": "Large ocean waves moving buoys and changing shorelines",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Analyze power dependence on amplitude / block 7",
+      "summary": "Power of a string wave with mu 0.05, A 0.04, omega 20, v 10, then doubled amplitude",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.2: Calculate energy carried by a wave / block 2",
+      "summary": "Power of a wave with A 0.05 m, omega 10, mu 0.2, v 8",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.1: Determine outcome of two overlapping pulses / block 1",
+      "summary": "Crest and trough pulses cancel; two crests double",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Find resultant wave using superposition / block 2",
+      "summary": "Two 3 cm waves meet in phase giving 6 cm",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.1: Predict node locations on a vibrating string / block 2",
+      "summary": "String 1.2 m between fixed supports in first and second harmonics",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.2: Reconstruct resonance conditions for a tube / block 2",
+      "summary": "Closed-open tube 0.85 m resonating at 101 Hz",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 6,
+    "major": 15,
+    "minor": 13
+  },
+  "second_pass": {
+    "checked": 6,
+    "dropped": 0
+  },
+  "critical_in_practice": 4
+}

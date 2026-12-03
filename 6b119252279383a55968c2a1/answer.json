@@ -1,0 +1,301 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.1: Correct misconceptions about outward forces on turntables / block 4",
+   "lesson_text": "Step 4: Calculation uses the wrong direction for force; correct: Solve $$v = \\sqrt{\\frac{F_{\\text{friction}} \\times r}{m}}$$ using the inward force, yielding the maximum speed.",
+   "source_text": "not about the source",
+   "reason": "Recomputed in Python: 0.35 x 0.20 x 9.8 = 0.686 N and sqrt(0.686 x 0.40 / 0.20) = 1.17 m/s, so the flawed Step 4 is already correct and the marking guide rewards finding an error that does not exist. [Second pass kept it: Python gives 0.35*0.20*9.8 = 0.686 N and sqrt(0.686*0.40/0.20) = 1.17 m/s, so flawed Step 4 is already correct (only the wording of Steps 1 and 3 is wrong), yet the marking guide gives 34% for fixing a Step 4 error that does not exist.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Fix angular momentum errors in dumbbell collisions / block 4",
+   "lesson_text": "Each criterion targets a specific error: the rotational inertia formula, the substitution into the energy equation, and the lever arm in the angular momentum equation.",
+   "source_text": "not about the source",
+   "reason": "Solving both systems in Python shows the flawed Step 4 answer (omega = 2v_i/l, v_x,f = 0) is wrong even from its own equations (which give omega = v_i/l) and the correct result is omega = 4v_i/(3l), v_x,f = -v_i/3, yet the marking guide never lists or corrects the Step 4 error. [Second pass kept it: Solving the flawed Step 2 and 3 equations in Python gives v_x,f = 0 and omega = v_i/l, not 2v_i/l, and the corrected equations give omega = 4v_i/(3l), v_x,f = -v_i/3; the guide says to find each error but never flags the Step 4 error or gives the correct final answer.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 6",
+   "lesson_text": "questions[1].correctAnswers[1]: Rotational motion ... What kind of motion does a point on the edge of the spinning CD experience?",
+   "source_text": "A speck of dust stuck to a spinning CD, a stone being whirled around on a string, a person on a Ferris wheel—all travel along the perimeter of a circle",
+   "reason": "By the source's and the lesson's own definitions a single point on the CD is in circular motion (it revolves about the axis), not rotational motion, which is the turning of the extended object about an internal axis. [Second pass kept it: The source (and the lesson's own Concept 1) says an object moving around an external axis revolves and a point on a spinning object undergoes circular motion, so calling a single point's motion 'rotational motion' in an exercise meant to tell rotation from revolution teaches the opposite of the definition.]"
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 2",
+   "lesson_text": "While the merry-go-round spins, what kind of motion does the child experience?",
+   "source_text": "not about the source",
+   "reason": "The exercise is titled as distinguishing rotation from revolution, but no question ever asks students to tell the two apart; every answer is simply \"Rotational motion\"."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 4",
+   "lesson_text": "What stays constant for the tip of the minute hand as it moves? ... options[2]: Speed",
+   "source_text": "not about the source",
+   "reason": "A clock's minute hand turns at a constant rate, so its tip's speed is also constant, making \"Speed\" a second correct option alongside \"Distance from center\". [Second pass kept it: A clock's minute hand turns at a constant rate, so by v = r*omega with r and omega fixed the tip's speed is also constant, making 'Speed' a second correct option.]"
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 2",
+   "lesson_text": "options[1]: Spiral options[2]: Circle options[3]: Ellipse options[4]: Straight line",
+   "source_text": "not about the source",
+   "reason": "The scenario text already says the child is carried around in a circle, so the question gives its answer away and the other options are implausible."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 1.2: Decode arc length and rotational velocity equations / block 2",
+   "lesson_text": "Decode arc length and rotational velocity equations",
+   "source_text": "not about the source",
+   "reason": "The exercise is titled for arc length but only practices v_t = r omega; the arc-length relation s = r theta is never used."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 1: Describing circular motion with rotational coordinates / block 1",
+   "lesson_text": "$$\\vartheta \\equiv \\frac{s}{r}$$",
+   "source_text": "not about the source",
+   "reason": "The rotational coordinate and arc length s are taught as a defining equation but no exercise or quiz question asks about them."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 1: Describing circular motion with rotational coordinates / block 2",
+   "lesson_text": "$$T = \\frac{2\\pi r}{v} = \\frac{2\\pi}{\\omega}$$",
+   "source_text": "not about the source",
+   "reason": "The period T appears only as a distractor option and is never asked about or calculated in any exercise."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Centripetal and tangential acceleration in circles / block 3",
+   "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+   "source_text": "not about the source",
+   "reason": "Rotational acceleration and the constant-rotational-acceleration equations (objective 1) are taught but never applied in any calculation."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 3: Forces causing circular motion in inertial frames / block 4",
+   "lesson_text": "$$\\tan\\theta = \\frac{v^2}{gr}$$",
+   "source_text": "not about the source",
+   "reason": "The free-body-diagram analysis with force components (objective 2) is shown only in the worked rollerblader example; no exercise asks students to resolve forces into components."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 3.2: Draw inertial free-body diagrams for curving objects / block 3",
+   "lesson_text": "In the **Turning Bicycle** example, what force acts inward to keep the cyclist moving in a curve?",
+   "source_text": "not about the source",
+   "reason": "The exercise is titled as drawing free-body diagrams but only asks students to name which force points inward; no diagram or force components are involved."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces causing circular motion in inertial frames / block 3",
+   "lesson_text": "Inside a spinning cylindrical ride, the vertical wall exerts a horizontal normal contact force toward the center of the cylinder",
+   "source_text": "force exerted by wall (normal force)",
+   "reason": "The image shows a chain-swing ride where seats hang from cables, which is tension, not a cylinder wall's normal force, so it misleads about the force named in the caption."
+  },
+  {
+   "check": "x1",
+   "location": "Exercise 5.2: Compare rotational kinetic energy across spinning objects / block 2",
+   "lesson_text": "keeping her angular momentum (relative to the axis) the same if no external torque acts",
+   "source_text": "not in source",
+   "reason": "Torque is never introduced anywhere in the lesson, yet the exercise and its feedback rely on it."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 5.2: Compare rotational kinetic energy across spinning objects / block 3",
+   "lesson_text": "In the Figure Skater Pulling In Arms example, the skater pulls in her arms and spins faster. What stays the same if no outside forces act?",
+   "source_text": "not about the source",
+   "reason": "Conservation of angular momentum is tested here, but it is not taught until Concept 6."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.2: Calculate rotational inertia for hoops and cylinders / block 2",
+   "lesson_text": "options[3]: Hollow cylinder options[4]: Hollow-core cylinder",
+   "source_text": "not about the source",
+   "reason": "Two options are the same object and one option repeats the question's wording, so the wrong choices are not real distractors."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 2: Centripetal and tangential acceleration in circles / block 4",
+   "lesson_text": "cells.r3:c3.text: $$\\Delta\\vartheta = \\vartheta_f - \\vartheta_i$$ ... cells.r4:c3.text: $$\\omega_\\vartheta = \\frac{d\\vartheta}{dt}$$",
+   "source_text": "not about the source",
+   "reason": "The coordinate, displacement and velocity rows repeat the Concept 1 block 4 table instead of pointing back to it."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 6: Conservation of angular momentum in systems / block 1",
+   "lesson_text": "Because angular momentum is an extensive quantity",
+   "source_text": "angular momentum is an extensive quantity (see Section 4.4)",
+   "reason": "'Extensive quantity' is used as the reason for adding angular momenta but is never defined in the lesson."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.2: Calculate centripetal and tangential accelerations in turns / block 2",
+   "lesson_text": "What is the formula for the magnitude of centripetal acceleration in terms of speed $$v$$ and radius $$r$$?",
+   "source_text": "not about the source",
+   "reason": "The question only asks students to recall a formula, while the objective asks them to explain and analyze."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Describing circular motion with rotational coordinates / block 1",
+   "summary": "Clock hour hand at 4:30 p.m., theta = +2.36",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 1",
+   "summary": "Child on a merry-go-round",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 3",
+   "summary": "Minute hand tip on a wall clock",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotation from revolution in everyday objects / block 5",
+   "summary": "Point on a spinning CD",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Decode arc length and rotational velocity equations / block 7",
+   "summary": "Disk rim 0.25 m at 8 s^-1; wheel 0.40 m at 3.2 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Predict acceleration direction during speeding circular motion / block 2",
+   "summary": "Ball on string speeding up in a horizontal circle",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Calculate centripetal and tangential accelerations in turns / block 2",
+   "summary": "Runner at 4.0 m/s on 20 m curve; car on track; cyclist speeding up",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces causing circular motion in inertial frames / block 1",
+   "summary": "Passenger in a car turning right pushed by the door; cube sliding off turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces causing circular motion in inertial frames / block 3",
+   "summary": "Bicycle, swung bucket, cylindrical ride wall, turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces causing circular motion in inertial frames / block 4",
+   "summary": "Rollerblader on 4.5 m turn at 5.0 m/s leaning about 30 degrees",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Correct misconceptions about outward forces on turntables / block 2",
+   "summary": "0.20 kg cube on turntable, r = 0.40 m, mu = 0.35",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 1",
+   "summary": "Pucks B and C on strings of different lengths",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 2",
+   "summary": "Hammer, skaters, tightrope walker, bent legs",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 3",
+   "summary": "Hoop, rod and hollow-core cylinder integrations",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 5",
+   "summary": "Rod about its end via parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Reconstruct parallel-axis theorem steps for a rod / block 2",
+   "summary": "2.0 kg, 1.2 m rod about one end, 0.96 kg m^2",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Calculate rotational inertia for hoops and cylinders / block 2",
+   "summary": "2.0 kg, 0.50 m solid cylinder; tightrope pole",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+   "summary": "Puck striking a rod at different distances; 2.0 kg object at 0.60 m/s with 2.0 m lever arm",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Decode lever arm in straight-line angular momentum / block 7",
+   "summary": "3.0 kg at 2.0 m/s with 1.5 m lever arm; 1.2 kg at 4.0 m/s with 0.50 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Compare rotational kinetic energy across spinning objects / block 2",
+   "summary": "Spinning bicycle wheel",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Compare rotational kinetic energy across spinning objects / block 2",
+   "summary": "Figure skater pulling in arms",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Compare rotational kinetic energy across spinning objects / block 2",
+   "summary": "Baseball thrown in a straight line past a point",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 6: Conservation of angular momentum in systems / block 1",
+   "summary": "Puck collides with tethered puck and comes to rest",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+   "summary": "Diver tucking in, 9.4 to 3.1 kg m^2, 1.2 to 3.6 s^-1",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of angular momentum in systems / block 4",
+   "summary": "Elastic puck collision with dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Predict diver spin speed after tucking limbs / block 2",
+   "summary": "Diver tucking in with source values",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Fix angular momentum errors in dumbbell collisions / block 2",
+   "summary": "Dumbbell collision flawed solution",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Compute time-averaged power on a vibrating string / block 2",
+   "lesson_text": "questions[4].correctAnswer: 57.8 W ... $$P_{\\text{ave}} = \\frac{1}{2}(0.0200)(0.030)^2(251.33)^2(48.99) = 57.8\\text{ W}$$",
+   "source_text": "not about the source; source formula P_ave = (1/2) mu A^2 omega^2 v",
+   "reason": "Recomputed in Python: 0.5*0.02*0.03^2*251.33^2*48.99 = 27.85 W, so the answer key 57.8 W is wrong even though the intermediate values (mu = 0.02, v = 48.99, omega = 251.33) are right. [Second pass kept it: Python gives 0.5*0.02*0.03^2*(2*pi*40)^2*sqrt(48/0.02) = 27.85 W, so the keyed answer 57.8 W is wrong even though mu, v and omega in the explanation are right.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.2: Reconstruct string tension from wave speed steps / block 2",
+   "lesson_text": "A steel guitar string is 1.50 m long and has a mass of 4.50 g. It is stretched under a tension of 135 N. A pulse travels down the string at a measured speed of 270 m/s.",
+   "source_text": "|v| = sqrt(F_T / mu)",
+   "reason": "Recomputed in Python: mu = 0.0045/1.50 = 0.00300 kg/m and sqrt(135/0.003) = 212 m/s, not 270 m/s, so the given data contradict the lesson's own formula (the 270 N answer for 300 m/s is right). [Second pass kept it: Python gives mu = 0.0045/1.50 = 0.00300 kg/m and sqrt(135/0.003) = 212 m/s, so the stated measured speed of 270 m/s contradicts the given tension and the lesson's own formula |v| = sqrt(F_T/mu).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.2: Correct phase shift errors in wave superposition / block 4",
+   "lesson_text": "Step 5: Substitutes into the identity with $$\\cos(-\\pi/2)$$; the error is in evaluating $$\\cos(-\\pi/2)$$ as 1. The correct value is $$\\cos(-\\pi/2) = 0$$. The correct amplitude is 0.",
+   "source_text": "not about the source",
+   "reason": "The marking guide counts Step 5 as an error, but Step 5 only substitutes correctly; the cos(-pi/2) = 1 mistake (Python: cos(-pi/2) = 0) is made in Step 6, so students who correctly leave Step 5 alone lose a third of the marks. [Second pass kept it: Step 5 only substitutes correctly into the identity (cos(-pi/2) left unevaluated; Python gives cos(-pi/2) = 0), and the wrong value 1 first appears in Step 6, so the marking guide gives 34% weight to a non-error step.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.2: Calculate wavelength, period, and wave speed / block 2",
+   "lesson_text": "questions[2].options[2]: 0.2 m ... questions[2].options[4]: 0.20 m",
+   "source_text": "not about the source",
+   "reason": "Python gives 340/1700 = 0.2 m, so both '0.2 m' and '0.20 m' are correct but only '0.20 m' is keyed. [Second pass kept it: Python gives 340/1700 = 0.2 m, so options '0.2 m' and '0.20 m' are both correct values but only '0.20 m' is keyed, making a correct choice be marked wrong.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.1: Apply wave intensity scaling to real sources / block 3",
+   "lesson_text": "Which adjustment will most increase the intensity at the target? ... Increase the amplitude ... Increase the frequency, which raises the number of wave cycles",
+   "source_text": "the rate of energy transfer in a mechanical wave is proportional to both the square of the amplitude and the square of the frequency",
+   "reason": "Power and intensity grow with both A^2 and f^2, so increasing frequency is as correct as increasing amplitude, and the question gives no amounts to pick between them. [Second pass kept it: The source (line 872) and the lesson's own Concept 4 say energy transfer rate scales with both A^2 and f^2, so with no amounts given 'increase the frequency' is equally supported by the lesson's model, and the explanation's claim that amplitude 'most' increases intensity is not justified.]"
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "lesson_text": "cards[3].altText: A physics laboratory setup with scientific instruments",
+   "source_text": "not about the source",
+   "reason": "The image is a generic piece of lab equipment with laser beams and shows nothing about matter waves or particles behaving as waves."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing Waves and Normal Mode Resonance / block 4",
+   "lesson_text": "cards[3].altText: City buildings affected by seismic shaking",
+   "source_text": "gymnasiums, supermarkets, and churches suffer damage when individual homes suffer far less damage",
+   "reason": "The photo shows a whole block flattened into rubble beside standing buildings, which looks like destruction from bombing rather than resonance in an earthquake, and nothing in it shows building height or roof span."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Sinusoidal Wave Functions and Particle Motion / block 3",
+   "lesson_text": "$$a_y(x, t) = \\frac{\\partial v_y}{\\partial t} = \\frac{\\partial^2 y(x, t)}{\\partial t^2} = -A\\omega^2\\sin(kx - \\omega t + \\phi)$$",
+   "source_text": "not about the source",
+   "reason": "Transverse acceleration a_y and its maximum A omega^2 are taught (and named in objective 2) but no exercise asks about them."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "lesson_text": "$$v = \\sqrt{\\frac{B}{\\rho}}$$",
+   "source_text": "not about the source",
+   "reason": "Bulk modulus B and density rho in the fluid wave speed equation are never used in any exercise."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 3",
+   "lesson_text": "Distance between any two adjacent identical points along the medium that have the same height and same slope (such as two crests).",
+   "source_text": "FIGURE 16.7 Characteristics of the wave marked on a graph of its displacement.",
+   "reason": "The source teaches amplitude and wavelength on a displacement graph, but the lesson only gives them in a table of words with no graph."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 6.2: Identify resonance conditions in physical systems / block 3",
+   "lesson_text": "The shaking is always strongest at random times ... The building's materials become instantly weaker",
+   "source_text": "not about the source",
+   "reason": "The wrong options are not believable, so only the one option that mentions standing waves is left."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+   "lesson_text": "In the wave function, what does $$t$$ represent? ... Time, seconds",
+   "source_text": "not about the source",
+   "reason": "The letter t gives the answer away, and the other options (position, frequency, amplitude) would not be picked."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 5",
+   "summary": "30.00 m string, 2.00 Hz, wave reaches wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 1",
+   "summary": "Seismic P-waves and S-waves, ocean waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sinusoidal Wave Functions and Particle Motion / block 1",
+   "summary": "Reading y = 0.2 sin(6.28x - 1.57t)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "2.00 m string of 0.06 kg, linear density",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "High E and low E guitar strings, tension 56.40 N",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "Speed of sound in air 343 m/s at 20 C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+   "summary": "Seagull lifted by a water wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+   "summary": "String vibrator, 70 g string, 90 N, 60 Hz, power",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 5",
+   "summary": "Speaker on a post (spherical) and pebble in a pond (circular)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection, Superposition, and Interference / block 1",
+   "summary": "String tied to wall vs ring on frictionless pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection, Superposition, and Interference / block 3",
+   "summary": "Stereo speakers with reflections",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves and Normal Mode Resonance / block 1",
+   "summary": "Milk in a refrigerator or on a box fan; child on a swing",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves and Normal Mode Resonance / block 3",
+   "summary": "2.00 m string over pulley with 2.00 kg mass, first three modes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves and Normal Mode Resonance / block 3",
+   "summary": "Metallic rod supported at ends vs at L/4",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves and Normal Mode Resonance / block 4",
+   "summary": "Instruments, car engine parts, buildings in earthquakes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types from everyday examples / block 3",
+   "summary": "Ambulance siren sound in air",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Calculate wavelength, period, and wave speed / block 2",
+   "summary": "Practice numbers: 340 m/s sound at 1700 Hz, rope wave",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Reconstruct string tension from wave speed steps / block 2",
+   "summary": "1.50 m steel string, 4.50 g, tension for 300 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Compute time-averaged power on a vibrating string / block 2",
+   "summary": "0.060 kg, 3.00 m string at 48 N and 40 Hz",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Derive normal mode frequencies from node locations / block 2",
+   "summary": "1.20 m rod supported 0.30 m from each end",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Identify resonance conditions in physical systems / block 2",
+   "summary": "Flute holes changing nodes and antinodes",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

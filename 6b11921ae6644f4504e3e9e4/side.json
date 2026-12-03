@@ -1,0 +1,355 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 4,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 0,
+    "x12": 1,
+    "x14": 1,
+    "x15": 1,
+    "x16": 0,
+    "x17": 0,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 2,
+    "x22": 3
+  },
+  "examples_total": 24,
+  "examples_from_source": 14,
+  "made_up_examples": 7,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 75,
+  "score": 88,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 94,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.3: Reconstruct string tension from measured wave speed / block 2",
+      "lesson_text": "A string with a length of 1.50 m and a mass of 0.045 kg is stretched tightly between two fixed supports. A pulse is sent down the string, and its speed is measured to be 120.0 m/s.\n\nSolution:\nThe tension in the string is 1,080 N.",
+      "source_text": "c. Use the velocity equation to hnd the actual tension: (F_T = mu v^2)",
+      "reason": "Recomputed with Python: mu = 0.045/1.50 = 0.03 kg/m and F_T = 0.03 x 120.0^2 = 432 N, not 1,080 N (1,080 N would need v of about 189.7 m/s), so the given solution and the matching grading criterion 3 ('= 1,080 N') are wrong. [Second pass kept it: Python gives mu = 0.045/1.50 = 0.03 kg/m and F_T = mu v^2 = 0.03 x 120.0^2 = 432 N (1,080 N would need v = 189.7 m/s), so the stated solution of 1,080 N is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Correct mistakes in finding wave propagation direction / block 4",
+      "lesson_text": "Step 3: uses the correct formula for v, but the sign of v should match the direction. Since the wave travels in the negative x-direction, v = -0.50 m/s. The correct step is: v = -0.50 m/s, indicating negative x-direction.",
+      "source_text": "the wave travels in the positive x-direction with speed |v| = omega/k (speed is the magnitude of the wave velocity)",
+      "reason": "The situation asks for the wave's speed, and Python confirms 2.0/4.0 = 0.50 m/s, a correct magnitude, so the marking guide rewards 'correcting' a step that is right; it also contradicts its own criterion 2 that says Step 3 has no error. [Second pass kept it: Python gives omega/k = 2.0/4.0 = 0.50 m/s, and the source says wave speed is the magnitude of the wave velocity, so Step 3 is correct and criterion 6 wrongly rewards changing it to -0.50 m/s, contradicting criterion 2.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Correct mistakes in finding wave propagation direction / block 4",
+      "lesson_text": "Step 2: uses the correct formula for λ, but should clarify units: λ = 2π / 4.0 m⁻¹ = 1.57 m. If units were omitted, the correct step is to include units.",
+      "source_text": "not about the source",
+      "reason": "Python gives 2π/4.0 = 1.5708 m, so Step 2 is correct; the guide gives 33 points for an 'error' that its own criterion 1 says does not exist, while the task says there are 'several errors' when only Step 4 is wrong. [Second pass kept it: Python gives 2*pi/4.0 = 1.5708 m, so Step 2 is correct and criterion 5 gives 33 points for an error that criterion 1 itself says does not exist.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Fix errors when adding phase-shifted sinusoidal waves / block 4",
+      "lesson_text": "Step 5: Finds phase shift by dividing by 2, φ_R = 60°; correct: φ_R = 120° / 2 = 60°, but must use radians, φ_R = \\frac{2\\pi}{3} / 2 = \\frac{\\pi}{3} rad = 60°.",
+      "source_text": "a phase shift of phi/2",
+      "reason": "Step 5 (120°/2 = 60°) is correct and the guide's own 'correct' value equals it, so marking it as an error for 33 points is wrong; the real unit problem (adding '+120°' and '+60°' into a radian argument in Steps 2 and 6) is not marked, while Python confirms only the amplitude 2 x 2.0 x cos 60° = 2.0 cm is the actual error. [Second pass kept it: Python confirms 120/2 = 60 deg is the correct resultant phase shift and 2 x 2.0 x cos(60 deg) = 2.0 cm is the correct amplitude, so marking Step 5 as an error worth 33 points is wrong since degrees and radians are equivalent here.]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Types and properties of mechanical waves / block 2",
+      "lesson_text": "cards[1].altText: Ripples spreading across calm water showing repeating wave crests ... cards[2].altText: High ocean wave crest rising above the water surface",
+      "source_text": "not about the source",
+      "reason": "Unlabeled stock photos (pond ripples, a breaking ocean wave, a stopwatch, guitar strings) do not show where a wavelength, amplitude or period is measured, and a breaking wave is not a symmetric sinusoid, so they do not support the definitions."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Standing wave modes and physical resonance / block 5",
+      "lesson_text": "cards[4].altText: Glass of milk on a kitchen counter",
+      "source_text": "FIGURE 16.25 Standing waves are formed on the surface of a bowl of milk sitting on a box fan.",
+      "reason": "The image shows a glass of milk full of ice cubes with no standing waves visible, so it does not show the 'visible circular standing waves' the card describes."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 1: Types and properties of mechanical waves / block 2",
+      "lesson_text": "The length of one complete wave, measured between any two adjacent identical points with the same height and slope",
+      "source_text": "The graph in Figure 16.6 shows the height of the spring (y) versus the position (x)",
+      "reason": "The source teaches wavelength and amplitude with a height-versus-position graph, but the lesson only describes them in words and never shows a wave graph."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 6: Standing wave modes and physical resonance / block 3",
+      "lesson_text": "First Four Normal Modes on a Fixed String",
+      "source_text": "The standing wave patterns that are possible for a string, the hrst four of which are shown in Figure 16.29",
+      "reason": "The source's figure of the first four normal modes is turned into a table of formulas, so students never see the node and antinode shapes a graph could show."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 1.3: Calculate wavelength and period from wave graphs / block 2",
+      "lesson_text": "What term describes the length between two adjacent crests on a wave graph?",
+      "source_text": "not about the source",
+      "reason": "The exercise is titled and framed as reading wavelength and period from wave graphs, but no graph is shown; every question gives the numbers in words."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 3: Wave speed from medium physical properties / block 1",
+      "lesson_text": "Assuming the angle of the displaced string is small, the horizontal components of tension cancel, and the net vertical restoring force depends on the difference in the string's slope at the two ends of the element. Applying Newton's second law ($$F_{\\text{net}} = \\Delta m a$$) and taking the limit as $$\\Delta x$$ approaches zero gives:",
+      "source_text": "not about the source",
+      "reason": "The derivation jumps from a verbal description of forces straight to a partial differential equation without showing the slope terms or the limit, so a student cannot follow how the result is obtained."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+      "lesson_text": "Integrating over one full wavelength ($$\\lambda$$), the kinetic energy and potential energy associated with each wavelength are equal:",
+      "source_text": "The potential energy of the mass element is equal to ... Integrating over the wavelength, we can compute the potential energy over a wavelength",
+      "reason": "The 1/4 μA²ω²λ results appear with no expression for the energy of a mass element or the integral, so students cannot see where they come from."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 1.2: Decode the wave speed and frequency equation / block 5",
+      "lesson_text": "If the wavelength $$\\lambda$$ doubles and the frequency $$f$$ stays the same, what happens to the wave speed $$v$$?",
+      "source_text": "The speed of a wave depends on the characteristics of the medium",
+      "reason": "Treating λ or T as causes of wave speed reinforces the common misconception that changing wavelength or period changes speed, and the feedback never points out that the medium sets v (so in a given medium a change in f changes λ instead)."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 3: Wave speed from medium physical properties / block 3",
+      "lesson_text": "$$v = \\sqrt{\\frac{B}{\\rho}}$$",
+      "source_text": "The speed of a longitudinal wave through a liquid or gas depends on the density of the fluid and the bulk modulus",
+      "reason": "Bulk modulus B and density ρ in the fluid wave speed equation are never asked about in any exercise."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Modeling sinusoidal waves and medium motion / block 5",
+      "lesson_text": "The Linear Wave Equation",
+      "source_text": "not about the source",
+      "reason": "The linear wave equation is taught as a key result (and reused in Concept 3) but no exercise asks students to use or check it."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.1: Derive wave properties from sinusoidal graphs / block 2",
+      "lesson_text": "In Example 1, what does the number 0.10 m in the wave function represent?",
+      "source_text": "not about the source",
+      "reason": "The text just above states 'the rope's maximum displacement from its resting position is 0.10 m' and 'The minus sign in the formula shows the wave moves in the positive x-direction', so both questions are answered by the prompt itself."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.1: Identify standing wave nodes from wave snapshots / block 2",
+      "lesson_text": "What happens between two neighboring nodes on the guitar string?",
+      "source_text": "not about the source",
+      "reason": "Example 1 already says 'Between these points, the string moves up and down with the largest amplitude', so the correct option is copied from the prompt (block 4 repeats this with 'The ends of the rod, however, oscillate with the largest amplitude')."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Classify waves as transverse or longitudinal / block 3",
+      "lesson_text": "When sound travels through air, the air particles vibrate back and forth in the same direction as the wave moves. What type of wave is this?",
+      "source_text": "not about the source",
+      "reason": "Each question restates the defining direction (perpendicular or same direction) already given in the cards, and 'Matter wave' is an option no student would pick, so the questions give the answer away."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.2: Determine string length from observed harmonic frequencies / block 3",
+      "lesson_text": "questions[1].options[1]: Subtract the second harmonic frequency from the third",
+      "source_text": "f_n = n v/(2L) = n f_1",
+      "reason": "Subtracting gives f_1 = 180 - 120 = 60 Hz and then L = v/(2f_1) = 240/120 = 2.0 m (checked with Python), so this option is also a valid and useful first step, not only the keyed one. [Second pass kept it: For a string fixed at both ends f_n = n f_1, so Python gives f_1 = 180 - 120 = 60 Hz and L = 240/(2 x 60) = 2.0 m, making the subtraction option an equally valid useful first step and the question ambiguous.]"
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Types and properties of mechanical waves / block 4",
+      "summary": "30.00 m string on a wall driven at 2.00 Hz; find v, T, λ",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Modeling sinusoidal waves and medium motion / block 1",
+      "summary": "Reading A, λ, T, v from y = 0.2 sin(6.28x - 1.57t)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed from medium physical properties / block 1",
+      "summary": "2.00 m, 0.06 kg string linear density and 1 mm segment mass",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed from medium physical properties / block 3",
+      "summary": "Guitar high E and low E strings: wave speed and tension",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed from medium physical properties / block 3",
+      "summary": "Speed of sound in air at 20 °C, about 343 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 3",
+      "summary": "String vibrator: 2.00 m, 70 g string, 90 N, 60 Hz, 4 cm amplitude; power",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+      "summary": "Speaker on a post (spherical) and pebble ripple in a pond (circular)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave reflection, superposition, and interference / block 3",
+      "summary": "Two stereo speakers giving loud and quiet spots",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing wave modes and physical resonance / block 4",
+      "summary": "2.00 m string over a pulley with 2.00 kg hanging mass; resonant frequencies",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing wave modes and physical resonance / block 4",
+      "summary": "Metal rod supported at quarter points (free ends)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing wave modes and physical resonance / block 5",
+      "summary": "Instruments, car parts, earthquake building resonance, milk on a fridge or fan",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify waves as transverse or longitudinal / block 2",
+      "summary": "Stretched string, sound in air, ripples on a pond",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Decode the wave speed and frequency equation / block 7",
+      "summary": "Numeric drills: λ = 4.00 m, f = 3.00 Hz etc.",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.3: Calculate wavelength and period from wave graphs / block 2",
+      "summary": "String with 1.5 m crests and 0.75 s period; 400 Hz sound; 3.0 m/s water wave",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1: Derive wave properties from sinusoidal graphs / block 1",
+      "summary": "Rope wave y = 0.10 sin(4.0x - 2.0t) and sound wave y = 0.05 sin(2.0x + 6.0t + 0.5)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2: Correct mistakes in finding wave propagation direction / block 2",
+      "summary": "Flawed solution for y = 0.10 sin(4.0x + 2.0t)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.3: Calculate particle velocity and acceleration from functions / block 2",
+      "summary": "Maximum particle speed and acceleration from given A and ω",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Explain how tension and density affect speed / block 7",
+      "summary": "String with 100.0 N and 0.0250 kg/m; tension for 20.0 m/s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.3: Reconstruct string tension from measured wave speed / block 2",
+      "summary": "1.50 m, 0.045 kg string with 120 m/s pulse; find tension",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.2: Calculate wave intensity at varying source distances / block 2",
+      "summary": "Loudspeaker 100 W, 60 W and 40 W spherical sources; intensity at distance",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Identify boundary conditions from reflected wave pulses / block 2",
+      "summary": "String tied to wall, string on loose ring, light-to-heavy string junction",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Fix errors when adding phase-shifted sinusoidal waves / block 2",
+      "summary": "Two 2.0 cm waves 120° apart; resultant amplitude and phase",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Identify standing wave nodes from wave snapshots / block 3",
+      "summary": "Metal rod supported at quarter points rings with antinodes at ends",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Determine string length from observed harmonic frequencies / block 2",
+      "summary": "String with 120 Hz and 180 Hz harmonics at 240 m/s; length 2.0 m",
+      "from_source": false,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 5,
+    "major": 11,
+    "minor": 9
+  },
+  "second_pass": {
+    "checked": 5,
+    "dropped": 0
+  },
+  "critical_in_practice": 5
+}
