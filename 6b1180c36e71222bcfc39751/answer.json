@@ -1,0 +1,302 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Reconstruct parallel-axis calculations for shifted rotation axes / block 2",
+   "lesson_text": "passing through a point 0.6 m from one end. Find its rotational inertia about this axis.\n\nSolution:\n1.0 kg·m²",
+   "source_text": "The distance between the rotation axis and the center of mass is d = 1/2 l",
+   "reason": "A point 0.6 m from the end of a 1.2 m rod is its center, so d = 0 and I = (1/12)(2.0)(1.2)^2 = 0.24 kg·m² (Python: 0.24); the key's d = 0.6 m and 0.96 to 1.0 kg·m² (Python: 0.24 + 0.72 = 0.96) is the value for an axis at the end, so the solution and marking guide are wrong. [Second pass kept it: A point 0.6 m from the end of a 1.2 m rod is its center, so d = 0 and I = (1/12)(2.0)(1.2)^2 = 0.24 kg·m² (Python: 0.24); the lesson's 0.24 + 0.72 = 0.96 (about 1.0) kg·m² with d = 0.6 m is the value for an axis at the end, so the solution and marking guide are wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Concept 5: Angular Momentum and Lever Arm Distance / block 5",
+   "lesson_text": "Moving down-left goes clockwise around Axis 2, increasing $$\\vartheta$$",
+   "source_text": "LB q = +(1.0 m)(0.50 kg)(1.0 m>s) = +0.50 kg # m2 >s. The plus sign indicates that the rotational coordinate of B relative to axis 2 increases.",
+   "reason": "With Axis 2 at the bottom-right corner, an object moving down-left along the diagonal from the top-right corner goes counterclockwise about it (Python cross product r x v = +1.0, the same sense as object A, +2.0), so the lesson's added geometry contradicts its own signs: A and B cannot have opposite signs about Axis 2 as described. [Second pass kept it: The source gives only the signs (figure lost), and in the layout the lesson itself adds (Axis 2 at bottom-right, B moving down-left from the top-right corner) Python gives r x v = +2.31 for B and +2.0 for A, both counterclockwise, so 'moving down-left goes clockwise around Axis 2' is false and A and B could not have opposite signs there; the lever arm 2.0 sin 30° = 1.0 m is fine.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Derive how mass distribution affects rotational resistance / block 2",
+   "lesson_text": "questions[1].correctAnswers[1]: Because the mass is farther from the axis, so rotational inertia is larger",
+   "source_text": "The inertia surely plays a role: If I increase the inertia of puck B, its rotational speed after the collision is lower",
+   "reason": "The two swings differ only in the seat's mass (heavy or light seat on the same ropes), not in its distance from the axis, so the keyed reason is wrong and the option 'Because it has more mass' is the correct one. [Second pass kept it: The two swings differ only in seat mass on the same ropes, so the mass is not farther from the axis; the inertia is larger because there is more mass at the same distance, so the keyed answer is wrong and it marks the correct 'more mass' option as wrong (no numbers to compute).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Correct mistakes in rotational kinematics acceleration problems / block 4",
+   "lesson_text": "The flawed solution makes three errors: Step 3 incorrectly adds the magnitudes instead of combining them using the Pythagorean theorem; Step 4 gives the wrong direction",
+   "source_text": "not about the source",
+   "reason": "The explanation says three errors but there are only two (Steps 3 and 4); Python confirms Steps 1 and 2 are right (11.25 and 0.67 m/s²) and the corrected total is 11.27 m/s², yet the marking guide gives half the marks to steps with no error. [Second pass kept it: Python confirms Step 1 (9/0.80 = 11.25) and Step 2 (1/1.5 = 0.67) are right and the correct total is sqrt(11.25^2 + 0.67^2) = 11.27 m/s², so there are only two errors (Steps 3 and 4), yet the lesson says three and gives half the marks to steps with no error.]"
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 3",
+   "lesson_text": "cards[2].altText: A bucket being swung in a circle on a rope",
+   "source_text": "not about the source",
+   "reason": "The image shows a woman holding a wooden well bucket next to her face, not a bucket swung in a circle, so it does not show the string's pull or the circular path."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Conservation of Angular Momentum and Kinetic Energy / block 5",
+   "lesson_text": "cards[2].altText: Billiard balls colliding on a table",
+   "source_text": "not about the source",
+   "reason": "The image shows loose billiard balls and a cue, not an object hitting a pivoted object, so it does not help with the rotational collision it sits beside."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 4",
+   "lesson_text": "## Applying Free-Body Diagrams: Leaning into a Curve",
+   "source_text": "Figure 11.17 Free-body diagrams for three objects in circular motion at constant speed.",
+   "reason": "The objective is to analyze forces with free-body diagrams, but the lesson never shows one; the forces and the lean angle are given only as words and equations."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 5: Angular Momentum and Lever Arm Distance / block 5",
+   "lesson_text": "Consider a rectangle with a vertical side of length 2.0 m.",
+   "source_text": "Determine the angular momenta of objects A and B in Figure 11.29",
+   "reason": "The worked example depends on a figure (rectangle, diagonal, two axes, lever arm triangle) that is only described in words, so students cannot link the lever arm to the geometry."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 4",
+   "lesson_text": "the downward gravitational force $$\\vec{F}_{\\text{Ep}}^G$$ of magnitude $$mg$$ and the contact force $$\\vec{F}_{\\text{sp}}^c$$ exerted by the road",
+   "source_text": "not about the source",
+   "reason": "The force labels with their letters (E, p, s, G, c) are used without ever being explained."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Conservation of Angular Momentum and Kinetic Energy / block 3",
+   "lesson_text": "Solving these two equations together shows that the dumbbell spins at $$\\omega_{\\vartheta,f} = +\\frac{4v_i}{3\\ell}$$",
+   "source_text": "Solving Eq. 3 for vx,f , substituting the result into Eq. 2, and using the quadratic equation to solve for the rotational velocity of the dumbbell",
+   "reason": "The angular momentum equation appears with no word on where each term comes from, and the algebra from two equations to the result is skipped, although Exercise 6.3 later expects students to do it."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Centripetal and Tangential Acceleration in Circles / block 3",
+   "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+   "source_text": "not about the source",
+   "reason": "The constant rotational acceleration equations are taught, but no exercise asks for a rotational velocity, rotational coordinate, time interval or rotational acceleration with them."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 1.2: Decode the relationship between speed and radius / block 3",
+   "lesson_text": "In the equation $$v = r\\omega$$, what does the symbol $$v$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The three questions only ask students to copy the symbol meanings printed in the block just above them."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.1: Decode lever arm distance in angular momentum / block 3",
+   "lesson_text": "In the equation $$L = r_{\\perp}mv$$, what does $$m$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The four questions only ask students to copy the symbol list printed in the block just above them."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 2.1: Predict acceleration direction for speeding circular motion / block 2",
+   "lesson_text": "the person holding the string begins to pull it in, decreasing the radius of the circle while continuing to whirl the ball faster and faster",
+   "source_text": "not about the source",
+   "reason": "The concept only teaches motion on a circle of fixed radius; a shrinking radius is a different situation that the instruction before it does not support."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Describing Circular Motion and Rotational Coordinates / block 1",
+   "summary": "Block on a turntable and puck on a string revolve; turntable rotates",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Describing Circular Motion and Rotational Coordinates / block 2",
+   "summary": "Train, vinyl record and Ferris wheel cards",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating motion from examples / block 1",
+   "summary": "Child on a merry-go-round",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating motion from examples / block 3",
+   "summary": "Ceiling fan blades",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Decode the relationship between speed and radius / block 7",
+   "summary": "Disk edge r = 0.5 m, 4 s^-1; wheel 0.8 m, 3.2 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.3: Calculate rotational coordinates and periods of motion / block 2",
+   "summary": "Children on a merry-go-round; arc 1.5 m on radius 0.5 m; object at 2.0 m/s on 0.8 m circle",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.1: Predict acceleration direction for speeding circular motion / block 2",
+   "summary": "Ball on a string pulled in while speeding up",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Correct mistakes in rotational kinematics acceleration problems / block 2",
+   "summary": "0.50 kg ball speeding from 2.0 to 3.0 m/s on a 0.80 m circle",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Apply rotational kinematics to accelerating circular paths / block 2",
+   "summary": "Car on a circular track; ball at 4.0 m/s on 2.0 m circle; runner speeding up",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 1",
+   "summary": "Car turning right and the left door pushing inward",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 1",
+   "summary": "Cube sliding off a spinning turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 3",
+   "summary": "Bicycle on a curve, bucket on a rope, rider against a spinning wall, object on a turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces Producing Circular Motion in Inertial Frames / block 4",
+   "summary": "Rollerblader leaning at 30 degrees on a 4.5 m curve at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Identify inward forces across different circular motions / block 2",
+   "summary": "Car on a flat curve, bucket on a string, rider in a spinning drum",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Fix noninertial frame errors in turning diagrams / block 2",
+   "summary": "2.0 kg cube on a turntable at 4.0 m/s, radius 0.5 m",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.3: Reconstruct the lean angle for turning skaters / block 2",
+   "summary": "Rollerblader lean angle, 4.5 m and 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 1",
+   "summary": "Pucks on strings of different lengths struck by an identical puck",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 1",
+   "summary": "Hammer, figure skaters, tightrope walkers",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 3",
+   "summary": "Hoop, rod and hollow-core cylinder by integration",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 5",
+   "summary": "Rod about one end with the parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Derive how mass distribution affects rotational resistance / block 1",
+   "summary": "Playground swings with a heavy and a light seat",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Derive how mass distribution affects rotational resistance / block 3",
+   "summary": "Figure skater pulling arms in",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Compute rotational inertia by integrating symmetric shapes / block 2",
+   "summary": "Solid cylinder 3.0 kg, 0.50 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3: Reconstruct parallel-axis calculations for shifted rotation axes / block 2",
+   "summary": "2.0 kg, 1.2 m rod about an axis 0.6 m from one end",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 5: Angular Momentum and Lever Arm Distance / block 1",
+   "summary": "Object striking a rod free to rotate about one end",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Angular Momentum and Lever Arm Distance / block 5",
+   "summary": "Objects A and B on a rectangle, two axes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Decode lever arm distance in angular momentum / block 7",
+   "summary": "3.0 kg particle with 4.0 m lever arm; 2.0 kg puck 0.75 m from the axis",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.2: Calculate angular momentum for straight-line moving objects / block 2",
+   "summary": "Soccer ball hitting a door, hammer hitting a nail off-center, skater tossing a glove past a pivot",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 6: Conservation of Angular Momentum and Kinetic Energy / block 3",
+   "summary": "Diver tucking, 9.4 to 3.1 kg·m² at 1.2 s^-1",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of Angular Momentum and Kinetic Energy / block 3",
+   "summary": "Puck hitting a dumbbell elastically",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Predict spin rate changes when divers tuck / block 2",
+   "summary": "Diver, 8.5 to 2.8 kg·m² at 1.0 s^-1",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.2: Solve elastic collisions using conserved angular momentum / block 2",
+   "summary": "Skater 6.0 to 2.0 kg·m²; diver 8.0 to 2.0 kg·m²; wheel in space",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3: Identify conservation errors in rotational collision solutions / block 2",
+   "summary": "0.20 kg puck at 2.4 m/s hitting a 0.60 m dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 2,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 1,
+    "x3": 1,
+    "x4": 0,
+    "x5": 2,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 1,
+    "x11": 2,
+    "x12": 0,
+    "x14": 0,
+    "x15": 0,
+    "x16": 0,
+    "x17": 2,
+    "x18": 1,
+    "x19": 2,
+    "x20": 0,
+    "x21": 0,
+    "x22": 3
+  },
+  "examples_total": 18,
+  "examples_from_source": 10,
+  "made_up_examples": 3,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 5,
+  "points_lost": 35,
+  "score": 93,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.1: Decode rotational kinematics equations for constant acceleration / block 7",
+      "lesson_text": "$$\\vartheta_f = 8.0 + 0.5 \\times 16 = 8.0 + 8.0 = 16.0$$",
+      "source_text": "qf = qi + vq,i ∆t + 12 aq(∆t)2",
+      "reason": "Recomputed with Python: 0 + (2.0)(4.0) + 0.5*0.5*(4.0)^2 = 8.0 + 4.0 = 12.0, so the answer key 16.0 and its worked explanation drop one factor of 0.5 and are wrong. [Second pass kept it: Recomputed in Python: 0 + 2.0*4.0 + 0.5*0.5*4.0^2 = 12.0, so the lesson's answer key of 16.0 (which drops the factor 0.5 on the acceleration) is wrong by the source's equation qf = qi + w*dt + (1/2)a(dt)^2.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 4: Rotational kinetic energy and angular momentum / block 3",
+      "lesson_text": "moves rightward along the top horizontal side at $$v_{\\text{A}} = 0.60\\text{ m/s}$$. \n  - *Relative to axis 1:* The perpendicular distance from axis 1 to the top side is $$r_{\\perp} = 2.0\\text{ m}$$. Moving rightward along the top edge increases $$\\vartheta$$ around the bottom-left corner? No—wait: moving rightward above axis 1 moves clockwise, whereas moving leftward increases counterclockwise $$\\vartheta$$. When object A moves leftward along the top side",
+      "source_text": "LAq = +(2.0 m)(2.0 kg)(0.60 m>s) = +2.4 kg # m2 >s. The plus sign indicates that the rotational coordinate of A relative to axis 1 increases. ... LAq = -(2.0 m)(2.0 kg)(0.60 m>s) = -2.4 kg # m2 >s. The minus sign indicates that the rotational coordinate of A relative to axis 2 decreases.",
+      "reason": "The worked example contradicts itself on A's direction (rightward, then leftward) and, with counterclockwise positive for both axes as the lesson states, a straight path along the top side has the same sense about both bottom corners (Python cross product gives +1.2 for both), so +2.4 about axis 1 and -2.4 about axis 2 cannot both hold in the lesson's own setup (magnitudes 2.0*2.0*0.60 = 2.4 and 2.0*sin30° = 1.0 m, 0.50 recomputed and fine). [Second pass kept it: The lesson says A moves rightward, then switches mid-text to leftward, and with counterclockwise positive about both bottom corners a straight path along the top side has the same sign about both (cross product r x v is positive for both when moving left), so +2.4 about axis 1 and -2.4 about axis 2 cannot both hold in the lesson's own setup even though the source figure gives those signs; magnitudes recomputed fine (2.0*2.0*0.60 = 2.4, 2.0*sin30 = 1.0 m, 1.0*0.50*1.0 = 0.50).]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 4",
+      "lesson_text": "A bucket being swung in a circular path on the end of a rope.",
+      "source_text": "not about the source",
+      "reason": "The image for this card shows a round street lamp hanging on a cable against the sky, not a bucket swung on a rope, so it does not show the inward tension force."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 4",
+      "lesson_text": "A person pressed against the inner wall of a spinning cylindrical amusement ride.",
+      "source_text": "not about the source",
+      "reason": "The image shows a tall swing-tower fairground ride at night, with no drum wall or rider, so it does not show a wall's normal force and could suggest a different force (chain tension)."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 5",
+      "lesson_text": "Only two forces act on her—the downward gravitational force $$\\vec{F}^{\\text{G}}_{\\text{Ep}}$$ of magnitude $$mg$$, and the contact force $$\\vec{F}^{\\text{c}}_{\\text{sp}}$$ exerted by the road surface, tilted at angle $$\\theta$$ from the vertical.",
+      "source_text": "Figure 11.17 Free-body diagrams for three objects in circular motion at constant speed.",
+      "reason": "The objective is to analyze free-body diagrams, but the lesson never shows one: the forces are only described in words and equations, and Exercise 2.1 then asks students to judge a diagram they have never seen drawn."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 4: Rotational kinetic energy and angular momentum / block 3",
+      "lesson_text": "Imagine a rectangle whose vertical sides are 2.0 m long, with counterclockwise chosen as the positive direction of rotation for both **axis 1** (at the bottom-left corner) and **axis 2** (at the bottom-right corner):",
+      "source_text": "Determine the angular momenta of objects A and B in Figure 11.29 relative to (a) axis 1 and (b) axis 2.",
+      "reason": "The lever-arm example depends on the geometry of the source's figure, but students get only a verbal description with no diagram of the rectangle, the paths or the perpendicular distance."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Conservation of angular momentum in systems / block 3",
+      "lesson_text": "Solving these two equations together gives the dumbbell's final rotational velocity $$\\omega_{\\vartheta,\\text{f}} = +\\frac{4v_{\\text{i}}}{3\\ell}$$",
+      "source_text": "not about the source",
+      "reason": "The lesson jumps from two simultaneous equations (one quadratic) straight to the result with no algebra shown (the result itself checks out in Python)."
+    },
+    {
+      "check": "x9",
+      "location": "Exercise 4.1: Determine angular momentum using lever arm distances / block 2",
+      "lesson_text": "Answer the questions below covering angular momentum, lever arm distances, and rotational kinetic energy.",
+      "source_text": "not about the source",
+      "reason": "Rotational kinetic energy is taught and named in objective 4, and the exercise says it covers it, but no question in the lesson asks students to find or reason about it."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 3: Rotational inertia of particles and objects / block 3",
+      "lesson_text": "$$I \\equiv \\int r^2 \\, dm$$",
+      "source_text": "not about the source",
+      "reason": "The integral for rotational inertia and its density symbols (λ, σ, ρ, dm) are taught and named in objective 3, but no exercise ever asks about them; only the parallel-axis theorem is practiced."
+    },
+    {
+      "check": "x2",
+      "location": "Exercise 2.2: Identify inward forces across circular motion scenarios / block 1",
+      "lesson_text": "When an object moves in a circle, it experiences an inward acceleration called **centripetal acceleration**. This acceleration points toward the center of the circle and is present even if the object's speed stays constant",
+      "source_text": "not about the source",
+      "reason": "The exercise re-explains centripetal acceleration, its formula and the inward force in full, and repeats the same three cards, all already taught in Concept 2."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 1.1: Decode rotational kinematics equations for constant acceleration / block 3",
+      "lesson_text": "In the equation above, what does $$\\vartheta_f$$ represent?",
+      "source_text": "not about the source",
+      "reason": "Five questions only ask students to copy the symbol list printed directly above them, while the objective calls for calculating and relating quantities."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 4.2: Explain variables in the angular momentum equation / block 3",
+      "lesson_text": "What does the symbol $$I$$ stand for in the angular momentum equation?",
+      "source_text": "not about the source",
+      "reason": "The three questions only ask students to repeat the symbol definitions listed just above the quiz."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.1: Determine angular momentum using lever arm distances / block 2",
+      "lesson_text": "options[1]: 1.5 kg\noptions[2]: 6.0 m²/s\noptions[3]: 9.0 kg·m²/s\noptions[4]: 3.0 kg·m/s",
+      "source_text": "not about the source",
+      "reason": "Only one option has the units of angular momentum, so the answer can be picked without any calculation."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.1: Determine angular momentum using lever arm distances / block 2",
+      "lesson_text": "options[1]: 7.0 kg·m²/s\noptions[2]: 16.0 kg·m²\noptions[3]: 12.0 kg·m²/s\noptions[4]: 3.0 s⁻¹",
+      "source_text": "not about the source",
+      "reason": "Two of the three wrong options have the wrong units (one just repeats a given value), so they are not believable choices."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.2: Reconstruct parallel-axis theorem steps for a rod / block 3",
+      "lesson_text": "Which check best justifies that the solution's units and sign are correct for rotational inertia?",
+      "source_text": "not about the source",
+      "reason": "The question wording repeats the answer (\"Confirm the units are kg·m² and positive\") and the wrong options, such as \"Check if the sign is negative\", are not believable."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 3.1: Infer how mass distribution affects rotational resistance / block 3",
+      "lesson_text": "Then she pulls her arms and legs in close to her body and spins much faster, even though she does not push off again.",
+      "source_text": "not about the source",
+      "reason": "Explaining why she speeds up with no push needs conservation of angular momentum, which is only taught later in Concept 5; rotational inertia alone does not explain it."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 5",
+      "lesson_text": "the inertia $$m$$ cancels out",
+      "source_text": "not about the source",
+      "reason": "The lesson uses \"inertia\" for mass here before it explains, in Concept 3, that inertia means mass."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 3.2: Reconstruct parallel-axis theorem steps for a rod / block 1",
+      "lesson_text": "Reverse engineer the steps needed to go from the situation to the solution provided by answering the questions.",
+      "source_text": "not about the source",
+      "reason": "The opening line gives a generic task and does not say which idea or skill (the parallel-axis theorem) is being tested."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 5.1: Predict a spinning diver's speed after tucking limbs / block 1",
+      "lesson_text": "You are given a half-completed process. Predict what happens next and justify your reasoning.",
+      "source_text": "not about the source",
+      "reason": "The opening line is generic and does not say that the exercise tests conservation of angular momentum when rotational inertia changes."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.1",
+      "lesson_text": "Fix errors in a turning car force diagram",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Predict a spinning diver's speed after tucking limbs",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Rotational coordinates, velocity, and acceleration / block 1",
+      "summary": "Rotational coordinate of a clock's hour hand at 4:30 p.m. (135°, +2.36)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 3",
+      "summary": "Car taking a sharp right turn and a cube on a turntable, seen from an inertial frame",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 4",
+      "summary": "Cyclist leaning into a curve, bucket on a rope, person against a wall, cube on a turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal acceleration and inward forces / block 5",
+      "summary": "Rollerblader rounding a 4.5 m arc at 5.0 m/s, lean angle about 30°",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Calculate rotational coordinates, velocities, and tangential speeds / block 2",
+      "summary": "Two children at different distances on a merry-go-round; spinning bicycle wheel",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Fix errors in a turning car force diagram / block 2",
+      "summary": "1200 kg car rounding a flat 40 m curve at 18 m/s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and objects / block 1",
+      "summary": "Two tethered pucks on strings of different length struck by an identical puck; hammer, skaters, runners, tightrope walkers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and objects / block 3",
+      "summary": "Rotational inertia of a uniform rod about its center, hoop and solid cylinder",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and objects / block 5",
+      "summary": "Uniform rod about one end using the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Infer how mass distribution affects rotational resistance / block 1",
+      "summary": "Children near the center or the edge of a merry-go-round",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Infer how mass distribution affects rotational resistance / block 3",
+      "summary": "Gymnast pulling in arms and legs to spin faster",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Infer how mass distribution affects rotational resistance / block 5",
+      "summary": "Rod with weights near the center or at the ends",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Reconstruct parallel-axis theorem steps for a rod / block 2",
+      "summary": "0.80 kg, 1.2 m rod about one end (0.38 kg·m²)",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational kinetic energy and angular momentum / block 3",
+      "summary": "Angular momenta of objects A and B about two corners of a rectangle",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Determine angular momentum using lever arm distances / block 2",
+      "summary": "Particles on straight paths past an axis and a rotating disk, with new numbers",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Conservation of angular momentum in systems / block 1",
+      "summary": "Puck A hits tethered puck B and transfers its angular momentum",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Conservation of angular momentum in systems / block 3",
+      "summary": "Diver tucking in (9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹) and the puck-dumbbell collision",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Apply angular momentum conservation to puck collisions / block 2",
+      "summary": "Figure skater pulling arms in; diver with 6.0 to 2.0 kg·m² at 1.5 s⁻¹",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 2,
+    "major": 7,
+    "minor": 15
+  },
+  "second_pass": {
+    "checked": 3,
+    "dropped": 1
+  },
+  "critical_in_practice": 1
+}

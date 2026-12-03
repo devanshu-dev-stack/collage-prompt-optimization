@@ -1,0 +1,457 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Calculate average power supplied to a vibrating string / block 2",
+   "lesson_text": "Plug into $$P_{\\text{ave}}$$ to get $$P_{\\text{ave}} = 0.5 \\times 0.040 \\times (0.030)^2 \\times (314.16)^2 \\times 36.74 = 21.72\\text{ W}$$.",
+   "source_text": "not in source",
+   "reason": "Re-computed with Python: 0.5 x 0.040 x 0.030^2 x 314.16^2 x 36.74 = 65.27 W, so the answer key of 21.72 W is wrong (mu = 0.040, v = 36.74 and omega = 314.16 are right). [Second pass kept it: Python gives 0.5 x 0.040 x 0.030^2 x 314.16^2 x 36.74 = 65.27 W (65.27 W with exact omega and v too), so the lesson's 21.72 W answer is wrong while its mu, omega and v are right.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.3: Determine phase shift from a resultant interference wave / block 2",
+   "lesson_text": "The phase shift between the two waves is 1.0 rad.",
+   "source_text": "not in source",
+   "reason": "Re-computed with Python: cos(phi/2) = 0.14/0.20 = 0.70 gives phi = 2 arccos(0.70) = 1.59 rad, and phi = 1.0 rad would give A_R = 0.2 cos(0.5) = 0.176 m, not 0.14 m, so the worked solution and its marking guide are wrong. [Second pass kept it: Python gives phi = 2 arccos(0.14/0.20) = 1.59 rad, and phi = 1.0 rad gives A_R = 0.2 cos(0.5) = 0.176 m, not 0.14 m, so the stated solution of 1.0 rad is wrong by the lesson's own formula A_R = 2A cos(phi/2).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.3: Reconstruct a wave function from given wave properties / block 2",
+   "lesson_text": "At time t = 0, the displacement at x = 0 is zero and the wave is moving upward at that point.\n\nSolution:\nThe wave function is y(x, t) = (0.15 m) sin(3.14 m⁻¹ x - 1.26 s⁻¹ t).",
+   "source_text": "not in source",
+   "reason": "Re-computed with Python: k = 3.14 and omega = 1.26 are right, but for sin(kx - omega t) the velocity at x = 0, t = 0 is -A omega cos(0) = -0.19 m/s (downward), so the given solution contradicts the stated upward motion; it needs an initial phase of pi. [Second pass kept it: Python confirms k = 3.14 and omega = 1.26, but for y = A sin(kx - omega t) the string's velocity at x = 0, t = 0 is -A omega = -0.19 m/s (downward), so the solution contradicts the stated upward motion and needs an initial phase of pi, which the source's wave function allows for.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.2: Find wavelengths and frequencies for string normal modes / block 2",
+   "lesson_text": "questions[1].options[3]: At both ends and halfway along the string\nquestions[1].options[4]: At both ends and the center",
+   "source_text": "not about the source",
+   "reason": "Two options say the same correct thing (nodes at both ends and the midpoint), so more than one option is correct. [Second pass kept it: Options 3 ('both ends and halfway along the string') and 4 ('both ends and the center') describe the same correct node positions for the second mode (x = 0, L/2, L), so two options are correct while only one is marked; no number to compute beyond L/2.]"
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 1.3: Calculate wavelength and period from wave graphs / block 2",
+   "lesson_text": "A student looks at a graph of a wave on a rope. The distance between two neighboring crests is 1.5 m, and it takes 0.6 s for one crest to pass a fixed point.",
+   "source_text": "not about the source",
+   "reason": "The exercise is titled as reading wavelength and period from wave graphs, but no graph is shown, the period is never asked for, and one question is about electromagnetic versus mechanical waves."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 5.1: Predict pulse reflection at fixed and free boundaries / block 2",
+   "lesson_text": "The string is tightly tied to a wall, so the end cannot move.",
+   "source_text": "not about the source",
+   "reason": "The title promises fixed and free boundaries, but the exercise only covers the fixed boundary."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.3: Calculate wavelength and period from wave graphs / block 2",
+   "lesson_text": "The distance between two neighboring crests is 1.5 m, and it takes 0.6 s for one crest to pass a fixed point. What is the wavelength of this wave?",
+   "source_text": "not about the source",
+   "reason": "The question states the crest-to-crest distance, which is the wavelength, so the wording gives the answer away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.1: Derive wave parameters from sinusoidal string snapshots / block 4",
+   "lesson_text": "questions[2].options[1]: 0.05 m\nquestions[2].options[2]: 0.50 s\nquestions[2].options[3]: 8\\pi s\nquestions[2].options[4]: 2\\pi m^{-1}",
+   "source_text": "not about the source",
+   "reason": "The question asks for a period and two of the wrong options are not even in seconds, so the units alone point to the answer."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 5.2: Identify constructive and destructive interference from wave diagrams / block 4",
+   "lesson_text": "Both speakers are turned off at that location",
+   "source_text": "not about the source",
+   "reason": "No student who read the lesson would choose this option, and the question wording (crest meets trough) already names the answer."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency relation / block 3",
+   "lesson_text": "In the equation above, what does the symbol $$v$$ represent?",
+   "source_text": "not about the source",
+   "reason": "All four questions only ask students to copy the symbol definitions printed in the equation block right above them."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 3.1: Interpret tension and linear density in string speed / block 3",
+   "lesson_text": "In the equation $$v = \\sqrt{\\frac{F_T}{\\mu}}$$, what does $$\\mu$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The questions only ask students to repeat the symbol list shown just above."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 4.1: Analyze how amplitude and frequency affect wave power / block 3",
+   "lesson_text": "In the equation above, what does $$P_{\\text{ave}}$$ represent?",
+   "source_text": "not about the source",
+   "reason": "Five questions in a row only ask students to copy symbol meanings from the block above."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 4.3: Calculate average power supplied to a vibrating string / block 2",
+   "lesson_text": "What is the formula for the time-averaged power carried by a sinusoidal wave on a string in terms of linear mass density $$\\mu$$, amplitude $$A$$, angular frequency $$\\omega$$, and wave speed $$v$$?",
+   "source_text": "not about the source",
+   "reason": "The question only asks students to write the formula from memory, while the objective is to calculate power."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 3.3: Compute wave speeds in stretched strings and fluids / block 2",
+   "lesson_text": "What is the formula for the speed of a wave on a stretched string in terms of tension $$F_T$$ and linear mass density $$\\mu$$?",
+   "source_text": "not about the source",
+   "reason": "Pure recall of a formula; the next question also repeats the same 80 N, 0.0020 kg/m problem already solved in Exercise 3.1."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 5: Wave Reflection, Superposition, and Interference / block 1",
+   "lesson_text": "**Low-density to high-density medium:** The reflected wave is 180° ($$\\pi$$ rad) out of phase with the incident wave, while the transmitted wave is in phase.",
+   "source_text": "not about the source",
+   "reason": "Reflection and transmission between two media, and reflection at a free end, are taught and named in objective 4 but no exercise asks about them."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 4",
+   "lesson_text": "Dividing the particle acceleration $$\\frac{\\partial^2 y}{\\partial t^2}$$ by the wave curvature $$\\frac{\\partial^2 y}{\\partial x^2}$$ gives $$\\frac{\\omega^2}{k^2} = v^2$$, which rearranges into the linear wave equation.",
+   "source_text": "not about the source",
+   "reason": "The linear wave equation, slope and curvature are taught but never used in any exercise."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 1",
+   "lesson_text": "$$y(x, t) = A \\sin(kx \\mp \\omega t + \\phi)$$",
+   "source_text": "not about the source",
+   "reason": "The initial phase is part of the taught wave function but no question asks students to find or use it (Exercise 2.3 gives a starting condition and then ignores it)."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "lesson_text": "$$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+   "source_text": "not about the source",
+   "reason": "The pressure change and volume change in the bulk modulus equation are never asked about in any exercise."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+   "lesson_text": "only standing waves with wavelengths $$\\lambda_n = \\frac{2}{n}L$$ can form",
+   "source_text": "not about the source",
+   "reason": "The mode wavelength is taught, and Exercise 6.2 is titled as finding wavelengths, but no question asks for a wavelength of a normal mode."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 1",
+   "lesson_text": "A stationary sine wave with amplitude $$A$$ and wavelength $$\\lambda$$ has the shape:",
+   "source_text": "not about the source",
+   "reason": "The wave function is built only in symbols, with no graph of y against x or of the shifted wave, although linking the equation to the wave's picture is the point of this concept."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+   "lesson_text": "First Three Normal Modes on a String",
+   "source_text": "not about the source",
+   "reason": "Nodes, antinodes and the first three modes are given only as formulas and a table, with no diagram of the mode shapes; the only images are photos of a guitar, an engine and a skyline."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "lesson_text": "Applying Newton's second law to this mass element and comparing the result to the linear wave equation yields:\n\n$$\\frac{1}{v^2} = \\frac{\\mu}{F_T}$$",
+   "source_text": "not about the source",
+   "reason": "The result is stated with none of the steps in between, so a student cannot see how the tension and density lead to the speed."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+   "lesson_text": "Integrating the kinetic energy and the elastic restoring potential energy over one full wavelength ($$\\lambda$$) shows that both forms of energy contribute equally:",
+   "source_text": "not about the source",
+   "reason": "The energy per wavelength formulas appear with no starting expression for the energy of a mass element, so the step to the result cannot be followed."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Decode the wave speed, wavelength, and frequency relation",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Spot mistakes in calculating particle velocity and acceleration",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.3",
+   "lesson_text": "Reconstruct a wave function from given wave properties",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Interpret tension and linear density in string speed",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Predict wave speed changes when string tension doubles",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.3",
+   "lesson_text": "Compute wave speeds in stretched strings and fluids",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Analyze how amplitude and frequency affect wave power",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.3",
+   "lesson_text": "Calculate average power supplied to a vibrating string",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse reflection at fixed and free boundaries",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Identify constructive and destructive interference from wave diagrams",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.3",
+   "lesson_text": "Determine phase shift from a resultant interference wave",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Match normal mode patterns to vibrating string harmonics",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.2",
+   "lesson_text": "Find wavelengths and frequencies for string normal modes",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.3",
+   "lesson_text": "Predict structural resonance effects during earthquake ground motion",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 3",
+   "summary": "Student shakes a 30.00 m string at 2.00 Hz; speed, period and wavelength",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types across everyday physical phenomena / block 2",
+   "summary": "Stone dropped in a pond makes ripples",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types across everyday physical phenomena / block 2",
+   "summary": "Loudspeaker makes sound in air",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types across everyday physical phenomena / block 2",
+   "summary": "Flashlight beam through empty space",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency relation / block 7",
+   "summary": "Three speed and wavelength problems (water wave, sound wave, string wave)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate wavelength and period from wave graphs / block 2",
+   "summary": "Rope wave with 1.5 m between crests; water wave at 4.0 m/s and 2.0 Hz",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 1",
+   "summary": "Wave y = 0.2 m sin(6.28x - 1.57t): amplitude, wavelength, period, speed",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Derive wave parameters from sinusoidal string snapshots / block 1",
+   "summary": "Rope snapshot y = 0.10 sin(4 pi x)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Derive wave parameters from sinusoidal string snapshots / block 3",
+   "summary": "String y = 0.05 sin(2 pi x + 4 pi t)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Spot mistakes in calculating particle velocity and acceleration / block 2",
+   "summary": "Flawed solution for y = 0.10 sin(4.0x - 2.0t)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Reconstruct a wave function from given wave properties / block 2",
+   "summary": "Build the wave function from A = 0.15 m, wavelength 2.0 m, period 5.0 s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "2.00 m string of mass 0.06 kg: linear density",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "Guitar high E and low E strings: speed and tension",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Interpret tension and linear density in string speed / block 7",
+   "summary": "Two string speed problems (80 N and 50 N)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Predict wave speed changes when string tension doubles / block 2",
+   "summary": "Tension on a string is doubled",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Compute wave speeds in stretched strings and fluids / block 2",
+   "summary": "Nylon versus steel string; sound in water",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+   "summary": "Water wave lifting a seagull",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+   "summary": "String vibrator: 2.00 m, 70.00 g string at 90.0 N and 60 Hz, power 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Analyze how amplitude and frequency affect wave power / block 7",
+   "summary": "Two power calculations (14.4 W and 10.55 W)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Correct errors in calculating spherical wave intensity / block 2",
+   "summary": "12.0 W loudspeaker, intensity at 6.0 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3: Calculate average power supplied to a vibrating string / block 2",
+   "summary": "Power on a 1.50 m, 60.0 g string and on a 2.00 m, 0.100 kg string",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection, Superposition, and Interference / block 3",
+   "summary": "Stereo speakers and waves reflecting off walls",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Predict pulse reflection at fixed and free boundaries / block 2",
+   "summary": "Crest pulse reaching a string end tied to a wall",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Identify constructive and destructive interference from wave diagrams / block 1",
+   "summary": "Reflected inverted pulse meets an upward pulse on a rope",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Identify constructive and destructive interference from wave diagrams / block 3",
+   "summary": "Two facing speakers with loud and quiet spots",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.3: Determine phase shift from a resultant interference wave / block 2",
+   "summary": "Two 0.10 m waves give a 0.14 m resultant; find the phase shift",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 1",
+   "summary": "Standing waves on milk from a refrigerator motor or box fan",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+   "summary": "2.00 m string with a 2.00 kg hanging mass: first three modes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "summary": "Resonance in instruments, car parts and buildings in earthquakes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Match normal mode patterns to vibrating string harmonics / block 2",
+   "summary": "Guitar string fundamental, lab string first overtone, gymnasium roof",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Find wavelengths and frequencies for string normal modes / block 2",
+   "summary": "1.5 m string at 60 m/s and 2.00 m string at 50.0 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.3: Predict structural resonance effects during earthquake ground motion / block 2",
+   "summary": "40 m office building shaken at its 1.2 Hz natural frequency",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

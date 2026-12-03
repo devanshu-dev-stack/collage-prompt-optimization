@@ -1,0 +1,440 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Identify wave parameters and direction from equations / block 3",
+   "lesson_text": "Correct! $$k$$ is the number of cycles per meter.",
+   "source_text": "is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters,",
+   "reason": "The answer key is wrong: k = 2π/λ is radians per meter, not cycles per meter (which is 1/λ); recomputed in Python for the lesson's own wave with k = 4.0 m⁻¹: λ = 2π/4.0 = 1.571 m, so cycles per meter = 1/1.571 = 0.64, not 4.0. [Second pass kept it: The source defines k = 2π/λ with units of inverse meters, so k is radians per meter, not cycles per meter; recomputed for k = 4.0 m⁻¹: λ = 2π/4.0 = 1.571 m and cycles per meter = 1/λ = 0.637, not 4.0, so the keyed answer is off by a factor of 2π.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.3: Correct mistakes in determining wave direction and wavelength / block 4",
+   "lesson_text": "Step 4: The amplitude is 0.3 m, so the maximum displacement is 0.3 m; this is wrong because the question asks for direction and wavelength, not amplitude.",
+   "source_text": "not about the source",
+   "reason": "The marking guide counts a correct statement as an error: for y = 0.3 m sin(4.0x + 2.0t) the amplitude really is 0.3 m (checked: max of 0.3·sin is 0.3; the other key values recomputed fine, λ = 2π/4.0 = 1.57 m), so a student who rightly leaves Step 4 alone loses 33 points. [Second pass kept it: Step 4 is a true statement (recomputed: the maximum of 0.3·sin is 0.3 m, and λ = 2π/4.0 = 1.57 m as keyed), yet the rubric gives 33 of 100 points for calling it an error in a task that asks for errors, so a student who rightly leaves it alone loses those points.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.1: Apply medium properties to compare guitar string speeds / block 3",
+   "lesson_text": "Raising temperature, which directly speeds up sound waves",
+   "source_text": "the speed of sound in air depends on the temperature of the air.",
+   "reason": "The lesson itself says the speed of sound in air depends on temperature, so this option is also correct next to the keyed 'Increasing bulk modulus' option. [Second pass kept it: Both the source ('the speed of sound in air depends on the temperature of the air') and the lesson say temperature changes the speed of sound, and recomputing v = sqrt(1.4·287·T) gives 343.1 m/s at 293 K and 354.6 m/s at 313 K, so the temperature option is also correct next to the keyed bulk modulus option.]"
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency equation / block 5",
+   "lesson_text": "A student moves the string end up and down faster, doubling the frequency $$f$$ while keeping the wavelength $$\\lambda$$ constant. What happens to the wave speed $$v$$?",
+   "source_text": "not about the source",
+   "reason": "On one string the speed is set by the medium, so shaking faster shortens the wavelength (v = λf with v fixed: doubling f halves λ); the question builds the common wrong idea that shaking faster makes the wave travel faster, and the feedback never corrects it."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency equation / block 3",
+   "lesson_text": "In the equation above, what does $$v$$ represent?",
+   "source_text": "not about the source",
+   "reason": "Four questions only ask students to copy the symbol meanings listed in the block just above, while the objective asks them to calculate."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.1: Identify wave parameters and direction from equations / block 3",
+   "lesson_text": "What property does the symbol $$A$$ represent in the equation $$y(x, t) = A \\sin(kx - \\omega t + \\phi)$$?",
+   "source_text": "not about the source",
+   "reason": "Six questions only ask students to repeat the symbol list printed in the block just above, while the objective asks them to apply the wave function."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.1: Interpret amplitude and frequency effects in wave power / block 3",
+   "lesson_text": "In the equation above, what does the symbol $$P$$ represent?",
+   "source_text": "not about the source",
+   "reason": "Five questions only ask students to copy symbol names and units from the block just above, while the objective asks them to calculate power."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.1: Identify wave parameters and direction from equations / block 3",
+   "lesson_text": "In the equation $$y(x, t) = A \\sin(kx - \\omega t + \\phi)$$, what does $$t$$ represent?",
+   "source_text": "not about the source",
+   "reason": "The answer 'Time' is obvious and no student who read the lesson would pick position, wave speed or amplitude."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 7.2: Determine string tension from measured harmonic frequencies / block 3",
+   "lesson_text": "Confirm that tension is calculated in newtons and is positive by definition",
+   "source_text": "not about the source",
+   "reason": "The question asks which check justifies the units and sign and only this option mentions units and sign sensibly, while the others (amplitude, counting nodes) are not believable."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.3: Calculate wave speeds in stretched strings and fluids / block 2",
+   "lesson_text": "Fluid B, because its bulk modulus is lower",
+   "source_text": "not about the source",
+   "reason": "Two options are the same wrong answer (Fluid B) and 'Both fluids' makes no sense for a 'which is faster' question, so the key stands out."
+  },
+  {
+   "check": "x4",
+   "location": "Concept 3: Particle motion and the wave equation / block 3",
+   "lesson_text": "Rearranging this result gives the **linear wave equation**, which applies not only to sinusoidal transverse waves, but also to longitudinal waves and any wave or pulse of the form $$y(x, t) = f(x \\mp vt)$$",
+   "source_text": "EXAMPLE 16.4\nInterference of Waves on a String",
+   "reason": "The whole concept (particle velocity, acceleration, linear wave equation) is given only as symbols and derivatives, with no worked case with numbers, although the source has one."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 1",
+   "lesson_text": "so at $$t = 0$$ the wave's shape is $$y(x) = A \\sin\\left(\\frac{2\\pi}{\\lambda}x\\right)$$, where $$A$$ is the amplitude.",
+   "source_text": "not about the source",
+   "reason": "The wave function is built and shifted in words and symbols only, with no graph of y against x or t to tie the equation to the wave's shape."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 1",
+   "lesson_text": "**Nodes** are fixed points along the medium where the resultant displacement is always zero, regardless of time. They occur where $$\\sin(kx) = 0$$",
+   "source_text": "not about the source",
+   "reason": "Nodes, antinodes and the normal modes are given only as formulas and a table, with no diagram of the standing-wave patterns that the formulas describe."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Characteristics and types of mechanical waves / block 2",
+   "lesson_text": "Coiled metal spring showing compressions and expansions",
+   "source_text": "not about the source",
+   "reason": "The picture is a close-up of an evenly coiled spring with no visible compressions or expansions and no labels, so it does not show what a longitudinal wave is."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 1",
+   "lesson_text": "$$x = 0, \\frac{\\lambda}{2}, \\lambda, \\frac{3\\lambda}{2}, \\dots = n\\frac{\\lambda}{2} \\quad (n = 0, 1, 2, 3, \\dots)$$",
+   "source_text": "not about the source",
+   "reason": "The standing-wave function and the node and antinode positions are taught, but no exercise asks students to find a node or antinode position, even though Exercise 7.1 is titled 'Derive node and antinode positions'."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 4: Wave speed in strings and fluids / block 3",
+   "lesson_text": "$$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+   "source_text": "not about the source",
+   "reason": "The pressure change and fractional volume change in the bulk modulus equation are never asked about in any exercise."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 5: Energy, power, and intensity of waves / block 1",
+   "lesson_text": "$$E_\\lambda = U_\\lambda + K_\\lambda = \\frac{1}{2}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The energy per wavelength and its kinetic and potential parts are never asked about in any exercise."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 5: Energy, power, and intensity of waves / block 1",
+   "lesson_text": "Integrating over one full wavelength $$\\lambda$$ gives the kinetic energy per wavelength, $$K_\\lambda = \\frac{1}{4}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The result appears with no step showing the element's kinetic energy or where the factor 1/4 comes from."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Decode the wave speed, wavelength, and frequency equation",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Reconstruct a sinusoidal wave equation from wave properties",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.3",
+   "lesson_text": "Correct mistakes in determining wave direction and wavelength",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Predict particle velocity and acceleration at wave crests",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Compute maximum particle speed and verify wave solutions",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Apply medium properties to compare guitar string speeds",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Predict how changing string tension alters wave speed",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.3",
+   "lesson_text": "Calculate wave speeds in stretched strings and fluids",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Interpret amplitude and frequency effects in wave power",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Calculate string vibrator power and spherical wave intensity",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.3",
+   "lesson_text": "Fix errors in calculating intensity at doubled distance",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Predict reflected pulses at fixed and free boundaries",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 7.1",
+   "lesson_text": "Derive node and antinode positions from standing snapshots",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 7.3",
+   "lesson_text": "Calculate wavelengths and frequencies of string normal modes",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Characteristics and types of mechanical waves / block 1",
+   "summary": "Surface water wave, sound and seismic waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Characteristics and types of mechanical waves / block 5",
+   "summary": "Student shakes 30.00-m string at 2.00 Hz; speed, period, wavelength",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Compare spring oscillations to classify wave types / block 1",
+   "summary": "Slinky flicked up and down, crests 0.8 m apart",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Compare spring oscillations to classify wave types / block 3",
+   "summary": "Slinky compressed and released, compressions 1.2 m apart",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency equation / block 7",
+   "summary": "Rope wave 4.00 m, 3.00 Hz; string wave 2.00 m, 0.25 s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate wavelength, period, and speed of waves / block 2",
+   "summary": "Spring wave 1.5 m, 0.5 s; sound wave 340 m/s, 170 Hz",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 5",
+   "summary": "Wave y = 0.2 m sin(6.28x - 1.57t) on a taut string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Identify wave parameters and direction from equations / block 7",
+   "summary": "Wave y = 0.5 m sin(4.0x - 2.0t); wave with ω = 3.14, k = 6.28",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Reconstruct a sinusoidal wave equation from wave properties / block 2",
+   "summary": "String wave with amplitude 0.10 m, wavelength 0.50 m, period 2.0 s moving in negative x",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Correct mistakes in determining wave direction and wavelength / block 2",
+   "summary": "Wave y = 0.3 m sin(4.0x + 2.0t), flawed solution",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Compute maximum particle speed and verify wave solutions / block 2",
+   "summary": "Wave y = 0.05 sin(2x - 4t), maximum particle speed",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave speed in strings and fluids / block 1",
+   "summary": "2.00 m string of mass 0.06 kg, linear density",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave speed in strings and fluids / block 2",
+   "summary": "Guitar high E and low E strings, 56.40 N tension",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave speed in strings and fluids / block 3",
+   "summary": "Speed of sound in air at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Apply medium properties to compare guitar string speeds / block 2",
+   "summary": "Guitar high E string, low E string and sound in air",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3: Calculate wave speeds in stretched strings and fluids / block 2",
+   "summary": "String with 0.005 kg/m under 45.0 N; violinist tightens a string",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Energy, power, and intensity of waves / block 1",
+   "summary": "Seagull lifted by a water wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Energy, power, and intensity of waves / block 3",
+   "summary": "2.00 m, 70.00 g string driven at 60 Hz, power 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Energy, power, and intensity of waves / block 3",
+   "summary": "Speaker as a point source and pebble ripples in a pond",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Interpret amplitude and frequency effects in wave power / block 7",
+   "summary": "Power on strings with given μ, A, ω, v (30 W and 8.1 W)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Calculate string vibrator power and spherical wave intensity / block 2",
+   "summary": "Loudspeaker at 2 m and 4 m; string power 14.4 W; source at 3 m and 6 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.3: Fix errors in calculating intensity at doubled distance / block 2",
+   "summary": "40.0 W speaker, intensity at 2.0 m and 4.0 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Wave reflection, superposition, and interference / block 1",
+   "summary": "String tied to a wall and to a ring on a pole; thin string joined to thick string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Wave reflection, superposition, and interference / block 3",
+   "summary": "Stereo speakers making loud and quiet spots",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Apply superposition to sketch overlapping pulse interference / block 2",
+   "summary": "Pulse at wall, pulse at ring, two pulses overlapping on a rope",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.3: Find resultant amplitude of phase-shifted sinusoidal waves / block 2",
+   "summary": "Two waves of amplitude 2.0 cm with 60° phase difference",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 1",
+   "summary": "Standing waves on a bowl of milk from a fridge motor or fan",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 2",
+   "summary": "2.00 m string, 0.006 kg/m, 2.00 kg hanging mass, first three modes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 2",
+   "summary": "Metallic rod supported a quarter of its length from each end",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 4",
+   "summary": "Small pushes on a swing",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing waves, normal modes, and resonance / block 5",
+   "summary": "Musical instruments, car engine resonance, earthquake damage to buildings",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1: Derive node and antinode positions from standing snapshots / block 1",
+   "summary": "Jump rope flicked between two friends",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1: Derive node and antinode positions from standing snapshots / block 3",
+   "summary": "Sand piling on a stroked metal rod",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.2: Determine string tension from measured harmonic frequencies / block 2",
+   "summary": "1.50 m string, harmonics at 40.0 Hz and 60.0 Hz, tension 18.0 N",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.3: Calculate wavelengths and frequencies of string normal modes / block 2",
+   "summary": "2.0 m string, wave speed 60 m/s, fundamental 15 Hz",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}
