@@ -173,6 +173,43 @@ summative to the store with `--used-by baselines/assess-dev-<sha7>`. Re-make it 
 finds an assessment lab file changed on dev. A new or reworded assessment check re-judges the
 stored summatives of the current fixed score only (`runner.assessment_store get`), never new ones.
 
+### Same cycle for every try
+
+Every lesson try, whoever made it, goes through the same cycle as the 3 December versions, and
+gets its own change log entry under its author's name. Grading follows GRADER_R5.md.
+
+1. **First lessons.** One lesson for each test case in `CYCLE_CASES` (`runner/constants.py`:
+   Module 9, Module 12, Design by Doing week 1), on the try's version site. Use run names
+   `try-<case>-1`. Lessons with fewer than 3 exercises per concept mean the site is on the wrong
+   commit: stop and check the deploy.
+2. **Grade each lesson.** `python -m runner.judge prompt --checks grader/checks-r5-prompt.json`
+   builds the judge's prompt. One judge agent per lesson, on the session's own model, with the
+   brief in `grader/BRIEF-judge.md` (replace NAME and WORKDIR). Then
+   `python -m runner.grader_r5 verify-prompt lesson`; when it reports critical findings, one
+   second-grader agent with `grader/BRIEF-second.md`. Then
+   `python -m runner.grader_r5 finalize-lesson --checks grader/checks-r5.json`.
+   Save each lesson to the store ("Stored lessons") with its `-final.json` as the judgement and
+   `--used-by changelog/try-<try id>`, then commit and push the store.
+3. **Change log entry.** `set` `changelog/try-<try id>` with the standard fields (see "Page
+   data"): `title` = `<handle>: <first line of the note>`, `by` = the handle, `start` = the
+   version, `where` = the version's pull request, `changes` = one line per edited part,
+   `status: running`, and `links: {lessons: [{label, url}]}` (label: test case name and run
+   number). The page lists it on the Change log tab with its lesson links.
+4. **Compare with Current dev.** Write `{<entry id>: [its lesson urls]}` for every lesson entry
+   that has links (always including `dev-current`) to a file, and run
+   `python -m runner.cycle compare --store ../prompt-lab-lessons --entries <file> --out <file>`.
+   Every lesson is scored on the first 2 exercises of each concept (`CYCLE_EXERCISES_PER_CONCEPT`),
+   so all lessons are scored on the same amount; it never grades again. Write each
+   entry's `scores`, `control`, `lessons` and `equalCounts: true` back with `update`.
+5. **Top 3 get more lessons.** Rank the entries by source accuracy. When the try is in the top
+   `CYCLE_TOP` and has fewer than `CYCLE_FULL_RUNS` lessons per test case, make 2 more per test
+   case (`-2`, `-3`), grade, store, add the links and compare again. Otherwise set `status: done`
+   and say in `verdictNote` that it stops after the first lessons.
+6. **Assessments.** A try that still beats Current dev on source accuracy after its full lessons
+   goes on to assessments ("Assessments"), and its assessment links go in `links.assessments`.
+
+The try also keeps its place on the Tries leaderboard under its author, as before.
+
 ### Own material
 
 A try with a `material` field runs on that person's own material instead of the shared test

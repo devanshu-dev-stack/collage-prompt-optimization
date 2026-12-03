@@ -173,3 +173,12 @@ R5_MIX_CHECK: Final[str] = "a11"
 R5_STORED_QUESTION_TYPES: Final[dict[str, str]] = {
     "multiple_choice": "MCQ", "short_answer": "SHORT_ANSWER", "open_ended": "OPEN_ENDED", "fill_in": "FILL_IN",
 }
+
+# The try cycle (RELAY.md, "Same cycle for every try"): one lesson per test case first, then more for the top versions.
+CYCLE_CASES: Final[tuple[str, ...]] = ("ap50a-m9-circular", "ap50a-m12-waves", "dbd-week1")
+CYCLE_REFERENCE_ENTRY: Final[str] = "dev-current"
+CYCLE_TOP: Final[int] = 3
+CYCLE_FIRST_RUNS: Final[int] = 1
+CYCLE_FULL_RUNS: Final[int] = 3
+# Every lesson is scored on the first exercises of each concept only, so all lessons are scored on the same amount.
+CYCLE_EXERCISES_PER_CONCEPT: Final[int] = 2
