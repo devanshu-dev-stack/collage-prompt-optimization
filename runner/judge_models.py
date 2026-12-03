@@ -150,6 +150,8 @@ class PromptBase(str, Enum):
     PR2097 = "pr2097"
     # The wizard quality branch (#2325) as it is: scored for comparison only, not a starting point for tries.
     WIZARD = "wizard"
+    # The upcoming wizard update (#2325) frozen at one commit, as a starting point for tries (lab/config-2325).
+    PR2325 = "pr2325"
 
 
 class BaselineRun(BaseModel):

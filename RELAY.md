@@ -14,23 +14,24 @@ shared draft pull request, and carries the results back.
 
 ### Prompt versions
 
-Tries start from the Live prompts (`dev`). Never merge, close or force-push any of these pull requests.
+Tries start from the Live prompts (`dev`) or from the upcoming wizard update (`pr2325`). Never merge, close or force-push any of these pull requests.
 
-| | Live prompts (`dev`) |
-|---|---|
-| Tries go to | CollageAI-Org/CollageAI#2095, branch `experiment/prompt-lab` |
-| Preview | `https://collageai-dev-pr-2095.onrender.com` |
-| Lab files start from | `origin/dev` |
-| Fixed score made on | dev |
-| Page prompts and settings | `prompts/...`, `lab/config` |
+| | Live prompts (`dev`) | Upcoming wizard update (`pr2325`) |
+|---|---|---|
+| Tries go to | CollageAI-Org/CollageAI#2095, branch `experiment/prompt-lab` | CollageAI-Org/CollageAI#2361, branch `experiment/prompt-lab-2325` |
+| Preview | `https://collageai-dev-pr-2095.onrender.com` | `https://collageai-dev-pr-2361.onrender.com` |
+| Lab files start from | `origin/dev` | #2325 frozen at `lab/config-2325.devCommit` (3d392ce) |
+| Fixed score made on | dev | #2361 at that commit, with `--base pr2325` |
+| Page prompts and settings | `prompts/...`, `lab/config` | `prompts-2325/...`, `lab/config-2325` |
 
 The #2097 version (Megan's PR) was taken off the page on 2026-12-01 to keep it simple. Its page data
 is archived on this repo's `lessons` branch in `archive/megan-pr2097/`; its documents stay in the
 page's database, but the page hides it and its tries, and a try with `base: pr2097` is not picked
 up. Leave #2099 and #2100 as they are, and never commit to `experiment/prompt-lab-2097-base`.
 
-The wizard quality branch (#2325) has a fixed score for comparison only ("Fixed scores"); tries
-cannot start from it.
+The wizard quality branch (#2325) also keeps its older comparison-only fixed score in
+`lab/config-wizard` ("Fixed scores"). Tries that start from #2325 use the `pr2325` version above,
+frozen at 3d392ce. Never commit to #2325's own branch (`staging/feature/wizard-quality`).
 
 ### Page data
 
@@ -40,11 +41,14 @@ cannot start from it.
 | `prompts-2097/<path with / as ~>` | Claude | Archived: the #2097 version's prompt text (not shown) |
 | `lab/config` | Claude | `prNumber`, `prUrl`, `branch`, `previewUrl`, `devCommit`, `baselineId` |
 | `lab/config-2097` | Claude | Archived: the #2097 version's settings (not shown) |
+| `prompts-2325/<path with / as ~>` | Claude | One lab file of the `pr2325` version, from #2325 at `lab/config-2325.devCommit`: `path`, `segments`, `devCommit`, `updatedAt` |
+| `lab/config-2325` | Claude | The `pr2325` version's settings: `prNumber` (2361), `prUrl`, `branch`, `previewUrl`, `devCommit` (the frozen #2325 commit), `baselineId` |
 | `lab/config-wizard` | Claude | The wizard quality branch (#2325), scored as it is for comparison (tries cannot start from it): `prNumber`, `prUrl`, `previewUrl`, `commit`, `baselineId` (`baselines/wizard-<sha7>[-c<revision>]`), `assessBaselineId` (`baselines/assess-wizard-<sha7>`) |
 | `baselines/<base>-<sha7>[-c<revision>]` | Claude | A version's fixed score: the output of `python -m runner.baseline` |
 | `baselines/target-lessons`, `baselines/target-assess` | Claude | The teacher-edited target: lessons and assessments a teacher finished on dev, read as they are (never generated) and judged on the same checks, one run per case. Same shape as a fixed score with `examples` emptied, plus `kind` (`target` or `assessment-target`) and each case's `title` and optional `note`. Their cases are `test-set/ap50a-*`, `dbd-week1` and `he-*`; an imported assessment has `imported: true` in its `assessment.yaml` |
 | `lab/checks` | Claude | `builtin` (the judge's own checks: `{id, name, look_for, points, edited}`), `removed` (built-in ids taken out), `made_up_example_points` (0 = taken out), `made_up_example_name`, `made_up_example_look_for` (set once reworded), `checks`: accepted extra checks `{id, name, look_for, points, score, by, activeFrom}` (`score` is `source`, the default, or `teaching`: which score its problems count toward), `revision` (goes up by 1 with each applied change). Its points replace `SCORE_POINTS` in `runner/judge.py` |
 | `checks/<user id>/items/<check id>` | the person, then Claude | A suggestion: `createdAt`, `handle`, `kind` (`new`, `edit` or `delete`; none means `new`), `target` and `target_name` for an edit or removal (a built-in id, `made_up_example`, or an extra check's `x<n>`), `name`, `look_for`, `points` (new and edit), `score` (a new check, or an edit of an extra check: `source` or `teaching`), `before` (an edit's old values), `reason` (a removal's), `status` (`submitted` → `active` for a new check, `applied` for an edit or removal, or `rejected`), `statusNote` |
+| `changelog/<entry id>` | Claude | One entry per tested prompt change, shown on the Change log tab, always with the same fields: `order` (newest highest), `date`, `title`, `area` (`lesson` or `assessment`), `status` (`planned`, `running`, `done`, `unfair`, `reference`), `start`, `where`, `lessons`, `equalCounts`, `by`, `changes` (list), `why`, `scores` and `control` (`source`, `teaching`, `serious`, `wrong`), `verdict` (`better`, `same`, `worse`, `none`), `verdictNote`, `commitUrl`. Add or update an entry for every try and study round |
 | `people/<user id>` | the person, then Claude | `handle` (short name) |
 | `tries/<user id>/items/<try id>` | the person, then Claude | `createdAt`, `handle`, `base`, `note`, `files: [{path, segments: [{id, text}]}]`, `status`, optional `material: {owner, id}`, plus what Claude adds below |
 | `materials/<user id>/items/<material id>` | the person | Their own material: `createdAt`, `handle`, `title`, `subject`, `level`, `language`, optional `customInstructions`, `files: [{asset, name, type, size}]` (`asset` is an id in the page's file store) |
@@ -79,6 +83,11 @@ costs about 250,000 tokens.
    with `--used-by baselines/<id>`: a new or reworded check judges them again.
 
 Re-make Current dev's fixed score when step 4 finds a lab file changed on dev.
+
+The `pr2325` version's fixed score is made the same way on #2361 (`--target pr-2361`,
+`--base pr2325`, `--commit` = `lab/config-2325.devCommit`), saved as `baselines/pr2325-<sha7>` and
+named in `lab/config-2325.baselineId`. #2325 is frozen here, so re-make it only when Devanshu moves
+the frozen commit.
 
 The wizard quality branch (#2325) has a fixed score for comparison, made the same way with
 `--target pr-2325` and `--base wizard`, saved as `baselines/wizard-<sha7>` (and
@@ -225,18 +234,18 @@ an assessment try follows "Assessments" where it differs.
    **Where runs happen.** Test cases whose source files are not in the repo (their PDFs are
    kept out by `.gitignore`) cannot run in GitHub Actions; today that is every test case.
    Run the try in this session instead of opening an issue: two lessons at the same time,
-   `python -m runner --target pr-2095 --run-name try-1 --case <case folder>` and
+   `python -m runner --target pr-<the version's pull request> --run-name try-1 --case <case folder>` and
    the same with `--run-name try-2`. If one stops because the test site dropped the
    connection, make it again on its own. Judge with `--case-dir <case folder>` as above. If
    the source files are missing here, ask Devanshu for them. A try with `material` runs only on
    its own case, and is compared as "Own material" says.
 2. **Start the run for a deployed try.** For the try with `status: committed`, read its
-   version's pull request (#2095).
+   version's pull request (#2095 for Live prompts, #2361 for `pr2325`).
    If its head commit is still the try's `commit` and a "Smoke tests" check on it has
    started or finished (not skipped), Render has deployed it. Open an issue in this repo:
    - title: `Prompt try: <try id> by <handle>`
    - body: one line saying what it is, then a json block with exactly
-     `{"prNumber": 2095, "commit": "<full sha>", "tryId": "<try id>", "author": "<handle>"}`
+     `{"prNumber": <the version's pull request>, "commit": "<full sha>", "tryId": "<try id>", "author": "<handle>"}`
 
    The workflow still makes its own dev lesson; tries are compared with the fixed scores, so
    run them in this session (see "Where runs happen").
@@ -244,7 +253,7 @@ an assessment try follows "Assessments" where it differs.
    Then update the try: `status: running` (and `issueNumber`, `issueUrl` when an issue was
    opened). Schedule a follow-up check in 12 minutes. If the deploy has not shown up after 45 minutes, set `status: failed`
    with a `statusNote` saying the preview did not deploy.
-3. **Commit the next try.** One try (on #2095) can be in flight at once. When no try is
+3. **Commit the next try.** One try per version's pull request (#2095, #2361) can be in flight at once. When no try is
    `committed` or `running`, take the oldest `submitted` try across all people. When a
    try has just finished (`done`, `failed` or `rejected`), schedule this check 5 minutes later
    so the next one starts after a short buffer instead of waiting for the next regular check.
@@ -252,6 +261,8 @@ an assessment try follows "Assessments" where it differs.
      - Live prompts: fetch `dev` and `experiment/prompt-lab`, check out
        `experiment/prompt-lab`, merge `origin/dev` (no edit), and reset every lab file to
        its `origin/dev` version.
+     - `pr2325`: fetch `experiment/prompt-lab-2325`, check it out, and reset every lab file to
+       its version at `lab/config-2325.devCommit`. Never merge `dev` or #2325 into it.
 
      If the try has `material`, build its case first ("Own material", step 1); a refused material
      rejects the try before anything is committed.
@@ -340,7 +351,8 @@ an assessment try follows "Assessments" where it differs.
 
 ## Never
 
-- Merge, close or force-push #2095, #2099 or #2100, or push to `dev`.
+- Merge, close or force-push #2095, #2099, #2100 or #2361, or push to `dev`.
+- Commit to #2325's own branch (`staging/feature/wizard-quality`).
 - Commit to `experiment/prompt-lab-2097-base`.
 - Commit a file that is not a lab file (a lesson lab file, or an assessment lab file for an assessment try).
 - Put any try's text into a shell command.
