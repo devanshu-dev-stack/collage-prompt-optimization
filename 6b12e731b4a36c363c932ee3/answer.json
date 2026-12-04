@@ -1,0 +1,304 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Analyze how amplitude and frequency affect power / block 7",
+   "lesson_text": "questions[1].correctAnswer: 7.2 W ... $$P_{\\text{ave}} = \\frac{1}{2} \\times 0.020 \\times (0.030)^2 \\times (200)^2 \\times 40 = 7.2\\ \\text{W}$$",
+   "source_text": "not in source",
+   "reason": "I re-computed this in Python: 0.5×0.020×0.030²×200²×40 = 14.4 W, not 7.2 W, so the answer key is wrong. [Second pass kept it: Python gives 0.5×0.020×0.030²×200²×40 = 14.4 W, so the 7.2 W answer key is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Compute wave power and intensity at distance / block 2",
+   "lesson_text": "questions[4].correctAnswer: 12.66 W ... $$P_{\\text{ave}} = \\frac{1}{2} \\times 0.030 \\times (0.025)^2 \\times (300)^2 \\times 45 = 12.65625$$ W",
+   "source_text": "not in source",
+   "reason": "I re-computed this in Python: 0.5×0.030×0.025²×300²×45 = 37.97 W, not 12.66 W, so the answer key is wrong. [Second pass kept it: Python gives 0.5×0.030×0.025²×300²×45 = 37.97 W, not 12.66 W, so the answer key and worked explanation are wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Compute wave power and intensity at distance / block 2",
+   "lesson_text": "Power depends on the square of frequency, so doubling frequency increases power by four times, more than any other factor.",
+   "source_text": "The time-averaged power of a sinusoidal mechanical wave is proportional to the square of the amplitude and the square of the angular frequency",
+   "reason": "Doubling the amplitude also makes the power four times larger, so the feedback is wrong and the option that says amplitude gives 'twofold' is also wrong. [Second pass kept it: The source (line 1016) and the lesson's own callout say power goes with the square of both amplitude and frequency, so doubling either one makes power four times larger and the claim that frequency gives more than any other factor is false, leaving a tie the question ignores.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.2: Apply elastic and inertial properties to media / block 2",
+   "lesson_text": "seismic waves move faster through solid rock than through loose sand because rock has a higher bulk modulus (elasticity) and lower density than sand",
+   "source_text": "not in source",
+   "reason": "Solid rock is denser than loose sand (about 2.7 against about 1.6 g/cm³), so saying it has 'lower density' is wrong. [Second pass kept it: The source is silent, but it is well established that solid rock (about 2.7 g/cm³) is denser than loose sand (about 1.6 g/cm³), so the stated 'lower density' is false; rock is faster because of its much higher elastic modulus.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Reconstruct string properties from harmonic resonance frequencies / block 3",
+   "lesson_text": "since these are integer multiples and lower frequencies like 30.0 Hz and 50.0 Hz do not resonate",
+   "source_text": "not in source",
+   "reason": "30.0 Hz and 50.0 Hz are not lower than the resonant frequencies (they fall between 20, 40 and 60 Hz), so the marking guide gives the wrong reason. [Second pass kept it: 30 Hz and 50 Hz fall between the resonances at 20, 40 and 60 Hz, so they are not lower; their non-resonance rules out a 10 Hz fundamental (Python gives f1 = 60/(2×1.5) = 20 Hz), so the stated reason is wrong.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.1: Analyze how amplitude and frequency affect power / block 5",
+   "lesson_text": "questions[2].options[3]: It is reduced by half / questions[2].options[4]: It is halved",
+   "source_text": "not about the source",
+   "reason": "Two options say the same correct thing, but only one of them is marked correct. [Second pass kept it: 'It is reduced by half' and 'It is halved' are the same correct answer, but only one is marked correct, which makes the question ambiguous.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.1: Derive node patterns from opposing wave snapshots / block 4",
+   "lesson_text": "questions[1].options[4]: At the ends of the flute tube",
+   "source_text": "not about the source",
+   "reason": "A flute is open at both ends, so the air vibrates most at the ends (displacement antinodes), which makes this distractor correct as well. [Second pass kept it: The source allows antinodes at both ends (line 1506), and it is well established that a flute is open at both ends with displacement antinodes there, so 'At the ends of the flute tube' is also a correct answer.]"
+  },
+  {
+   "check": "x16",
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 1",
+   "lesson_text": "\"Basic mechanical waves are governed by Newton's laws and require a medium.\" (Section 16.1)",
+   "source_text": "16.1 • Traveling Waves",
+   "reason": "The lesson cites a section number from a source that students cannot see."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 2",
+   "lesson_text": "y(x, t) = A \\sin(kx \\mp \\omega t + \\phi)",
+   "source_text": "not about the source",
+   "reason": "No exercise ever asks about or uses the initial phase φ in the wave function; every exercise wave function leaves it out."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 5",
+   "lesson_text": "dividing the acceleration -A\\omega^2 \\sin(kx - \\omega t + \\phi) by the curvature -Ak^2 \\sin(kx - \\omega t + \\phi) yields \\omega^2 / k^2 = v^2",
+   "source_text": "not about the source",
+   "reason": "The curvature term −Ak² sin(...) is never derived (no x-derivatives are shown), so students cannot follow how the linear wave equation is checked."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 3",
+   "lesson_text": "cards[2].altText: Sine wave plotted on a grid",
+   "source_text": "not about the source",
+   "reason": "The image is an unlabeled abstract 3D ribbon with no grid and no marked wavelength, so it does not help students read k or λ."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 4.2: Compute wave power and intensity at distance / block 2",
+   "lesson_text": "What is the formula for time-averaged power $$P_{\\text{ave}}$$ of a sinusoidal wave on a string in terms of linear mass density $$\\mu$$, amplitude $$A$$, angular frequency $$\\omega$$, and wave speed $$v$$?",
+   "source_text": "not about the source",
+   "reason": "The question only asks students to copy back a formula, when the objective asks them to explain how energy transfer depends on its variables."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.2: Decode variables in the wave speed equation / block 5",
+   "lesson_text": "If the period $$T$$ of a wave is increased while the wavelength $$\\lambda$$ stays the same, what happens to the wave speed $$v$$?",
+   "source_text": "The wavelength depends on the speed of the wave and the frequency of the driving force.",
+   "reason": "The question suggests that changing the period sets the wave speed, which feeds the common misconception; the lesson never says that the medium sets v and that the source frequency sets λ."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.2: Apply elastic and inertial properties to media / block 3",
+   "lesson_text": "In the *Guitar String Tuning* example, what causes the wave speed on the string to increase when the musician tightens it?",
+   "source_text": "not about the source",
+   "reason": "The card just above already says 'The string's wave speed increases because the tension goes up', so the question gives away its answer."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.3: Extract wave properties and medium particle velocities / block 2",
+   "lesson_text": "questions[2].options[2]: 0.20 / questions[2].options[3]: 0.20 m",
+   "source_text": "not about the source",
+   "reason": "The distractor differs from the key only by a missing unit, which is a trick rather than a test of understanding."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse reflection at fixed and free ends",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "summary": "Water, sound and seismic waves as mechanical waves; light and radio as EM waves; electrons as matter waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 5",
+   "summary": "30.00 m string shaken at 2.00 Hz, wave reaches the wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify waves from spring and water motions / block 1",
+   "summary": "Pulse flicked along a spring",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify waves from spring and water motions / block 3",
+   "summary": "Pebble ripples on a pond",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Decode variables in the wave speed equation / block 7",
+   "summary": "340 Hz sound, 5.0 s ocean wave, 5.0 Hz string calculations",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.3: Calculate wavelength, period, and speed of waves / block 2",
+   "summary": "Rope shaken toward a wall; water wave at 4.0 m/s and 2.0 Hz",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 3",
+   "summary": "Reading y = 0.2 m sin(6.28x − 1.57t)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Reconstruct a wave function from motion graphs / block 2",
+   "summary": "Wave with A = 0.15 m, λ = 2.0 m, v_ymax = 0.94 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Fix mistakes in wave direction and velocity / block 2",
+   "summary": "y = 0.10 sin(4.0x + 2.0t) flawed solution",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.3: Extract wave properties and medium particle velocities / block 2",
+   "summary": "Several sinusoidal wave functions to read and compute from",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "2.00 m, 0.06 kg string linear density",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "Guitar high E and low E string speeds and tensions",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 5",
+   "summary": "Speed of sound in air, 343 m/s at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Predict string wave speed after tension changes / block 2",
+   "summary": "1.50 m steel string with tension doubled from 60 N to 120 N",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Apply elastic and inertial properties to media / block 2",
+   "summary": "Guitar string tuning",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Apply elastic and inertial properties to media / block 2",
+   "summary": "Sound in helium vs. air",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Apply elastic and inertial properties to media / block 2",
+   "summary": "Seismic waves in rock vs. sand",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave Energy, Power, and Intensity / block 3",
+   "summary": "2.00 m, 70 g string at 90 N driven at 60 Hz, power 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave Energy, Power, and Intensity / block 4",
+   "summary": "Speaker on a post (spherical) and pebble in a pond (circular)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Analyze how amplitude and frequency affect power / block 7",
+   "summary": "Numeric power problems with made-up string values",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.2: Compute wave power and intensity at distance / block 2",
+   "summary": "Loudspeaker intensity when the distance doubles",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Compute wave power and intensity at distance / block 2",
+   "summary": "Rope wave power factors and numeric power with μ = 0.030",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 5: Wave Reflection, Superposition, and Interference / block 3",
+   "summary": "Stereo speakers making louder and quieter spots in a room",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Predict pulse reflection at fixed and free ends / block 2",
+   "summary": "2 cm pulse reflecting at fixed and free ends",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.2: Correct errors in adding phase-shifted sinusoidal waves / block 2",
+   "summary": "Two 2.0 cm waves with a 120° phase shift",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 6: Standing Waves and Resonance Modes / block 3",
+   "summary": "2.00 m string at 57.15 m/s, first three modes; rod supported at quarter points",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves and Resonance Modes / block 5",
+   "summary": "Instruments, engine Fourier analysis, earthquake building resonance, lab string vibrator",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Derive node patterns from opposing wave snapshots / block 1",
+   "summary": "String between fixed supports driven by a vibrator",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Derive node patterns from opposing wave snapshots / block 3",
+   "summary": "Standing sound waves inside a flute",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.2: Reconstruct string properties from harmonic resonance frequencies / block 2",
+   "summary": "1.50 m string resonating at 20, 40, 60 Hz",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3: Identify resonance modes across strings and structures / block 2",
+   "summary": "Guitar string, lab vibrator, building in an earthquake",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

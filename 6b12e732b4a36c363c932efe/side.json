@@ -1,0 +1,410 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 7,
+    "wrong_viewpoint": 0,
+    "off_source_content": 2,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 3,
+    "x4": 0,
+    "x5": 2,
+    "x6": 1,
+    "x7": 0,
+    "x8": 0,
+    "x9": 2,
+    "x10": 0,
+    "x11": 0,
+    "x12": 2,
+    "x14": 1,
+    "x15": 2,
+    "x16": 0,
+    "x17": 1,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 1
+  },
+  "examples_total": 25,
+  "examples_from_source": 18,
+  "made_up_examples": 6,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 102,
+  "score": 83,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 91,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Determine string properties from normal mode frequencies / block 2",
+      "lesson_text": "The wave speed on the string is 29.4 m/s, the tension is 14.7 N, and the string's properties are consistent with the measured frequencies.",
+      "source_text": "not in source",
+      "reason": "Python: sqrt(14.7/0.0050)=54.2 m/s, so f1=54.2/3.0=18.07 Hz, but the measured 9.8 Hz gives only 2×1.5×9.8=29.4 m/s; the data contradict each other and the 'consistent' claim is false. [Second pass kept it: Python gives sqrt(14.7/0.0050)=54.2 m/s, but 2×1.5×9.8=29.4 m/s (which would need f1=18.07 Hz at 54.2 m/s), so calling the data 'consistent' is false, as the lesson's own rubric criterion 4 admits.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 2",
+      "lesson_text": "$$k$$ is the wave number (in $$\\text{m}^{-1}$$), which tells how many wave cycles fit in a unit length.",
+      "source_text": "is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters",
+      "reason": "k = 2π/λ is radians per unit length; the number of cycles per unit length is 1/λ = k/2π. [Second pass kept it: k=2π/λ is radians per unit length; cycles per unit length is 1/λ=k/2π, so the description is off by a factor of 2π.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 3",
+      "lesson_text": "Wave number, cycles per meter",
+      "source_text": "is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters",
+      "reason": "The keyed answer repeats the 2π error: k counts radians per meter, not cycles per meter. [Second pass kept it: The keyed answer 'cycles per meter' repeats the 2π error, since k counts radians per meter.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 3",
+      "lesson_text": "Angular frequency, oscillations per second",
+      "source_text": "not in source",
+      "reason": "ω is measured in radians per second; oscillations per second is the frequency f = ω/2π, and the item's own explanation says 'radians per second'. [Second pass kept it: ω is in rad/s; oscillations per second is f=ω/2π, and the item's own explanation says radians per second.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.3: Reconstruct a wave function from wave graphs / block 3",
+      "lesson_text": "The wave number $$k$$ tells how many cycles fit in a unit length.",
+      "source_text": "is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters",
+      "reason": "Here k = π m⁻¹ while 0.5 cycles fit in one meter, so this explanation is off by a factor of 2π. [Second pass kept it: Computed k=2π/2.0=π m⁻¹ while 1/λ=0.5 cycles per meter, so 'cycles per unit length' is wrong by 2π.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.2: Compute wave speeds on strings and fluids / block 2",
+      "lesson_text": "A sound wave travels through air, then through water. Both have similar densities, but water has a much larger bulk modulus.",
+      "source_text": "not in source",
+      "reason": "Water (about 1000 kg/m³) is roughly 800 times denser than air (about 1.2 kg/m³); Q5 of the same block says so ('even though its density is higher'). [Second pass kept it: Water (~1000 kg/m³) is about 833 times denser than air (~1.2 kg/m³), so 'similar densities' is factually wrong and conflicts with Q5.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Correct mistakes in summing phase-shifted waves / block 4",
+      "lesson_text": "Step 3: Swaps sine and cosine in the sum identity; correct: Use $$y_R(x, t) = 2A \\cos\\left(\\frac{\\phi}{2}\\right) \\sin\\left(kx - \\omega t + \\frac{\\phi}{2}\\right)$$, not $$\\cos$$ for amplitude and $$\\sin$$ for phase.",
+      "source_text": "The resultant wave has the same wave number and angular frequency, an amplitude of ... and a phase shift equal to half the original phase shift.",
+      "reason": "The flawed Step 3 already has the correct cos-amplitude, sin-phase form; its real error is the missing factor A = 4.0, so the guide marks the wrong thing and contradicts itself. [Second pass kept it: Flawed Step 3 already uses the correct cos-amplitude/sin-phase form; its real error is the missing A (correct amplitude 2×4.0×cos0.6=6.6 cm), so the rubric flags the wrong error and contradicts itself.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 3.2: Compute wave speeds on strings and fluids / block 2",
+      "lesson_text": "Water's bulk modulus is much greater than air's, so even though its density is higher, the ratio $$\\frac{B}{\\rho}$$ is larger for water. This means sound travels faster in water than in air.",
+      "source_text": "not in source",
+      "reason": "The source gives no comparison of sound speed or bulk modulus between water and air."
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 6.3: Identify resonance examples in musical and structural systems / block 3",
+      "lesson_text": "A flutist changes the length of the air column in her flute by opening and closing holes.",
+      "source_text": "The air in a tube, such as found in a musical instrument like a flute, can be forced into resonance and produce a pleasant sound, as we discuss in Sound.",
+      "reason": "How flute holes change pitch is not in the source and is not taught in the lesson."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+      "lesson_text": "Over one full wavelength $$\\lambda$$, the kinetic energy $$K_\\lambda$$ and potential energy $$U_\\lambda$$ are equal:",
+      "source_text": "not about the source",
+      "reason": "The 1/4 μA²ω²λ expressions appear with no reasoning connecting them to the mass-on-a-spring picture just given."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Wave reflection, superposition, and interference / block 4",
+      "lesson_text": "y_R(x, t) = \\left[2A \\cos\\left(\\frac{\\phi}{2}\\right)\\right] \\sin\\left(kx - \\omega t + \\frac{\\phi}{2}\\right)",
+      "source_text": "The resultant wave can be better understood by using the trigonometric identity:",
+      "reason": "The resultant is stated without the sum-to-product identity or any step, yet Exercise 5.3 relies on that identity."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 3",
+      "lesson_text": "**Wavelength of the $$n$$th mode**: $$\\lambda_n = \\frac{2}{n}L$$ for $$n = 1, 2, 3, 4, 5, \\dots$$",
+      "source_text": "not about the source",
+      "reason": "The lesson goes from 'a node must form at each end' to λn = 2L/n without explaining that only whole numbers of half-wavelengths fit between the nodes."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 1",
+      "lesson_text": "**Nodes**: Fixed positions where the resultant wave is always zero, no matter the time.",
+      "source_text": "not about the source",
+      "reason": "Nodes, antinodes and normal-mode shapes are given only in words and equations, with no diagram of the patterns."
+    },
+    {
+      "check": "x5",
+      "location": "Exercise 2.3: Reconstruct a wave function from wave graphs / block 2",
+      "lesson_text": "A wave on a string is shown in a graph as a sine curve at time $$t = 0$$.",
+      "source_text": "not about the source",
+      "reason": "The exercise is about reading a graph, but no graph is shown, so students cannot link the graph to the function."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "lesson_text": "Buildings of certain heights and wide-span roofs on gymnasiums, supermarkets, or churches can resonate at earthquake frequencies and collapse",
+      "source_text": "not about the source",
+      "reason": "The photo shows a storm-wrecked house with a truck crushed under it, not earthquake resonance, which misleads about the cause of the damage."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Mathematical wave functions and medium motion / block 3",
+      "lesson_text": "The maximum transverse acceleration is $$|a_{y\\text{max}}| = A\\omega^2$$.",
+      "source_text": "not about the source",
+      "reason": "Objective 2 includes the medium's acceleration, but no exercise asks for it."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 5: Wave reflection, superposition, and interference / block 1",
+      "lesson_text": "At the junction, part of the wave is reflected and part enters the second string as a **transmitted wave**.",
+      "source_text": "not about the source",
+      "reason": "Objective 4 asks for transmission, but reflection and transmission at a junction of two strings are never practiced."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 5.2: Derive interference rules from overlapping wave graphs / block 1",
+      "lesson_text": "Derive interference rules from overlapping wave graphs",
+      "source_text": "not about the source",
+      "reason": "Two of the three examples are about reflection at boundaries, not interference, and the exercise has no graphs."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 3.2: Compute wave speeds on strings and fluids / block 2",
+      "lesson_text": "Explain why sound travels faster in water than in air, using the values for bulk modulus and density.",
+      "source_text": "not about the source",
+      "reason": "The marking guide asks for bulk-modulus and density values that the lesson never gives."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.1: Determine string properties from normal mode frequencies / block 3",
+      "lesson_text": "Which check most directly justifies the units and value of the reported wave speed (29.4 m/s) in the solution?",
+      "source_text": "not about the source",
+      "reason": "None of the options is a unit check that can justify the value, so no option is really correct (comparing with sqrt(FT/μ) would show the value is wrong). [Second pass kept it: A unit check cannot justify the value 29.4 m/s, which conflicts with sqrt(F_T/μ)=54.2 m/s, so no option correctly answers the question.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 5",
+      "lesson_text": "If the angular frequency $$\\omega$$ increases while $$k$$ and $$A$$ remain constant, what happens to the wave speed $$v$$?",
+      "source_text": "The speed of a wave depends on the characteristics of the medium.",
+      "reason": "This invites the common misconception that frequency sets wave speed; the lesson never says that on a given medium a higher ω changes k, not v."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 4.2: Calculate wave power and spherical intensity / block 2",
+      "lesson_text": "Then, if both amplitude and frequency are doubled, which change has a greater effect on the power, and why?",
+      "source_text": "If either the angular frequency or the amplitude of the wave were doubled, the power would increase by a factor of four.",
+      "reason": "The wording suggests one factor matters more, although both have the same effect; the marking guide rewards picking one."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Mathematical wave functions and medium motion / block 4",
+      "lesson_text": "\\frac{\\partial^2 y(x, t)}{\\partial x^2} = \\frac{1}{v^2} \\frac{\\partial^2 y(x, t)}{\\partial t^2}",
+      "source_text": "not about the source",
+      "reason": "No exercise uses the linear wave equation or the second-derivative terms in it."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.3: Apply wave intensity decay to real scenarios / block 3",
+      "lesson_text": "Only the first building hit by the wave shakes",
+      "source_text": "not about the source",
+      "reason": "Distractors like this and 'Ground absorbs all energy immediately after the epicenter' are implausible."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.3",
+      "lesson_text": "Identify resonance examples in musical and structural systems",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Types and basic properties of waves / block 1",
+      "summary": "String instruments, pond ripples, sound, ocean and seismic P/S waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Types and basic properties of waves / block 2",
+      "summary": "Water/sound/seismic, light/radio/X-ray, de Broglie matter waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Types and basic properties of waves / block 5",
+      "summary": "30.00 m string, 2.00 Hz, 6.00 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify waves from everyday physical examples / block 1",
+      "summary": "Pebble ripples on a pond",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify waves from everyday physical examples / block 3",
+      "summary": "Sound of a passing truck",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Classify waves from everyday physical examples / block 5",
+      "summary": "Radio antenna to a car radio through space",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Calculate wave speed, period, and wavelength / block 2",
+      "summary": "Astronauts use radios because sound cannot cross space",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.3: Predict medium motion in transverse waves / block 2",
+      "summary": "Nylon rope pulse across a gym floor",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2: Mathematical wave functions and medium motion / block 1",
+      "summary": "y = 0.2 sin(6.28x − 1.57t) characteristics",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed on strings and fluids / block 1",
+      "summary": "2.00 m string, 0.06 kg linear density",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed on strings and fluids / block 3",
+      "summary": "Guitar high and low E strings; speed of sound in air 343 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+      "summary": "Seagull lifted by a wave; earthquakes, ear damage",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+      "summary": "String vibrator power, 70 g, 90 N, 60 Hz",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 5",
+      "summary": "Speaker on a post; pebble ripple",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Compute wave speeds on strings and fluids / block 2",
+      "summary": "Violin string tightened by a tuning peg",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Compute wave speeds on strings and fluids / block 2",
+      "summary": "Sound in air vs water",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.3: Apply wave intensity decay to real scenarios / block 2",
+      "summary": "Pebble ripples, loudspeaker, earthquake shaking",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave reflection, superposition, and interference / block 1",
+      "summary": "String tied to a wall; ring on a frictionless pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave reflection, superposition, and interference / block 3",
+      "summary": "Stereo speakers reflecting off walls",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Derive interference rules from overlapping wave graphs / block 1",
+      "summary": "Fixed wall, sliding ring, overlapping pulses",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 1",
+      "summary": "Bowl of milk on a box fan",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 3",
+      "summary": "2.00 m string with a 2.00 kg hanging mass, first three modes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "summary": "Guitar/flute, automobile Fourier troubleshooting, earthquake buildings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3: Identify resonance examples in musical and structural systems / block 2",
+      "summary": "Guitar string harmonics; flute air column",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3: Identify resonance examples in musical and structural systems / block 2",
+      "summary": "Bridge resonating during an earthquake",
+      "from_source": false,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 8,
+    "major": 13,
+    "minor": 10
+  },
+  "second_pass": {
+    "checked": 9,
+    "dropped": 1
+  },
+  "critical_in_practice": 8
+}

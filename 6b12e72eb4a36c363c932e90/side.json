@@ -1,0 +1,381 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 9,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 4,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 0,
+    "x12": 1,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 1,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 1
+  },
+  "examples_total": 26,
+  "examples_from_source": 15,
+  "made_up_examples": 5,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 115,
+  "score": 81,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 94,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Reconstruct puck-dumbbell collision using angular momentum conservation / block 2",
+      "lesson_text": "the dumbbell rotates counterclockwise with angular velocity 6.4 rad/s",
+      "source_text": "not in source (lesson Concept 6 block 4: ω = +4v_i/(3ℓ))",
+      "reason": "I re-computed it in Python: 4(2.4)/(3·0.60) = 5.33 s⁻¹, and the criterion's own equation 0.36 = −0.12 + 0.09ω also gives 5.33. So the key value of 6.4 rad/s, used in the solution and in grading criterion 3, is wrong. [Second pass kept it: Python gives ω = 4(2.4)/(3·0.60) = 5.33 s⁻¹, and the criterion's own equation (0.36+0.12)/0.09 = 5.33 too (rebound −0.80 m/s checks out), so the keyed 6.4 rad/s in the solution and criterion 3 is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Reconstruct puck-dumbbell collision using angular momentum conservation / block 3",
+      "lesson_text": "It relates torque to angular acceleration, because inertia links force and rotation",
+      "source_text": "not in source",
+      "reason": "The keyed answer has nothing to do with this momentum-conservation problem. Its own feedback says rotational inertia links angular momentum to angular velocity, and torque is never taught in the lesson. [Second pass kept it: The keyed option about torque and angular acceleration does not fit this angular-momentum conservation step and contradicts its own feedback, which says inertia links angular momentum to angular velocity.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.2: Distinguish revolving and rotating motion in examples / block 3",
+      "lesson_text": "The person moves in a circle around the merry-go-round's center, which is rotational motion about an internal axis.",
+      "source_text": "Lesson's own definition: \"Revolve: To move in circular motion around an external center, such as a block carried on a rotating turntable\"",
+      "reason": "A person carried on a merry-go-round is like the block on a turntable. By the lesson's own definition the person revolves, so the key 'Rotational motion' (repeated in grading criterion 3) is wrong. [Second pass kept it: By the lesson's own definition (a block carried on a turntable revolves about an external center), a person standing on a merry-go-round revolves, so the key 'Rotational motion' and criterion 3 are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Fix mistakes in tangential and radial acceleration / block 4",
+      "lesson_text": "Step 3: The sign for radial acceleration is negative, but the question asks for magnitude; correct: the radial acceleration at 3.0 s is $$a_r = 12.5$$ m/s².",
+      "source_text": "Lesson Concept 2 block 2: $$a_r = -\\frac{v^2}{r} = -r\\omega^2$$",
+      "reason": "The situation asks for 'the radial acceleration', not its magnitude. Under the lesson's own sign convention, −12.5 m/s² is correct (Python: 2.0×2.5² = 12.5), so the marking guide calls a correct step an error. [Second pass kept it: The situation asks for 'the radial acceleration', and under the lesson's convention a_r = −rω² = −12.5 m/s² (Python: 2.0×2.5² = 12.5), so Step 3 is correct and the criterion wrongly calls it an error.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in constant rotational acceleration equations / block 5",
+      "lesson_text": "Doubling $$\\Delta t$$ increases $$\\vartheta_f$$ by more than double, since both linear and squared terms grow.",
+      "source_text": "not in source",
+      "reason": "ϑ_i does not scale with Δt. If ϑ_i ≠ 0, or if α = 0, ϑ_f does not more than double (for example, 1 rad → 1 rad in the disk problem with α = 0), so the keyed answer is not true in general. [Second pass kept it: ϑ_f = ϑ_i + ωΔt + ½αΔt² does not more than double in general (Python: ϑ_i=10, ω=1, α=0 gives 11 → 12), and the explanation that 'both terms grow' does not justify more than doubling, so the keyed general claim is false.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in constant rotational acceleration equations / block 2",
+      "lesson_text": "$$\\vartheta_f$$: Final rotational coordinate (in radians)",
+      "source_text": "Lesson Concept 1 block 1: \"Unlike the polar angle θ (which is measured in degrees, radians, or revolutions), ϑ has no units.\"",
+      "reason": "The block gives ϑ in radians and ω in radians per second, which contradicts the source's convention that ϑ is unitless and ω is in s⁻¹. [Second pass kept it: The lesson, quoting the source, says ϑ has no units (unlike θ in radians) and ω is in s⁻¹, so labeling ϑ in radians and ω in rad/s contradicts the convention just taught.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Calculate rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "A rigid rod has rotational inertia $$I = 1.5$$ kg·m² and rotates at $$0$$ s⁻¹. What is its rotational kinetic energy? ... 6.75 J",
+      "source_text": "not in source",
+      "reason": "With ω = 0 as stated, K_rot = ½(1.5)(0)² = 0 J. The key of 6.75 J only fits ω = 3.0 s⁻¹ (checked in Python), and the explanation text is garbled. [Second pass kept it: Python gives K = ½(1.5)(0)² = 0 J for the stated ω = 0, while 6.75 J needs ω = 3.0 s⁻¹, so the question and key do not match and the explanation is garbled.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 5.2: Calculate rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "A solid disk with rotational inertia $$I = 2.0$$ kg·m² spins at $$0$$ s⁻¹. Which change increases its rotational kinetic energy the most?",
+      "source_text": "not about the source",
+      "reason": "At ω = 0, doubling the speed or doubling the inertia both leave K = 0, so as written no option increases the energy. [Second pass kept it: At ω = 0, K = ½Iω² stays 0 whether the speed or the inertia is doubled, so as written no option increases the energy and the keyed answer is wrong.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.2: Calculate rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "Keep inertia and speed constant, so energy increases",
+      "source_text": "not about the source",
+      "reason": "Options such as keeping everything constant, or halving the speed, and still 'increasing energy' are self-contradictory, so no student would pick them."
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.3: Predict how mass distribution changes rotational resistance / block 2",
+      "lesson_text": "while the cylinder's inertia is concentrated closer to the axis",
+      "source_text": "Lesson Concept 4 block 3: Solid cylinder (axis perpendicular to length) $$\\frac{1}{4}MR^2 + \\frac{1}{12}M\\ell^2$$ vs thin rod $$\\frac{1}{12}M\\ell^2$$",
+      "reason": "For the same mass and length about a perpendicular central axis, the cylinder has the larger rotational inertia. The setup's claim points students to the wrong prediction. [Second pass kept it: Per the lesson's table, a solid cylinder has ¼MR² + 1/12 Mℓ², more than the thin rod's 1/12 Mℓ², so its mass is not closer to the axis and the setup steers students to the wrong prediction.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.3: Identify errors in an angular momentum collision / block 4",
+      "lesson_text": "Step 4: Uses kinetic energy conservation incorrectly and the wrong relation for $$v_{x,\\text{f}}$$",
+      "source_text": "Lesson Concept 6 block 4: \"Simplifying gives $$v_{x,\\text{i}} = v_{x,\\text{f}} + \\ell\\omega_{\\vartheta,\\text{f}}$$\"",
+      "reason": "The relation in Step 4 matches the lesson's own correct relation. The step is wrong only because it carries over the wrong ω and attributes the relation to energy conservation, so the marking guide misidentifies the error. [Second pass kept it: Step 4's relation v_f = v_i − ℓω is the lesson's own correct momentum relation (Python with ω=5.33 gives −0.80 m/s), so the real error is the carried-over ω and the energy attribution, not the relation the criterion calls wrong.]"
+    },
+    {
+      "check": "x1",
+      "location": "Exercise 6.2: Reconstruct puck-dumbbell collision using angular momentum conservation / block 3",
+      "lesson_text": "It relates torque to angular acceleration",
+      "source_text": "not about the source",
+      "reason": "The question uses 'torque' and 'angular acceleration', which the lesson never introduces; it only uses 'rotational acceleration'."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 3.1: Predict whether a cube slides on a turntable / block 2",
+      "lesson_text": "The mass of the cube, its distance from the center, and the speed of rotation are all given. ... Will the cube slide off or stay on the turntable?",
+      "source_text": "not about the source",
+      "reason": "The setup says the values are given but gives none, and no coefficient of friction is taught, so students cannot reach a justified prediction."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 4: Rotational inertia of extended objects / block 2",
+      "lesson_text": "calculate rotational inertia for simple uniform extended objects using integration",
+      "source_text": "not about the source",
+      "reason": "Objective 3 asks students to calculate rotational inertia by integration, but every exercise only plugs into ready-made formulas; none asks for an integral."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Rotational inertia of extended objects / block 2",
+      "lesson_text": "Dividing the wall into thin concentric cylindrical shells of volume $$dV = 2\\pi r\\ell\\,dr$$ and integrating from $$R_{\\text{inner}}$$ to $$R_{\\text{outer}}$$ gives $$I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$$",
+      "source_text": "not about the source",
+      "reason": "The block skips the integration and the step of replacing ρ with m/[πℓ(R_o²−R_i²)], which students need in order to see where the result comes from."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces causing circular motion / block 3",
+      "lesson_text": "cards[1].altText: A small cube resting on a spinning turntable",
+      "source_text": "not about the source",
+      "reason": "The image is a black-and-white vinyl record with no cube, the same photo used earlier, so it cannot show friction acting on a cube."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces causing circular motion / block 3",
+      "lesson_text": "cards[2].altText: A cyclist leaning into a turn on a curved road",
+      "source_text": "not about the source",
+      "reason": "The photo shows a cyclist riding upright on a straight road, which contradicts the explanation of leaning into a curve."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces causing circular motion / block 3",
+      "lesson_text": "cards[3].altText: A bucket swung in a horizontal circle on a rope",
+      "source_text": "not about the source",
+      "reason": "The photo shows a rusty bucket hanging still on a beam in a shed, with no rope, no circular motion and no tension shown."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces causing circular motion / block 3",
+      "lesson_text": "cards[4].altText: A person pressed against the inside wall of a spinning cylinder",
+      "source_text": "not about the source",
+      "reason": "The photo is the empty drum of a washing machine with no person, so it does not show the normal force on a rider."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Predict whether a cube slides on a turntable",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Circular motion at constant speed / block 1",
+      "summary": "Puck makes 3 revolutions in 2.0 s (ω = −9.4 s⁻¹, T = 0.67 s)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Circular motion at constant speed / block 1",
+      "summary": "Dust on a CD, person on a Ferris wheel",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Derive acceleration direction from changing velocity / block 1",
+      "summary": "Toy car swung on a string",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Derive acceleration direction from changing velocity / block 3",
+      "summary": "Ferris wheel passenger",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Distinguish revolving and rotating motion in examples / block 2",
+      "summary": "Bicycle wheel, Moon orbiting Earth, merry-go-round rider",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.3: Calculate rotational position, velocity, and period / block 2",
+      "summary": "Puck makes 4 revolutions in 2.0 s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1: Decode variables in constant rotational acceleration equations / block 7",
+      "summary": "Wheel and disk numeric ϑ_f problems",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2: Fix mistakes in tangential and radial acceleration / block 2",
+      "summary": "Ball on a 2.0 m track speeding up",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.3: Solve circular motion kinematics with changing speed / block 2",
+      "summary": "Car on track, spinning disk, runners on circular tracks",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces causing circular motion / block 1",
+      "summary": "Passenger pressed against the door in a turning car",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces causing circular motion / block 3",
+      "summary": "Cube on turntable, cyclist, bucket on string, person in spinning drum",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces causing circular motion / block 4",
+      "summary": "Rollerblader leaning on a 4.5 m curve at 5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Correct noninertial frame errors in circular motion / block 2",
+      "summary": "70 kg cyclist on a 12 m curve at 8.0 m/s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.3: Reconstruct lean angle from a circular turn / block 2",
+      "summary": "Rollerblader lean angle",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational inertia of extended objects / block 1",
+      "summary": "Hammer, ice skater, tightrope walker",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational inertia of extended objects / block 4",
+      "summary": "Rod about its end via the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2: Apply the parallel-axis theorem to extended objects / block 2",
+      "summary": "2.0 kg, 1.5 m rod about its center",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.3: Predict how mass distribution changes rotational resistance / block 2",
+      "summary": "Rod vs solid cylinder of the same mass and length",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational kinetic energy and angular momentum / block 5",
+      "summary": "0.50 kg puck along a rectangle's diagonal, lever arm 1.0 m",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Interpret lever arm in straight-line angular momentum / block 7",
+      "summary": "0.40 kg puck and 1.2 kg object moving in straight lines",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Calculate rotational kinetic energy and angular momentum / block 2",
+      "summary": "Disk, particle in a circle, rod, 0.25 kg ball",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of angular momentum / block 3",
+      "summary": "Diver tucks, 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of angular momentum / block 4",
+      "summary": "Puck hits dumbbell in an elastic collision",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Predict spin rate when a diver tucks / block 2",
+      "summary": "Diver tucking",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Reconstruct puck-dumbbell collision using angular momentum conservation / block 2",
+      "summary": "Puck–dumbbell collision with numbers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3: Identify errors in an angular momentum collision / block 2",
+      "summary": "Puck–dumbbell collision with numbers",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 10,
+    "major": 9,
+    "minor": 6
+  },
+  "second_pass": {
+    "checked": 11,
+    "dropped": 1
+  },
+  "critical_in_practice": 10
+}

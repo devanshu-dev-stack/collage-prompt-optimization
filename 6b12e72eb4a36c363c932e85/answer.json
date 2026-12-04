@@ -1,0 +1,312 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Calculate rotational speed, tangential acceleration, and arc length / block 2",
+   "lesson_text": "Average rotational velocity is $$\\omega_{\\vartheta,\\text{av}} = \\frac{\\Delta \\vartheta}{\\Delta t} = \\frac{\\Delta s / r}{\\Delta t} = \\frac{3.14 / 2.0}{2.0} = 0.25\\ \\text{s}^{-1}$$",
+   "source_text": "not about the source",
+   "reason": "Recomputed by hand: (3.14/2.0)/2.0 = 0.785 s⁻¹, not 0.25 s⁻¹, so the answer key is wrong (none of the options is 0.785 s⁻¹ either). [Second pass kept it: Python gives (3.14/2.0)/2.0 = 0.785 s⁻¹, so the keyed answer of 0.25 s⁻¹ and its worked explanation are arithmetically wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.3: Find errors in constant rotational acceleration calculations / block 4",
+   "lesson_text": "Step 1: Divides final rotational velocity by time, not change; correct: $$\\alpha = \\frac{6.0 - 0}{4.0} = 1.5$$ s⁻².",
+   "source_text": "not about the source",
+   "reason": "The wheel starts from rest, so dividing the final rotational velocity by time gives the right value, 1.5. The only error in Step 1 is the unit (s⁻¹ instead of s⁻²), so the marking guide flags a correct method as wrong. [Second pass kept it: The wheel starts from rest, so 6.0/4.0 equals (6.0−0)/4.0 = 1.5 (checked in Python); the guide calls a valid method an error and misses the real mistake, the unit s⁻¹ instead of s⁻².]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.3: Correct misconceptions about outward forces in turning cars / block 4",
+   "lesson_text": "correct: The inward force is a positive value $$11080\\text{ N}$$ toward the center.",
+   "source_text": "not about the source",
+   "reason": "Recomputed by hand: 1200 × 18²/35 = 11109 N (about 1.1×10⁴ N), not 11080 N. [Second pass kept it: Python gives 1200 × 18²/35 = 11108.6 N, so the guide's 'correct' value of 11080 N is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.3: Correct misconceptions about outward forces in turning cars / block 4",
+   "lesson_text": "correct: Only inward forces (such as static friction) appear, pointing toward the center.",
+   "source_text": "not about the source",
+   "reason": "A correct free-body diagram of the car also shows the vertical gravitational force and the normal force, so 'only inward forces appear' is a wrong marking guide. [Second pass kept it: A correct free-body diagram of the car also includes the vertical gravitational and normal forces (as the lesson's own rollerblader example does), so saying 'only inward forces appear' is false.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.2: Reconstruct energy conservation in a dumbbell collision / block 2",
+   "lesson_text": "A 0.50 kg ball moving at 2.0 m/s collides elastically with one mass at the end of the dumbbell and bounces straight back with the same speed.",
+   "source_text": "not about the source",
+   "reason": "If the ball keeps all its kinetic energy, the dumbbell can gain none, so the dumbbell cannot both move and rotate after an elastic collision. Worked by hand: the effective mass at the end is 0.5 kg, so the ball should stop. [Second pass kept it: If the ball bounces back at the same speed in an elastic collision, it keeps all of its 1.0 J, leaving the dumbbell nothing; Python gives an effective end mass of 0.5 kg, equal to the ball's mass, so the ball should stop.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.2: Reconstruct energy conservation in a dumbbell collision / block 5",
+   "lesson_text": "giving $$K_{\\text{rot}} = \\frac{1}{2} \\times 0.25 \\times (2.0)^2 = 0.5 \\times 0.25 \\times 4.0 = 0.5\\,\\text{J}$$, but since the solution gives 1.0 J, note that both masses contribute, so total is 1.0 J.",
+   "source_text": "not about the source",
+   "reason": "Worked by hand: I = 2 × 0.50 × 0.5² = 0.25 kg·m² already counts both masses, so K_rot = ½ × 0.25 × 2² = 0.5 J. The stated 1.0 J is the dumbbell's total kinetic energy (0.5 J translational + 0.5 J rotational), not its rotational energy. [Second pass kept it: Python gives I = 0.25 kg·m², which already counts both masses, so K_rot = 0.5 J; the 1.0 J is the dumbbell's total energy (0.5 J translational plus 0.5 J rotational), so 'both masses contribute' is wrong reasoning.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.1: Distinguish rotational and translational motion from examples / block 2",
+   "lesson_text": "Correct! The child moves in rotational motion because their path is circular around the axis.",
+   "source_text": "not about the source",
+   "reason": "By the lesson's own definitions, a child carried around the external centre of a merry-go-round revolves (like 'a block carried around on a spinning turntable'), so the key 'Rotational motion' over 'Revolving motion' is wrong. [Second pass kept it: By the lesson's own definitions, a child carried around the external centre of a merry-go-round revolves, like 'a block carried around on a spinning turntable', so keying 'Rotational motion' over 'Revolving motion' contradicts the lesson (the source file could not be opened to check further).]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 2.2: Calculate rotational speed, tangential acceleration, and arc length / block 2",
+   "lesson_text": "Which change would make its tangential acceleration larger, if all other factors stay the same? ... Increasing the rotational acceleration ... Increasing the radius",
+   "source_text": "not about the source",
+   "reason": "Since a_t = rα, raising the radius while α stays the same also increases a_t, so two options are correct. [Second pass kept it: Since a_t = rα, increasing the radius with α unchanged also increases a_t, as the lesson itself says in Exercise 2.1, so two options are correct.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 5.2: Reconstruct energy conservation in a dumbbell collision / block 3",
+   "lesson_text": "What is the most useful first step to reconstruct how the dumbbell's rotational kinetic energy was found in this collision?",
+   "source_text": "not about the source",
+   "reason": "Finding ω after the collision actually needs momentum and angular momentum, so 'Apply impulse-momentum theorem' is as valid a first step as 'Identify energy conversion'. [Second pass kept it: Energy conservation alone cannot give both the centre velocity and ω, which need momentum and angular momentum, so 'Apply impulse-momentum theorem' is at least as valid a first step as the keyed 'Identify energy conversion'.]"
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 5.2: Reconstruct energy conservation in a dumbbell collision / block 2",
+   "lesson_text": "After the collision, the dumbbell rotates about its center and moves across the surface.",
+   "source_text": "not about the source",
+   "reason": "Finding the dumbbell's rotational speed needs momentum and angular momentum conservation, and angular momentum is only taught in Concept 6."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 4.1: Derive how mass distribution affects rotational inertia / block 2",
+   "lesson_text": "In Example 1, what causes the skater to spin faster when she pulls her arms in?",
+   "source_text": "not about the source",
+   "reason": "Why a lower rotational inertia makes the skater spin faster depends on conservation of angular momentum, which is not taught until Concept 6."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 1.1: Distinguish rotational and translational motion from examples / block 4",
+   "lesson_text": "As the puck moves in a circle on the ice, what keeps it following a circular path?",
+   "source_text": "not about the source",
+   "reason": "The question asks about the inward force from the string, but forces in circular motion are only taught in Concept 3."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 1.1: Distinguish rotational and translational motion from examples / block 1",
+   "lesson_text": "Distinguish rotational and translational motion from examples",
+   "source_text": "not about the source",
+   "reason": "Neither example shows translational motion, so the exercise never asks students to tell translational from rotational motion as its title promises."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 1.2: Identify acceleration direction in turning motion scenarios / block 3",
+   "lesson_text": "In the **Turntable Spinning** example, where is the acceleration of a point on the disk directed as it spins at constant speed?",
+   "source_text": "not about the source",
+   "reason": "The cards just above already say each acceleration 'is directed toward the center', so students can answer by copying instead of reasoning."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 6.1: Determine angular momentum using lever arm distances / block 3",
+   "lesson_text": "The perpendicular distance from the point to the can's path, so angular momentum is defined",
+   "source_text": "not about the source",
+   "reason": "The card text says the angular momentum 'depends on the perpendicular distance from the point to the can's path', which gives the answer away, and the other options are not plausible."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and inertial frames in circular motion / block 3",
+   "lesson_text": "Inside a spinning cylindrical ride, the horizontal normal component of the contact force exerted by the wall pushes the rider toward the center.",
+   "source_text": "not about the source",
+   "reason": "The image is a chain-swing ride with seats hanging on cables, not a rotating-wall cylinder, so it does not show the wall's normal force being described."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 2",
+   "lesson_text": "Skaters reduce their rotational inertia by pulling their arms close to their bodies.",
+   "source_text": "not about the source",
+   "reason": "The image shows a pair-skating move with the woman's body fully stretched out, not a skater pulling her arms in, so it does not illustrate the point."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.3",
+   "lesson_text": "Predict velocity and acceleration directions on rotating disk",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Calculate rotational speed, tangential acceleration, and arc length",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Predict when a cube slides off a turntable",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.3",
+   "lesson_text": "Correct misconceptions about outward forces in turning cars",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.3",
+   "lesson_text": "Compute rotational inertia for hoops, rods, and cylinders",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.2",
+   "lesson_text": "Predict diver spin rate after tucking limbs inward",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.3",
+   "lesson_text": "Apply angular momentum conservation to isolated collision systems",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Describing circular motion and centripetal acceleration / block 1",
+   "summary": "Block on spinning turntable and puck on string (revolve vs rotate)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotational and translational motion from examples / block 1",
+   "summary": "Children on a playground merry-go-round",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotational and translational motion from examples / block 3",
+   "summary": "Hockey puck whirled on a string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Identify acceleration direction in turning motion scenarios / block 2",
+   "summary": "Turntable, car on curve, puck on string acceleration direction",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Decode the rotational kinematics and acceleration equations / block 7",
+   "summary": "Car on 50 m circular track travels 157 m; disk 2 to 6 s⁻¹ in 2 s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2: Calculate rotational speed, tangential acceleration, and arc length / block 2",
+   "summary": "Child on 2.0 m merry-go-round; ball on 0.50 m circle with a_t 0.80 m/s²",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.3: Find errors in constant rotational acceleration calculations / block 2",
+   "summary": "Wheel radius 0.50 m reaching 6.0 s⁻¹ in 4.0 s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 3: Forces and inertial frames in circular motion / block 1",
+   "summary": "Passenger in car turning right; cube sliding off turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and inertial frames in circular motion / block 3",
+   "summary": "Bicycle on curve, swung bucket, turntable object, rotor-ride rider",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and inertial frames in circular motion / block 4",
+   "summary": "Rollerblader leaning on 4.5 m arc at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Predict when a cube slides off a turntable / block 2",
+   "summary": "Cube 20 cm from turntable center",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Correct misconceptions about outward forces in turning cars / block 2",
+   "summary": "1200 kg car on 35 m curve at 18 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 2",
+   "summary": "Hammer grip, ice skater, tightrope walker pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 5",
+   "summary": "Uniform rod about one end via parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Reconstruct parallel-axis theorem steps for a rod / block 2",
+   "summary": "Rod 2.0 kg, 1.2 m about end gives 0.96 kg·m²",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.3: Compute rotational inertia for hoops, rods, and cylinders / block 2",
+   "summary": "Rod 2.0 kg, 1.5 m about center; hoop vs cylinder",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 5: Rotational kinetic energy in elastic collisions / block 3",
+   "summary": "Puck A striking puck C tethered to post",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Decode the rotational kinetic energy equation variables / block 7",
+   "summary": "Disk I=0.50 at 4.0 s⁻¹; wheel I=2.0 at 3.0 s⁻¹",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.2: Reconstruct energy conservation in a dumbbell collision / block 2",
+   "summary": "Ball colliding elastically with dumbbell",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 6: Angular momentum and its conservation law / block 3",
+   "summary": "Diver tucking: 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Determine angular momentum using lever arm distances / block 2",
+   "summary": "Playground disk, baseball hitting bat, can rolling past a point",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.2: Predict diver spin rate after tucking limbs inward / block 2",
+   "summary": "Diver 1.5 s⁻¹, 8.0 to 2.5 kg·m²",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3: Apply angular momentum conservation to isolated collision systems / block 2",
+   "summary": "Skater pulling arms in; 5 kg object with I=4 at 2 s⁻¹",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
