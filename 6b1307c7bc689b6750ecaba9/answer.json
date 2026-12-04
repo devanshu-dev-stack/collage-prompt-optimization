@@ -1,0 +1,412 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Explain how amplitude and frequency affect wave power / block 7",
+   "lesson_text": "$$P = \\frac{1}{2}(0.030)(0.050^2)(350^2)(45.0) = 66.09\\text{ W}$$",
+   "source_text": "not about the source",
+   "reason": "Recomputed with Python: ½(0.030)(0.050²)(350²)(45.0) = 206.72 W, so the answer key of 66.09 W is wrong. [Second pass kept it: Python gives ½(0.030)(0.050²)(350²)(45.0) = 206.72 W, so the keyed 66.09 W is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Explain how amplitude and frequency affect wave power / block 7",
+   "lesson_text": "$$P = \\frac{1}{2}(0.040)(0.030^2)(439.82^2)(60.0) = 52.87\\text{ W}$$",
+   "source_text": "not about the source",
+   "reason": "Recomputed with Python: ω = 2π·70 = 439.82 s⁻¹ and P = 208.92 W, so the answer key of 52.87 W is wrong. [Second pass kept it: Python gives ω = 2π·70 = 439.82 s⁻¹ and P = ½(0.040)(0.030²)(439.82²)(60.0) = 208.92 W, so the keyed 52.87 W is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Compute time-averaged power and spherical wave intensity / block 2",
+   "lesson_text": "$$P = \\frac{1}{2}(0.03)(0.02)^2(314.16)^2(44.72) = 26.56\\text{ W}$$",
+   "source_text": "not about the source",
+   "reason": "Recomputed with Python: μ = 0.03 kg/m, v = 44.72 m/s, ω = 314.16 s⁻¹ give P = 26.48 W, not 26.56 W. [Second pass kept it: Python gives μ = 0.03 kg/m, v = 44.72 m/s, ω = 314.16 s⁻¹ and P = 26.48 W, so the keyed 26.56 W does not match the lesson's own formula and inputs.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.2: Calculate harmonic frequencies and wavelengths on strings / block 2",
+   "lesson_text": "questions[1].correctAnswers[1]: 1.0 m",
+   "source_text": "λ_n = 2L/n",
+   "reason": "Recomputed with Python: λ₂ = 2(1.5 m)/2 = 1.5 m (an offered option), so the key of 1.0 m and its self-contradictory explanation are wrong. [Second pass kept it: Python gives λ₂ = 2(1.5 m)/2 = 1.5 m, which is offered as an option, so the keyed 1.0 m is wrong and its explanation contradicts itself.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Correct errors in finding resultant interference amplitude / block 4",
+   "lesson_text": "Step 4: Writes the resultant as y_R(x, t) = 2A sin(kx − ωt + \\frac{φ}{2}) cos(\\frac{φ}{2}), but the correct form is y_R(x, t) = 2A cos(\\frac{φ}{2}) sin(kx − ωt + \\frac{φ}{2}).",
+   "source_text": "not about the source",
+   "reason": "The marking guide flags a non-error (the two forms are the same product) and puts the sin(π/3) = 0.5 slip under Step 6; Python confirms sin(π/3) = 0.866 and cos(π/3) = 0.5, so the error belongs in Step 5's arithmetic. [Second pass kept it: 2A sin(...)cos(φ/2) and 2A cos(φ/2) sin(...) are the same product, so marking Step 4 as an error is wrong; Python gives sin(π/3) = 0.866 and cos(π/3) = 0.5, so the arithmetic slip is in Step 5, not Step 6.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Concept 5: Wave Reflection and Transmission at Boundaries / block 2",
+   "lesson_text": "In both cases, because the incident wave's energy is split between the reflected and transmitted waves, **both the reflected and transmitted waves have smaller amplitudes than the incident wave**.",
+   "source_text": "Both the incident and the reflected waves have amplitudes less than the amplitude of the incident wave.",
+   "reason": "The source passage for the dense-to-light case is garbled, and in standard physics a wave going from a high-density string into a low-density one transmits with a larger amplitude than the incident wave. [Second pass kept it: The source sentence for the dense-to-light case is garbled ('Both the incident and the reflected waves...'); by the standard transmission coefficient 2Z₁/(Z₁+Z₂) > 1, the transmitted amplitude exceeds the incident amplitude, so the lesson's 'both smaller' claim is wrong for that case.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 4",
+   "lesson_text": "can resonate with wavelength λ = L or λ = 2L. If the same rod is supported one-quarter of the length from each end, the ends are free to oscillate as antinodes while nodes are forced at the supports—allowing λ = L resonance but preventing the λ = 2L mode.",
+   "source_text": "the rod can resonate with a wavelength equal to the length of the rod with a node on each end ... can resonate with a wavelength equal to the length of the rod with an antinode on each end.",
+   "reason": "The source only discusses λ = L for both support setups; the λ = 2L claims are added."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Characteristics of Traveling Waves / block 2",
+   "lesson_text": "cards[3].title: Matter Waves",
+   "source_text": "not about the source",
+   "reason": "A picture of a light microscope does not help students picture matter waves and is mislabeled."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Wave Superposition and Interference Patterns / block 2",
+   "lesson_text": "cards[2].title: Destructive Interference",
+   "source_text": "not about the source",
+   "reason": "The still-lake image may make students think destructive interference just means calm water with no waves."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 4",
+   "lesson_text": "cards[1].altText: A metallic rod mounted on supports in a physics laboratory",
+   "source_text": "not about the source",
+   "reason": "The image is a pile of rusty rebar with no supports, nodes or lab setup, so it does not show the support/boundary idea."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "lesson_text": "Applying Newton's second law to a small displaced segment of length $$\\Delta x$$ relates the net vertical restoring force from tension to the segment's acceleration:",
+   "source_text": "not about the source",
+   "reason": "It jumps straight to the differential equation with no force components or small-angle steps, so students cannot follow where μ/F_T comes from."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+   "lesson_text": "**Kinetic energy per wavelength:** $$K_\\lambda = \\frac{1}{4}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The ¼ factors and the equal split between kinetic and potential energy are stated with no reasoning."
+  },
+  {
+   "check": "x6",
+   "location": "Exercise 2.3: Reconstruct a wave function from a given graph / block 2",
+   "lesson_text": "A graph shows a sinusoidal wave traveling along a string.",
+   "source_text": "not about the source",
+   "reason": "The exercise says it is built on a graph but no graph is shown, so the 'read from the graph' steps cannot be practiced."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.2: Compute time-averaged power and spherical wave intensity / block 2",
+   "lesson_text": "questions[1].options[1]: Power quadruples\nquestions[1].options[2]: Power increases by factor of 4",
+   "source_text": "not about the source",
+   "reason": "Both options say the same correct thing, but only one is keyed correct. [Second pass kept it: 'Power quadruples' and 'Power increases by factor of 4' mean the same correct thing, but only one is keyed correct.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.2: Compute time-averaged power and spherical wave intensity / block 2",
+   "lesson_text": "questions[2].options[1]: Intensity decreases by factor of 4\nquestions[2].options[2]: Intensity decreases by factor of 1/4",
+   "source_text": "not about the source",
+   "reason": "'Decreases by a factor of 4' is correct, arguably more so than the keyed '1/4', so two options are correct. [Second pass kept it: 'Intensity decreases by factor of 4' is a correct (arguably the clearest) statement of the 1/r² result, yet only the '1/4' wording is keyed, so two options are correct.]"
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 4.3: Predict intensity changes as distance from source doubles / block 3",
+   "lesson_text": "The answer names the inverse square law as the principle governing how intensity changes with distance from a point source.",
+   "source_text": "not in source",
+   "reason": "The lesson never uses the term 'inverse square law', yet the marking guide gives points for naming it."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "lesson_text": "$$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+   "source_text": "not about the source",
+   "reason": "No exercise ever uses ΔP, ΔV or V₀ in the bulk modulus definition."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 2",
+   "lesson_text": "y(x, t) = [2A \\sin(kx)] \\cos(\\omega t)",
+   "source_text": "not about the source",
+   "reason": "No exercise asks about the sin(kx) or cos(ωt) factors, or the 2A amplitude, in the standing wave equation."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Sinusoidal Wave Functions and Particle Motion / block 3",
+   "lesson_text": "The maximum acceleration of a particle in the medium is $$|a_{y\\text{ max}}| = A\\omega^2$$.",
+   "source_text": "not about the source",
+   "reason": "Objective 2 asks students to find particle acceleration, but no exercise tests transverse acceleration."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from examples / block 2",
+   "lesson_text": "questions[2].options[1]: Matter ... questions[2].options[4]: Electromagnetic",
+   "source_text": "not about the source",
+   "reason": "The question asks for a 'type of mechanical wave', so 'Matter' and 'Electromagnetic' are clearly wrong, and the previous item already gave away 'perpendicular'."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 7.3: Identify mechanical resonance in instruments and structures / block 3",
+   "lesson_text": "The string vibrates strongly, because it is made of metal",
+   "source_text": "not about the source",
+   "reason": "The wrong options ('made of metal', 'made of concrete', 'plucked harder') are not believable, and the correct answers repeat the concept text word for word."
+  },
+  {
+   "check": "x15",
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 1",
+   "lesson_text": "Unlike traveling waves that carry energy from one place to another, waves confined to a region can bounce back and forth and effectively become stationary.",
+   "source_text": "not about the source",
+   "reason": "It never warns that adjacent nodes are λ/2 apart, not λ, though Exercise 7.2 depends on that and its own key gets it wrong."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Spot mistakes in calculating particle velocity and direction",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.3",
+   "lesson_text": "Reconstruct a wave function from a given graph",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Explain how amplitude and frequency affect wave power",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.3",
+   "lesson_text": "Predict intensity changes as distance from source doubles",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse inversion at fixed and free boundaries",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.3",
+   "lesson_text": "Determine constructive and destructive interference from phase shifts",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Characteristics of Traveling Waves / block 3",
+   "summary": "30.00 m string, 2.00 Hz, wave reaches wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Characteristics of Traveling Waves / block 1",
+   "summary": "Seismic P/S waves and ocean waves as combined waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from examples / block 1",
+   "summary": "Shaking a rope up and down",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish transverse and longitudinal waves from examples / block 3",
+   "summary": "Loudspeaker sound in a room",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Decode variables in the wave speed equation / block 7",
+   "summary": "Numeric v = λf practice problems",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate wavelength, frequency, and speed from graphs / block 2",
+   "summary": "Water wave 1.5 m, 2.0 Hz; string wave 8.0 m/s, 4.0 Hz",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sinusoidal Wave Functions and Particle Motion / block 1",
+   "summary": "Reading y = 0.2 sin(6.28x − 1.57t)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Interpret parameters in a sinusoidal wave function / block 7",
+   "summary": "Wave speed and max particle velocity numeric problems",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Spot mistakes in calculating particle velocity and direction / block 2",
+   "summary": "Flawed solution for y = 0.3 sin(4x − 2t)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Reconstruct a wave function from a given graph / block 2",
+   "summary": "Wave with A = 0.3 m, λ = 2.0 m, T = 4.0 s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "2.00 m string with mass 0.06 kg, linear density and 1 mm segment",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "Guitar high E and low E strings",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "Speed of sound in air 343 m/s at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Predict string wave speed when tension changes / block 2",
+   "summary": "Steel string tension doubled from 60 N to 120 N",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Calculate wave speeds in strings and fluids / block 2",
+   "summary": "Steel wire tension quadrupled; two fluids with different bulk moduli",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Match medium properties to real wave speeds / block 2",
+   "summary": "Guitar string, sound in water, thick rope",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+   "summary": "Seagull lifted by a water wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+   "summary": "String vibrator: 2.00 m, 70 g, 90 N, 60 Hz, 4 cm",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 4",
+   "summary": "Speaker on a post (spherical) and pebble in a pond (circular)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Explain how amplitude and frequency affect wave power / block 7",
+   "summary": "Numeric power problems",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Compute time-averaged power and spherical wave intensity / block 2",
+   "summary": "1.5 m, 45 g string at 50 Hz; speaker at r and 2r",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3: Predict intensity changes as distance from source doubles / block 2",
+   "summary": "Loudspeaker heard at 2.0 m and 4.0 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection and Transmission at Boundaries / block 1",
+   "summary": "Echo from a cliff; string tied to a wall; ring on a frictionless pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection and Transmission at Boundaries / block 2",
+   "summary": "Thin and thick strings joined together",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Wave Superposition and Interference Patterns / block 2",
+   "summary": "Stereo speakers giving loud and quiet spots",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Derive superposition rules from overlapping wave pulses / block 1",
+   "summary": "Up and down pulses on a gym rope cancelling",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Derive superposition rules from overlapping wave pulses / block 3",
+   "summary": "Two speakers in phase and half a wavelength out of phase",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Correct errors in finding resultant interference amplitude / block 2",
+   "summary": "Two waves with A = 2.0 cm, φ = 2π/3",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.3: Determine constructive and destructive interference from phase shifts / block 2",
+   "summary": "A = 2.0 cm waves with phase difference π/2",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 1",
+   "summary": "Child on a swing; milk in a refrigerator and on a box fan",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 3",
+   "summary": "2.00 m string with a 2.00 kg hanging mass, harmonics",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Standing Waves and Mechanical Resonance / block 4",
+   "summary": "Metal rods on supports, flute, car engine, earthquake buildings",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1: Reconstruct standing wave modes from node positions / block 2",
+   "summary": "1.50 m string with nodes every 0.50 m, v = 60 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.2: Calculate harmonic frequencies and wavelengths on strings / block 2",
+   "summary": "Numeric harmonic problems (1.5 m, 2.0 m, 2.5 m strings)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.3: Identify mechanical resonance in instruments and structures / block 2",
+   "summary": "Guitar string, flute air column, building in an earthquake",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

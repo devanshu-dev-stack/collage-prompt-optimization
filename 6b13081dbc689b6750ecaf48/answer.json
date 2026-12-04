@@ -1,0 +1,348 @@
+{
+ "problems": [
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Lesson start (Concept 1 / block 1)",
+   "lesson_text": "## Reciprocal Brain Development and Lifelong Plasticity",
+   "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+   "reason": "The lesson opens with brain development and never asks for the opening good-or-bad prediction that the journal entry later tells learners to revisit."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Lesson start",
+   "lesson_text": "not present",
+   "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+   "reason": "There is no welcome or orientation to the 12-week course and the capstone."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 7: Developmental mapping of AI in practice / block 1",
+   "lesson_text": "Evaluating artificial intelligence in education or the workplace requires moving beyond the binary question of whether AI is good or bad for learning.",
+   "source_text": "Hook: good or bad is the wrong question",
+   "reason": "The 'good or bad is the wrong question' hook only appears late, in Concept 7, not as the opening hook in the required order."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Lesson start",
+   "lesson_text": "not present",
+   "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero). What do learners think they know about AI and human development, and what puzzles them?",
+   "reason": "The Think, Puzzle, Explore routine is left out."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 1.2: Derive plasticity mechanisms from developmental cases / block 1",
+   "lesson_text": "Baby Milo, a healthy infant, is raised in a nurturing home where caregivers consistently respond to his needs",
+   "source_text": "Baby Milo and relationships",
+   "reason": "Baby Milo appears only as one exercise example, not as the required 'Baby Milo and relationships' section."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 3: Tri-System Theory and cognitive surrender dynamics / block 1",
+   "lesson_text": "System 3 (artificial cognition): external, automated, data-driven reasoning originating from algorithmic systems",
+   "source_text": "How today's AI works: what it does and doesn't do, in plain terms, with examples across the lifespan",
+   "reason": "There is no plain-terms section on how today's AI works with examples across the lifespan; it is replaced by technical Tri-System theory."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 7.1: Map an AI tool across developmental stages / block 2",
+   "lesson_text": "A generative AI tool drafts essays from prompts and provides fluency scores.",
+   "source_text": "Activity: place your tool on the map. Learners choose one AI product, policy, practice, or process from their work, answer the six questions, and mark where the person is today and where the tool moves them.",
+   "reason": "Learners never choose their own working example or answer six questions; the activity is replaced by preset examples and a four-step protocol."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "End of lesson",
+   "lesson_text": "not present",
+   "source_text": "Knowledge check covering this week's ideas",
+   "reason": "There is no end-of-lesson knowledge check covering the week's ideas."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 7: Developmental mapping of AI in practice / block 5",
+   "lesson_text": "Journal Synthesis (I Used to Think... Now I Think...): Revisit your opening prediction",
+   "source_text": "Closing judgment: adopt, adapt, or reject for a short case / Journal entry: Revisit your opening prediction",
+   "reason": "The journal entry comes before the closing-judgment exercise (Exercise 7.2), and long added sections on motivation, assessment and technology break the required sequence."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Predict recall under spaced versus massed study / block 3",
+   "lesson_text": "Spaced practice leads to better long-term recall because each session reactivates memory traces and strengthens consolidation, especially when the test delay matches the spacing interval.",
+   "source_text": "wider spacing is not necessarily always better. The optimal distribution of learning sessions depends at least in part on how long the material needs to be retained in memory",
+   "reason": "The source says the best spacing scales with the retention delay, not that it is best when the delay equals the spacing interval; in this exercise the gap is 1 day and the test delay is 7 days, so the model answer misstates the principle. [Second pass kept it: The source (HPL II) says the best spacing depends on how long material must be retained, not that it peaks when the delay equals the gap; Python gives a 1/7 ≈ 14% gap-to-delay ratio in this exercise, inside Cepeda's roughly 10–20% best range, so the 'test delay matches the spacing interval' claim misstates the principle.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Concept 6: Digital technology affordances and self-regulated learning / block 1",
+   "lesson_text": "unstructured laptop use in classrooms impairs attention for both users and nearby peers (Sana et al., 2013)",
+   "source_text": "if laptops are not used for specific aims and purposes, they can impede students’ ability to focus their attention on learning (Fried, 2008; Sana et al., 2013)",
+   "reason": "The source does not mention effects on nearby peers."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 3: Tri-System Theory and cognitive surrender dynamics / block 3",
+   "lesson_text": "nodes[15].label: Autopilot ... nodes[18].label: Recursive Hybrid Routes ... nodes[21].label: Intuition Retraining",
+   "source_text": "not about the source",
+   "reason": "The mind map uses offloading and surrender before block 4 defines them, and autopilot, recursive hybrid routes and intuition retraining are never explained anywhere, yet autopilot is reused in Concept 7."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 4: Moderators of human-AI reasoning and agency / block 1",
+   "lesson_text": "accuracy dropped from 46.9% in the control condition to 32.6% under time pressure ($$OR = 0.53$$)",
+   "source_text": "not about the source",
+   "reason": "Odds ratios, Cohen's h and p-values run through Concepts 3–4 but are never explained to the education-practitioner audience."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 4: Moderators of human-AI reasoning and agency / block 3",
+   "lesson_text": "access to System 3 inflated confidence (77.0% vs. 65.3% globally; 82.2% vs. 77.5% per item) even when half of the AI outputs were faulty",
+   "source_text": "not about the source",
+   "reason": "This repeats the confidence-accuracy paradox already explained in Concept 3 block 5."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 6: Digital technology affordances and self-regulated learning / block 3",
+   "lesson_text": "Lightweight interface cues—such as uncertainty indicators, confidence scores, transparent explanations, domain-specific cautionary filters, and customizable autonomy-versus-assistance modes",
+   "source_text": "not about the source",
+   "reason": "Calibrated-collaboration cues are explained again after Concept 4 block 4 cards 1 and 3 and the end of Concept 6 block 1 already covered them."
+  },
+  {
+   "check": "x7",
+   "location": "Concept 5: Motivation, culture, and asset-based classroom design / block 5",
+   "lesson_text": "## Aligning Assessment with Models of Cognition",
+   "source_text": "not about the source",
+   "reason": "Assessment purposes, learning progressions and evidence-centered design are added to a motivation-and-culture concept with only a loose link."
+  },
+  {
+   "check": "x8",
+   "location": "Concept 4: Moderators of human-AI reasoning and agency / block 1",
+   "lesson_text": "the cognitive surrender effect remained large at baseline ($$OR = 15.50$$), under time pressure ($$OR = 14.28$$), and with incentives and feedback ($$OR = 11.05$$)",
+   "source_text": "not about the source",
+   "reason": "Dense statistics get more space than the core Judge-fit idea that design conditions change surrender."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 5: Motivation, culture, and asset-based classroom design / block 1",
+   "lesson_text": "Mastery goals focus on increasing competence and understanding.",
+   "source_text": "not about the source",
+   "reason": "Mastery versus performance goals, and evidence-centered design, are central to objective 3 but no exercise practices them; Exercises 5.1–5.2 cover only deficit framing and Funds of Knowledge."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Evidence-based strategies for retention and transfer / block 1",
+   "lesson_text": "Working vs. Long-Term Memory ... Prior Knowledge Schemas: Expertise and Bias",
+   "source_text": "not about the source",
+   "reason": "Reconstructive memory, the memory systems and schema bias are taught at length but never practiced."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 4.2: Evaluate moderators of human deliberation and agency / block 2",
+   "lesson_text": "what was the accuracy rate for AI-Users on AI-Faulty trials under time pressure?",
+   "source_text": "not about the source",
+   "reason": "Recalling the number 12.1% tests memory of a statistic, not evaluation of moderators."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 6.2: Align technology affordances with self-regulated learning / block 2",
+   "lesson_text": "What is the term for the property of a technology that systematically responds to learner actions, engaging active participation?",
+   "source_text": "not about the source",
+   "reason": "This is pure definition recall, while the objective calls for aligning affordances with goals."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 3.2: Reconstruct confidence inflation behind faulty AI adoption / block 2",
+   "lesson_text": "On 100 trials, each student can consult an AI assistant ... On faulty trials, 73 students follow the AI's incorrect answer",
+   "source_text": "not about the source",
+   "reason": "The setup mixes trials and students, and question 5's marking guide asks for comparison with a Brain-Only accuracy baseline the situation never gives. (73/100 = 73% itself checks out.)"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.1: Trace multimedia principles in an adaptive tutor / block 3",
+   "lesson_text": "options[3]: Identify core affordances / options[4]: Name every affordance",
+   "source_text": "not about the source",
+   "reason": "The two options mean nearly the same thing, and question 5's guide expects all five affordances to be named, so both fit. [Second pass kept it: 'Identify core affordances' and 'Name every affordance' are near-synonyms for this tutor, because question 5's guide treats all five affordances present as the core affordances, so both options can be defended as the first step.]"
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.2: Evaluate moderators of human deliberation and agency / block 2",
+   "lesson_text": "participants override incorrect AI advice more often than the control group. What is the main effect of these design conditions?",
+   "source_text": "not about the source",
+   "reason": "The stem already states the answer, and the distractors contradict it."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.1: Classify reasoning routes from user transcripts / block 2",
+   "lesson_text": "What effect did the AI's confident output have on Alex's self-assessment in Example 1?",
+   "source_text": "not about the source",
+   "reason": "The example says Alex was 'feeling more confident than before', which gives the answer away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 7.1: Map an AI tool across developmental stages / block 3",
+   "lesson_text": "Human judgment is always enhanced, so hiring decisions are more accurate",
+   "source_text": "not about the source",
+   "reason": "Absolute distractors such as 'always enhanced' and 'All context is captured' would not fool anyone who studied the lesson."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.2: Design retrieval and elaboration classroom tasks / block 3",
+   "lesson_text": "what boundary condition makes this strategy especially effective for retention?",
+   "source_text": "Interleaving aids high-similarity category discrimination",
+   "reason": "The keyed 'boundary condition' just restates spacing, and 'All practice in one session' is an obvious distractor; the real condition taught (similar categories) is not tested."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 4: Moderators of human-AI reasoning and agency / block 4",
+   "lesson_text": "cards[2].altText: Instructor reviewing written notes and feedback on a desk",
+   "source_text": "not about the source",
+   "reason": "The image shows 'User Persona' and 'Website Inspiration Survey' worksheets, not an instructor giving feedback, so it misleads."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 3: Tri-System Theory and cognitive surrender dynamics / block 4",
+   "lesson_text": "Compared to the Brain-Only baseline (45.8% correct), accuracy rose by 25 percentage points on AI-Accurate trials (71.0% ...) and fell by 15 percentage points on AI-Faulty trials (31.5%",
+   "source_text": "Figure 3. System 3 facilitates cognitive surrender",
+   "reason": "The source's accuracy-by-condition chart is described only in words, when a graph block could show the core signature of cognitive surrender."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Predict AI override under feedback and time limits",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Exercise 1.2 / block 1",
+   "summary": "Baby Milo, nurtured infant whose brain grows and prunes",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2 / block 3",
+   "summary": "Mrs. Chen, older abacus user compensating with bilateral recruitment",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1 / block 2",
+   "summary": "District learning-styles curriculum proposal",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "Institutional care vs foster care before age 2 raises IQ (Nelson)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2 / block 1",
+   "summary": "False recall of 'sleep' from bed/rest/tired list",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2 / block 1",
+   "summary": "Kahan climate-change polarization among high science literacy",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1 / block 2",
+   "summary": "40-word list massed vs four spaced sessions",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 2.2 / block 2",
+   "summary": "Biology quizzes, interleaved fraction homework, Boston Tea Party elaboration",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 3 / block 4",
+   "summary": "Shaw & Nave Study 1 CRT experiment with AI-Accurate/AI-Faulty trials",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1 / block 1",
+   "summary": "Student Alex accepts a wrong AI math answer",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.1 / block 3",
+   "summary": "Dr. Singh overrides AI diagnosis",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2 / block 2",
+   "summary": "73/20/7 surrender/offloading/failed-override split",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1 / block 2",
+   "summary": "Feedback/incentive block vs 30-second time-pressure block",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5 / block 4",
+   "summary": "Mueller & Dweck praise study (86% vs 24%)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1 / block 2",
+   "summary": "Deficit-framed rubric for AI literacy program",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2 / block 2",
+   "summary": "Family carpentry, community gardening, bilingual storytelling",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 6 / block 4",
+   "summary": "Reich et al. K-12 wiki study",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 1",
+   "summary": "ASSISTments seventh-grade field trial",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1 / block 2",
+   "summary": "Adaptive multiplication tutor retiring facts after three correct (FaCT-style)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7 / block 3",
+   "summary": "Made-up AI essay-drafting assistant: adopt/adapt/reject",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1 / block 2",
+   "summary": "AI writing assistant, interview scoring, elementary math tutor",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.2 / block 2",
+   "summary": "District generative AI reading tutor",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

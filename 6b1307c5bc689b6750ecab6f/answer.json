@@ -1,0 +1,172 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Solve circular motion problems with changing speed / block 2",
+   "lesson_text": "questions[2].correctAnswers[1]: Tangential acceleration increases, because rotational acceleration is positive",
+   "source_text": "not about the source; the lesson's own block says \"Notice that $$a_t$$ is positive when the object's speed increases\"",
+   "reason": "A disk that speeds up has a positive (nonzero) tangential acceleration, but that acceleration does not have to increase (it stays constant if the rotational acceleration is constant), so the answer key teaches a wrong idea and no option is actually correct. [Second pass kept it: Speeding up only means the tangential acceleration is positive (a_t = rα), not that it grows; Python shows a_t = rα stays at 0.2 m/s² when α is constant, so the keyed answer teaches a wrong idea and none of the four options is correct.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.3: Spot errors in accelerated circular motion kinematics / block 4",
+   "lesson_text": "Each criterion names a specific error in the flawed solution: Step 1 divides by the wrong value, Step 2 is correct, Step 3 combines accelerations incorrectly.",
+   "source_text": "not about the source; the lesson's Concept 2 block 3 says \"When both $$a_r$$ and $$a_t$$ are nonzero, the total acceleration vector no longer points directly toward the center of the circle\"",
+   "reason": "Flawed Step 4 (\"The direction of the total acceleration is toward the center of the circle\") is also wrong: with a_t = 0.5 m/s² and a_c = 12.5 m/s², Python gives a tilt of atan(0.5/12.5) ≈ 2.3° forward of the center, yet the marking guide never credits finding this error. [Second pass kept it: Python gives a_t = 0.5 m/s² and a_c = 12.5 m/s², so the total acceleration points about 2.29° forward of the inward direction, not at the center; Step 4 is therefore a real error that the explanation and marking guide leave out, even though the problem asks for the direction.]"
+  },
+  {
+   "check": "wrong_viewpoint",
+   "location": "Exercise 6.1: Decode rotational kinetic energy and angular momentum / block 2",
+   "lesson_text": "$$\\omega$$ is the rotational speed (angular velocity), measured in s⁻¹ (radians per second).",
+   "source_text": "Lesson's own Concept 1 callout, taken from the source: \"the rotational coordinate $$\\vartheta = \\frac{\\theta}{1\\text{ rad}}$$ is strictly unitless\"",
+   "reason": "The source deliberately treats the rotational coordinate as unitless and ω in s⁻¹, so calling it 'radians per second' brings back the convention the lesson told students to keep separate."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.2: Calculate angular momentum using lever arm distances / block 2",
+   "lesson_text": "questions[2].options[4]: An axis at the object's initial position",
+   "source_text": "not about the source",
+   "reason": "The object's initial position lies on its line of action, so an axis there also gives r⊥ = 0 and zero angular momentum, which makes two options correct. [Second pass kept it: An object moving in a straight line starts on its own line of action, so an axis at its starting position also has zero lever arm and zero angular momentum; that makes 'An axis at the object's initial position' a second correct option.]"
+  },
+  {
+   "check": "x15",
+   "location": "Concept 3: Forces that sustain circular motion / block 1",
+   "lesson_text": "**Increasing radius** requires a **smaller** inward force for the same speed, because the path curves more gently.",
+   "source_text": "not about the source",
+   "reason": "The very next exercise (cube on a turntable) has constant ω, where a larger radius needs a larger force (m r ω²), and the lesson never warns students about this predictable mix-up between constant v and constant ω."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces that sustain circular motion / block 3",
+   "lesson_text": "cards[3].altText: A spinning cylindrical amusement park ride ... the horizontal component of the wall's contact force (the normal force) pushes inward toward the central axis.",
+   "source_text": "not about the source",
+   "reason": "The image is a swing carousel where chains (tension) supply the inward force, not a rider pressed against a spinning wall, so it misleads about which force acts."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Describing circular and rotational motion / block 2",
+   "lesson_text": "cards[1].altText: A wooden block sliding in a straight line",
+   "source_text": "not about the source",
+   "reason": "The image shows a hand stacking wooden cubes into a staircase, not a block sliding with its orientation fixed, so it does not illustrate translational motion."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Centripetal and tangential acceleration in circles / block 3",
+   "lesson_text": "1. **Final rotational velocity:** $$\\omega_{\\vartheta,f} = \\omega_{\\vartheta,i} + \\alpha_\\vartheta\\Delta t$$\n2. **Final rotational coordinate:** $$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+   "source_text": "not about the source",
+   "reason": "Objective 1 asks students to calculate rotational acceleration, but no exercise uses these constant-rotational-acceleration equations, even though Exercise 2.2 says it covers rotational kinematics."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Distinguish revolving and rotating objects in examples / block 2",
+   "lesson_text": "This is an example of revolving motion.",
+   "source_text": "not about the source",
+   "reason": "The example cards state each answer word for word just before the quiz asks students to classify the same three examples, which gives the answers away."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Predict when a cube slides off a turntable",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Describing circular and rotational motion / block 1",
+   "summary": "Dust speck on a CD, stone on a string, Ferris wheel rider",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Describing circular and rotational motion / block 3",
+   "summary": "Puck makes 3 revolutions in 2.0 s: average rotational velocity and period",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating objects in examples / block 2",
+   "summary": "Earth revolving around the Sun",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Derive centripetal acceleration from changing velocity vectors / block 1",
+   "summary": "Car at 20 m/s on a 50 m radius track",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Spot errors in accelerated circular motion kinematics / block 2",
+   "summary": "0.50 kg ball speeding up from 3.0 to 5.0 m/s on a 2.0 m circle",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces that sustain circular motion / block 1",
+   "summary": "Shoulder pressed against the car door in a turn; cube sliding off a turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces that sustain circular motion / block 3",
+   "summary": "Car on a flat curve, tethered puck and swung bucket, rotor ride, Moon's orbit",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces that sustain circular motion / block 4",
+   "summary": "Rollerblader leaning about 30° on a 4.5 m curve at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and axes / block 1",
+   "summary": "Tethered pucks on short and long strings struck elastically",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and axes / block 3",
+   "summary": "Hammer grip, spinning skater, running with bent legs, tightrope pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Calculating rotational inertia of extended objects / block 3",
+   "summary": "Rod about its end through the parallel-axis theorem, giving (1/3)mℓ²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Apply the parallel-axis theorem to shifted axes / block 2",
+   "summary": "2.0 kg, 1.2 m rod about its end, giving 0.96 kg·m²",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Rotational kinetic energy and angular momentum / block 3",
+   "summary": "0.50 kg particle moving along a rectangle's diagonal, angular momentum about two corners",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Calculate angular momentum using lever arm distances / block 2",
+   "summary": "0.60 kg puck at 2.0 m/s with a 1.5 m lever arm",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Conservation of angular momentum in systems / block 4",
+   "summary": "Diver tucking from 9.4 to 3.1 kg·m²; puck striking a dumbbell elastically",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.3: Identify mistakes in angular momentum conservation problems / block 2",
+   "summary": "Skater going from 6.0 to 2.0 kg·m² at 1.5 s⁻¹",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

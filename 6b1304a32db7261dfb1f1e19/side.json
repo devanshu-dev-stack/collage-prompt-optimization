@@ -1,0 +1,340 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 3,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 1,
+    "x3": 2,
+    "x4": 0,
+    "x5": 1,
+    "x6": 4,
+    "x7": 0,
+    "x8": 0,
+    "x9": 2,
+    "x10": 0,
+    "x11": 2,
+    "x12": 0,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 0,
+    "x18": 2,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 18,
+  "examples_from_source": 11,
+  "made_up_examples": 5,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 5,
+  "points_lost": 55,
+  "score": 89,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 91,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.2: Reconstruct rod rotational inertia using parallel-axis theorem / block 2",
+      "lesson_text": "Solution:\n0.36 kg·m²",
+      "source_text": "not in source",
+      "reason": "Python recomputation: I_cm = (1/12)(0.80)(1.2)^2 = 0.096 kg·m² and md^2 = 0.80(0.30)^2 = 0.072 kg·m², so I = 0.168 kg·m², not 0.36 kg·m², and the exercise's own grading criteria also give 0.168, so the stated solution is wrong. [Second pass kept it: Python gives I = 0.096 + 0.072 = 0.168 kg·m², which matches the exercise's own grading criteria, so the stated solution of 0.36 kg·m² is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.1: Compare hammer and pencil rotation about axes / block 3",
+      "lesson_text": "questions[2].correctAnswers[1]: The mass is evenly distributed, because the axis is at the center",
+      "source_text": "not in source",
+      "reason": "A uniform pencil's mass is spread just as evenly when it turns about its end; what makes it easier to spin about the centre is that its mass sits closer to the axis (as the item's own explanation says), so the keyed reason is wrong. [Second pass kept it: A uniform pencil's mass is spread the same way whatever the axis, so 'evenly distributed' cannot explain the difference; the real reason is that its mass sits closer to a central axis, as the item's own explanation says, so the keyed answer gives the wrong reason.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Fix angular momentum errors in puck collision / block 4",
+      "lesson_text": "Step 2: omits the factor $$\\frac{1}{2}$$ in the rotational kinetic energy term; correct equation is $$v_{x,\\text{i}}^2 = v_{x,\\text{f}}^2 + \\frac{1}{2}\\ell^2\\omega_{\\vartheta,\\text{f}}^2$$.",
+      "source_text": "not in source",
+      "reason": "With the flawed I = mℓ², ½Iω² divided by ½m gives exactly ℓ²ω², so Step 2 follows correctly from Step 1 and omits nothing; the guide also never marks Step 4's wrong results (ω = v_i/(2ℓ), v_x,f = 0). [Second pass kept it: With Step 1's I = mℓ², ½Iω²/(½m) = ℓ²ω² exactly, so Step 2 follows from Step 1 and omits nothing; solving Steps 2 and 3 gives ω = 4v_i/(5ℓ) and v_f = −3v_i/5, so Step 4's answer (v_i/(2ℓ), 0) is an unmarked error and the guide misdiagnoses the flaws.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.3: Calculate rotational coordinates, speeds, and accelerations / block 2",
+      "lesson_text": "questions[1].options[2]: 2.0\nquestions[1].options[3]: 2.0 rad",
+      "source_text": "not about the source",
+      "reason": "The lesson defines the rotational coordinate as a unitless number, so both '2.0' and '2.0 rad' are correct (s/r = 1.0/0.5 = 2.0), but only one is keyed. [Second pass kept it: s/r = 1.0/0.5 = 2.0, and the lesson defines the rotational coordinate as a unitless number, so both '2.0' and '2.0 rad' are correct, yet only one is keyed.]"
+    },
+    {
+      "check": "x1",
+      "location": "Concept 5: Conservation of angular momentum in systems / block 1",
+      "lesson_text": "Because **angular momentum** is an extensive quantity, the total angular momentum of the two-puck system remains unchanged.",
+      "source_text": "not about the source",
+      "reason": "The term 'extensive quantity' is used here but never introduced or defined anywhere in the lesson."
+    },
+    {
+      "check": "x2",
+      "location": "Exercise 3.1: Compare hammer and pencil rotation about axes / block 1",
+      "lesson_text": "Rotational inertia describes how much an object resists changes in its rotational motion. It depends on both the object's mass and how that mass is distributed relative to the axis of rotation.",
+      "source_text": "not about the source",
+      "reason": "The exercise re-explains the whole rotational-inertia concept (I = mr², summing/integrating, axis dependence) already taught in Concept 3 instead of briefly pointing back to it."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Conservation of angular momentum in systems / block 4",
+      "lesson_text": "Solving these two equations together predicts that the dumbbell rotates counterclockwise at $$\\omega_{\\vartheta,\\text{f}} = +\\frac{4v_{\\text{i}}}{3\\ell}$$",
+      "source_text": "not about the source",
+      "reason": "Solving a quadratic and a linear equation together is skipped entirely (factoring v_i² − v_f² to get v_i + v_f = ½ℓω), and students are later asked to reconstruct this solution."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 2",
+      "lesson_text": "slicing the wall into thin concentric shells gives $$I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$$",
+      "source_text": "not about the source",
+      "reason": "The result is stated with no setup of dm or the integral, so the student cannot follow how the shells give this formula."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 2: Inward forces in circular motion / block 4",
+      "lesson_text": "## Applying Free-Body Diagrams: Leaning into a Curve",
+      "source_text": "not about the source",
+      "reason": "Objective 2 is about free-body diagrams, yet no diagram is shown; the equations for the angled contact force components are never tied to a drawn picture of the forces and θ."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Kinematics of circular and rotational motion / block 2",
+      "lesson_text": "cards[3].altText: A bicycle wheel spinning on a stand",
+      "source_text": "not about the source",
+      "reason": "The image shows two cyclists riding on a road, not a wheel on a stand, and nothing in it shows rotational acceleration."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Inward forces in circular motion / block 3",
+      "lesson_text": "cards[2].altText: A bucket swinging at the end of a taut rope",
+      "source_text": "not about the source",
+      "reason": "The image is only a close-up of a twisted rope, with no bucket and no circular motion, so it does not show tension giving an inward pull."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Inward forces in circular motion / block 3",
+      "lesson_text": "cards[1].altText: A cyclist leaning into a curved road",
+      "source_text": "not about the source",
+      "reason": "The image shows a cyclist riding upright on a straight road, so it cannot illustrate leaning into a curve or friction pointing inward."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 5: Conservation of angular momentum in systems / block 5",
+      "lesson_text": "cards[1].altText: Ice hockey pucks colliding on a smooth surface",
+      "source_text": "not about the source",
+      "reason": "The image shows a hockey face-off between players, not pucks colliding, so it does not show angular momentum passing between objects."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 1: Kinematics of circular and rotational motion / block 3",
+      "lesson_text": "$$a_t = \\frac{dv}{dt} = r\\alpha_\\vartheta$$",
+      "source_text": "not about the source",
+      "reason": "Tangential acceleration, total acceleration and the constant-α kinematics table (named in objective 1) are never practiced, even though Exercise 1.3 says it covers tangential accelerations."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 4: Rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "K_{\\text{rot}} = \\frac{1}{2}I\\omega^2",
+      "source_text": "not about the source",
+      "reason": "Objective 4 asks students to determine rotational kinetic energy, but no exercise ever has them calculate it; the only item just asks them to recall the formula."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 4.2: Compute rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "What is the formula for rotational kinetic energy in terms of rotational inertia $$I$$ and rotational speed $$\\omega$$?",
+      "source_text": "not about the source",
+      "reason": "This tests recall of a formula only, while the objective calls for determining the energy of rotating objects."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 3.3: Calculate rotational inertia of particles and cylinders / block 2",
+      "lesson_text": "What is the formula for the rotational inertia of a single particle of inertia $$m$$ at distance $$r$$ from the rotation axis?",
+      "source_text": "not about the source",
+      "reason": "This only asks students to copy the definition I = mr², while the objective is about calculating and explaining rotational inertia."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 1: Kinematics of circular and rotational motion / block 3",
+      "lesson_text": "$$a = \\sqrt{a_r^2 + a_t^2}$$",
+      "source_text": "not about the source",
+      "reason": "The symbols a_t, α_ϑ and the total acceleration a from the tangential-acceleration equations are never asked about in any exercise."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Inward forces in circular motion / block 4",
+      "lesson_text": "$$\\tan\\theta = \\frac{v^2}{gr}$$",
+      "source_text": "not about the source",
+      "reason": "The lean angle θ and this relation are taught, but no exercise asks about them."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.1: Interpret lever arm distance in angular momentum / block 3",
+      "lesson_text": "questions[3].question: In the equation, what does the symbol $$m$$ stand for?",
+      "source_text": "not about the source",
+      "reason": "The equation block right before it already says 'm is the mass of the particle', so the question and its options (Force, Energy, Mass, Speed) give the answer away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.2: Decode centripetal acceleration and speed radius relationship / block 3",
+      "lesson_text": "questions[3].question: What does $$r$$ represent in the equation $$a_c = \\frac{v^2}{r}$$?",
+      "source_text": "not about the source",
+      "reason": "The equation block just above defines r as 'Radius of the circle', so the answer is copied straight from the previous line."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Kinematics of circular and rotational motion / block 1",
+      "summary": "Block on spinning turntable (revolve) vs turntable (rotate)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Kinematics of circular and rotational motion / block 2",
+      "summary": "Potter's wheel, Ferris wheel, bicycle wheel, clock second hand cards",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 1",
+      "summary": "Two points on a vinyl record with a 2.0 s period",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 3",
+      "summary": "Two children on a merry-go-round",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2: Inward forces in circular motion / block 1",
+      "summary": "Car turning right pushes you against the left door; cube sliding off a turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Inward forces in circular motion / block 3",
+      "summary": "Bicycle on a turn, bucket on a rope, spinning-cylinder ride",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Inward forces in circular motion / block 4",
+      "summary": "Rollerblader leaning on a 4.5 m curve at 5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Correct outward force misconception in turning car / block 2",
+      "summary": "Car on a 30 m curve at 15 m/s with a centrifugal-force error",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 1",
+      "summary": "Pucks tied to a post by strings of different length",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 1",
+      "summary": "Hammer, figure skater, tightrope walker",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 4",
+      "summary": "Rod rotational inertia shifted to one end with the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Compare hammer and pencil rotation about axes / block 2",
+      "summary": "Pencil rotated about its center",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Reconstruct rod rotational inertia using parallel-axis theorem / block 2",
+      "summary": "0.80 kg, 1.2 m rod about an axis 0.30 m from one end",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Rotational kinetic energy and angular momentum / block 3",
+      "summary": "0.50 kg puck moving along a rectangle's diagonal; angular momentum about two corners",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Conservation of angular momentum in systems / block 3",
+      "summary": "Diver tucking: 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Conservation of angular momentum in systems / block 4",
+      "summary": "Elastic collision of a puck with a dumbbell",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Predict diver spin speed after tucking limbs / block 2",
+      "summary": "Diver with 8.0 to 3.0 kg·m² and 1.5 s⁻¹",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.3: Reconstruct elastic dumbbell collision using conservation laws / block 2",
+      "summary": "Dumbbell collision with m = 0.50 kg, ℓ = 0.60 m, v = 3.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 4,
+    "major": 10,
+    "minor": 12
+  },
+  "second_pass": {
+    "checked": 4,
+    "dropped": 0
+  },
+  "critical_in_practice": 4
+}

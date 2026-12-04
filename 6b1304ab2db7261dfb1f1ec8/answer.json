@@ -1,0 +1,243 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Analyze how amplitude and frequency affect power / block 7",
+   "lesson_text": "questions[2].correctAnswer: 94.78 W ... $$P_{\\text{ave}} = \\frac{1}{2}(0.040)(0.020)^2(314.16)^2(60) = 94.78$$ W",
+   "source_text": "not about the source",
+   "reason": "Re-computed in Python: 0.5×0.040×0.020²×314.16²×60 = 47.37 W, so the answer key is twice the correct value. [Second pass kept it: Python gives 0.5×0.040×0.020²×314.16²×60 = 47.37 W, so the keyed 94.78 W is twice the correct value.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Calculate wave power and spherical sound intensity / block 2",
+   "lesson_text": "questions[4].correctAnswer: 49 W ... $$P_{\\text{ave}} = 0.5 \\times 0.025 \\times (0.020)^2 \\times (314)^2 \\times 40 = 49\\ \\text{W}$$",
+   "source_text": "not about the source",
+   "reason": "Re-computed in Python: 0.5×0.025×0.020²×314²×40 = 19.7 W (about 20 W), not 49 W, so the answer key is wrong. [Second pass kept it: Python gives 0.5×0.025×0.020²×314²×40 = 19.72 W (about 20 W), so the keyed 49 W is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Calculate wavelengths and frequencies of normal modes / block 2",
+   "lesson_text": "questions[2].correctAnswers[1]: 90.0 Hz ... $$f_3 = 3\\frac{v}{2L} = 3\\frac{60.0\\text{ m/s}}{2\\times2.00\\text{ m}} = 90.0\\text{ Hz}$$",
+   "source_text": "f_n = n v/(2L)",
+   "reason": "Re-computed in Python: 3×60.0/(2×2.00) = 45.0 Hz, so the key and the worked explanation are wrong, and 45 Hz is not among the options. [Second pass kept it: Python gives f3 = 3×60.0/(2×2.00) = 45.0 Hz, so the keyed 90.0 Hz and its worked explanation are wrong, and 45 Hz is not among the options.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Calculate wavelengths and frequencies of normal modes / block 2",
+   "lesson_text": "questions[1].correctAnswers[1]: Nodes are at the ends and center, antinodes at one-third points",
+   "source_text": "Antinodes ... occur at odd multiples of a quarter wavelength (nodes at nλ/2)",
+   "reason": "In the second harmonic (λ = L) the antinodes are at L/4 and 3L/4, so the keyed option is wrong and the correct option ('antinodes at quarter points') is marked incorrect. [Second pass kept it: In the second harmonic λ = L, and by the lesson's own rule that antinodes sit at odd multiples of λ/4 they are at L/4 and 3L/4, so 'one-third points' is wrong and the correct quarter-point option is marked incorrect.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.1: Determine string properties from standing wave harmonics / block 2",
+   "lesson_text": "the third harmonic is observed at a frequency of 49.0 Hz. ... The tension in the string is 14.7 N, and the wave speed is 54.3 m/s. The wavelength of the third harmonic is 1.00 m.",
+   "source_text": "not about the source",
+   "reason": "Re-computed in Python: sqrt(14.7/0.005) = 54.2 m/s, which gives f3 = 54.2 Hz, but 49.0 Hz × 1.00 m = 49.0 m/s; the data contradict each other, and the marking guide's 'accept 49.0 to 54.3 m/s' builds the contradiction into the grading. [Second pass kept it: Python gives a tension of 1.5×9.8 = 14.7 N and v = sqrt(14.7/0.005) = 54.2 m/s, so f3 should be 54.2 Hz; the stated 49.0 Hz with λ3 = 1.00 m gives 49.0 m/s, so the given data contradict each other and the marking guide accepts both values.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 3",
+   "lesson_text": "questions[2].correctAnswers[1]: How many cycles fit per meter",
+   "source_text": "k ≡ 2π/λ (wave number)",
+   "reason": "k = 2π/λ is radians per metre; the number of cycles per metre is 1/λ = k/2π, so the key (and the block 2 definition it repeats) is wrong by a factor of 2π. [Second pass kept it: The source defines k = 2π/λ, which is radians per metre, so describing k as the number of cycles per metre is wrong by a factor of 2π; that number is 1/λ.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 3",
+   "lesson_text": "questions[3].correctAnswers[1]: Number of oscillations per second",
+   "source_text": "ω ≡ 2π/T",
+   "reason": "The number of oscillations per second is the frequency f; ω = 2πf, so the key mixes up angular frequency and frequency. [Second pass kept it: The source defines ω = 2π/T, which is radians per second; the number of oscillations per second is the frequency f = ω/2π, so the key confuses angular frequency with frequency.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Exercise 3.2: Compare elastic and inertial factors across media / block 2",
+   "lesson_text": "Sound travels faster in water than in air because water has a much higher bulk modulus (it is harder to compress) and a higher density.",
+   "source_text": "not in source",
+   "reason": "The source never compares the speed of sound in water and in air; it gives only the speed of sound in air at 20 °C."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.2: Calculate wave power and spherical sound intensity / block 2",
+   "lesson_text": "options[1]: Doubling the frequency, so power increases by a factor of four ... options[4]: Doubling the amplitude, so power increases by a factor of four",
+   "source_text": "not about the source",
+   "reason": "Power scales with both A² and f², so doubling either one gives the same fourfold increase, and both options are correct. [Second pass kept it: Power scales with both A² and f², so doubling the amplitude also gives a fourfold increase, which makes options 1 and 4 equally correct for 'increase the power the most'.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.2: Calculate wave power and spherical sound intensity / block 2",
+   "lesson_text": "options[2]: 0.20 W/m² ... options[3]: 0.2 W/m²",
+   "source_text": "not about the source",
+   "reason": "Re-computed: 10/(4π·2²) = 0.199 W/m²; 0.20 and 0.2 are the same value, so two options are correct. [Second pass kept it: Python gives 10/(4π·2²) = 0.199 W/m², and the options 0.20 W/m² and 0.2 W/m² are the same value, so two options are correct while only one is keyed.]"
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and properties of traveling waves / block 2",
+   "lesson_text": "cards[1].altText: Close-up of vibrating guitar strings",
+   "source_text": "not about the source",
+   "reason": "The image shows ripples on a pond, not guitar strings, so the alt text does not match the picture."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+   "lesson_text": "cards[2].altText: Metallic rod mounted on laboratory supports",
+   "source_text": "not about the source",
+   "reason": "The image shows a cluttered lab facility (the 'ASPIRE' setup), with no rod or supports visible, so it does not show where nodes form on a supported rod."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classify wave types from real-world examples / block 2",
+   "lesson_text": "options[3]: The leaf moves sideways, so the wave is a straight line",
+   "source_text": "not about the source",
+   "reason": "The example text already says the leaf 'moves up and down ... does not travel outward', which gives away the answer and makes the other options implausible."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 3: Wave speed in strings and fluids / block 1",
+   "lesson_text": "Applying Newton's second law to this small segment and comparing it with the linear wave equation shows that the wave speed depends only on $$F_T$$ and $$\\mu$$.",
+   "source_text": "The net force on the small mass element can be written as ...",
+   "reason": "The step from Newton's second law to v = sqrt(F_T/μ) is only asserted, so students cannot follow where the formula comes from."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 3",
+   "lesson_text": "The simplest pattern ($$n = 1$$) fits half a wavelength between the two fixed ends, giving $$\\lambda_1 = 2L$$.",
+   "source_text": "Sketch of the first three normal modes of the standing waves",
+   "reason": "Normal modes are given only as formulas and a table, with no diagram linking λn = 2L/n to the node and antinode pattern on the string."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and properties of traveling waves / block 5",
+   "summary": "30.00 m string, 2.00 Hz driver, wave reaches wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and properties of traveling waves / block 2",
+   "summary": "Guitar strings, pond ripples, sound, earthquake P/S waves, ocean waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types from real-world examples / block 1",
+   "summary": "Leaf bobbing on pond ripples",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types from real-world examples / block 3",
+   "summary": "Slinky compressions",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Spot mistakes in wave speed calculations / block 2",
+   "summary": "24.0 m rope, 8.0 s, 3.0 Hz flawed solution",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 2: Mathematical wave functions and particle motion / block 3",
+   "summary": "y = 0.2 sin(6.28x − 1.57t) string wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Reconstruct a wave function from given properties / block 2",
+   "summary": "Wave with A = 0.10 m, λ = 2.0 m, ω = 3.14 s⁻¹",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 3: Wave speed in strings and fluids / block 1",
+   "summary": "2.00 m, 0.06 kg string linear density",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave speed in strings and fluids / block 3",
+   "summary": "Guitar high E and low E string tensions",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave speed in strings and fluids / block 3",
+   "summary": "Speed of sound in air at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Compare elastic and inertial factors across media / block 2",
+   "summary": "Sound in water vs air",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Compare elastic and inertial factors across media / block 2",
+   "summary": "Jump rope vs steel cable",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+   "summary": "Earthquakes, loud sounds, ultrasound, ocean waves carrying energy",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, power, and intensity of waves / block 3",
+   "summary": "String vibrator: 2.00 m, 70 g, 90 N, 60 Hz, 4.00 cm → 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+   "summary": "Speaker spherical wave; pond ripple circular wave",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3: Correct errors in intensity distance scaling / block 2",
+   "summary": "60.0 W loudspeaker at 5.00 m flawed solution",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 5: Wave reflection, transmission, and interference / block 1",
+   "summary": "String tied to wall; string on ring on frictionless pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave reflection, transmission, and interference / block 3",
+   "summary": "Sound from two stereo speakers",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 1",
+   "summary": "Bowl of milk on a box fan",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 3",
+   "summary": "2.00 m string, 0.006 kg/m, 2.00 kg hanging mass normal modes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+   "summary": "Instruments, supported rods, car part resonance, earthquake buildings",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Determine string properties from standing wave harmonics / block 2",
+   "summary": "1.50 m string, 0.005 kg/m, 1.50 kg mass, third harmonic",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}

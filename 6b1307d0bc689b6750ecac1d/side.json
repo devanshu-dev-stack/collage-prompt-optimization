@@ -1,0 +1,322 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 3,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 1,
+    "x3": 2,
+    "x4": 1,
+    "x5": 1,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 2,
+    "x10": 0,
+    "x11": 2,
+    "x12": 0,
+    "x14": 1,
+    "x15": 1,
+    "x16": 0,
+    "x17": 0,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 3
+  },
+  "examples_total": 15,
+  "examples_from_source": 15,
+  "made_up_examples": 0,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 30,
+  "score": 95,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Reconstruct steps from known wave power / block 2",
+      "lesson_text": "The time-averaged power transmitted by the wave is 101.2 W.",
+      "source_text": "not in source (P_ave = ½μA²ω²v, as in the source's Example 16.6)",
+      "reason": "Re-computed in Python: μ=0.040 kg/m, v=√(80/0.040)=44.72 m/s, ω=2π·50=314.16 s⁻¹, P=½(0.040)(0.030)²(314.16)²(44.72)=79.4 W, not 101.2 W; the answer key and grading criterion 4 are wrong. [Second pass kept it: Python recompute gives μ=0.040 kg/m, v=44.72 m/s, ω=314.16 s⁻¹, P=½(0.040)(0.030)²(314.16)²(44.72)=79.45 W, so the stated 101.2 W solution and criterion 4 are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Correct mistakes in identifying standing wave modes / block 4",
+      "lesson_text": "Step 1: Uses $$\\lambda_1 = 1.50\\ \\text{m}$$ instead of $$\\lambda_1 = 2 \\times 1.50\\ \\text{m} = 3.00\\ \\text{m}$$; correct wavelength for the first mode is 3.00 m.",
+      "source_text": "f_n = n v/(2L) (normal modes on a string with fixed ends)",
+      "reason": "Re-computed: with v=60 m/s and L=1.50 m, the right frequencies are f1=20 Hz, f2=40 Hz and f3=60 Hz, so the flawed Steps 2, 4 and 6 (40, 80, 120 Hz) are also errors, but the marking guide leaves them out and treats them as correct. [Second pass kept it: Recomputed f_n=n·60/(2·1.50) gives 20, 40, 60 Hz, so flawed Steps 2, 4 and 6 (40, 80, 120 Hz) are also wrong, but the marking guide only corrects the wavelength steps and so implicitly accepts the wrong frequencies.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.2: Calculate wave speed, period, and wavelength / block 2",
+      "lesson_text": "If the wavelength increases or the period decreases, the speed increases; if the wavelength decreases or the period increases, the speed decreases.",
+      "source_text": "The speed of a wave depends on the characteristics of the medium... The wavelength depends on the speed of the wave and the frequency of the driving force.",
+      "reason": "The explanation and grading criterion say that changing the wavelength or period changes the wave speed, but the source says the speed is set by the medium and the wavelength adjusts to it (the 2.0 m/s calculation itself is correct). [Second pass kept it: The 2.0 m/s computation checks out (1.5/0.75), but the explanation and criterion teach that changing wavelength or period changes the speed, which contradicts the source (line 676: speed depends on the characteristics of the medium) and standard physics.]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Characteristics of Transverse and Longitudinal Waves / block 2",
+      "lesson_text": "cards[3].altText: Laboratory electron microscope equipment",
+      "source_text": "not about the source",
+      "reason": "The image shows an optical light microscope with objective lenses, not an electron microscope, so its label is misleading and it does not show anything about matter waves."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Characteristics of Transverse and Longitudinal Waves / block 2",
+      "lesson_text": "Visible light is an electromagnetic wave that travels through the vacuum of space.",
+      "source_text": "not about the source",
+      "reason": "The image shows light beams falling into a cave through air (the alt text calls it a 'dark sky'), so it does not match the caption about travelling through a vacuum."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+      "lesson_text": "$$I = \\frac{P}{A_{\\text{area}}}$$",
+      "source_text": "not about the source",
+      "reason": "Intensity and how it falls off with distance (objective 4) is taught, but no exercise asks about it, even though Exercise 4.1 has 'intensity' in its title."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Traveling Waves / block 3",
+      "lesson_text": "The maximum transverse acceleration of the medium is $$|a_{y\\text{max}}| = A\\omega^2$$.",
+      "source_text": "not about the source",
+      "reason": "Objective 2 asks students to find particle acceleration, but no exercise practises transverse acceleration."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+      "lesson_text": "y(x, t) = [2A \\sin(kx)] \\cos(\\omega t)",
+      "source_text": "not about the source",
+      "reason": "No exercise asks about the standing-wave amplitude 2A or about node and antinode positions from sin(kx)."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 2",
+      "lesson_text": "Applying Newton's second law to a small mass element of a plucked string yields $$\\frac{\\partial^2 y}{\\partial x^2} = \\frac{\\mu}{F_T} \\frac{\\partial^2 y}{\\partial t^2}$$.",
+      "source_text": "not about the source",
+      "reason": "The derivation jumps straight from 'apply Newton's second law' to the result, with no force analysis for students to follow."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+      "lesson_text": "When integrated over one full wavelength ($$\\lambda$$), the kinetic energy and potential energy are equal:",
+      "source_text": "not about the source",
+      "reason": "The formulas for K_λ and U_λ appear with no reasoning (no kinetic-energy expression and no integration), so students cannot see where the factor ¼ comes from."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+      "lesson_text": "The $$n = 1$$ mode is the **fundamental mode** (or **first harmonic**), which forms one half-wavelength along the string",
+      "source_text": "not about the source",
+      "reason": "Normal modes are given only as formulas and a table, with no diagram of the node and antinode patterns to link λ_n = 2L/n to what the string looks like."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 3",
+      "lesson_text": "What does the symbol $$A$$ represent in the equation $$y(x,t) = A \\sin(kx - \\omega t + \\phi)$$?",
+      "source_text": "not about the source",
+      "reason": "Six questions in a row only ask students to repeat the symbol definitions given in the block just above, while objective 2 asks for interpretation."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 4.1: Interpret variables in wave power and intensity / block 3",
+      "lesson_text": "What does $$\\mu$$ stand for in the equation?",
+      "source_text": "not about the source",
+      "reason": "These questions repeat the variable definitions printed in the block just before them, which is recall only."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.2: Reconstruct steps from known wave power / block 3",
+      "lesson_text": "What is the most useful first step to reconstruct how the power was found for this wave?",
+      "source_text": "1. Begin with the equation of the time-averaged power of a sinusoidal wave on a string",
+      "reason": "Both 'Find the linear mass density' and 'Write the power formula for a wave' are fair first steps, and the source's own solution starts with the formula. [Second pass kept it: The source's own worked example (line 998) starts with 'Begin with the equation of the time-averaged power', so 'Write the power formula for a wave' is as defensible as the keyed answer, leaving the item with two defensible answers.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 3",
+      "lesson_text": "questions[2].options[2]: meters\nquestions[2].options[3]: meters (m)",
+      "source_text": "not about the source",
+      "reason": "Two options are the same answer written twice, so neither can be the key and the question has only two real choices."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Classify waves as transverse or longitudinal / block 3",
+      "lesson_text": "Sound waves in air: Air particles move back and forth in the same direction as the wave travels. What type of wave is this?",
+      "source_text": "not about the source",
+      "reason": "The question stems state the defining direction of motion, which gives the answer away, and the 'Electromagnetic' and 'Matter wave' options are implausible."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.2: Derive interference rules from overlapping wave graphs / block 2",
+      "lesson_text": "When the crests of two identical waves overlap at the same point on the string, what happens to the displacement at that spot?",
+      "source_text": "not about the source",
+      "reason": "The example just above already says 'The string at that spot rises twice as high', so the question gives its own answer away."
+    },
+    {
+      "check": "x2",
+      "location": "Exercise 1.1: Classify waves as transverse or longitudinal / block 1",
+      "lesson_text": "A wave is a disturbance that moves through space, carrying energy and momentum without moving matter from place to place. Mechanical waves require a medium",
+      "source_text": "not about the source",
+      "reason": "The exercise re-explains all of Concept 1 (mechanical waves, transverse and longitudinal, amplitude, wavelength, period, frequency) instead of pointing back to it."
+    },
+    {
+      "check": "x6",
+      "location": "Exercise 5.2: Derive interference rules from overlapping wave graphs / block 1",
+      "lesson_text": "Derive interference rules from overlapping wave graphs",
+      "source_text": "not about the source",
+      "reason": "The exercise says students will work from overlapping wave graphs, but it has no graphs, only text descriptions."
+    },
+    {
+      "check": "x15",
+      "location": "Concept 1: Characteristics of Transverse and Longitudinal Waves / block 3",
+      "lesson_text": "Because frequency is f = 1/T, wave speed also equals wavelength times frequency.",
+      "source_text": "The speed of a wave depends on the characteristics of the medium.",
+      "reason": "The lesson never warns students against the common belief that raising the frequency raises the wave speed in a given medium, and Exercise 1.2 then reinforces that belief."
+    },
+    {
+      "check": "x4",
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Traveling Waves / block 4",
+      "lesson_text": "Any wave or pulse of the form $$y(x,t) = f(x \\mp vt)$$ satisfies this equation.",
+      "source_text": "not about the source",
+      "reason": "The linear wave equation is given only in abstract form, with no worked check on a concrete wave function to show what it means."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Characteristics of Transverse and Longitudinal Waves / block 5",
+      "summary": "Student sends waves down a 30.00 m string to a wall at 2.00 Hz",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 1: Characteristics of Transverse and Longitudinal Waves / block 4",
+      "summary": "String instruments, pond ripples, sound, seismic P- and S-waves as transverse/longitudinal cases",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2: Mathematical Modeling of Sinusoidal Traveling Waves / block 1",
+      "summary": "Decoding the wave function y = 0.2 sin(6.28x − 1.57t) on a taut string",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+      "summary": "2.00 m string of mass 0.06 kg and its 1 mm section",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+      "summary": "High E and low E guitar strings: matching wave speed by tension",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 4",
+      "summary": "Sound in air at 20 °C travels at about 343 m/s",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+      "summary": "Seagull lifted by a water wave shows energy depends on amplitude",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+      "summary": "Earthquakes, loud sounds, ultrasound and ocean waves carry energy",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+      "summary": "String vibrator at 60 Hz on a 2.00 m, 70 g string under 90 N tension",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+      "summary": "Speaker sending spherical waves; pebble making circular ripples",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5: Wave Reflection, Superposition, and Interference / block 3",
+      "summary": "Stereo speakers giving louder and quieter regions",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 1",
+      "summary": "Fan vibrations making standing waves in a bowl of milk",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+      "summary": "Lab string of 2.00 m with a 2.00 kg hanging mass: first three normal modes",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+      "summary": "Metallic rod supported a quarter of its length from each end",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+      "summary": "Resonance in instruments, car parts and earthquake damage to buildings and roofs",
+      "from_source": true,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 4,
+    "major": 4,
+    "minor": 13
+  },
+  "second_pass": {
+    "checked": 4,
+    "dropped": 0
+  },
+  "critical_in_practice": 4
+}

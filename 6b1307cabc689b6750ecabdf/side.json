@@ -1,0 +1,320 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 3,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 0,
+    "x11": 0,
+    "x12": 1,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 5,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 3
+  },
+  "examples_total": 17,
+  "examples_from_source": 11,
+  "made_up_examples": 4,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 50,
+  "score": 92,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Trace conservation steps in a puck-dumbbell collision / block 2",
+      "lesson_text": "After the collision, the dumbbell rotates at 16 rad/s, and puck A moves at -0.80 m/s (opposite its initial direction).",
+      "source_text": "not available (source file could not be opened); the lesson's own Concept 6 result is ω_f = +4v_i/(3ℓ)",
+      "reason": "Recomputed in Python with ω = 4v_i/(3ℓ) = 4(2.4)/(3·0.60): the answer is 5.3 s⁻¹, not 16 rad/s (v_f = −0.80 m/s is correct), and the grading criteria also use lever arm 0.60 m instead of ℓ/2 = 0.30 m, so L_i should be 0.288 kg·m²/s, not 0.576 kg·m²/s. [Second pass kept it: Python gives ω = 4v_i/(3ℓ) = 4(2.4)/(3·0.60) = 5.33 s⁻¹ (v_f = −0.80 m/s is correct), and with lever arm ℓ/2 = 0.30 m, L_i = 0.288 kg·m²/s, not 0.576; with these values both angular momentum and kinetic energy (1.152 J) are conserved, so the lesson's 16 rad/s and its grading criteria are wrong (source file not readable, so judged from the lesson's own formula and standard mechanics).]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 5: Calculating Rotational Energy and Angular Momentum / block 3",
+      "lesson_text": "Relative to the bottom-right corner (axis 2), $$r_\\perp = 2.0\\text{ m}$$ as well, but $$\\vartheta$$ increases, so $$L_{A\\vartheta} = -2.4\\text{ kg}\\cdot\\text{m}^2/\\text{s}$$.",
+      "source_text": "not available (source file could not be opened)",
+      "reason": "Computed L_z = −y·m·v_x for object A moving left 2.0 m above both bottom corners: it is +2.4 kg·m²/s about either corner, so the sign cannot change between axis 1 and axis 2 (the statement 'ϑ increases' even contradicts the negative sign). [Second pass kept it: The finding misquotes the lesson ('ϑ increases' where the lesson says 'decreases'), but its point holds: L_z = x·p_y − y·p_x for A moving left 2.0 m above both bottom corners is +2.4 kg·m²/s about each, so the lesson's −2.4 kg·m²/s about axis 2 is a physics error.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.3: Compute radial and tangential acceleration components / block 2",
+      "lesson_text": "Tangential acceleration increases, because the disk speeds up",
+      "source_text": "not available (source file could not be opened); the lesson's own definition is a_t = dv/dt",
+      "reason": "A rising rotational velocity means the tangential acceleration is positive, not that it increases; the radial acceleration (rω²) is what increases, so the answer key and its explanation are wrong. [Second pass kept it: A rising rotational velocity means a_t = dv/dt is positive, not increasing; the quantity that increases is the radial acceleration rω², so the keyed answer and its explanation are wrong and the correct option is marked wrong.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 2",
+      "lesson_text": "On the playground merry-go-round, what kind of motion does your body experience as you move around the circle?",
+      "source_text": "not about the source",
+      "reason": "By the lesson's own definitions a rider moving around an external center revolves, and 'Accelerated motion' is also correct for circular motion, so more than one option is defensible. [Second pass kept it: Circular motion is always accelerated, so 'Accelerated motion' is also correct, and by the lesson's own definitions a rider moving around an outside centre revolves rather than rotates, so the single keyed answer is not uniquely defensible.]"
+    },
+    {
+      "check": "x1",
+      "location": "Concept 2: Centripetal and Tangential Acceleration in Circles / block 2",
+      "lesson_text": "Do not confuse rotational acceleration with centripetal acceleration. Rotational acceleration measures how fast the magnitude of the velocity (the speed) changes",
+      "source_text": "not about the source",
+      "reason": "The callout warns about rotational acceleration before block 3 introduces and defines it."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Centripetal and Tangential Acceleration in Circles / block 1",
+      "lesson_text": "Using similar triangles formed by the position and velocity vectors, the magnitude of the centripetal acceleration for an object moving at speed $$v$$ along a circle of radius $$r$$ is:",
+      "source_text": "not about the source",
+      "reason": "It names the similar-triangles argument but skips every step, so students cannot follow how a_c = v²/r comes out."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Conservation of Angular Momentum in Isolated Systems / block 3",
+      "lesson_text": "In an elastic collision, both kinetic energy and total angular momentum ($$\\Delta L_\\vartheta = 0$$) are conserved, yielding a dumbbell rotational velocity of $$\\omega_{\\vartheta,\\text{f}} = +\\frac{4v_{\\text{i}}}{3\\ell}$$",
+      "source_text": "not about the source",
+      "reason": "The result is given without setting up or solving the two conservation equations, which is a big jump for students."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 6.2: Trace conservation steps in a puck-dumbbell collision / block 3",
+      "lesson_text": "What is the most useful first step to reverse engineer how the dumbbell's rotational velocity was found after the collision?",
+      "source_text": "not about the source",
+      "reason": "The exercise asks students to rebuild a two-equation elastic rotational collision that the lesson never worked through; it only gave the final result."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces Causing Circular Motion in Inertial Frames / block 3",
+      "lesson_text": "Spinning Cylinder Wall Ride",
+      "source_text": "not about the source",
+      "reason": "The image shows a chair-swing carousel, where chain tension supplies the inward force, not a rotating drum whose wall pushes riders inward, so it misleads about which force is acting."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Conservation of Angular Momentum in Isolated Systems / block 3",
+      "lesson_text": "A springboard diver tucked tightly in midair during a spin",
+      "source_text": "not about the source",
+      "reason": "The image shows a straight, untucked dive, so it does not show the tucking that reduces rotational inertia, which is what the card is teaching."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 2",
+      "lesson_text": "Which detail shows that the platform itself rotates about an internal axis?",
+      "source_text": "not about the source",
+      "reason": "The correct option 'The platform turns about its central axis' repeats the question's wording and gives the answer away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 4",
+      "lesson_text": "Which detail shows that the stone does not rotate about its own axis?",
+      "source_text": "not about the source",
+      "reason": "The correct option 'The stone does not spin around its own axis' just restates the question."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.2: Find lever arms for straight-line moving particles / block 3",
+      "lesson_text": "For the 'Rolling Ball Near a Corner' example, what is the lever arm if the ball rolls 1.5 m from the corner?",
+      "source_text": "not about the source",
+      "reason": "The question gives the answer (1.5 m) directly, so nothing about lever arms is tested."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 2",
+      "lesson_text": "$$I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$$",
+      "source_text": "not about the source",
+      "reason": "The quantities R_inner and R_outer (and the densities λ, σ, ρ) are taught but never asked about in any exercise."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.2",
+      "lesson_text": "Decode the relationship between speed and rotational velocity",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Identify inward forces in diverse circular motion scenarios",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.3",
+      "lesson_text": "Reconstruct the banking angle from a rollerblader solution",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.3",
+      "lesson_text": "Calculate rotational inertia using integration and parallel axes",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1",
+      "lesson_text": "Predict spin rate changes when a diver tucks",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Rotational Coordinates and Circular Velocity / block 3",
+      "summary": "Puck makes 3 revolutions in 2.0 s: Δϑ = −6π, ω = −9.4 s⁻¹, T = 0.67 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 1",
+      "summary": "Rider on a playground merry-go-round",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 3",
+      "summary": "Stone whirled on a string",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2: Correct errors in constant rotational acceleration kinematics / block 2",
+      "summary": "Disk spinning up at 2.0 s⁻², r = 0.50 m, at t = 3.0 s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces Causing Circular Motion in Inertial Frames / block 1",
+      "summary": "Car turning right; cube on a rotating turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces Causing Circular Motion in Inertial Frames / block 4",
+      "summary": "Rollerblader leaning into a 4.5 m curve at 5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Spot reference frame mistakes in turning-car explanations / block 2",
+      "summary": "1200 kg car on a 40 m curve at 18 m/s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 1",
+      "summary": "Hammer, ice skater and tightrope walker's pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia of Particles and Extended Objects / block 4",
+      "summary": "Rod axis moved to one end with the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Calculating Rotational Energy and Angular Momentum / block 3",
+      "summary": "Objects A and B near a rectangle, angular momentum about two corners",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Find lever arms for straight-line moving particles / block 2",
+      "summary": "Person walking past a door handle",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Find lever arms for straight-line moving particles / block 2",
+      "summary": "Ball rolling past a table corner",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Find lever arms for straight-line moving particles / block 2",
+      "summary": "Car driving parallel to a curb",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Isolated Systems / block 1",
+      "summary": "Puck A hits a tethered puck B, transferring angular momentum",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Isolated Systems / block 3",
+      "summary": "Diver tucking, 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Isolated Systems / block 3",
+      "summary": "Puck hitting a pivoted dumbbell in an elastic collision",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Trace conservation steps in a puck-dumbbell collision / block 2",
+      "summary": "Puck-dumbbell collision with numbers (0.40 kg, 2.4 m/s, 0.60 m)",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 4,
+    "major": 8,
+    "minor": 11
+  },
+  "second_pass": {
+    "checked": 4,
+    "dropped": 0
+  },
+  "critical_in_practice": 3
+}

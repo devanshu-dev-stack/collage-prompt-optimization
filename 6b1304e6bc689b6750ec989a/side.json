@@ -1,0 +1,562 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 1,
+    "wrong_viewpoint": 1,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 13,
+    "x1": 1,
+    "x2": 2,
+    "x3": 1,
+    "x4": 1,
+    "x5": 0,
+    "x6": 0,
+    "x7": 1,
+    "x8": 1,
+    "x9": 2,
+    "x10": 2,
+    "x11": 2,
+    "x12": 2,
+    "x14": 1,
+    "x15": 1,
+    "x16": 0,
+    "x17": 0,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 1,
+    "x22": 5
+  },
+  "examples_total": 34,
+  "examples_from_source": 20,
+  "made_up_examples": 9,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 7,
+  "points_lost": 61,
+  "score": 91,
+  "instructions_score": 35,
+  "has_custom_instructions": true,
+  "teaching_score": 91,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Concept 2: Cultural context and lifespan cognitive development / block 3",
+      "lesson_text": "Working memory performance and episodic binding—anchoring an event to a specific time and place—gradually decline beginning in middle age, accelerating after age 60 (Salthouse, 2009).",
+      "source_text": "Normal aging is accompanied by a gradual decline in episodic memory that begins as early as the twenties and accelerates precipitously after the age of 60 (Salthouse, 2009).",
+      "reason": "The source dates the start of episodic-memory decline to the twenties, not middle age (only the working-memory decline is placed in middle age). [Second pass kept it: The source (line 4210) says episodic memory decline 'begins as early as the twenties and accelerates precipitously after the age of 60 (Salthouse, 2009)', so the lesson is wrong to date the start of episodic binding decline to middle age.]"
+    },
+    {
+      "check": "wrong_viewpoint",
+      "location": "Concept 1: Neuroplasticity, executive function, and reconstructive memory / block 1",
+      "lesson_text": "**Fixed Intelligence:** Learners' beliefs about whether intelligence is fixed or malleable shape their goal orientations",
+      "source_text": "Dweck (1986) argued that achievement goals reflect learners' underlying theories of the nature of intelligence or ability: whether it is fixed (something with which one is born) or malleable.",
+      "reason": "The source presents beliefs about intelligence as a motivational factor shaping goals, not as a learning myth that lacks empirical support, yet the lesson lists it (and the mind map labels it 'Fixed Intelligence Myth') under refuted myths."
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 1.2: Derive neural recycling from blind spatial studies / block 1",
+      "lesson_text": "Further, these individuals outperform sighted controls in spatial tasks requiring auditory discrimination.",
+      "source_text": "not in source",
+      "reason": "The source reports that blind subjects recruit visual cortex for spatial tasks but makes no claim that they outperform sighted controls."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "=== Concept 1: Neuroplasticity, executive function, and reconstructive memory",
+      "source_text": "The docx file is the main lesson structure - include content about Baby Milo and relevancy to the slides as the architecture, with the other two sources being supplemental",
+      "reason": "The lesson is built mainly on the two supplemental sources (How People Learn II and Shaw & Nave) as topic concepts, not on the lesson-flow structure named as the main source."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (start)",
+      "lesson_text": "=== Concept 1: Neuroplasticity, executive function, and reconstructive memory",
+      "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+      "reason": "There is no opening prediction prompt, although the Concept 7 callout later asks learners to revisit it."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (start)",
+      "lesson_text": "=== Concept 1: Neuroplasticity, executive function, and reconstructive memory",
+      "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+      "reason": "There is no welcome or course orientation about the 12 weeks and the capstone."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (start)",
+      "lesson_text": "=== Concept 1: Neuroplasticity, executive function, and reconstructive memory",
+      "source_text": "Hook: good or bad is the wrong question",
+      "reason": "The hook reframing 'good or bad' as the wrong question is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (start)",
+      "lesson_text": "=== Concept 1: Neuroplasticity, executive function, and reconstructive memory",
+      "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero).",
+      "reason": "The Think, Puzzle, Explore routine and its link are absent."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Exercise 2.2: Apply sociocultural scaffolding to diverse developmental cases / block 3",
+      "lesson_text": "Baby Milo, raised in an institution with rotating caregivers and little stable affection, experiences stunted physical growth and reduced brain volume.",
+      "source_text": "Baby Milo and relationships",
+      "reason": "Baby Milo appears only as one exercise card, not as the requested section on relationships placed before the learning myths."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI impacts and redesigning cases / block 1",
+      "lesson_text": "The course outline references mapping tools across **14 domains** and **8 stages**, applying **six questions**, and previewing **six practices**; because the supplied source materials name these components without enumerating or defining them, apply the mapping logic using the empirically grounded criteria above.",
+      "source_text": "The framework: keep the loop human, 14 domains, 8 stages, the map",
+      "reason": "The framework section (14 domains, 8 stages, the map) is replaced by a disclaimer."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI impacts and redesigning cases / block 1",
+      "lesson_text": "applying **six questions**",
+      "source_text": "No tool has a fixed spot, and the six questions",
+      "reason": "The six questions are never presented."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI impacts and redesigning cases / block 4",
+      "lesson_text": "Mapping and Closing Routine: Select one AI product, policy, or process from your own context.",
+      "source_text": "Activity: place your tool on the map. Learners choose one AI product, policy, practice, or process from their work, answer the six questions, and mark where the person is today and where the tool moves them. Sets up the Week 2 capstone scoping.",
+      "reason": "The activity is reduced to a callout with no six questions, no map and no link to Week 2 capstone scoping."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI impacts and redesigning cases / block 1",
+      "lesson_text": "previewing **six practices**",
+      "source_text": "The six practices, as a preview",
+      "reason": "There is no preview of the six practices."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (end)",
+      "lesson_text": "=== Exercise 7.2: Redesign an AI policy to preserve agency",
+      "source_text": "Knowledge check covering this week's ideas",
+      "reason": "There is no end-of-lesson knowledge check covering the week's ideas."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (end)",
+      "lesson_text": "=== Exercise 7.2: Redesign an AI policy to preserve agency",
+      "source_text": "Closing judgment: adopt, adapt, or reject for a short case",
+      "reason": "The lesson does not close with an adopt/adapt/reject judgment on a short case; the only such prompt sits mid-lesson in Exercise 6.2."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 5: Culturally sustaining instruction and motivational design / Concept 6: Aligning learning technologies with pedagogical goals",
+      "lesson_text": "=== Concept 5: Culturally sustaining instruction and motivational design",
+      "source_text": "What AI does to thinking / The framework: keep the loop human, 14 domains, 8 stages, the map",
+      "reason": "Two concepts not in the requested sequence (culturally sustaining instruction and technology alignment) are inserted between 'What AI does to thinking' and the framework, changing the required order."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 3: Tri-System Theory and artificial cognitive agents / block 5",
+      "lesson_text": "scaffolded with the aid of System 3 (cognitive offloading), or generated for the learner by System 3 without verification (cognitive surrender or autopilot).",
+      "source_text": "not about the source",
+      "reason": "Cognitive offloading, surrender and autopilot are used here and in the block 4 mind map before Concept 4 defines them."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 3.1: Trace triadic cognitive routes from decision outcomes / block 2",
+      "lesson_text": "The platform enables cognitive offloading of reading assessment tasks, but risks cognitive surrender if students stop using System 1 intuition and System 2 deliberation.",
+      "source_text": "not about the source",
+      "reason": "The exercise requires distinguishing offloading from surrender, which is only taught in Concept 4."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 3.2: Evaluate artificial cognition capabilities across lifespan tasks / block 2",
+      "lesson_text": "A clinician uses an AI tool to generate diagnostic suggestions but always verifies them before making decisions. What best describes this cognitive route?",
+      "source_text": "not about the source",
+      "reason": "Options such as cognitive offloading and autopilot are only defined in the next concept."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 7: Mapping AI impacts and redesigning cases / block 1",
+      "lesson_text": "Across three experiments, Shaw and Nave (2026) found that on trials where System 3 was engaged and incorrect, 73.2% resulted in cognitive surrender",
+      "source_text": "not about the source",
+      "reason": "This re-explains surrender, offloading and autopilot with the same statistics (73.2%, 19.7%, 6.2%, 37.1%, 20.0% to 42.3%) already given in Concept 4."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 6: Aligning learning technologies with pedagogical goals / block 1",
+      "lesson_text": "When AI outputs are delivered fluently and confidently, learners frequently adopt them without scrutiny and report inflated confidence even when the AI errs (Shaw and Nave).",
+      "source_text": "not about the source",
+      "reason": "This repeats Concept 4's explanation of inflated confidence and its lightweight-friction design recommendations."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 1: Neuroplasticity, executive function, and reconstructive memory / block 1",
+      "lesson_text": "fixed views orient learners toward demonstrating competence, whereas incremental views orient them toward mastery and effort",
+      "source_text": "not about the source",
+      "reason": "The bullet is listed as a belief that 'lacks empirical support' but never explains why, so the link to 'myth' is missing."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 2: Cultural context and lifespan cognitive development",
+      "lesson_text": "## Learning Disabilities Across the Life Span",
+      "source_text": "not about the source",
+      "reason": "One concept packs together culture, ecological systems, nutrition, sleep, toxins, aging trajectories, learning disabilities and compensatory brain models with no organizing thread."
+    },
+    {
+      "check": "x8",
+      "location": "Concept 4: Cognitive surrender versus strategic cognitive offloading / block 2",
+      "lesson_text": "Large cognitive surrender signature (Cohen's h = 0.81); odds of correct response ~14 times lower on AI-Faulty vs. AI-Accurate.",
+      "source_text": "not about the source",
+      "reason": "Sample sizes, odds ratios and effect sizes get dense attention for education leaders, crowding out the core surrender-versus-offloading idea."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 4: Cognitive surrender versus strategic cognitive offloading / block 2",
+      "lesson_text": "Brain-Only accuracy: 45.8%. AI-Accurate: 71.0% (+25 pp, OR = 5.20). AI-Faulty: 31.5% (-15 pp, OR = 0.37).",
+      "source_text": "Figure 3. System 3 facilitates cognitive surrender",
+      "reason": "The source's accuracy-by-condition bar charts are turned into a text table when a graph block could show the pattern."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 1: Neuroplasticity, executive function, and reconstructive memory / block 4",
+      "lesson_text": "Memory functions as a dynamic, cue-driven reconstruction system rather than a static archive.",
+      "source_text": "not about the source",
+      "reason": "Reconstructive memory, executive function and metacognition are taught, but the concept's exercises only test learning styles and neural recycling."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 5: Culturally sustaining instruction and motivational design / block 2",
+      "lesson_text": "Motivational Design: Goals, Identity, and Threat Reduction",
+      "source_text": "not about the source",
+      "reason": "Mastery goals, autonomy, stereotype threat and affirmation are never practiced in Exercises 5.1 or 5.2."
+    },
+    {
+      "check": "x4",
+      "location": "Concept 5: Culturally sustaining instruction and motivational design / block 4",
+      "lesson_text": "which coordinates three reciprocal components: the **claim space** (the exact knowledge and reasoning to be inferred), **evidence** (what student behaviors count as proof and how they are interpreted), and **tasks**",
+      "source_text": "not about the source",
+      "reason": "Evidence-centered design and construct maps are explained only abstractly, with no concrete example."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 5.1: Apply asset models and retrieval practice strategies / block 3",
+      "lesson_text": "Apply asset models and retrieval practice strategies",
+      "source_text": "not about the source",
+      "reason": "The title promises retrieval practice, but every question tests only asset models."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 2.2: Apply sociocultural scaffolding to diverse developmental cases / block 4",
+      "lesson_text": "Analyzes how bilateral hemispheric recruitment and accumulated knowledge in the older adult example compensated for cognitive decline.",
+      "source_text": "not about the source",
+      "reason": "Learners must call a neural compensation mechanism 'sociocultural scaffolding', a term the concept never taught, which stretches the idea."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 3.2: Evaluate artificial cognition capabilities across lifespan tasks / block 2",
+      "lesson_text": "Name the core property of System 3 that distinguishes it from Systems 1 and 2 in terms of location.",
+      "source_text": "not about the source",
+      "reason": "This is one-word recall, while the objectives call for evaluation."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 6.2: Evaluate adaptive tutoring systems against pedagogical goals / block 2",
+      "lesson_text": "Name the principle from multimedia learning that reduces extraneous processing by removing irrelevant information.",
+      "source_text": "not about the source",
+      "reason": "This recalls a definition rather than applying alignment judgment."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 7.2: Redesign an AI policy to preserve agency / block 4",
+      "lesson_text": "In 'Automated Math Tutoring with Feedback,' which mechanism best preserves learner agency?",
+      "source_text": "Recursive or Hybrid Routes ... Includes: verify-then-adopt, override System 3",
+      "reason": "Students who override incorrect suggestions fit both 'Hybrid override' and the keyed 'Cognitive offloading'. [Second pass kept it: The source's hybrid route explicitly 'Includes: verify-then-adopt, override System 3', and the lesson's own Exercise 7.1 keys overriding faulty AI suggestions as 'Hybrid verification', so 'Hybrid override' is equally correct for a case built on overriding incorrect suggestions.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 7.1: Derive oversight principles from mapped AI cases / block 4",
+      "lesson_text": "When students override faulty AI suggestions after receiving item-level feedback, which cognitive route are they most likely using?",
+      "source_text": "not about the source",
+      "reason": "Overriding faulty AI is labelled 'Hybrid verification' here but 'cognitive offloading' in Concept 7 and Exercise 7.2, and the lesson never clears up this predictable confusion."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.2: Derive neural recycling from blind spatial studies / block 4",
+      "lesson_text": "Neural recycling, because tactile input is processed visually",
+      "source_text": "not about the source",
+      "reason": "It is the only option that names a concept; the other three all start 'Visual cortex activity', which gives the answer away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.2: Evaluate adaptive tutoring systems against pedagogical goals / block 2",
+      "lesson_text": "Classroom seating arrangement",
+      "source_text": "not about the source",
+      "reason": "Distractors like time of day and seating arrangement are not plausible to anyone who studied the lesson."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.2: Evaluate artificial cognition capabilities across lifespan tasks / block 2",
+      "lesson_text": "A school district implements an AI-based language translation tool for parent–teacher conferences. In which domain is System 3 most likely to outperform System 1 and System 2?",
+      "source_text": "In some domains, such as fact retrieval, language translation, or complex pattern recognition, System 3 can outperform",
+      "reason": "The translation scenario doesn't match the keyed 'Fact retrieval', and the other options are clearly human-judgment domains, so the scenario adds nothing."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 7.1: Derive oversight principles from mapped AI cases / block 4",
+      "lesson_text": "What feature most effectively shifts student engagement from cognitive surrender to active reasoning in Example 2?",
+      "source_text": "not about the source",
+      "reason": "The example text states outright that uncertainty indicators made students pause, so the answer can be copied."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.2: Apply sociocultural scaffolding to diverse developmental cases / block 4",
+      "lesson_text": "Medication for cognitive enhancement, so processing speed is restored",
+      "source_text": "not about the source",
+      "reason": "Distractors such as medication or 'Warmer climate' are not covered in the lesson and are clearly wrong."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Literate brains' word specialization and violinists' expanded finger cortex",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 2",
+      "summary": "Blind people recruit visual cortex; sighted adults learning braille",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 3",
+      "summary": "Barker et al. 9-year-olds in structured activities",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 4",
+      "summary": "Flashbulb memories morph; word-list false recall",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1 / block 2",
+      "summary": "Teacher groups students by learning style",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2 / block 1",
+      "summary": "Blind adults navigating maze with occipital activation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2 / block 3",
+      "summary": "Sighted adults learning braille reorganize visual cortex",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Müller-Lyer, African motor milestones, Vanuatu, Mayan children, Romanian institutions",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 2",
+      "summary": "Iron deficiency 9%, 36-hour sleep loss, lead variance",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 3",
+      "summary": "Older baseball experts recall more; dyslexia in English vs German/Greek",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 5",
+      "summary": "Early bilingualism and social networks build resilience",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1 / block 2",
+      "summary": "Young chess experts vs older musicians on domain tasks",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2 / block 3",
+      "summary": "Baby Milo institutional deprivation and foster care (Romanian study renamed)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2 / block 3",
+      "summary": "African infants' motor milestones via massage",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2 / block 3",
+      "summary": "Older adult bilateral hemispheric recruitment",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 1",
+      "summary": "AI-assisted medical diagnosis deskilling (Budzyń et al.)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1 / block 2",
+      "summary": "District AI reading assessment platform causing reliance",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Clinician verifies AI diagnostic suggestions",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4 / block 2",
+      "summary": "Shaw & Nave Studies 1–3 CRT-7 experiments",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1 / block 2",
+      "summary": "Learners on CRT-7 under time pressure with half-faulty AI",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2 / block 2",
+      "summary": "Teacher decision logs with 18% override rate",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5 / block 1",
+      "summary": "Rap lyrics cultural modeling; car repair/business funds of knowledge",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Rap lyrics analysis in English class",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Small-business accounting math lesson",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Third space science class with environmental narratives",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2 / block 2",
+      "summary": "Student A algebra learning progression with recipe scaling",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 4",
+      "summary": "Dynarski 132-school software trial; Texas SimCalc",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 1",
+      "summary": "AutoTutor gains for underachieving college students",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1 / block 2",
+      "summary": "MathMaster AI deployed as standalone software",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.1 / block 1",
+      "summary": "AI writing feedback tool; students stop revising",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.1 / block 3",
+      "summary": "Adaptive biology quiz platform with uncertainty indicators",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.2 / block 3",
+      "summary": "AI writing assistant drafts accepted without verification",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.2 / block 3",
+      "summary": "Math tutor with hints; students override incorrect suggestions",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.2 / block 3",
+      "summary": "Fully automated scheduling policy",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 2,
+    "major": 31,
+    "minor": 15
+  },
+  "second_pass": {
+    "checked": 4,
+    "dropped": 2
+  },
+  "critical_in_practice": 1
+}

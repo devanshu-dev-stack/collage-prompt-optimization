@@ -1,0 +1,427 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 7,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 1,
+    "x4": 1,
+    "x5": 0,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 3,
+    "x12": 1,
+    "x14": 2,
+    "x15": 0,
+    "x16": 0,
+    "x17": 4,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 29,
+  "examples_from_source": 14,
+  "made_up_examples": 6,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 100,
+  "score": 83,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 92,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Reconstruct velocities from an elastic dumbbell collision / block 2",
+      "lesson_text": "After the collision, the incoming puck moves at $$-0.80$$ m/s (backward along the x axis), and the dumbbell rotates at $$+16$$ rad/s (counterclockwise).",
+      "source_text": "Lesson's own derivation (Concept 6 block 3): ω_ϑ,f = +4v_i/(3ℓ)",
+      "reason": "Python with m=0.40 kg, ℓ=0.60 m, v_i=2.4 m/s gives ω=4(2.4)/(3·0.60)=5.33 s⁻¹, and both conservation equations balance only at 5.33; at 16 the angular momentum sum is 0.768, not 0, so the given solution and grading criterion 3 are wrong. [Second pass kept it: Python gives ω = 4(2.4)/(3·0.60) = 5.33 s⁻¹ and v_f = −0.80 m/s; with ω = 16, angular momentum is off by 0.768 and kinetic energy by −8.19 J, so the stated +16 rad/s solution and grading criterion 3 are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.3: Compute centripetal and tangential accelerations for turning objects / block 2",
+      "lesson_text": "Tangential acceleration increases, because rotational velocity increases",
+      "source_text": "Lesson Concept 2 block 3: a_t = rα_ϑ, α_ϑ = dω_ϑ/dt",
+      "reason": "Tangential acceleration depends on the rate of change of ω, not on ω itself, so a disk speeding up at constant α has constant a_t and the answer key and explanation are wrong. [Second pass kept it: Since a_t = rα_ϑ, tangential acceleration depends on the rate of change of ω, not on ω rising, so a disk speeding up at constant α has constant a_t and the keyed answer and explanation are physically wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.1: Distinguish revolving and rotating motion from examples / block 3",
+      "lesson_text": "A moon orbits around a planet, always keeping the same side facing the planet. The moon travels along a circular path centered on the planet, but its own orientation does not change as it moves.",
+      "source_text": "source file not readable; judged against well-established physics",
+      "reason": "A moon that always shows the same side to its planet does change orientation, because it turns once per orbit, so the example and its answer key ('The same side always faces the planet') teach the opposite of the truth. [Second pass kept it: A tidally locked moon turns once per orbit, so its orientation does change and it does rotate; with the source unreadable, by well-established physics the example teaches the opposite of the truth.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 5: Angular momentum and its conservation law / block 3",
+      "lesson_text": "rotates at 1.2 revolutions per second ($$\\omega_{\\vartheta,i} = 1.2\\text{ s}^{-1}$$)",
+      "source_text": "Lesson Concept 1 block 3: ϑ \"increases by 2π for each full circle completed\"",
+      "reason": "Python: 1.2 rev/s = 1.2×2π ≈ 7.54 s⁻¹, so equating it with 1.2 s⁻¹ breaks the lesson's own definition of ω_ϑ (the 3.6 ratio still holds). [Second pass kept it: Python gives 1.2 rev/s = 7.54 s⁻¹, so writing ω = 1.2 s⁻¹ contradicts the lesson's own definition that ϑ increases by 2π per revolution, even though the 3.6 ratio still holds.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Determine lever arms for straight-line moving particles / block 2",
+      "lesson_text": "A stone is dropped straight down near a tree. Its angular momentum about the tree depends on the horizontal distance from the tree to the stone's path—the lever arm.",
+      "source_text": "source file not readable; judged against well-established physics",
+      "reason": "A stone falling parallel to a vertical tree trunk has zero angular momentum about that axis, so calling the horizontal distance its lever arm (also the Q3 answer key) is wrong. [Second pass kept it: A stone falling straight down, parallel to a vertical tree, has zero angular momentum about the tree's axis, so the answer key's claim that the horizontal distance is the lever arm is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Fix sign and lever arm errors in collisions / block 4",
+      "lesson_text": "correct sign is positive if $$\\vartheta$$ increases out of the page, so $$L = +0.48\\ \\text{kg}\\cdot\\text{m}^2/\\text{s}$$",
+      "source_text": "Lesson Concept 5: sign depends on whether ϑ increases or decreases relative to the chosen axis",
+      "reason": "The situation gives no geometry or positive direction, so the sign cannot be fixed, and ϑ does not 'increase out of the page'; the marking guide's correction is unsupported (Python confirms only the magnitude, 0.20×0.60×4.0=0.48). [Second pass kept it: The situation gives no geometry or positive direction, so the sign cannot be fixed as +, and 'ϑ increases out of the page' is not a meaningful convention; only the magnitude 0.20×0.60×4.0 = 0.48 is supported.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Fix sign and lever arm errors in collisions / block 4",
+      "lesson_text": "correct is that the bar's angular momentum increases by the ball's angular momentum.",
+      "source_text": "Lesson Concept 5: Angular momentum can be transferred from one object to another",
+      "reason": "The bar gains only the angular momentum the ball loses, which equals all of the ball's angular momentum only if the ball stops, and the situation never says it does. [Second pass kept it: By conservation, the bar gains only the angular momentum the ball loses, which equals all of the ball's angular momentum only if the ball stops, and the situation never says so.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.1: Distinguish revolving and rotating motion from examples / block 4",
+      "lesson_text": "Which detail in the example shows that the moon's orientation stays the same as it moves?",
+      "source_text": "not about the source",
+      "reason": "By the example's own text, 'The moon does not spin about its axis' also indicates unchanged orientation, so two options fit. [Second pass kept it: The example text itself says the moon 'does not spin about its own axis' to show its orientation is unchanged, so that option fits as well as the keyed answer and the question has two defensible answers.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.3: Calculate rotational inertia using integration and symmetry / block 2",
+      "lesson_text": "Which change increases its rotational inertia most, assuming the mass stays the same?",
+      "source_text": "not about the source",
+      "reason": "Moving the axis to the edge also raises I (to 1.5MR² by the parallel-axis theorem), and the size of the radius increase is not given, so no option is clearly the single best answer. [Second pass kept it: By the parallel-axis theorem, moving the axis to the edge triples I (0.5MR² to 1.5MR²), and the size of the radius increase is not given, so 'increase the radius' is not clearly the single change that raises I most.]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces causing circular motion in inertial frames / block 3",
+      "lesson_text": "cards[2].altText: A bucket tied to a rope",
+      "source_text": "not about the source",
+      "reason": "The image shows a garden well under a small roof with no bucket swinging in a circle, so it does not illustrate rope tension supplying an inward force."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces causing circular motion in inertial frames / block 3",
+      "lesson_text": "For a rider pressed against the inside wall of a spinning drum, the horizontal normal force exerted by the wall pushes the rider inward.",
+      "source_text": "not about the source",
+      "reason": "The image is a chain swing ride, where chain tension supplies the inward force, not a drum wall, so it contradicts the card's explanation."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 2.1: Predict acceleration direction during changing circular speed / block 2",
+      "lesson_text": "someone gently pulls the string, making the ball speed up as it moves around the circle. The radius of the circle decreases as the speed increases.",
+      "source_text": "not about the source",
+      "reason": "This spiral motion with a shrinking radius is not covered by the concept, which treats only circles of fixed radius, so students cannot apply what they were taught."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 4.3: Calculate rotational inertia using integration and symmetry / block 2",
+      "lesson_text": "A uniform rod of inertia $$m$$ and length $$\\ell$$ rotates about an axis perpendicular to its length and passing through one end. Using the parallel-axis theorem, find its rotational inertia",
+      "source_text": "not about the source",
+      "reason": "This is exactly the worked example from Concept 4 block 5, so students can copy it rather than apply the theorem."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 3.3: Reconstruct the lean angle of a turning skater / block 3",
+      "lesson_text": "Walk through each step needed to reach the solution from the situation.",
+      "source_text": "not about the source",
+      "reason": "It asks students to rebuild the rollerblader solution already fully worked in Concept 3 block 5 with the same numbers, which tests recall rather than application."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 5.2: Predict a diver's spin after tucking arms / block 2",
+      "lesson_text": "His rotational inertia is 9.4 kg·m², and his rotational velocity is 1.2 s⁻¹.",
+      "source_text": "not about the source",
+      "reason": "It asks for a 'prediction' that Concept 5 block 3 has already worked out with identical numbers."
+    },
+    {
+      "check": "x9",
+      "location": "Exercise 4.3: Calculate rotational inertia using integration and symmetry / block 2",
+      "lesson_text": "calculate rotational inertia for particles and uniform extended objects using integration or the parallel-axis theorem",
+      "source_text": "not about the source",
+      "reason": "The objective and the exercise title promise integration, but no exercise asks students to set up or evaluate the integral I = ∫r² dm."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Centripetal and tangential acceleration in circles / block 1",
+      "lesson_text": "As the time interval approaches zero, $$\\Delta\\vec{v}$$ points straight toward the center of the circle, perpendicular to $$\\vec{v}$$.",
+      "source_text": "not about the source",
+      "reason": "The key step (why Δv points inward) is asserted without the vector-subtraction diagram or reasoning students need to follow it."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.1: Identify inward centripetal forces across circular scenarios / block 3",
+      "lesson_text": "For a bucket swinging in a horizontal circle on a rope, which force keeps the bucket moving around the circle?",
+      "source_text": "not about the source",
+      "reason": "The card right above says 'its tension supplies the force', and two distractors ('Weight of the bucket', 'Gravity from Earth') are the same idea, so the answer is given away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Distinguish revolving and rotating motion from examples / block 2",
+      "lesson_text": "Which detail in the example shows that the platform's particles follow circular paths centered on a straight line?",
+      "source_text": "not about the source",
+      "reason": "The question's wording matches the correct option 'Every point moves in a circle around the axis' almost word for word."
+    },
+    {
+      "check": "x4",
+      "location": "Concept 5: Angular momentum and its conservation law / block 1",
+      "lesson_text": "The magnitude of the angular momentum of a particle moving in a straight line at speed $$v$$ is: $$L = r_\\perp mv$$",
+      "source_text": "not about the source",
+      "reason": "The unfamiliar idea of a straight-moving particle having angular momentum is given only as a definition and formula, with no concrete case showing a lever arm."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.2",
+      "lesson_text": "Relate rotational coordinate to arc length and radius",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.3",
+      "lesson_text": "Compute centripetal and tangential accelerations for turning objects",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.3",
+      "lesson_text": "Reconstruct the lean angle of a turning skater",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.3",
+      "lesson_text": "Fix sign and lever arm errors in collisions",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Block on turntable, puck whirled on string, spinning turntable (revolve vs rotate)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 2",
+      "summary": "Ferris wheel rider as revolution",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 1 / block 5",
+      "summary": "Quarter turn 90° gives ϑ=π/2",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1 / block 1",
+      "summary": "Child on merry-go-round",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1 / block 3",
+      "summary": "Moon orbiting planet",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2 / block 7",
+      "summary": "Plug-in ϑ=s/r numbers (car track, runner)",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.3 / block 2",
+      "summary": "Wheel r=0.4 m, ω=3 s⁻¹ speed; wheel ω=2 s⁻¹ period",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2 / block 2",
+      "summary": "Wheel from rest to 8.0 rad/s in 5.0 s, radius 0.40 m",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.3 / block 2",
+      "summary": "Car on 50 m track; ball 3.0 m/s on 2.0 m circle",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 1",
+      "summary": "Car right turn pressing against door; cube sliding off turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 3",
+      "summary": "Road friction, bucket on rope, spinning drum ride, Moon orbit",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 5",
+      "summary": "Rollerblader lean angle, r=4.5 m, v=5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Cube on speeding turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.3 / block 2",
+      "summary": "Rollerblader lean angle with 60 kg mass",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4 / block 1",
+      "summary": "Two tethered pucks with short and long strings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4 / block 2",
+      "summary": "Hammer grip, skaters/runners, balance beam/tightrope pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4 / block 3",
+      "summary": "Uniform rod 1/12 mℓ²; hollow-core cylinder",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4 / block 5",
+      "summary": "Rod about one end via parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1 / block 1",
+      "summary": "Child swinging 0.5 kg ball on 0.5 m vs 1.0 m string",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1 / block 3",
+      "summary": "Gymnast pulling arms in on platform",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.2 / block 7",
+      "summary": "Parallel-axis numbers: 2.0 kg rod, 1.5 kg bar",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.3 / block 2",
+      "summary": "Solid sphere 2.0 kg, R=0.50 m",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / block 3",
+      "summary": "Diver tucking from 9.4 to 3.1 kg·m²",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Baseball past pole, car on bridge, stone near tree (lever arms)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2 / block 2",
+      "summary": "Diver tucking prediction",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3 / block 2",
+      "summary": "0.60 kg ball hits pivoted bar 0.20 m from pivot",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 3",
+      "summary": "Puck striking tethered puck; puck striking dumbbell elastically",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1 / block 7",
+      "summary": "Wheel I=2.0, ω=5.0; disc I=0.8, K=3.2 J",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "Dumbbell collision with 0.40 kg pucks, 0.60 m rod, 2.4 m/s",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 9,
+    "major": 9,
+    "minor": 12
+  },
+  "second_pass": {
+    "checked": 10,
+    "dropped": 1
+  },
+  "critical_in_practice": 8
+}

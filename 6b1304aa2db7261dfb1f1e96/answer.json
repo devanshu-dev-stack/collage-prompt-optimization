@@ -1,0 +1,299 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.3: Calculate wave speed, period, and wavelength values / block 2",
+   "lesson_text": "For example, tightening a guitar string increases the frequency of the sound, which shortens the wavelength of the wave on the string.",
+   "source_text": "|v| = sqrt(F_T/μ); increasing tension increases wave speed (standing waves on a string have λ_n = 2L/n)",
+   "reason": "Tightening raises the tension, so the wave speed goes up. The wavelength on the string stays fixed by its length (λ = 2L/n), and the higher frequency comes from the higher speed. So the example is wrong, and it also breaks the question's own condition that speed stays constant. [Second pass kept it: Tightening raises tension and so wave speed (v = sqrt(F_T/μ)), while the wavelength on the string stays fixed by its length (λ_n = 2L/n), so the example's claim that the on-string wavelength shortens is wrong and does not fit the question's constant-speed condition.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Correct errors in doubling amplitude and frequency effects / block 4",
+   "lesson_text": "Step 2: Uses incorrect linear mass density \\mu = 0.040\\text{ kg/m} instead of \\mu = 0.060\\text{ kg} / 1.50\\text{ m} = 0.040\\text{ kg/m}; correct calculation, but check units and division for consistency.",
+   "source_text": "not in source",
+   "reason": "I recomputed it: μ = 0.040 kg/m is correct, so this criterion marks a correct value as a mistake. The real error in Step 2 goes unflagged: v = sqrt(80.0/0.040) = 44.72 m/s, not 14.14 m/s. [Second pass kept it: Recomputed μ = 0.060/1.50 = 0.040 kg/m, which is correct, so the criterion marks a correct value as an error while the real Step 2 error (v = sqrt(80/0.04) = 44.72 m/s, not 14.14 m/s) goes unflagged.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Correct errors in doubling amplitude and frequency effects / block 4",
+   "lesson_text": "Step 4: Calculates power using amplitude squared as (0.050\\text{ m})^2 but does not check that power depends on amplitude squared and frequency squared; correct step: P = \\frac{1}{2}\\mu A^2 \\omega^2 v with all values substituted.",
+   "source_text": "P_ave = (1/2) μ A^2 ω^2 v",
+   "reason": "Step 4 uses the right formula. Its only error is the wrong speed carried over from Step 2, so the power should be about 141.24 W, not 44.73 W (computed). This criterion names a mistake that isn't there and never gives the correct value. [Second pass kept it: Step 4 uses the correct formula, and with v = 44.72 m/s I computed P = 141.24 W (vs about 44.66 W with 14.14 m/s), so the criterion names a non-existent mistake and never gives the correct value.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.3: Deduce phase difference from a resultant wave amplitude / block 3",
+   "lesson_text": "Find $$\\phi/2 = \\arccos(0.7)$$, so $$\\phi = 2 \\arccos(0.7) = 1.57$$ radians (90°).",
+   "source_text": "not in source",
+   "reason": "Computed: 2·arccos(0.7) = 1.591 rad (91.1°), not 1.57 rad, so the marking guide states a wrong equality. [Second pass kept it: Computed 2·arccos(0.7) = 1.591 rad (91.1°), not 1.57 rad, so the criterion states a wrong equality (90° would give 4.243 cm, not 4.2 cm).]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency relation / block 7",
+   "lesson_text": "A sound wave has a wavelength $$\\lambda$$ of 2.50 m and a period $$T$$ of 0.50 s. What is the wave speed $$v$$?",
+   "source_text": "For sound in air at 1.013 × 10^5 Pa and 20 °C, the speed is about 343.00 m/s",
+   "reason": "The answer, 5.00 m/s, is not a realistic speed for sound in ordinary media and contradicts the lesson's own figure of about 343 m/s. [Second pass kept it: The arithmetic gives 5.00 m/s, but labelling this a sound wave contradicts well-established physics and the lesson's own figure of about 343 m/s for sound in air, so the problem is physically wrong.]"
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.2: Decode the wave speed, wavelength, and frequency relation / block 5",
+   "lesson_text": "If the frequency $$f$$ of a wave doubles and the wavelength $$\\lambda$$ stays the same, what happens to the wave speed $$v$$?",
+   "source_text": "The speed of a wave depends on the physical properties of the medium",
+   "reason": "This question feeds the common belief that changing the frequency changes the wave speed. Nothing tells students that the medium sets the speed."
+  },
+  {
+   "check": "x15",
+   "location": "Concept 1: Characteristics of Mechanical Traveling Waves / block 3",
+   "lesson_text": "Surface water ripples are transverse waves",
+   "source_text": "Examples of transverse waves are the waves on stringed instruments or surface waves on water, such as ripples moving on a pond. ... Ocean waves also have both transverse and longitudinal",
+   "reason": "Card 3 of the same block says ocean waves have both kinds of motion, yet card 1 calls pond ripples purely transverse. The lesson never explains how the two differ, which invites confusion about water waves."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.1: Apply power and intensity scaling to real waves / block 3",
+   "lesson_text": "Intensity decreases, because amplitude drops with distance",
+   "source_text": "not about the source",
+   "reason": "The lesson's own table says that for circular waves the 'amplitude also decreases', so this distractor is also a true statement next to the keyed answer. [Second pass kept it: The source says ripple amplitude decreases with distance and intensity is proportional to amplitude squared, so the distractor 'Intensity decreases, because amplitude drops with distance' is also a defensible correct answer.]"
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing Waves and Normal Modes / block 4",
+   "lesson_text": "Continuous vibrations can form stationary wave patterns on liquids.",
+   "source_text": "Vibrations from the fan will produce circular standing waves in the milk.",
+   "reason": "The image shows a swirl in a bowl of drink next to food, not a standing-wave pattern, so it misrepresents the idea."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing Waves and Normal Modes / block 4",
+   "lesson_text": "Buildings in a city skyline",
+   "source_text": "not about the source",
+   "reason": "The image shows collapsed buildings and rubble, not a skyline. Its description is wrong and nothing links the damage to resonance."
+  },
+  {
+   "check": "x6",
+   "location": "Exercise 2.3: Predict particle velocity from a wave snapshot graph / block 2",
+   "lesson_text": "A snapshot graph shows a sinusoidal wave on a string at time $$t = 0$$.",
+   "source_text": "not about the source",
+   "reason": "The exercise relies on a snapshot graph that never appears in the lesson."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Characteristics of Mechanical Traveling Waves / block 3",
+   "lesson_text": "Stretched metal coiled spring showing compressions and expansions",
+   "source_text": "not about the source",
+   "reason": "The photo shows a closed coil on a coloured background with no visible compressions or expansions, so the longitudinal-wave idea it should illustrate is missing."
+  },
+  {
+   "check": "x7",
+   "location": "Concept 3: Wave Speed in Stretched Strings / block 4",
+   "lesson_text": "For longitudinal compression waves in a liquid or gas, the wave speed $$v$$ depends on the fluid's bulk modulus $$B$$",
+   "source_text": "not about the source",
+   "reason": "Fluid compression waves are placed under a concept titled 'Wave Speed in Stretched Strings', which mixes two separate media."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Wave Speed in Stretched Strings / block 4",
+   "lesson_text": "v = \\sqrt{\\frac{B}{\\rho}}",
+   "source_text": "not about the source",
+   "reason": "No exercise ever asks about bulk modulus B or density ρ."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 5: Boundary Reflection and Wave Interference / block 4",
+   "lesson_text": "has an amplitude of $$2A \\cos(\\phi/2)$$, and has a phase shift of $$\\phi/2$$",
+   "source_text": "not about the source",
+   "reason": "The resultant amplitude formula is stated without the sum-to-product step that links the two sine waves to it."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classify waves from spring and water observations / block 2",
+   "lesson_text": "Pulse travels forward, so energy moves without mass",
+   "source_text": "not about the source",
+   "reason": "The correct option repeats the question's wording, 'energy is transferred without mass', which gives the answer away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classify waves from spring and water observations / block 4",
+   "lesson_text": "Ripple spreads outward, so energy moves without mass",
+   "source_text": "not about the source",
+   "reason": "The correct option repeats the question's wording, 'transfers energy but not mass', which gives the answer away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 5.3: Deduce phase difference from a resultant wave amplitude / block 3",
+   "lesson_text": "Isolate $$\\phi$$ and solve",
+   "source_text": "not about the source",
+   "reason": "The question already says 'to solve for φ', so the matching option is obvious and the other options are implausible."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Decode the wave speed, wavelength, and frequency relation",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.2",
+   "lesson_text": "Find mistakes in determining wave direction and velocity",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.3",
+   "lesson_text": "Predict particle velocity from a wave snapshot graph",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.1",
+   "lesson_text": "Explain how string tension and density affect speed",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.1",
+   "lesson_text": "Apply power and intensity scaling to real waves",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.3",
+   "lesson_text": "Correct errors in doubling amplitude and frequency effects",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse reflection at fixed and free ends",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Apply superposition to overlapping pulses and shifted waves",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.3",
+   "lesson_text": "Deduce phase difference from a resultant wave amplitude",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Identify nodes and antinodes from standing wave snapshots",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.3",
+   "lesson_text": "Spot boundary condition errors in standing wave modes",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Characteristics of Mechanical Traveling Waves / block 2",
+   "summary": "Wave travels 30.00 m in 6.00 s at 2.00 Hz",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Characteristics of Mechanical Traveling Waves / block 3",
+   "summary": "Pond ripples, sound in air, ocean and seismic P/S waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify waves from spring and water observations / block 1",
+   "summary": "Flicked spring pulse",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify waves from spring and water observations / block 3",
+   "summary": "Pebble dropped in pond makes ripples",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate wave speed, period, and wavelength values / block 2",
+   "summary": "Tightening a guitar string shortens the wavelength",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Mathematical Modeling of Sinusoidal Waves / block 1",
+   "summary": "y = 0.2 m sin(6.28x − 1.57t) on a taut string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Stretched Strings / block 1",
+   "summary": "2.00 m string of mass 0.06 kg",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Stretched Strings / block 3",
+   "summary": "High E and low E guitar strings, tensions and speeds",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Wave Intensity / block 1",
+   "summary": "Ocean wave lifting a seagull",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Wave Intensity / block 3",
+   "summary": "String vibrator, 70.00 g, 2.00 m string, 90 N, 60 Hz, 4 cm, power 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Wave Intensity / block 4",
+   "summary": "Speaker on a post; pebble in a pond",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Reflection and Wave Interference / block 3",
+   "summary": "Stereo speakers reflecting off walls",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Apply superposition to overlapping pulses and shifted waves / block 2",
+   "summary": "Thin rope to thick rope pulse transmission",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves and Normal Modes / block 4",
+   "summary": "Musical instruments, milk on a box fan, engine Fourier analysis, earthquake resonance in buildings",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Identify nodes and antinodes from standing wave snapshots / block 3",
+   "summary": "Clamped metal rod with sand gathering at nodes",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}
