@@ -1,0 +1,376 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 7,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 0,
+    "x12": 2,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 2,
+    "x18": 2,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 24,
+  "examples_from_source": 12,
+  "made_up_examples": 11,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 125,
+  "score": 79,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.3: Compute medium particle velocity and maximum acceleration / block 2",
+      "lesson_text": "Maximum acceleration is $$A\\omega^2 = 0.05 \\times (6\\pi)^2 = 0.05 \\times 36\\pi^2 \\approx 5.92\\text{ m/s}^2$$.",
+      "source_text": "not in source",
+      "reason": "Python gives 0.05×(6π)² = 17.77 m/s², not 5.92 m/s², so the answer key is wrong and none of the options is correct. [Second pass kept it: Python gives 0.05×(6π)² = 17.77 m/s², not 5.92 m/s², so the keyed answer and its explanation are wrong and no option is correct.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Correct mistakes in phase-shifted wave superposition / block 4",
+      "lesson_text": "correct: amplitude is $$2 \\times 3.0 \\times (-0.5) = -3.0$$ cm (magnitude 3.0 cm), phase shift is $$\\frac{\\phi}{2} = \\frac{\\pi}{3}$$ rad.",
+      "source_text": "The resultant wave has amplitude A_R = 2A cos(φ/2) (as stated in the lesson's own Concept 5 equation)",
+      "reason": "The amplitude needs cos(φ/2) = cos(π/3) = 0.5, which gives +3.0 cm (checked in Python); the marking guide uses cos(2π/3) = −0.5, repeats the very error the student is meant to find, and gets a negative amplitude. [Second pass kept it: The lesson's own formula gives A_R = 2A cos(φ/2) = 6.0 × cos(π/3) = +3.0 cm (Python), but the marking guide computes 2×3.0×cos(2π/3) = −3.0, the same φ-versus-φ/2 error the student is meant to catch, and only the magnitude happens to match.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 2",
+      "lesson_text": "$$k$$ is the wave number, $$k = \\frac{2\\pi}{\\lambda}$$, describing how many wave cycles fit in a meter (in 1/m).",
+      "source_text": "not in source",
+      "reason": "k = 2π/λ is radians per meter; the number of cycles per meter is 1/λ, so this description is off by a factor of 2π. [Second pass kept it: The source defines k = 2π/λ in inverse meters, and standard physics makes k radians per meter; cycles per meter is 1/λ (Python with λ = 2 m: 3.14 vs 0.5), so the description is off by 2π.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+      "lesson_text": "questions[2].correctAnswers[1]: Number of cycles per meter",
+      "source_text": "not in source",
+      "reason": "The keyed answer says the wave number is cycles per meter, but k = 2π/λ is radians per meter (2π times the cycles per meter). [Second pass kept it: The keyed answer 'Number of cycles per meter' describes 1/λ, not k = 2π/λ (radians per meter), so the answer key teaches a wrong definition.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+      "lesson_text": "questions[3].correctAnswers[1]: Oscillations per second",
+      "source_text": "not in source",
+      "reason": "Oscillations per second is the frequency f; the angular frequency ω = 2πf is radians per second, so the key mixes up ω and f. [Second pass kept it: Oscillations per second is the frequency f; ω = 2π/T is radians per second, so the key confuses ω with f by a factor of 2π.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Calculate wave power and spherical sound intensity / block 2",
+      "lesson_text": "questions[2].correctAnswers[1]: Intensity decreases by one quarter",
+      "source_text": "the intensity will decrease as the surface area increases",
+      "reason": "Doubling r (2 m to 4 m) makes the intensity one quarter of its value (a 75% drop, checked as (2/4)² = 0.25); 'decreases by one quarter' means a 25% drop, so the key is wrong and the distractor 'decreases by four times' is the correct one. [Second pass kept it: (2/4)² = 0.25, so the intensity falls to a quarter (a 75% drop), while the keyed 'decreases by one quarter' means a 25% drop; this contradicts the lesson's own feedback and makes the distractor the better answer.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Derive string boundary conditions from mode frequencies / block 3",
+      "lesson_text": "It confirms nodes at both ends, because only these harmonics appear with fixed ends",
+      "source_text": "not in source",
+      "reason": "A full integer-harmonic series f_n = n v/2L also comes from free–free boundaries (antinodes at both ends, as in an open–open pipe), so the frequencies alone do not show that both ends are fixed. [Second pass kept it: By standard physics, a string with both ends free also gives f_n = n v/2L, so 'only these harmonics appear with fixed ends' is false, and the frequencies alone cannot establish fixed ends; the source is silent on this.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.1: Infer wave speed factors from guitar strings / block 4",
+      "lesson_text": "If the heavier rope is pulled even tighter than before, what happens to the wave speed compared to the first (lighter) rope under its original tension?",
+      "source_text": "not about the source",
+      "reason": "The question asks for a comparison with the lighter rope, which cannot be settled without numbers, and no option answers that comparison; the keyed 'Wave speed increases with higher tension' answers a different question. [Second pass kept it: The question asks for a comparison with the lighter rope at its original tension, which cannot be settled without numbers, and the keyed answer only says speed rises with tension, so it does not answer the question asked.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.1: Infer wave speed factors from guitar strings / block 4",
+      "lesson_text": "Plastic rope is a different color",
+      "source_text": "not about the source",
+      "reason": "Distractors like rope color, or 'Both ropes are equally tight' (which the question itself states), are ones no student who studied the lesson would pick."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.3: Connect vibrating systems to standing wave resonance / block 4",
+      "lesson_text": "Gravity pulls some spots down more",
+      "source_text": "not about the source",
+      "reason": "The wrong options (temperature, gravity, random vibration) are implausible, so the one option that mentions standing waves gives the answer away."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Mechanical Waves and Their Basic Properties / block 2",
+      "lesson_text": "cards[2].altText: Sunlight refracting through a glass prism",
+      "source_text": "not about the source",
+      "reason": "The image shows abstract iridescent rings on black, not a prism or light, so it neither matches its alt text nor helps explain electromagnetic waves."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+      "lesson_text": "cards[4].altText: Concentric ripples on a liquid surface in a bowl",
+      "source_text": "not about the source",
+      "reason": "The image is an empty ceramic bowl with a wavy rim, with no liquid or standing-wave ripples, so it misleads the student about the phenomenon described."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+      "lesson_text": "Integrating over one full wavelength $$\\lambda$$ shows that the kinetic energy and potential energy per wavelength are equal:",
+      "source_text": "not about the source",
+      "reason": "The result K_λ = U_λ = ¼μA²ω²λ is stated with no setup of the energy of a mass element or of the integral, so students cannot follow where it comes from."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+      "lesson_text": "Applying Newton's second law to that small mass element for small displacements leads directly to the wave equation with a speed determined by both the string's tension and its linear density.",
+      "source_text": "not about the source",
+      "reason": "The lesson goes from a force description straight to v = √(F_T/μ) without showing how the tension components give the wave equation."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 5: Wave Reflection, Transmission, and Interference / block 1",
+      "lesson_text": "When a string of one linear mass density is joined to a string of a different linear mass density under the same tension, both a reflected wave and a **transmitted wave** are produced.",
+      "source_text": "not about the source",
+      "reason": "Reflection and transmission at a junction of two strings is taught with a text and a table (part of objective 5) but no exercise asks about it."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Mathematical Modeling of Traveling Sinusoidal Waves / block 3",
+      "lesson_text": "$$\\frac{\\partial^2 y(x, t)}{\\partial x^2} = \\frac{1}{v^2} \\frac{\\partial^2 y(x, t)}{\\partial t^2}$$",
+      "source_text": "not about the source",
+      "reason": "The linear wave equation and its second derivatives (curvature) never appear in any exercise."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+      "lesson_text": "Here, $$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$, where $$\\Delta P$$ is the change in pressure and $$\\Delta V / V_0$$ is the fractional change in volume.",
+      "source_text": "not about the source",
+      "reason": "The bulk-modulus equation's ΔP and ΔV/V₀ are never asked about in any exercise."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 1.2: Calculate wavelength, frequency, and speed of waves / block 2",
+      "lesson_text": "In your own words, explain how a mechanical wave transfers energy through a medium without transferring mass.",
+      "source_text": "not about the source",
+      "reason": "This open question in an exercise titled for calculating wavelength, frequency and speed tests energy transfer without mass, which Exercise 1.1 already covers."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 1.3: Spot errors in wave graph property calculations / block 2",
+      "lesson_text": "Spot errors in wave graph property calculations",
+      "source_text": "not about the source",
+      "reason": "The exercise promises a wave graph, but none is shown; it is a word problem about a rope."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.2",
+      "lesson_text": "Predict wave speed changes when string tension doubles",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.1",
+      "lesson_text": "Analyze how amplitude and frequency affect wave power",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Mechanical Waves and Their Basic Properties / block 1",
+      "summary": "Pond surface wave and sound in air: medium oscillates while the wave moves",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 1: Mechanical Waves and Their Basic Properties / block 5",
+      "summary": "30.00 m string on a wall driven at 2.00 Hz, reaching the wall in 6.00 s",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2: Mathematical Modeling of Traveling Sinusoidal Waves / block 1",
+      "summary": "Taut string wave y = 0.2 m sin(6.28x − 1.57t): reading A, λ, T, v",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+      "summary": "2.00 m string of mass 0.06 kg, linear density and mass of a 1 mm piece",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+      "summary": "Guitar high E and low E strings: wave speed and matching tension",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+      "summary": "String vibrator on a 2.00 m, 70 g string at 90 N, 60 Hz, 4 cm amplitude: power 201.59 W",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+      "summary": "Speaker sound spreading spherically; pebble ripples spreading as circles",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5: Wave Reflection, Transmission, and Interference / block 3",
+      "summary": "Stereo speakers making loud and quiet spots in a room",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+      "summary": "2.00 m string with a 2.00 kg hanging mass: first three normal modes",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+      "summary": "Instruments, engine Fourier analysis, earthquake building resonance, milk on a box fan",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Classify wave motions in everyday physical media / block 2",
+      "summary": "Pond ripple, speaker sound, jump rope pulse",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Calculate wavelength, frequency, and speed of waves / block 2",
+      "summary": "Sound at 340 m/s and 170 Hz; water wave at 4.0 m/s with 2.0 m wavelength",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.3: Spot errors in wave graph property calculations / block 2",
+      "summary": "24.0 m rope shaken at 3.00 Hz, first crest arriving in 8.00 s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 7",
+      "summary": "Wave y = 0.10 sin(4.0x − 2.0t): amplitude and wavelength",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2: Reconstruct a wave function from wave characteristics / block 2",
+      "summary": "Wave with A = 0.15 m, λ = 0.8 m, T = 2.0 s written as a wave function",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.3: Compute medium particle velocity and maximum acceleration / block 2",
+      "summary": "Particle velocity and acceleration for several made-up wave functions",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Infer wave speed factors from guitar strings / block 1",
+      "summary": "Two guitar strings of 0.012 kg and 0.048 kg at 60 N; light and heavy jump ropes",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.3: Calculate wave speeds in strings and fluids / block 2",
+      "summary": "Violin string at 50 N; water bulk modulus; string at 80 N with 0.002 kg/m",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1: Analyze how amplitude and frequency affect wave power / block 7",
+      "summary": "Power calculations with made-up μ, A, ω, v (135 W, 42.19 W)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.2: Calculate wave power and spherical sound intensity / block 2",
+      "summary": "1.5 m, 0.060 kg string at 60 N, 40 Hz; loudspeaker moved from 2 m to 4 m",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Correct mistakes in phase-shifted wave superposition / block 2",
+      "summary": "Two 3.0 cm waves with phase difference 2π/3",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3: Apply superposition to constructive and destructive cases / block 2",
+      "summary": "Fixed-end reflection, two speakers in a room, π-shifted waves",
+      "from_source": true,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.1: Derive string boundary conditions from mode frequencies / block 2",
+      "summary": "1.50 m string with harmonics at 19.05, 38.10 and 57.15 Hz",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.3: Connect vibrating systems to standing wave resonance / block 1",
+      "summary": "Plucked guitar string and milk bowl on a box fan showing standing waves",
+      "from_source": true,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 8,
+    "major": 16,
+    "minor": 8
+  },
+  "second_pass": {
+    "checked": 8,
+    "dropped": 0
+  },
+  "critical_in_practice": 8
+}

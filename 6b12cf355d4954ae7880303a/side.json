@@ -1,0 +1,289 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 3,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 2,
+    "x10": 0,
+    "x11": 2,
+    "x12": 0,
+    "x14": 1,
+    "x15": 2,
+    "x16": 0,
+    "x17": 0,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 13,
+  "examples_from_source": 10,
+  "made_up_examples": 1,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 35,
+  "score": 94,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Compute rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "$$K = \\frac{1}{2} \\times I \\times (4.0)^2$$, where $$I = 2.0 \\times (0.5)^2$$",
+      "source_text": "not in source (source and lesson table: solid cylinder I = ½MR²)",
+      "reason": "For a uniform disk I = ½mR² = 0.25 kg·m², not mR² = 0.5 kg·m² (re-computed: the keyed option gives K = 4 J instead of the correct 2 J), so the keyed answer is wrong. [Second pass kept it: Recomputed: a uniform disk has I = ½mR² = 0.25 kg·m², giving K = 2 J, but the keyed option uses I = mR² = 0.5 kg·m², giving K = 4 J, which contradicts the lesson's own solid-cylinder formula and its Exercise 3.2 Q4.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Fix lever arm errors in particle momentum / block 4",
+      "lesson_text": "Step 2: Uses $$r$$ instead of the lever arm $$r_{\\perp}$$; correct: Use $$r_{\\perp} = 3.0$$ m",
+      "source_text": "L = r⊥mv",
+      "reason": "The situation already gives 3.0 m as the perpendicular distance to the line of motion, so Steps 2–3 are correct (re-computed 3.0×2.0×5.0 = 30 kg·m²/s), yet the marking guide marks them as errors. [Second pass kept it: The situation states 3.0 m is the distance from the axis to the line of motion, so it already is r⊥ and Steps 2–3 give the correct 3.0×2.0×5.0 = 30 kg·m²/s (recomputed), yet the guide grades them as errors and only Step 4's sign reasoning is actually flawed.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Correct a flawed rotating-frame force diagram / block 2",
+      "lesson_text": "Draw the free-body diagram for the rider in the rotating frame and identify the forces acting on her.",
+      "source_text": "not in source",
+      "reason": "The lesson itself says to always analyze forces in an inertial frame, but this task asks for the rotating frame, where the guide's 'correction' of Step 2 (normal force does not balance anything) would not hold. [Second pass kept it: The task asks for a rotating-frame free-body diagram while the lesson's callout says to always analyze forces in an inertial frame, and the guide's corrections (normal force supplies the centripetal force, nothing balances it) are valid only in the inertial frame, so the exercise is internally contradictory.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.2: Reconstruct a rod's end-axis rotational inertia calculation / block 3",
+      "lesson_text": "Calculate the inertia about the axis at the center, because it is easier",
+      "source_text": "not about the source",
+      "reason": "The lesson's worked example starts with 'Identify the center-of-mass rotational inertia', so this distractor is as valid a first step as the keyed answer. [Second pass kept it: The lesson's worked example begins with 'Identify the center-of-mass rotational inertia', and Q3 of this exercise assumes that step was done first, so the distractor 'Calculate the inertia about the axis at the center' is as valid a first step as the keyed answer, making the item double-keyed.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 1.1: Classify motion types across everyday rotating objects / block 3",
+      "lesson_text": "Explains how the Revolving Tetherball shows rotational motion: the ball moves in a circle around an external center (the pole)",
+      "source_text": "not about the source",
+      "reason": "The lesson just separated revolving from rotating, but the exercise calls the revolving tetherball 'rotational motion' and never asks students to tell the two apart, which encourages mixing them up."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.1: Predict when a spinning turntable cube slides / block 2",
+      "lesson_text": "The turntable speed is slowly increased until the cube slides outward and leaves its circular path.",
+      "source_text": "not about the source",
+      "reason": "The setup says the cube slides 'outward', which feeds the common outward-force misconception, while the expected answer is that it moves off tangent to the circle."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 4",
+      "lesson_text": "Bicycle leaning while turning along a curved road",
+      "source_text": "not about the source",
+      "reason": "The photo shows a cyclist riding upright on a straight road, so it doesn't show leaning into a curve."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 4",
+      "lesson_text": "Bucket attached to a rope swinging in a circle",
+      "source_text": "not about the source",
+      "reason": "The image is a hanging rope next to a hand's shadow, with no bucket and no circular motion."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 4",
+      "lesson_text": "Spinning carnival rotor ride with riders against the wall",
+      "source_text": "not about the source",
+      "reason": "The image shows a swing-tower ride at night, not a rotor drum with riders pressed against a wall, so it misleads students about where the normal force comes from."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 2",
+      "lesson_text": "a_{\\text{c}} = \\frac{v^2}{r}",
+      "source_text": "not about the source",
+      "reason": "The formula is stated without any derivation from the Δv argument before it, so students can't see where v²/r comes from."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+      "lesson_text": "Solving these two equations together yields the dumbbell's final rotational velocity $$\\omega_{\\vartheta,f} = +\\frac{4v_i}{3\\ell}$$",
+      "source_text": "not about the source",
+      "reason": "The algebra for solving the nonlinear system is skipped entirely, and Exercise 6.2 later asks students to show these steps."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 5",
+      "lesson_text": "To find the angle $$\\theta$$ her body must make with the vertical without falling, we analyze the forces in an inertial reference frame",
+      "source_text": "not about the source",
+      "reason": "Objective 2's quantitative use of free-body diagrams to find the inward net force is never practiced with a calculation."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 2",
+      "lesson_text": "a_{\\text{c}} = \\frac{v^2}{r}",
+      "source_text": "not about the source",
+      "reason": "No exercise asks students to compute or reason with a_c, v and r in this equation, even though Exercise 2.2 gives 5.0 m and 8.0 m/s."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 1: Describing rotational motion and circular kinematics / block 4",
+      "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+      "source_text": "not about the source",
+      "reason": "The constant-rotational-acceleration kinematics equations are taught but never applied in any exercise."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 5.1: Compute rotational kinetic energy and angular momentum / block 2",
+      "lesson_text": "State the formula for rotational kinetic energy in terms of rotational inertia and rotational speed.",
+      "source_text": "not about the source",
+      "reason": "Pure recall of a formula, while the objective calls for calculating and applying it."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 3.2: Integrate rotational inertia for rods and cylinders / block 2",
+      "lesson_text": "What is the expression for the rotational inertia of a uniform thin rod of inertia $$m$$ and length $$\\ell$$ about its center?",
+      "source_text": "not about the source",
+      "reason": "The exercise is titled 'Integrate', yet it only asks students to copy the result instead of doing the integration."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Classify motion types across everyday rotating objects / block 3",
+      "lesson_text": "The glass plate in a microwave completes one full turn every 10 seconds. What is the period of its rotational motion?",
+      "source_text": "not about the source",
+      "reason": "The question states the answer outright, and distractors like '1 rev' are implausible."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.2: Reconstruct a rod's end-axis rotational inertia calculation / block 3",
+      "lesson_text": "Add the rod's length and mass, because both are given",
+      "source_text": "not about the source",
+      "reason": "Distractors such as adding length to mass, or using the disk formula, would not tempt anyone who studied the lesson."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Describing rotational motion and circular kinematics / block 1",
+      "summary": "Clock hour hand at 4:30 p.m. rotational coordinate",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Describing rotational motion and circular kinematics / block 3",
+      "summary": "Object at 3.0 m/s on 2.0 m circle: ω, ϑ, T",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify motion types across everyday rotating objects / block 2",
+      "summary": "Bicycle wheel, tetherball, microwave plate",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Calculate rotational velocity, period, and tangential speed / block 2",
+      "summary": "Child on merry-go-round 1.5 m, 4.0 s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 3",
+      "summary": "Car sharp right turn; cube on turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 4",
+      "summary": "Cyclist, bucket on string, rotor ride",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal acceleration and circular motion forces / block 5",
+      "summary": "Rollerblader leaning on 4.5 m arc at 5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Calculating rotational inertia from mass distribution / block 1",
+      "summary": "Pucks tethered with short and long strings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Calculating rotational inertia from mass distribution / block 2",
+      "summary": "Hammer, skaters, tightrope walker, bent-leg running",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Applying the parallel-axis theorem / block 3",
+      "summary": "Rod about one end via parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Compute rotational kinetic energy and angular momentum / block 2",
+      "summary": "Disk 2.0 kg, 0.5 m at 4.0 s⁻¹; particle angular momentum numbers",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+      "summary": "Diver tucking from 9.4 to 3.1 kg·m²",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+      "summary": "Puck elastically striking a dumbbell",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 4,
+    "major": 5,
+    "minor": 10
+  },
+  "second_pass": {
+    "checked": 5,
+    "dropped": 1
+  },
+  "critical_in_practice": 4
+}
