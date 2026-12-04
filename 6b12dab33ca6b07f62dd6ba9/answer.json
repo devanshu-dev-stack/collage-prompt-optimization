@@ -1,0 +1,288 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Solve accelerated circular motion kinematics problems / block 2",
+   "lesson_text": "questions[2].correctAnswers[1]: Rotational acceleration",
+   "source_text": "not in source (lesson table: ω_ϑ,f = ω_ϑ,i + α_ϑΔt)",
+   "reason": "When rotational acceleration is constant, rotational velocity is the quantity that increases at a constant rate; the constant acceleration itself does not increase, so the answer key is wrong. [Second pass kept it: With constant rotational acceleration, rotational velocity is what rises at a steady rate (ω_f = ω_i + αΔt); the acceleration itself stays constant, so the key and its explanation ('it is constant, so it increases at a constant rate') are wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Reconstruct collision solutions using conserved angular momentum / block 2",
+   "lesson_text": "After the collision, the dumbbell rotates at 2.7 rad/s, and the sliding puck rebounds at -0.67 m/s.",
+   "source_text": "Lesson Concept 6 block 4: \"ω_ϑ,f = +4v_i/(3ℓ)\"",
+   "reason": "Re-computed in Python: 4(2.0)/(3×0.60) = 4.44 rad/s, so the stated solution of 2.7 rad/s is wrong. [Second pass kept it: Solving the momentum and energy equations in Python gives ω = 4(2.0)/(3×0.60) = 4.44 rad/s and v_f = -0.667 m/s, so the stated 2.7 rad/s is wrong and doesn't match the lesson's own formula.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Reconstruct collision solutions using conserved angular momentum / block 3",
+   "lesson_text": "rotational velocity is 0.24 kg·m²/s / 0.072 kg·m² = 3.3 rad/s",
+   "source_text": "Lesson Concept 6 block 4: \"ΔL_Aϑ + ΔL_dϑ = 0\"",
+   "reason": "This marking guide ignores the angular momentum the puck still has after it rebounds (−0.08 kg·m²/s). The correct value is 0.32/0.072 = 4.44 rad/s, and the guide's figure also contradicts the 2.7 rad/s in the situation. [Second pass kept it: The guide's 0.24/0.072 = 3.3 rad/s leaves out the rebounding puck's -0.08 kg·m²/s; the correct result is 0.32/0.072 = 4.44 rad/s, and 3.3 doesn't even match the 2.7 rad/s stated in the situation.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.3: Spot mistakes in angular momentum conservation problems / block 4",
+   "lesson_text": "correct: $$\\omega_f = L_i / I_f = (0.25 \\times 25.13) / 0.375 = 8.38\\ \\text{rad/s}$$",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python: 0.25 × 25.13 / 0.375 = 16.8 rad/s, so the marking guide's 'correct' value is wrong. [Second pass kept it: Python gives 0.25 × 25.13 / 0.375 = 16.75 rad/s, so the 'correct' value of 8.38 rad/s in the marking guide is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.3: Compute rotational kinetic energy and angular momentum / block 2",
+   "lesson_text": "spins at rotational speed $$0$$ s⁻¹. Which scenario increases the disk's rotational kinetic energy the most? ... correctAnswers[1]: Doubling the rotational speed, so kinetic energy increases the most",
+   "source_text": "not in source",
+   "reason": "At ω = 0, doubling the speed still gives zero kinetic energy, so the keyed answer and its 'four times' explanation are wrong (no option increases K_rot). [Second pass kept it: At ω = 0, K = ½(0.20)(0)² = 0 J, and doubling the speed still gives 0 J, so the keyed answer and its 'four times' feedback are wrong for this question.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.2: Calculate rotational coordinates, velocity, and period / block 2",
+   "lesson_text": "questions[1].options[1]: \\(\\pi\\) rad/s / questions[1].options[2]: +\\(\\pi\\) rad/s",
+   "source_text": "not about the source",
+   "reason": "\"π rad/s\" and \"+π rad/s\" mean the same value, so two options are correct. [Second pass kept it: 'π rad/s' and '+π rad/s' are the same value, so two options are correct while the key accepts only one.]"
+  },
+  {
+   "check": "x1",
+   "location": "Concept 1: Translational, rotational, and circular motion basics / block 3",
+   "lesson_text": "Unlike $$\\vartheta$$, the polar angle $$\\theta$$ is measured in units of degrees, radians, or revolutions.",
+   "source_text": "not about the source",
+   "reason": "The polar angle is used here but only defined in Concept 2 block 1."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 1.3: Correct misconceptions about constant-speed circular acceleration / block 4",
+   "lesson_text": "correct: The centripetal acceleration is $$a_c = \\omega^2 r",
+   "source_text": "not about the source",
+   "reason": "Correcting this step needs a_c = ω²r, which is not taught until Concept 2 block 2."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 2: Kinematics of accelerated circular motion / block 1",
+   "lesson_text": "Because $$\\vartheta$$ is a ratio of two lengths, it is unitless. In contrast, the **polar angle** $$\\theta$$ swept out by the object is measured in radians (rad), degrees (°), or revolutions (rev)",
+   "source_text": "not about the source",
+   "reason": "This re-explains the unitless rotational coordinate versus the polar angle, which Concept 1 block 3 already covered."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Conservation of angular momentum in systems / block 4",
+   "lesson_text": "Solving these two equations together gives the dumbbell's rotational velocity $$\\omega_{\\vartheta, f} = +\\frac{4v_i}{3\\ell}$$",
+   "source_text": "not about the source",
+   "reason": "The algebra that combines the two conservation equations is skipped, so students cannot follow how the results are reached."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+   "lesson_text": "suppose a 2.0 kg object moves at 0.60 m/s along the top edge of a rectangle with a 2.0 m vertical side, while a 0.50 kg object moves at 1.0 m/s along the diagonal",
+   "source_text": "not about the source",
+   "reason": "The example depends on a geometric figure that is never shown, so students cannot see the lever arm or the direction that sets the sign."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces sustaining circular motion trajectories / block 5",
+   "lesson_text": "cards[3].altText: A bucket hanging from a taut rope",
+   "source_text": "not about the source",
+   "reason": "The image shows a woman drinking from a wooden bucket, not a bucket swung in a circle on a string."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces sustaining circular motion trajectories / block 5",
+   "lesson_text": "cards[4].altText: A cylindrical amusement park rotor ride spinning",
+   "source_text": "not about the source",
+   "reason": "The image shows a swing carousel with riders on chains, not a rotor ride where the wall pushes the rider, so it misleads about which force acts."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 4: Rotational inertia of particles and objects / block 3",
+   "lesson_text": "I = \\int r^2\\,dm",
+   "source_text": "not about the source",
+   "reason": "Objective 3 asks students to calculate rotational inertia by integration, but no exercise has them integrate."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Kinematics of accelerated circular motion / block 5",
+   "lesson_text": "title: Translational and Rotational Kinematics",
+   "source_text": "not about the source",
+   "reason": "No exercise practices the constant-α kinematic equations in this table."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Kinematics of accelerated circular motion / block 3",
+   "lesson_text": "a = \\sqrt{a_r^2 + a_t^2}",
+   "source_text": "not about the source",
+   "reason": "No exercise asks students to compute the total acceleration magnitude a."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 6.3: Spot mistakes in angular momentum conservation problems / block 4",
+   "lesson_text": "Step 4: The disk's speed increases because the clay adds mass to the rim, so it spins faster.",
+   "source_text": "not about the source",
+   "reason": "The flawed solution plants this misconception, but the marking guide never addresses it."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.2: Calculate rotational inertia using integration and theorems / block 2",
+   "lesson_text": "questions[1].options[1]: Increasing both inertia and length",
+   "source_text": "not about the source",
+   "reason": "\"Both\" plainly includes the other options, which gives the answer away without testing understanding."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.3: Reconstruct the leaning angle calculation for turns / block 3",
+   "lesson_text": "options[2]: Check speed units, so the answer is in m/s",
+   "source_text": "not about the source",
+   "reason": "The wrong options claim the angle comes out in m/s or meters, which nobody who studied the lesson would pick."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.2: Calculate angular momentum for straight-line moving objects / block 3",
+   "lesson_text": "what is the car's angular momentum about the lamp post? ... Lever arm times mass times speed",
+   "source_text": "not about the source",
+   "reason": "The exercise title asks students to calculate, but this question only asks them to recall the formula in words."
+  },
+  {
+   "check": "x19",
+   "location": "Exercise 1.3: Correct misconceptions about constant-speed circular acceleration / block 1",
+   "lesson_text": "A worked solution below contains several errors. Identify each one, explain why it is wrong, and give the correct step.",
+   "source_text": "not about the source",
+   "reason": "This generic instruction does not say which idea is being tested."
+  },
+  {
+   "check": "x19",
+   "location": "Exercise 2.3: Predict acceleration direction during speed changes / block 1",
+   "lesson_text": "You are given a half-completed process. Predict what happens next and justify your reasoning.",
+   "source_text": "not about the source",
+   "reason": "This generic instruction does not name the skill being tested."
+  },
+  {
+   "check": "x19",
+   "location": "Exercise 3.3: Reconstruct the leaning angle calculation for turns / block 1",
+   "lesson_text": "Reverse engineer the steps needed to go from the situation to the solution provided by answering the questions.",
+   "source_text": "not about the source",
+   "reason": "This generic instruction does not name the idea being tested."
+  },
+  {
+   "check": "x19",
+   "location": "Exercise 6.3: Spot mistakes in angular momentum conservation problems / block 1",
+   "lesson_text": "A worked solution below contains several errors. Identify each one, explain why it is wrong, and give the correct step.",
+   "source_text": "not about the source",
+   "reason": "This generic instruction does not name the idea being tested."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1 / block 1",
+   "summary": "Dust on a CD, stone on a string, Ferris wheel rider",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "135° turn gives ϑ = +2.36; puck makes 3 revolutions in 2.0 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 1",
+   "summary": "Passenger pressed against the door in a car turning right",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 3",
+   "summary": "Rollerblader on a 4.5 m curve at 5.0 m/s leans 0.52 rad",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 5",
+   "summary": "Cube on turntable, cyclist, bucket on string, rotor rider",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4 / block 1",
+   "summary": "Two pucks on strings, hammer, figure skater, tightrope walker",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4 / block 3",
+   "summary": "Integration for a uniform rod, I = mℓ²/12",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4 / block 5",
+   "summary": "Parallel-axis theorem for a rod about its end, I = mℓ²/3",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5 / block 3",
+   "summary": "Two objects moving along a rectangle's edge and diagonal; L = 2.4 and 0",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 1",
+   "summary": "Puck A hits tethered puck B",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 4",
+   "summary": "Diver tucks, 1.2 to 3.6 rev/s; puck hits dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1 / block 1",
+   "summary": "Child on a merry-go-round",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1 / block 3",
+   "summary": "Tennis ball swung on a string",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3 / block 2",
+   "summary": "Stone on a 0.80 m string with a 2.0 s period",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3 / block 2",
+   "summary": "Cyclist on a 6.0 m curve at 4.0 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3 / block 2",
+   "summary": "2.0 kg, 1.2 m rod pivoted at one end",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2 / block 2",
+   "summary": "Toy car passing a lamp post",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2 / block 2",
+   "summary": "0.40 kg puck hits a 0.60 m dumbbell",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.3 / block 2",
+   "summary": "Clay lump dropped onto a spinning disk",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

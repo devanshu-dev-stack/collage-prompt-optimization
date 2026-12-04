@@ -1,0 +1,331 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Reconstruct an integration for a hollow cylinder / block 2",
+   "lesson_text": "The rotational inertia is 0.29 kg·m² about the axis through its center.",
+   "source_text": "not about the source",
+   "reason": "Recomputed with Python: I = ½M(R_in² + R_out²) = ½(3.2)(0.05² + 0.10²) = 0.020 kg·m², so the stated answer of 0.29 kg·m² is wrong. [Second pass kept it: Python gives I = ½(3.2)(0.05² + 0.10²) = 0.020 kg·m², so the stated 0.29 kg·m² is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Decode equations linking rotational and tangential motion / block 2",
+   "lesson_text": "$$\\omega_\\vartheta$$: Rotational velocity (radians per second, rad/s).",
+   "source_text": "not about the source",
+   "reason": "The lesson itself says ϑ is unitless and ω_ϑ is in s⁻¹ (Concept 1 table and callout), so giving rad/s here (and in the quiz options) contradicts that. [Second pass kept it: The lesson says ϑ is unitless and ω_ϑ is in s⁻¹ (Concept 1 table and callout), so labelling ω_ϑ in rad/s here and in the quiz contradicts its own convention; the source file could not be opened, so this rests on the lesson text.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Solve elastic collision problems using energy conservation / block 2",
+   "lesson_text": "The total energy decreases, because some kinetic energy is lost as heat",
+   "source_text": "not about the source",
+   "reason": "The keyed answer says total energy decreases, but only kinetic energy falls in a sticking collision; total energy is conserved. [Second pass kept it: In a sticking collision only kinetic energy decreases and total energy is conserved, so the keyed 'total energy decreases' is false and the 'stays the same' option is defensible.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 2",
+   "lesson_text": "The larger ball has more mass, so it resists rotation",
+   "source_text": "not about the source",
+   "reason": "For a ball swung on a string, the bigger mass of the larger ball is a correct (indeed the main) reason, so more than one option is correct. [Second pass kept it: Python shows the m·L² term (0.08 → 0.64 for twice the radius) swamps the ball's own (2/5)mR² term (under 0.0005), so greater mass is the main reason and the 'more mass' option is also correct.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 2",
+   "lesson_text": "The larger ball has more mass, so resistance increases",
+   "source_text": "not about the source",
+   "reason": "The second question also marks the mass option wrong even though I = mr² grows with mass, so two options are defensible. [Second pass kept it: By the same calculation, the larger ball's resistance comes mostly from its greater mass at radius L, so marking the mass option wrong leaves two defensible answers.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 4.2: Calculate rotational inertia using symmetry and parallel axes / block 2",
+   "lesson_text": "Which change will increase its rotational inertia the most, if only one is made?",
+   "source_text": "not about the source",
+   "reason": "The keyed answer 'Increase both inertia m and radius R' breaks the 'only one' condition, and the sizes of the changes are not given, so no option is clearly correct. [Second pass kept it: The keyed answer 'increase both m and R' breaks the question's 'only one change' condition, and with no change sizes given no single option is clearly correct.]"
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 4.3: Reconstruct an integration for a hollow cylinder / block 3",
+   "lesson_text": "Set up and evaluate the integral $$I = \\int r^2 dm$$ for the hollow cylinder, using the limits 5.0 cm to 10.0 cm",
+   "source_text": "not about the source",
+   "reason": "The concept only works the integral for a thin rod; integrating over a hollow cylinder (shells with dV = 2πrℓ dr) is never taught."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 6.2: Solve elastic collision problems using energy conservation / block 2",
+   "lesson_text": "A second identical disk, initially at rest, is dropped onto the first so they stick and rotate together.",
+   "source_text": "not about the source",
+   "reason": "The concept only teaches elastic rotational collisions; inelastic (sticking) collisions are never explained."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Describing circular motion and rotational coordinates / block 2",
+   "lesson_text": "Close-up of a spinning bicycle wheel showing its spokes and rim",
+   "source_text": "not about the source",
+   "reason": "The image is a blurred black-and-white Ferris wheel, not a bicycle wheel, and it shows no r or t axes even though the card is about them."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 4",
+   "lesson_text": "A bucket attached to a rope swinging in a circle.",
+   "source_text": "not about the source",
+   "reason": "The image shows a girl on a rope swing, not a bucket moving in a horizontal circle, so it does not show the tension example."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 4",
+   "lesson_text": "A spinning carnival rotor ride with riders pressed against the wall.",
+   "source_text": "not about the source",
+   "reason": "The image is a swing-tower ride seen from afar, with no riders against a wall, so it does not show the normal-force example."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 2: Kinematics of uniform and accelerated circular motion / block 2",
+   "lesson_text": "This inward acceleration is the **centripetal acceleration**, with magnitude:\n\n$$a_c = \\frac{v^2}{r}$$",
+   "source_text": "not about the source",
+   "reason": "a_c = v²/r is stated with no reasoning that links the turning velocity vector to this magnitude."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Rotational kinetic energy and rotational collisions / block 3",
+   "lesson_text": "$$\\Delta L_\\vartheta = \\frac{\\ell}{2}m(v_{x,f} - v_{x,i}) + \\frac{1}{2}m\\ell^2\\omega_{\\vartheta,f} = 0$$",
+   "source_text": "not about the source",
+   "reason": "The lesson never explains why puck A's lever arm is ℓ/2 or which sign convention is used, then skips the algebra ('Solving these two equations together yields')."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Kinematics of uniform and accelerated circular motion / block 3",
+   "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+   "source_text": "not about the source",
+   "reason": "The constant-rotational-acceleration equations are taught, but no exercise uses them, even though Exercise 2.2 is titled for constant acceleration."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.2: Solve circular motion problems with constant acceleration / block 2",
+   "lesson_text": "What is the formula for centripetal acceleration in terms of speed $$v$$ and radius $$r$$?",
+   "source_text": "not about the source",
+   "reason": "This only asks students to recall a formula (Exercises 4.2 Q3 and 6.2 Q3 do the same), when the objectives call for applying it."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 2",
+   "lesson_text": "Oscillatory motion",
+   "source_text": "not about the source",
+   "reason": "Oscillatory and vibrational motion are never taught, so they are distractors no student would pick; only two options are real choices."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 5.3: Determine angular momentum signs for moving particles / block 3",
+   "lesson_text": "Angular momentum stays constant, because no tangential forces act",
+   "source_text": "not about the source",
+   "reason": "The example's title and card already say angular momentum 'remains constant' with no tangential forces, so the wording gives the answer away."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.3",
+   "lesson_text": "Assign radial and tangential axes to moving objects",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Calculate rotational inertia using symmetry and parallel axes",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Describing circular motion and rotational coordinates / block 3",
+   "summary": "Clock hour hand at 4:30, ϑ = +2.36",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Describing circular motion and rotational coordinates / block 3",
+   "summary": "Puck makes 3 revolutions in 2.0 s, ω = −9.4 s⁻¹, T = 0.67 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 1",
+   "summary": "Block near the edge of a spinning turntable revolves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 3",
+   "summary": "Potter's wheel rotates",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish rotation from revolution using everyday examples / block 5",
+   "summary": "Ferris wheel rider revolves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and orbital periods / block 2",
+   "summary": "Puck makes 4 revolutions in 3.0 s, period 0.75 s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.3: Assign radial and tangential axes to moving objects / block 2",
+   "summary": "Stone on a string, clock hour hand, Ferris wheel rider: assigning r and t axes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Decode equations linking rotational and tangential motion / block 7",
+   "summary": "Wheel 4 rad/s, r = 0.5 m; disk α = 3 s⁻², r = 0.2 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Solve circular motion problems with constant acceleration / block 2",
+   "summary": "Merry-go-round, runner on a track, 0.5 m disk tangential acceleration",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Identify mistakes in centripetal and tangential acceleration / block 2",
+   "summary": "Car on a 20 m circle at 10 m/s, speeding up at 2 m/s²",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 1",
+   "summary": "Car right turn, shoulder pressed against door; eraser on a book; cube on a turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 3",
+   "summary": "Rollerblader leaning on a 4.5 m curve at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and free-body diagrams in circular motion / block 4",
+   "summary": "Cyclist, bucket on a string, rotor ride, cube on a turntable as sources of inward force",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1: Predict cube motion as turntable speed increases / block 2",
+   "summary": "Cube on a turntable spinning faster and faster",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Correct outward force misconceptions in turning cars / block 2",
+   "summary": "Car turning on a 24 m curve at 12 m/s, outward-force misconception",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Reconstruct the forces on a leaning rollerblader / block 2",
+   "summary": "Rollerblader lean angle, 60 kg",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 1",
+   "summary": "Hammer, ice skater, tightrope walker's pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 1",
+   "summary": "Uniform rod about its center, I = (1/12)mℓ²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia of particles and extended objects / block 4",
+   "summary": "Rod about one end using the parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 1",
+   "summary": "Small and large metal balls swung on strings",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 3",
+   "summary": "Tightrope walker with a long pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2: Calculate rotational inertia using symmetry and parallel axes / block 2",
+   "summary": "Rod 2.0 kg, 1.5 m, I = 0.375 kg·m²",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.3: Reconstruct an integration for a hollow cylinder / block 2",
+   "summary": "Hollow cylinder 3.2 kg, radii 5 and 10 cm",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Angular momentum and its conservation law / block 3",
+   "summary": "Diver tucks, 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Decode lever arm and angular momentum variables / block 7",
+   "summary": "L = r⊥mv numeric problems (4.0 and 9.0 kg·m²/s)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Predict a diver's spin after tucking limbs / block 2",
+   "summary": "Diver tuck prediction",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.3: Determine angular momentum signs for moving particles / block 2",
+   "summary": "Diver, ball moving straight past an axis, freely rotating disk",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Rotational kinetic energy and rotational collisions / block 3",
+   "summary": "Puck striking a dumbbell in an elastic collision",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Compare rotational and translational kinetic energy equations / block 7",
+   "summary": "K_rot of a cylinder (16 J) and a wheel (25 J)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Solve elastic collision problems using energy conservation / block 2",
+   "summary": "Two disks that stick together (inelastic)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Solve elastic collision problems using energy conservation / block 2",
+   "summary": "Dumbbell with 0.5 kg pucks and a 0.8 m rod, I = 0.16 kg·m²",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3: Reconstruct final velocities in a dumbbell collision / block 2",
+   "summary": "Dumbbell collision final velocities",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 4,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 2,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 1,
+    "x11": 0,
+    "x12": 0,
+    "x14": 1,
+    "x15": 1,
+    "x16": 0,
+    "x17": 1,
+    "x18": 3,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 1
+  },
+  "examples_total": 22,
+  "examples_from_source": 11,
+  "made_up_examples": 0,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 5,
+  "points_lost": 40,
+  "score": 92,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 92,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.3: Apply the parallel-axis theorem to symmetric objects / block 2",
+      "lesson_text": "explain why the rotational inertia increases when the axis is moved from the center to the diameter",
+      "source_text": "not about the source (source file could not be opened); the lesson's own table: 'Thin-walled hoop | Along a diameter | 1/2 MR^2'",
+      "reason": "A diameter axis passes through the center and is not parallel to the central axis, so the parallel-axis theorem with d = R does not apply; I falls from mR² to ½mR², and the explanation itself admits '2mR², but the standard result is ½mR²'. [Second pass kept it: Computed I_center = mR², I_diameter = ½mR², and parallel-axis with d = R gives 2mR²; the diameter axis is not parallel to the central axis, so the theorem does not apply and inertia actually falls (as the lesson's own table says ½MR²), making 'explain why it increases' factually wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Reconstruct an elastic puck and dumbbell collision / block 2",
+      "lesson_text": "the dumbbell rotates counterclockwise at 10.7 rad/s, and puck A bounces backward at -0.8 m/s",
+      "source_text": "Concept 5 block 4 of the lesson: 'ω_ϑ,f = +4v_i/(3ℓ)'",
+      "reason": "In Python, 4(2.4)/(3×0.90) = 3.56 rad/s, not 10.7; with 10.7 the grading criteria's own angular momentum equation (1.08m vs 3.97m) and energy equation (2.88m vs 23.5m) do not balance. [Second pass kept it: Python gives ω = 4(2.4)/(3·0.90) = 3.56 rad/s (v_f = −0.8 m/s is right); 10.7 rad/s makes angular momentum 3.97m ≠ 1.08m and KE 23.5m ≠ 2.88m, while 3.56 balances both.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Fix mistakes in an angular momentum conservation problem / block 4",
+      "lesson_text": "Step 2: Uses L₁ = I₁ω₁ as the final angular momentum; correct: Final angular momentum is I₂ω₂, and it equals the initial value.",
+      "source_text": "not about the source",
+      "reason": "Dividing L₁ by I₂ is exactly what conservation requires; Python gives 7.8/2.0 = 3.9 s⁻¹, which is correct, so the marking guide counts a correct step as an error. [Second pass kept it: L₁ = 5.2×1.5 = 7.8 and 7.8/2.0 = 3.9 s⁻¹ is exactly what conservation requires (final L equals L₁), so the criterion marks a correct step as an error.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 5: Conservation of angular momentum in systems / block 3",
+      "lesson_text": "Suppose an outstretched diver rotates at 1.2 revolutions per second ... (1.2\\text{ s}^{-1}) = 3.6\\text{ s}^{-1}",
+      "source_text": "not verifiable (source file could not be opened); lesson Concept 1: 'You find ϑ by expressing θ in radians and dividing by 1 rad'",
+      "reason": "By the lesson's own definition, 1.2 rev/s equals 2π×1.2 = 7.5 s⁻¹, so writing it as 1.2 s⁻¹ mixes up units (the ratio still gives 3.6 rev/s). [Second pass kept it: By the lesson's own definition (angle in radians divided by 1 rad), 1.2 rev/s = 2π×1.2 = 7.54 s⁻¹, so writing it as 1.2 s⁻¹ mixes up units; the ratio 9.4/3.1×1.2 = 3.64 holds only in rev/s.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.1: Correct a rotating frame force diagram error / block 4",
+      "lesson_text": "Step 4: Conclude that the cube stays in place because the outward centrifugal force and the inward friction force are balanced.",
+      "source_text": "not about the source",
+      "reason": "The marking guide never marks Step 4 as an error, so the common misconception that forces balance in circular motion (zero net force) goes uncorrected."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 3.1: Infer axis dependence from hammer rotation examples / block 6",
+      "lesson_text": "Pulling mass closer to the axis lowers rotational inertia, allowing the skater to spin faster.",
+      "source_text": "not about the source",
+      "reason": "Why the skater speeds up depends on conservation of angular momentum, which is not taught until Concept 5, and the feedback suggests that a lower I alone causes faster spin."
+    },
+    {
+      "check": "x1",
+      "location": "Exercise 5.3: Fix mistakes in an angular momentum conservation problem / block 2",
+      "lesson_text": "No external torques act on her.",
+      "source_text": "not about the source",
+      "reason": "The lesson never introduces torque (it speaks only of tangential forces), yet the situation and the grading criterion rely on it."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 1: Rotational kinematics of circular motion / block 1",
+      "lesson_text": "Its tangential component relates to rotational velocity by $$v_t = r\\omega_\\vartheta$$",
+      "source_text": "not about the source",
+      "reason": "The tangential axis that defines this component is only introduced in block 2."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Conservation of angular momentum in systems / block 4",
+      "lesson_text": "Substituting the changes in angular momentum gives $$v_{x,i} = v_{x,f} + \\ell\\omega_{\\vartheta,f}$$. Solving these two equations together shows",
+      "source_text": "not about the source",
+      "reason": "The lever arm ℓ/2, the angular momentum terms, and the algebra that solves the two equations are all skipped, so students cannot follow how the results are reached."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 3",
+      "lesson_text": "altText: Bucket attached to a rope swinging in a circle",
+      "source_text": "not about the source",
+      "reason": "The image shows a still bucket hanging in a covered well, not a bucket swinging in a horizontal circle."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 3",
+      "lesson_text": "Inside a spinning drum, the vertical wall presses inward on the rider.",
+      "source_text": "not about the source",
+      "reason": "The image shows a tilted spinning-disc ride at night, with no drum wall or rider visible, so it does not show the normal force being described."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 2",
+      "lesson_text": "Skaters reduce their rotational inertia by holding their arms close to their bodies.",
+      "source_text": "not about the source",
+      "reason": "The image shows only a skater's legs and skates on the ice, so the arm position the card is about is not visible."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 1: Rotational kinematics of circular motion / block 2",
+      "lesson_text": "the total acceleration magnitude is $$a = \\sqrt{a_r^2 + a_t^2}$$",
+      "source_text": "not about the source",
+      "reason": "No exercise asks students to find the total acceleration a."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 4",
+      "lesson_text": "$$\\tan\\theta = \\frac{v^2}{gr}$$",
+      "source_text": "not about the source",
+      "reason": "The lean angle θ and g in this equation are never practiced; no exercise does a quantitative free-body analysis."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 1: Rotational kinematics of circular motion / block 1",
+      "lesson_text": "$$\\vartheta \\equiv \\frac{s}{r}$$",
+      "source_text": "not about the source",
+      "reason": "Arc length s and the rotational coordinate ϑ are never calculated in any exercise."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 5.2: Reconstruct an elastic puck and dumbbell collision / block 3",
+      "lesson_text": "What is the most useful first step to take when working backwards from the final velocities and rotational speed in this elastic collision?",
+      "source_text": "not about the source",
+      "reason": "'Find the rotational inertia' and 'Write the energy equation' are equally valid first steps, and both are needed, so several options are correct. [Second pass kept it: Finding the rotational inertia, the energy equation and angular momentum conservation are all needed, and the lesson's own worked example writes the inertia and energy equation before angular momentum, so 'most useful first step' has no single defensible answer.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.2: Reconstruct a rod rotational inertia integration proof / block 3",
+      "lesson_text": "Which check most directly justifies the units of the reported solution?",
+      "source_text": "not about the source",
+      "reason": "Only one option mentions units ('Confirm the result is in kg·m²'), so the wording gives the answer away."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.3",
+      "lesson_text": "Fix mistakes in an angular momentum conservation problem",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 1",
+      "summary": "Car turning right, door pushes passenger inward",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 1",
+      "summary": "Cube on speeding turntable slides off",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 1",
+      "summary": "Eraser on a yanked book",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 3",
+      "summary": "Bicycle, bucket on string, rotor ride supplying inward force",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and inertial frames in circular motion / block 4",
+      "summary": "Rollerblader 5.0 m/s on 4.5 m curve, lean angle",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 1",
+      "summary": "Tethered pucks on strings of different length",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 2",
+      "summary": "Hammer, skater arms, tightrope pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational inertia of particles and extended objects / block 5",
+      "summary": "Rod axis shifted to end via parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational kinetic energy and angular momentum / block 3",
+      "summary": "2.0 kg object at 0.60 m/s with 2.0 m lever arm",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Conservation of angular momentum in systems / block 3",
+      "summary": "Diver tucking, 9.4 to 3.1 kg·m²",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Conservation of angular momentum in systems / block 4",
+      "summary": "Puck hitting dumbbell elastically",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 1",
+      "summary": "Turntable points at 5 cm and 10 cm",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 3",
+      "summary": "Children on a merry-go-round at 1 m and 3 m",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Decode the centripetal acceleration magnitude equation / block 7",
+      "summary": "Car on 40 m track at 20 m/s; runner at 5 m/s on 12 m curve",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.3: Calculate rotational kinematics for a revolving puck / block 2",
+      "summary": "Puck with 2.0 s period; puck with 2.0 s⁻² rotational acceleration",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Reconstruct a rod rotational inertia integration proof / block 2",
+      "summary": "2.0 kg, 1.2 m rod about center",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.3: Apply the parallel-axis theorem to symmetric objects / block 2",
+      "summary": "2.0 kg, 1.5 m rod about one end; hoop about diameter",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Decode lever arm and straight-line angular momentum / block 7",
+      "summary": "Straight-line particles with given lever arms",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2: Compute rotational kinetic energy and angular momentum / block 2",
+      "summary": "Disk I = 0.20 kg·m² at 4.0 rad/s; 1.0 kg object on 0.50 m circle",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Predict diver spin rate after tucking arms / block 2",
+      "summary": "Diver 8.0 to 2.5 kg·m² at 1.5 s⁻¹",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Reconstruct an elastic puck and dumbbell collision / block 2",
+      "summary": "Puck at 2.4 m/s hits 0.90 m dumbbell",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3: Fix mistakes in an angular momentum conservation problem / block 2",
+      "summary": "Skater 5.2 to 2.0 kg·m² at 1.5 s⁻¹",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 5,
+    "major": 4,
+    "minor": 9
+  },
+  "second_pass": {
+    "checked": 6,
+    "dropped": 1
+  },
+  "critical_in_practice": 4
+}

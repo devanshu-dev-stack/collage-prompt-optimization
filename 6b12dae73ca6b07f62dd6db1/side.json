@@ -1,0 +1,489 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 1,
+    "wrong_viewpoint": 0,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 12,
+    "x1": 1,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 1,
+    "x7": 1,
+    "x8": 1,
+    "x9": 2,
+    "x10": 1,
+    "x11": 1,
+    "x12": 1,
+    "x14": 2,
+    "x15": 2,
+    "x16": 1,
+    "x17": 0,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 3
+  },
+  "examples_total": 30,
+  "examples_from_source": 12,
+  "made_up_examples": 13,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 7,
+  "points_lost": 76,
+  "score": 89,
+  "instructions_score": 40,
+  "has_custom_instructions": true,
+  "teaching_score": 91,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Analyze how pressure and incentives shift overrides / block 2",
+      "lesson_text": "If cognitive offloading on faulty AI trials rises from 19.7% to 37.1% after incentives and feedback, what is the percentage point increase? ... 17.4%",
+      "source_text": "Across studies, 73.2% of such trials showed cognitive surrender, 19.7% cognitive offloading ... Incentives + Feedback increased cognitive offloading by ~19 pp to 37.1%",
+      "reason": "19.7% is the share pooled across studies, not the baseline for the incentive study; the source says the increase was ~19 pp, so the 17.4 key (37.1 - 19.7, checked in Python) contradicts the source's figure. [Second pass kept it: Python confirms 37.1 - 19.7 = 17.4, but the source (lines 1164-1167) gives 19.7% as the share pooled across studies, not a baseline, and says incentives plus feedback raised offloading by ~19 pp; the lesson's own table says the same, so the key, which calls 19.7% 'the baseline', misstates the source.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 1.3: Predict cognitive effects of chronic sleep deprivation / block 3",
+      "lesson_text": "Names the principle: Sleep loss impairs attention, memory, and learning by disrupting neural plasticity and synaptic pruning.",
+      "source_text": "36 hours of sleep deprivation (one \"allnighter\") resulted in a 40 percent loss in the ability to form new memories",
+      "reason": "The marking guide requires a mechanism (sleep loss disrupts synaptic pruning) that the source never states; the source ties sleep to memory consolidation, not pruning."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Lesson start",
+      "lesson_text": "=== Concept 1: Biological and sociocultural foundations of learning",
+      "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+      "reason": "The lesson opens with brain development and never has the opening prediction prompt, although the journal card later tells students to revisit it."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Lesson start",
+      "lesson_text": "not in lesson",
+      "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+      "reason": "There is no welcome or orientation to the 12 weeks and the capstone."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 1",
+      "lesson_text": "Asking whether artificial intelligence (AI) is simply good or bad for learning misses the real design question.",
+      "source_text": "Hook: good or bad is the wrong question",
+      "reason": "The hook comes in the final concept instead of third in the required order."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Lesson start",
+      "lesson_text": "not in lesson",
+      "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero).",
+      "reason": "The Think, Puzzle, Explore routine is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Exercise 1.3: Predict cognitive effects of chronic sleep deprivation / block 2",
+      "lesson_text": "A healthy adolescent, Baby Milo, is subjected to chronic sleep deprivation",
+      "source_text": "Baby Milo and relationships",
+      "reason": "The required Baby Milo and relationships section is replaced by one odd sleep-deprivation scenario that calls an adolescent 'Baby Milo' and says nothing about relationships."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 3: Tri-System Theory and cognitive surrender",
+      "lesson_text": "System 3 is defined by four properties",
+      "source_text": "How today's AI works: what it does and doesn't do, in plain terms, with examples across the lifespan",
+      "reason": "There is no plain-terms section on how today's AI works with examples across the life span; it is replaced by Tri-System Theory."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 1",
+      "lesson_text": "includes **the map**, **14 domains**, **8 stages**, **the six questions**, and **the six practices** (the outline names these elements without defining their individual items)",
+      "source_text": "The framework: keep the loop human, 14 domains, 8 stages, the map",
+      "reason": "The framework's 14 domains, 8 stages and the map are only named, never taught."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 1",
+      "lesson_text": "the six questions",
+      "source_text": "No tool has a fixed spot, and the six questions",
+      "reason": "The six questions are never given or explained."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 4",
+      "lesson_text": "Choose one AI product, policy, or process from your work. Specify what it does and does not do, name the learning domains it touches, address the course's six questions",
+      "source_text": "Activity: place your tool on the map. Learners choose one AI product, policy, practice, or process from their work, answer the six questions, and mark where the person is today and where the tool moves them.",
+      "reason": "The activity is reduced to a card description with no actual activity, and students cannot answer six questions the lesson never gives."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI tools to preserve agency",
+      "lesson_text": "not in lesson",
+      "source_text": "The six practices, as a preview",
+      "reason": "There is no preview of the six practices."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "End of lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Knowledge check covering this week's ideas",
+      "reason": "There is no end-of-lesson knowledge check covering the week's ideas."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 4",
+      "lesson_text": "Evaluate a short AI learning case against the science of learning and development.",
+      "source_text": "Closing judgment: adopt, adapt, or reject for a short case",
+      "reason": "The closing judgment is a card instruction with no case given and no response block."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 3: Tri-System Theory and cognitive surrender / block 3",
+      "lesson_text": "Autopilot ... Hybrid and Recursive ... Conflict Monitoring",
+      "source_text": "not about the source",
+      "reason": "The mind map uses route names and terms that the text never defines (autopilot only appears later, in Concept 7)."
+    },
+    {
+      "check": "x16",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 1",
+      "lesson_text": "(the outline names these elements without defining their individual items)",
+      "source_text": "not about the source",
+      "reason": "The lesson points students to a course outline they cannot see instead of explaining the elements."
+    },
+    {
+      "check": "x10",
+      "location": "Concept 7: Mapping AI tools to preserve agency / block 4",
+      "lesson_text": "address the course's six questions (noted by name in the outline)",
+      "source_text": "not about the source",
+      "reason": "The task needs the six questions and the domains, which are never taught."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 5: Motivation, identity, and culturally responsive design / block 5",
+      "lesson_text": "cards[1].altText: A standardized classroom test sheet and red grading pen on a wooden desk",
+      "source_text": "not about the source",
+      "reason": "The image is a German election ballot, not a test sheet, so it is unrelated to the deficit-model card."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 7.1: Map an AI tool across learning domains / block 3",
+      "lesson_text": "which safeguard is present ... Item-level feedback, which preserves learner agency",
+      "source_text": "not about the source",
+      "reason": "The card also says 'The tool allows learners to request help', so 'Autonomy modes, which preserve user control' is defensibly present too. [Second pass kept it: The lesson defines autonomy modes as letting learners direct when to consult the system, and the math chatbot card says it 'allows learners to request help', so 'Autonomy modes' is also a defensible answer to a single-answer question.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 7.2: Redesign an AI case to preserve agency / block 3",
+      "lesson_text": "what step comes next in reconstructing the solution? ... Add item-level feedback, so students can verify and correct errors",
+      "source_text": "not about the source",
+      "reason": "Autonomy modes and accuracy incentives are also parts of the given solution, and nothing fixes their order, so several options are correct next steps. [Second pass kept it: The given solution adds item-level feedback and accuracy incentives in the same clause and also adds consult/override choice, with no fixed order, so 'Add accuracy incentives' and 'Offer autonomy modes' are equally defensible next steps.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 3.2: Predict accuracy and confidence under faulty AI / block 3",
+      "lesson_text": "The answer states a prediction for both reasoning accuracy and confidence ratings that follows from the reasoning described, regardless of correctness.",
+      "source_text": "confidence did not significantly decline as the number of faulty trials increased",
+      "reason": "The marking guide never addresses the likely misconception that confidence drops as AI errors rise, which is the study's key counterintuitive finding."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 4.1: Analyze how pressure and incentives shift overrides / block 2",
+      "lesson_text": "rises from 19.7% to 37.1% after incentives and feedback",
+      "source_text": "Across studies ... 19.7% cognitive offloading",
+      "reason": "Treating a figure pooled across studies as a control baseline teaches a misreading of the data."
+    },
+    {
+      "check": "x8",
+      "location": "Concept 4: Moderators of reliance on artificial cognition / block 2",
+      "lesson_text": "Accuracy Gap Odds Ratio (AI-Accurate vs. AI-Faulty) ... 16.07 ... 15.50 ... 14.28 ... 11.05",
+      "source_text": "not about the source",
+      "reason": "Odds ratios and failed-override rates get more space than the week's foundational framework, which is only named."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 5: Motivation, identity, and culturally responsive design",
+      "lesson_text": "Motivation activates and sustains behavior toward a goal",
+      "source_text": "not about the source",
+      "reason": "This concept and Concept 6 add broad motivation and edtech surveys that are not tied to the week's AI-and-development flow, making the lesson's thread hard to follow."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 5: Motivation, identity, and culturally responsive design / block 1",
+      "lesson_text": "**Self-determination theory** proposes that intrinsic motivation ... depends on three innate needs",
+      "source_text": "not about the source",
+      "reason": "Self-efficacy, expectancy-value, self-determination theory and mastery/performance goals are taught but never practiced; the exercises cover only funds of knowledge and stereotype threat."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Reconstructive memory, executive function, and strategies / block 1",
+      "lesson_text": "**Executive function:** Higher-order cognitive and neural processes that regulate thinking and behavior",
+      "source_text": "not about the source",
+      "reason": "Executive function and its development (for example intrinsic control and play) get no exercise."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.1: Evaluate dashboard and tutoring affordances for equity / block 2",
+      "lesson_text": "What principle of Universal Design requires tools to provide information in ways all users can perceive?",
+      "source_text": "not about the source",
+      "reason": "The wording 'perceive' gives away the answer 'Perceptible information'."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.1: Apply funds of knowledge to redesign instruction / block 3",
+      "lesson_text": "Test preparation, because it drills for exams only",
+      "source_text": "not about the source",
+      "reason": "The wrong options ('drills for exams only', 'targets grammar mistakes only') are implausible next to the obviously right 'Increased relevance'."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.2: Derive neural plasticity principles from cultural cases / block 4",
+      "lesson_text": "Micronutrient supplementation",
+      "source_text": "not about the source",
+      "reason": "Nothing in the bilingual club scenario mentions nutrition, so nobody who studied the lesson would pick this distractor."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 4.1: Analyze how pressure and incentives shift overrides / block 2",
+      "lesson_text": "what is the percentage point increase?",
+      "source_text": "not about the source",
+      "reason": "This is plain subtraction, while the objective asks students to evaluate how moderators change reliance."
+    },
+    {
+      "check": "x3",
+      "location": "Exercise 1.3: Predict cognitive effects of chronic sleep deprivation / block 3",
+      "lesson_text": "tracing the impact through neural plasticity and synaptic pruning",
+      "source_text": "not about the source",
+      "reason": "The lesson never links sleep to pruning or plasticity, so students cannot follow the reasoning the guide expects."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 7.2: Redesign an AI case to preserve agency / block 3",
+      "lesson_text": "Before the main computation, what does prompting students to justify their answer accomplish",
+      "source_text": "not about the source",
+      "reason": "Template wording about a 'main computation' does not fit a design case with no computation."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Blind people recruit visual cortex; reading and instrument tuning; older adults' bilateral recruitment",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 2",
+      "summary": "Abacus experts, bilingualism, Romanian orphans, iron deficiency, lead, 36-hour sleep loss",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1 / block 2",
+      "summary": "District learning-styles questionnaire policy",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2 / block 1",
+      "summary": "Rural children weaving baskets show neural tuning",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2 / block 3",
+      "summary": "Older adults' bilingual storytelling club",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.3 / block 2",
+      "summary": "'Baby Milo' adolescent sleeping 4 hours a night for two weeks",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 2 / block 2",
+      "summary": "9/11 flashbulb memories, sleep word list, burglar/homebuyer recall",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1 / block 3",
+      "summary": "Adult certification study group using spaced retrieval",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1 / block 3",
+      "summary": "Online course learner self-testing",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1 / block 3",
+      "summary": "Professional interleaving software features",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2 / block 2",
+      "summary": "False recall of 'sleep' from a related word list",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 4",
+      "summary": "Shaw & Nave CRT study with accurate or faulty AI",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1 / block 1",
+      "summary": "Middle school AI grammar assistant as offloading",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1 / block 3",
+      "summary": "Hospital doctors accepting AI diagnoses",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Learners with randomly accurate or faulty chatbot",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4 / block 1",
+      "summary": "Time pressure and incentive/feedback experiments",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2 / block 2",
+      "summary": "District AI reading tutor study with 100 students",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 5 / block 3",
+      "summary": "Basketball players' math in and out of class",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / block 5",
+      "summary": "Funds of knowledge, rap-lyrics cultural modeling, first-generation students",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Families' budgeting linked to a fractions lesson",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Rap lyrics and literary analysis",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "Third space in an adult ESL class",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2 / block 2",
+      "summary": "Stereotyped student on a timed math test",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 6 / block 1",
+      "summary": "FaCT, AutoTutor, ASSISTments, classroom Wikis, SimCalc, Dynarski trial",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1 / block 2",
+      "summary": "Dashboard improving lower achievers (ASSISTments) and item retirement (FaCT)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1 / block 2",
+      "summary": "Dashboard in two schools with and without support",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "District UDL math platform plan",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7 / block 3",
+      "summary": "Illustrative AI learning assistant redesign",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1 / block 2",
+      "summary": "Writing assistant, math chatbot, scheduling app",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.2 / block 2",
+      "summary": "Fully automated AI homework assistant redesign",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 3,
+    "major": 31,
+    "minor": 11
+  },
+  "second_pass": {
+    "checked": 4,
+    "dropped": 1
+  },
+  "critical_in_practice": 3
+}

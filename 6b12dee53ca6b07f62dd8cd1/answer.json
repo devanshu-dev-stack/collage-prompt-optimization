@@ -1,0 +1,258 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.2: Reconstruct string tension from measured wave speed / block 2",
+   "lesson_text": "The tension in the string is 864.0 N.",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python: μ = 0.045 kg / 1.50 m = 0.03 kg/m and F_T = μv² = 0.03 × 120.0² = 432 N, not 864 N; the same wrong value appears in the block 3 marking guide (criteria 3 and 4). [Second pass kept it: Python gives μ = 0.045/1.50 = 0.03 kg/m and F_T = 0.03 × 120² = 432 N, so the lesson's 864 N (repeated in the marking guide) is wrong by a factor of 2.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Calculate wave power and spherical sound intensity / block 2",
+   "lesson_text": "Plug in the values: $$\\frac{1}{2} \\times 0.050 \\times (0.030)^2 \\times (300)^2 \\times 40 = 8.1$$ W.",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python: 0.5 × 0.050 × 0.030² × 300² × 40 = 81 W, so the answer key of 8.1 W is wrong by a factor of 10. [Second pass kept it: Python gives 0.5 × 0.050 × 0.030² × 300² × 40 = 81 W, so the answer key's 8.1 W is off by a factor of 10.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Fix errors in spherical wave intensity calculations / block 4",
+   "lesson_text": "Step 4: Claims sound is equally loud everywhere at 6.0 m; correct: intensity is equal at all points 6.0 m from the speaker, but loudness can vary by direction if the speaker is not perfectly uniform.",
+   "source_text": "If there are no dissipative forces, the energy will remain constant as the spherical wave moves away from the source, but the intensity will decrease as the surface area increases.",
+   "reason": "The situation says the waves spread out evenly in all directions, so step 4 is correct, and the marking guide wrongly counts it as an error. [Second pass kept it: The situation says the waves spread evenly in all directions, so Step 4's equal-loudness statement is correct, and the marking guide's correction wrongly assumes a non-uniform speaker that contradicts the setup.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.1: Derive node spacing from standing wave snapshots / block 1",
+   "lesson_text": "You pluck the string in the center and watch as it vibrates in a steady pattern. You notice that there are three points along the string that never move at all",
+   "source_text": "not in source",
+   "reason": "Three nodes 0.75 m apart on a 1.5 m string means a node at the centre (second harmonic), but plucking at the centre makes the centre move most and cannot excite that mode. [Second pass kept it: Three nodes 0.75 m apart on a 1.5 m string is the n=2 mode with a node at the centre, and Python confirms sin(nπ/2) = 0 for even n, so a centre pluck cannot excite it; the source is silent, so this rests on well-established physics.]"
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 1.2: Calculate wave speed from wavelength and frequency / block 2",
+   "lesson_text": "If frequency increases and wavelength stays constant, wave speed increases proportionally.",
+   "source_text": "The speed of a wave depends on the characteristics of the medium.",
+   "reason": "This reinforces the common misconception that raising the frequency makes a wave faster; in a given medium the speed is fixed and the wavelength shrinks instead."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.3: Identify transverse and longitudinal motion in media / block 3",
+   "lesson_text": "Water particles move in a circular motion only",
+   "source_text": "Ocean waves also have both transverse and longitudinal components",
+   "reason": "Water particles in ocean waves are well known to move in roughly circular orbits, so this distractor is also defensible as correct and the question has two answers. [Second pass kept it: The source never mentions circular motion, but it is well established that water particles in ocean waves move in roughly circular orbits, so the distractor 'circular motion only' is defensible and the question has two defensible answers.]"
+  },
+  {
+   "check": "x3",
+   "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+   "lesson_text": "$$K_\\lambda = \\frac{1}{4}\\mu A^2 \\omega^2 \\lambda$$",
+   "source_text": "not about the source",
+   "reason": "The kinetic and potential energy per wavelength are stated with no reasoning, so students cannot see where the 1/4 factor or the formula comes from."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 5: Wave reflection, superposition, and interference / block 4",
+   "lesson_text": "y_R(x, t) = \\left[2A \\cos\\left(\\frac{\\phi}{2}\\right)\\right] \\sin\\left(kx - \\omega t + \\frac{\\phi}{2}\\right)",
+   "source_text": "not about the source",
+   "reason": "The resultant wave appears without the sum-to-product identity step that links y1 + y2 to this form."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 3",
+   "lesson_text": "Node positions: $$x = 0, \\frac{\\lambda}{2}, \\lambda, \\frac{3\\lambda}{2}, \\dots",
+   "source_text": "not about the source",
+   "reason": "Normal modes, nodes and antinodes are given only as formulas and words, with no sketch or graph of the mode shapes to connect the equation to the visible pattern."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and characteristics of traveling waves / block 2",
+   "lesson_text": "Scientific equipment inside a physics research laboratory",
+   "source_text": "not about the source",
+   "reason": "The matter-waves card shows an ordinary light microscope with a slide, which has nothing to do with the wave behaviour of particles and could mislead students."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 5: Wave reflection, superposition, and interference / block 2",
+   "lesson_text": "Low-density to high-density string",
+   "source_text": "not about the source",
+   "reason": "Reflection and transmission between strings of different density are taught, but no exercise practises them; only fixed and free ends are tested."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Wave speed on strings and fluids / block 4",
+   "lesson_text": "v = \\sqrt{\\frac{B}{\\rho}}",
+   "source_text": "not about the source",
+   "reason": "The bulk modulus B and density ρ in the fluid wave-speed equation are never asked about in any exercise."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 2: Mathematical wave functions and medium motion / block 4",
+   "lesson_text": "\\frac{\\partial^2 y(x, t)}{\\partial x^2} = \\frac{1}{v^2} \\frac{\\partial^2 y(x, t)}{\\partial t^2}",
+   "source_text": "not about the source",
+   "reason": "The linear wave equation and its curvature term are taught but never practised in any question."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.1: Predict string wave speed from tension changes / block 5",
+   "lesson_text": "Wave speed changes randomly",
+   "source_text": "not about the source",
+   "reason": "No student who studied the lesson would pick this distractor, which weakens both questions."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 2.1: Decode variables in a sinusoidal wave function / block 5",
+   "lesson_text": "Period becomes negative",
+   "source_text": "not about the source",
+   "reason": "This is an implausible distractor that nobody would choose."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 5.2: Apply superposition to sketch interfering wave pulses / block 3",
+   "lesson_text": "Apply superposition to sketch interfering wave pulses",
+   "source_text": "not about the source",
+   "reason": "The exercise promises sketching, but every question is a verbal multiple-choice or written explanation, so the skill in the title is never practised."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 3: Wave speed on strings and fluids / block 1",
+   "lesson_text": "Applying Newton's second law to a small segment and matching it to the linear wave equation shows that wave speed depends directly on tension and inversely on linear density.",
+   "source_text": "not about the source",
+   "reason": "The step from Newton's second law to v = √(F_T/μ) is asserted rather than shown, so students cannot follow why the square root appears."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse reflection at fixed and free ends",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and characteristics of traveling waves / block 5",
+   "summary": "Student shakes 30.00 m string at 2.00 Hz, wave reaches wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Mathematical wave functions and medium motion / block 1",
+   "summary": "Reading A, λ, T, v from y = 0.2 sin(6.28x − 1.57t)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave speed on strings and fluids / block 1",
+   "summary": "2.00 m string of 0.06 kg gives μ = 0.03 kg/m",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave speed on strings and fluids / block 3",
+   "summary": "Guitar high E and low E string wave speed and tension",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+   "summary": "Earthquakes, seagull on ocean waves, loud sound damaging inner ear",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, power, and intensity of waves / block 3",
+   "summary": "String vibrator 70.00 g, 90.0 N, 60 Hz power calculation",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+   "summary": "Speaker spherical waves and pond ripple circular waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave reflection, superposition, and interference / block 3",
+   "summary": "Stereo speakers creating loud and quiet spots",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 1",
+   "summary": "Child on a swing pushed at the right rhythm",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 3",
+   "summary": "2.00 m string with v = 57.15 m/s, first three harmonics",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing waves, normal modes, and resonance / block 4",
+   "summary": "Guitar, flute, engine Fourier troubleshooting, earthquake building resonance",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types from everyday physical examples / block 1",
+   "summary": "Pebble dropped in pond makes ripples",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types from everyday physical examples / block 3",
+   "summary": "Hand clap heard across a room",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify wave types from everyday physical examples / block 5",
+   "summary": "Radio broadcast reaching receiver",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Identify transverse and longitudinal motion in media / block 2",
+   "summary": "Guitar string, sound in air, ocean wave motion",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Correct mistakes in calculating particle velocity / block 2",
+   "summary": "Particle velocity for y = 0.15 sin(4.0x − 2.0t) at x = 0.50 m, t = 1.0 s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.2: Reconstruct string tension from measured wave speed / block 2",
+   "summary": "1.50 m, 0.045 kg string with wave speed 120 m/s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.3: Fix errors in spherical wave intensity calculations / block 2",
+   "summary": "120 W loudspeaker intensity at 6.0 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Apply superposition to sketch interfering wave pulses / block 2",
+   "summary": "Rope pulse at fixed wall, two pulses meeting, two out-of-phase speakers",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Derive node spacing from standing wave snapshots / block 1",
+   "summary": "1.5 m string plucked in centre showing three nodes 0.75 m apart",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1: Derive node spacing from standing wave snapshots / block 3",
+   "summary": "Tapped metal rod with powder piles 0.4 m apart",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
