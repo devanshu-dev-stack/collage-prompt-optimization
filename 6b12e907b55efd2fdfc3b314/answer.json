@@ -1,0 +1,224 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+   "lesson_text": "Let us instead place object A moving leftward at the top, or match the exact directions:\n  - If object A moves leftward along the top edge, its motion is counterclockwise around the bottom-left corner",
+   "source_text": "not in source (the lesson itself states the source's set-up: \"object A ... moves rightward along the top edge\")",
+   "reason": "Partway through the worked example, the lesson changes object A's direction from rightward to leftward, which contradicts its own stated set-up, and it never gives a correct result for the source's case. [Second pass kept it: The lesson sets object A moving rightward along the top edge (clockwise about the bottom-left corner, which gives -2.4 kg·m²/s), then switches mid-example to leftward motion, reports +2.4, and trails off unresolved for the bottom-right corner, so the worked example contradicts its own set-up (judged from the lesson and standard physics because the source file could not be opened).]"
+  },
+  {
+   "check": "x3",
+   "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+   "lesson_text": "Wait: moving leftward above the bottom-right corner is counterclockwise, whereas relative to the bottom-left corner moving leftward is also counterclockwise. For the sign to flip between the two axes, the axis must lie on opposite sides of the path, or one object's motion is clockwise relative to one axis.",
+   "source_text": "not about the source",
+   "reason": "The worked example is left as self-correcting notes ('No—', 'wait—') and stops without a conclusion, so students cannot follow how the sign and size of angular momentum change with the axis."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Decode the rotational kinematics and tangential equations / block 5",
+   "lesson_text": "questions[2].correctAnswers[1]: $$\\vartheta_f$$ increases by more than double",
+   "source_text": "not in source",
+   "reason": "Worked through in my own calculation: with ϑf = ϑi + ωΔt + ½αΔt², doubling Δt does not always more than double ϑf (for example ϑi = 10, ω = 1, α = 0, Δt = 1 gives 11 → 12), so the answer key is wrong in general. [Second pass kept it: Python confirms that doubling Δt need not more than double ϑf: ϑi=10, ω=1, α=0 gives 11 to 12, and ϑi=0, α=0 gives exactly double, so the answer key is wrong in general.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.2: Explain every term in the parallel-axis theorem / block 5",
+   "lesson_text": "questions[1].correctAnswers[1]: Rotational inertia increases by four times",
+   "source_text": "not in source",
+   "reason": "In I = I_cm + md², doubling d makes only the md² term four times larger; the total I goes up by less than a factor of four (for the 1.2 m rod, 0.96 becomes 3.12 kg·m², a factor of 3.25), so the key is wrong. [Second pass kept it: Computed I = 0.24 + 2(0.6)² = 0.96 rising to 0.24 + 2(1.2)² = 3.12 kg·m², a factor of 3.25, so doubling d does not quadruple I as the key claims.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Reconstruct a puck and dumbbell collision solution / block 3",
+   "lesson_text": "so its angular momentum is $$2 m \\ell/2 \\cdot \\omega_{\\vartheta,\\text{f}}$$",
+   "source_text": "not in source",
+   "reason": "The dumbbell's angular momentum is Iω = 2m(ℓ/2)²ω = mℓ²ω/2, not mℓω. I checked that only the correct form gives the stated answers ω = 4vi/(3ℓ) and v = −vi/3. [Second pass kept it: Sympy shows the stated answers ω = 4vi/(3ℓ) and v = -vi/3 follow only from L = 2m(ℓ/2)²ω; with the lesson's 2m(ℓ/2)ω the equation leaves a residual of 2m·vi(ℓ-2)/3 and the units are wrong.]"
+  },
+  {
+   "check": "x3",
+   "location": "Exercise 6.2: Reconstruct a puck and dumbbell collision solution / block 3",
+   "lesson_text": "Set the total angular momentum before equal to the total after: $$m v_{\\text{i}} \\ell/2 = 2 m \\ell/2 \\cdot \\omega_{\\vartheta,\\text{f}} + m v_{x,\\text{f}} \\ell/2$$, and solve for $$\\omega_{\\vartheta,\\text{f}}$$ and $$v_{x,\\text{f}}$$.",
+   "source_text": "not about the source",
+   "reason": "There are two unknowns but only one equation; the marking guide leaves out conservation of kinetic energy for the elastic collision, which is needed to solve for both."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+   "lesson_text": "Combining conservation of angular momentum with conservation of kinetic energy shows that the dumbbell rotates counterclockwise at $$\\omega_{\\vartheta,\\text{f}} = +\\frac{4v_{\\text{i}}}{3\\ell}$$",
+   "source_text": "not about the source",
+   "reason": "The lesson gives the result without setting up or solving the two conservation equations, yet Exercise 6.2 asks students to rebuild exactly these steps."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+   "lesson_text": "Because Earth's gravitational force does not affect a diver's angular momentum, the diver's angular momentum remains constant",
+   "source_text": "not about the source",
+   "reason": "It does not explain why gravity leaves the diver's angular momentum unchanged, even though the lesson's own condition is 'no external tangential forces'."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Inward forces in inertial reference frames / block 3",
+   "lesson_text": "cards[2].altText: A bucket attached to a rope swung in a circle",
+   "source_text": "not about the source",
+   "reason": "The image shows a still bucket hanging inside a roofed garden well, not a bucket swung in a circle, so it cannot show the tilted string or the inward pull of the tension."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 3",
+   "lesson_text": "the rotational inertia takes the form $$I = cMR^2$$, where $$c = I / (MR^2)$$ is the **shape factor**",
+   "source_text": "not about the source",
+   "reason": "The shape factor c, the integral I = ∫r²dm and the densities λ, σ, ρ are taught, but no exercise asks about any of them."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 1: Rotational coordinates, velocity, and acceleration / block 2",
+   "lesson_text": "$$a_t = r\\alpha_\\vartheta$$",
+   "source_text": "not about the source",
+   "reason": "The link between tangential and rotational acceleration, a_t = rα, is never practised in any exercise."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 5.1: Compute rotational kinetic energy and angular momentum / block 2",
+   "lesson_text": "questions[2].options[1]: $$2.4\\text{ kg}\\cdot\\text{m}^2\\text{/s}$$, because $$L = m v$$ was used.",
+   "source_text": "not about the source",
+   "reason": "This wrong option contradicts itself (mv = 3.0, not 2.4), and in Q1 the correct option simply repeats the taught formula with the given values, so the answer is given away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.3: Reconstruct the lean angle of a skater / block 3",
+   "lesson_text": "questions[4].options[2]: Guessing the lean direction based on experience",
+   "source_text": "not about the source",
+   "reason": "Wrong options such as guessing, estimating by intuition, or analysing from a rotating frame (which the lesson warns against) would not be picked by anyone who studied the lesson."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 6.2: Reconstruct a puck and dumbbell collision solution / block 3",
+   "lesson_text": "questions[4].question: Which check most directly justifies the sign and direction of the dumbbell's rotation after the collision?",
+   "source_text": "not about the source",
+   "reason": "The correct option, 'Confirm angular momentum sign and direction', repeats the question's own words, which gives the answer away."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Rotational coordinates, velocity, and acceleration / block 1",
+   "summary": "Block revolving on a turntable vs. the turntable rotating",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 1",
+   "summary": "Two stickers on a spinning turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 3",
+   "summary": "Mark on a bicycle wheel at different radii",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Decode the rotational kinematics and tangential equations / block 7",
+   "summary": "Numeric constant-rotational-acceleration problems",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate rotational coordinates, speeds, and periods / block 2",
+   "summary": "Carousel horses; disk speeding up; disk with r = 0.20 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Classify acceleration vectors in curved motion scenarios / block 2",
+   "summary": "Car on a circular track, roller coaster speeding up, ball on a string",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Fix mistakes in radial and tangential acceleration / block 2",
+   "summary": "Car on a 40 m track at 10 m/s, speeding up at 2 m/s²",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inward forces in inertial reference frames / block 1",
+   "summary": "Passenger in a car turning right; cube sliding off a turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inward forces in inertial reference frames / block 3",
+   "summary": "Cyclist, bucket on a string, rider against a spinning wall",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Inward forces in inertial reference frames / block 4",
+   "summary": "Rollerblader leaning on a 4.5 m curve at 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 1",
+   "summary": "Hammer grip, spinning skaters, tightrope walker's pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 5",
+   "summary": "Rod rotating about one end via the parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Compare rotational resistance of differently held hammers / block 3",
+   "summary": "Yardstick rotated about its center vs. its end",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.2: Explain every term in the parallel-axis theorem / block 7",
+   "summary": "2.0 kg rod and 3.0 kg disk calculations",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+   "summary": "Objects A and B on a rectangle, angular momentum about two corners",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Compute rotational kinetic energy and angular momentum / block 2",
+   "summary": "Numeric rotational kinetic energy and angular momentum problems",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Correct errors in straight-line angular momentum calculations / block 2",
+   "summary": "1.5 kg puck passing 1.2 m from an axis",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+   "summary": "Diver tucking (9.4 → 3.1 kg·m²); puck hitting a dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Predict diver spin rate after tucking limbs / block 2",
+   "summary": "Diver tucking limbs",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Reconstruct a puck and dumbbell collision solution / block 2",
+   "summary": "Elastic puck–dumbbell collision",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

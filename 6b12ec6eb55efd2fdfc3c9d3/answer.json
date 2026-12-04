@@ -1,0 +1,284 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.3: Reconstruct elastic puck collision using conservation laws / block 2",
+   "lesson_text": "The puck's final velocity is -0.80 m/s (opposite its initial direction), and the dumbbell rotates at 3.2 s⁻¹.",
+   "source_text": "not in source (lesson's own Concept 5 result: ω_ϑ,f = +4v_i/(3ℓ))",
+   "reason": "In Python, 4(2.4)/(3×0.60) and conservation of angular momentum (0.144 + 0.048)/0.036 both give ω_f = 5.33 s⁻¹, not 3.2 s⁻¹; with 3.2 s⁻¹ the final energy would be 0.248 J instead of the 0.576 J that was conserved. Grading criterion 4 repeats the same wrong value. [Second pass kept it: Python gives ω_f = 4(2.4)/(3·0.60) = 5.33 s⁻¹, matching the lesson's own formula and angular momentum conservation ((0.144+0.048)/0.036 = 5.33), and only that value conserves 0.576 J; with 3.2 s⁻¹ the final energy is 0.248 J, so the stated solution and criterion 4 are wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.3: Correct noninertial frame errors on a turntable / block 4",
+   "lesson_text": "Step 4: Uses r = 0.35 m; the correct value is r = 0.35 m, but the numerical answer is miscalculated: $$v = \\sqrt{0.60 \\times 9.8 \\times 0.35} = 1.44$$ m/s is correct, but the error is in the interpretation, not the calculation.",
+   "source_text": "not in source",
+   "reason": "Python gives √(0.60×9.8×0.35) = 1.43 m/s, so 1.44 is not correct, and the criterion contradicts itself (\"miscalculated\" … \"is correct\") and names no real error in Step 4. [Second pass kept it: Python gives √(0.60×9.8×0.35) = 1.4346 ≈ 1.43 m/s, not 1.44, and the criterion contradicts itself by calling the result both miscalculated and correct without naming a real error.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.3: Fix mistakes in circular acceleration vector diagrams / block 4",
+   "lesson_text": "Step 1: Claims the radial acceleration vector points outward (east); correct: radial acceleration points inward (west), toward the center.",
+   "source_text": "not in source (lesson: velocity is tangent and perpendicular to the position vector)",
+   "reason": "When the ball moves east its velocity is tangent to the circle, so the radial direction is north or south; the centripetal acceleration cannot point west, opposite to the velocity. [Second pass kept it: For a ball on a horizontal circle moving east, the radius is perpendicular to the velocity, so the centripetal acceleration points north or south, never west; the answer-key correction gives a wrong direction.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.3: Correct noninertial frame errors on a turntable / block 2",
+   "lesson_text": "A small block of mass 0.50 kg rests on a horizontal turntable that spins at a constant speed. ... The turntable spins faster and faster.",
+   "source_text": "not in source",
+   "reason": "The problem setup contradicts itself: the turntable cannot both spin at constant speed and spin faster and faster. [Second pass kept it: The setup says the turntable spins at constant speed and also that it spins faster and faster, which is a real internal contradiction in the problem statement.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 4",
+   "lesson_text": "questions[1].options[1]: Less than the edge point ... questions[1].options[4]: Less than the edge point, because radius is smaller",
+   "source_text": "not about the source",
+   "reason": "Both \"Less than the edge point\" and \"Less than the edge point, because radius is smaller\" are correct answers, but only one is keyed. [Second pass kept it: 'Less than the edge point' is just as true as the keyed 'Less than the edge point, because radius is smaller' (v_t = rω, so the reflector at 0.10 m is slower than the 0.35 m edge), so the question has two correct options but only one is keyed.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 3.2: Reconstruct the lean angle of a turning skater / block 3",
+   "lesson_text": "questions[3].options[2]: Balance vertical forces, so gravity equals normal force",
+   "source_text": "not about the source",
+   "reason": "Concept 3 itself says \"balancing vertical forces gives tanθ = v²/(gr)\", so balancing vertical forces is also a valid next step alongside the keyed \"Apply tanθ\" option. [Second pass kept it: On flat ground, balancing vertical forces (n = mg) is a needed step before getting tanθ = v²/(gr), and the lesson's Concept 3 says so explicitly, so this option is also a defensible next step (Python confirms atan(64/98) = 33°).]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 5.1: Explain lever arm terms in angular momentum / block 3",
+   "lesson_text": "questions[2].options[4]: Distance from center to path",
+   "source_text": "not about the source",
+   "reason": "The (shortest) distance from the rotation center to the straight path is the perpendicular distance, so this option is also arguably correct. [Second pass kept it: For a particle moving in a straight line, the distance from the rotation centre to its path is by definition the shortest, perpendicular distance, i.e. the lever arm, so this distractor is arguably as correct as the keyed option.]"
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and frames in circular motion / block 4",
+   "lesson_text": "cards[2].title: Bucket Swung on a String",
+   "source_text": "not about the source",
+   "reason": "The image shows a rope coiled on a cleat on a pole, not a bucket swinging in a circle, so it does not show string tension supplying an inward force."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and frames in circular motion / block 4",
+   "lesson_text": "cards[3].title: Person Against a Rotating Wall",
+   "source_text": "not about the source",
+   "reason": "The image is a chain-swing carousel, where chain tension, not a wall's normal force, supplies the inward force, so it is misleading for this card."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 3: Forces and frames in circular motion / block 5",
+   "lesson_text": "For a skater leaning at angle $$\\theta$$ to round a curve of radius $$r$$ at speed $$v$$, balancing vertical forces gives $$\\tan\\theta = v^2/(gr)$$.",
+   "source_text": "not about the source",
+   "reason": "The lean-angle formula is stated with no derivation from the force components, yet Exercise 3.2 asks students to reconstruct exactly that reasoning."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 2: Radial and tangential acceleration in circles / block 1",
+   "lesson_text": "Radial axis ($$r$$): Points along the radius of the circle, away from the axis of rotation.",
+   "source_text": "not about the source",
+   "reason": "The rotating r–t axes and vector directions are described only in words with no diagram, yet Exercise 2.3 asks students to draw and label these vectors."
+  },
+  {
+   "check": "x9",
+   "location": "Exercise 4.2: Compute rotational inertia using integration and shifts / block 2",
+   "lesson_text": "Answer the questions below covering rotational inertia, calculating it using integration, and applying the parallel-axis theorem.",
+   "source_text": "not about the source",
+   "reason": "Objective 5 calls for calculating rotational inertia using integration, but no exercise asks students to set up or evaluate I = ∫r² dm."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 1: Relating rotational and translational kinematic quantities / block 2",
+   "lesson_text": "**Tangential acceleration:** $$a_t = r\\alpha_\\vartheta$$",
+   "source_text": "not about the source",
+   "reason": "The link between tangential acceleration and rotational acceleration (a_t = rα_ϑ), part of objective 1, is never asked about in any exercise."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.2: Predict diver spin rate after tucking limbs / block 2",
+   "lesson_text": "A diver leaves the diving board rotating at 1.2 s⁻¹ with arms and legs extended. The diver then tucks in their arms and knees, reducing rotational inertia from 9.4 kg·m² to 3.1 kg·m².",
+   "source_text": "not about the source",
+   "reason": "The \"prediction\" task repeats the worked example from Concept 5 block 4 with identical numbers, so students can copy the answer (3.6 s⁻¹) instead of applying the idea."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 1.3: Calculate arc length, speed, and period / block 2",
+   "lesson_text": "The period $$T$$ is the time for one revolution, which is given as 4.0 s",
+   "source_text": "not about the source",
+   "reason": "The largest-weighted criterion (40%) rewards restating a value given in the question, which tests recall rather than understanding."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.1: Identify centripetal forces across circular motion examples / block 3",
+   "lesson_text": "Gravity from the ground, pulling downward ... The bucket's own mass, pulling outward ... Gravity from the floor, pulling downward",
+   "source_text": "not about the source",
+   "reason": "Distractors such as \"gravity from the ground\" or \"the bucket's own mass, pulling outward\" are implausible, and each correct option is the only one that says \"inward\" with a contact force, which gives the answer away."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 3.3: Correct noninertial frame errors on a turntable / block 4",
+   "lesson_text": "the calculation is correct, but the earlier errors change the meaning of the result",
+   "source_text": "not about the source",
+   "reason": "Step 3's equation and result are physically correct, so the \"find the errors\" task gives students muddled guidance about what is actually wrong, and the third error it expects is incoherent."
+  },
+  {
+   "check": "x2",
+   "location": "Exercise 2.2: Classify radial and tangential acceleration across scenarios / block 1",
+   "lesson_text": "When an object moves in a circle, its velocity is always tangent to the path, but the direction of that velocity changes constantly—even if its speed stays the same.",
+   "source_text": "not about the source",
+   "reason": "This block re-explains the whole radial/tangential concept from Concept 2 instead of briefly pointing back to it."
+  },
+  {
+   "check": "x2",
+   "location": "Exercise 3.1: Identify centripetal forces across circular motion examples / block 1",
+   "lesson_text": "In circular motion, an object moving at constant speed is always changing direction, which means it experiences a net force pointing toward the center of the circle.",
+   "source_text": "not about the source",
+   "reason": "This repeats Concept 3's full explanation of inward force and inertial frames rather than giving a short reminder."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Reconstruct the lean angle of a turning skater",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Relating rotational and translational kinematic quantities / block 1",
+   "summary": "Block revolving on a turntable vs turntable rotating",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 1",
+   "summary": "Sticker on 0.20 m disk, 5 rev in 10 s",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Derive rotational velocity from spinning disk points / block 3",
+   "summary": "Bicycle wheel reflector 0.10 m from axle",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.2: Decode variables in constant rotational acceleration equations / block 7",
+   "summary": "Numeric constant-α problems (10.5, 5.5)",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3: Calculate arc length, speed, and period / block 2",
+   "summary": "Horse on 4.0 m circle, disk period, wheel rim speed, runner on track",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Predict acceleration direction during changing circular speed / block 2",
+   "summary": "Ball on 0.5 m track speeding up from 2 to 3 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2: Classify radial and tangential acceleration across scenarios / block 2",
+   "summary": "Car at constant speed, roller coaster, merry-go-round",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3: Fix mistakes in circular acceleration vector diagrams / block 2",
+   "summary": "Ball on string, 0.80 m, 2.0 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and frames in circular motion / block 1",
+   "summary": "Passenger pressed against door in a right turn",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and frames in circular motion / block 3",
+   "summary": "Cube sliding off a spinning turntable",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and frames in circular motion / block 4",
+   "summary": "Cyclist, bucket on string, rotating wall ride, rollerblader leaning",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2: Reconstruct the lean angle of a turning skater / block 2",
+   "summary": "Skater at 8 m/s on 10 m curve, lean 33°",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.3: Correct noninertial frame errors on a turntable / block 2",
+   "summary": "0.50 kg block on turntable with μs = 0.60",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 1",
+   "summary": "Hammer grip, figure skater, tightrope walker pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational inertia and the parallel-axis theorem / block 5",
+   "summary": "Uniform rod axis shifted to end gives mℓ²/3",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer rotational inertia from hammer grip positions / block 1",
+   "summary": "Hammer gripped near head vs end of handle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1: Infer rotational inertia from hammer grip positions / block 3",
+   "summary": "Ruler with heavy nut at one end",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.2: Compute rotational inertia using integration and shifts / block 2",
+   "summary": "2.0 kg, 1.2 m rod about its end",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational energy and angular momentum conservation / block 4",
+   "summary": "Diver tucking, 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational energy and angular momentum conservation / block 4",
+   "summary": "Puck elastically striking a dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1: Explain lever arm terms in angular momentum / block 7",
+   "summary": "Numeric L = r⊥mv problems",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2: Predict diver spin rate after tucking limbs / block 2",
+   "summary": "Diver tuck with the same numbers",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.3: Reconstruct elastic puck collision using conservation laws / block 2",
+   "summary": "0.20 kg puck at 2.4 m/s hitting a 0.60 m dumbbell",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

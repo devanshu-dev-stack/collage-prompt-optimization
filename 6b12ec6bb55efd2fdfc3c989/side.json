@@ -1,0 +1,368 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 4,
+    "wrong_viewpoint": 0,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 1,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 1,
+    "x12": 1,
+    "x14": 1,
+    "x15": 1,
+    "x16": 1,
+    "x17": 1,
+    "x18": 2,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 25,
+  "examples_from_source": 14,
+  "made_up_examples": 3,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 56,
+  "score": 91,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 94,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Calculate string vibrator power and spherical intensity / block 2",
+      "lesson_text": "$$P_{\\text{ave}} = \\frac{1}{2}(0.025)(0.050^2)(300^2)(40) = 225\\text{ W}$$",
+      "source_text": "not in source",
+      "reason": "Re-computed in Python: 0.5×0.025×0.050²×300²×40 = 112.5 W, so the answer key of 225 W is wrong. [Second pass kept it: Python gives 0.5×0.025×0.050²×300²×40 = 112.5 W, so the keyed answer of 225 W is twice the correct value from the lesson's own formula P = ½μA²ω²v.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.3: Interpret elastic and inertial terms in speed / block 7",
+      "lesson_text": "$$v = \\sqrt{\\frac{49.00}{0.03}} = \\sqrt{1633.33} = 40.40$$ m/s.",
+      "source_text": "not in source",
+      "reason": "Re-computed in Python: √(49/0.03) = 40.41 m/s to two decimal places, so the key of 40.40 m/s is wrong. [Second pass kept it: Python gives √(49.00/0.03) = 40.4145, which is 40.41 m/s to the two decimal places the question asks for, so the keyed 40.40 m/s would mark a correct student answer wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Determine phase shift from resultant wave amplitude / block 2",
+      "lesson_text": "The phase shift $$\\phi$$ between the two waves is 0 radians (in phase).",
+      "source_text": "not in source",
+      "reason": "Re-computed in Python: 0.60 = 1.20 cos(φ/2) gives φ = 2·arccos(0.5) = 2π/3 rad (120°), so the stated solution of φ = 0 is wrong; φ = 0 would give a resultant amplitude of 1.20 cm, and the block's own marking guide reaches 2π/3. [Second pass kept it: Python gives φ = 2·arccos(0.60/1.20) = 2.094 rad = 120° (2π/3), while φ = 0 would give a resultant amplitude of 1.20 cm, so the stated solution of 0 rad contradicts both the situation and the lesson's own marking guide.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Determine phase shift from resultant wave amplitude / block 3",
+      "lesson_text": "questions[4].correctAnswers[1]: Verify $$\\phi = 0$$ radians",
+      "source_text": "not in source",
+      "reason": "The resultant amplitude (0.60 cm) equals one wave's amplitude, not 2A, so the interference is not fully constructive and φ = 2π/3; the keyed answer is wrong. [Second pass kept it: A resultant of 0.60 cm equals A, not 2A = 1.20 cm, so the waves are not interfering fully constructively and the keyed check 'Verify φ = 0 radians' is wrong; the correct value is φ = 2π/3.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 6.3: Explain structural resonance in bridges and buildings / block 2",
+      "lesson_text": "The bridge collapsed in 1940 when strong winds matched its natural frequency, causing large standing wave oscillations and structural failure.",
+      "source_text": "not in source",
+      "reason": "The Tacoma Narrows Bridge is not mentioned anywhere in the source, which gives earthquake-driven building resonance as its example of destructive resonance."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.2: Find normal mode wavelengths and resonant frequencies / block 2",
+      "lesson_text": "questions[2].options[2]: Frequency halves, so lower notes are produced / questions[2].options[3]: Frequency is reduced to half, so lower notes are produced",
+      "source_text": "not about the source",
+      "reason": "Options 2 and 3 say the same thing, so two options are correct but only one is keyed. [Second pass kept it: Options 2 and 3 both say that doubling the flute's length halves its fundamental frequency (f₁ = v/2L), so both are correct but only option 3 is keyed.]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Properties of transverse and longitudinal waves / block 2",
+      "lesson_text": "cards[2].altText: Coils of a stretched metal spring compressed in alternating bands",
+      "source_text": "not about the source",
+      "reason": "The image shows a Slinky bent into an arch at rest, with no compressions or expansions, so it does not show a longitudinal wave and its alt text describes something that is not there."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 1.1: Derive wave types from spring and water demos / block 1",
+      "lesson_text": "One student quickly moves one end of the spring side to side, creating a visible wave that travels down the length of the spring.",
+      "source_text": "In this case, the spring oscillates back and forth, while the wave propagates to the right.",
+      "reason": "The exercise is titled as deriving wave types, but both examples are transverse, so students cannot tell transverse from longitudinal; the source has a longitudinal spring case that could have been used."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 5",
+      "lesson_text": "If the angular frequency $$\\omega$$ increases while $$k$$ and $$A$$ stay the same, what happens to the wave speed $$v$$?",
+      "source_text": "not about the source",
+      "reason": "Keying 'Increases' without noting that in a given medium the speed is set by the medium (raising ω lowers λ instead) feeds the common misconception that a higher frequency makes a wave travel faster."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Mathematical wave functions and medium motion / block 3",
+      "lesson_text": "Comparing the particle's acceleration (second time derivative) to the wave's curvature (second spatial derivative, $$\\frac{\\partial^2 y(x, t)}{\\partial x^2}$$) gives the **linear wave equation**",
+      "source_text": "not about the source",
+      "reason": "The lesson jumps to the linear wave equation without showing the second spatial derivative or how the 1/v² = k²/ω² factor arises."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Standing wave modes and resonance / block 1",
+      "lesson_text": "Adding them together using trigonometric identities gives the standing wave equation:",
+      "source_text": "not about the source",
+      "reason": "The lesson does not name the sum-to-product identity or show the step, so students cannot follow how the standing-wave form is reached."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Mathematical wave functions and medium motion / block 3",
+      "lesson_text": "$$\\frac{\\partial^2 y(x, t)}{\\partial x^2} = \\frac{1}{v^2} \\frac{\\partial^2 y(x, t)}{\\partial t^2}$$",
+      "source_text": "not about the source",
+      "reason": "The linear wave equation is taught, but no exercise asks students to check that a wave function satisfies it or to use it."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 3: Wave speed on strings and fluids / block 4",
+      "lesson_text": "$$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+      "source_text": "not about the source",
+      "reason": "No exercise asks about ΔP, ΔV or V₀ in the bulk-modulus equation; the only quantities practiced are B and ρ."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 6: Standing wave modes and resonance / block 2",
+      "lesson_text": "\\lambda_n = \\frac{2}{n}L, \\quad f_n = n\\frac{v}{2L} = nf_1",
+      "source_text": "not about the source",
+      "reason": "No exercise asks for a normal-mode wavelength λ_n or a higher harmonic f_n with n > 1; only f₁ is calculated."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.3: Explain structural resonance in bridges and buildings / block 3",
+      "lesson_text": "Wind matched the bridge's natural frequency, so resonance destroyed it",
+      "source_text": "not about the source",
+      "reason": "In all three questions the keyed answer is the only option that mentions resonance or frequency, which the concept text just stressed, so the wording gives the answers away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.2: Apply superposition to overlapping phase-shifted waves / block 3",
+      "lesson_text": "The waves beat, because the speakers play different notes",
+      "source_text": "not about the source",
+      "reason": "This option contradicts the question's own statement that the speakers play the same note, so no one would choose it."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 1.2: Calculate wave speed, period, and wavelength / block 2",
+      "lesson_text": "What is the symbol for wavelength used in wave equations?",
+      "source_text": "not about the source",
+      "reason": "This question asks only for a symbol to be recalled, while the objective asks students to calculate and compare wave properties."
+    },
+    {
+      "check": "x16",
+      "location": "Concept 2: Mathematical wave functions and medium motion / block 1",
+      "lesson_text": "(Section 16.2)",
+      "source_text": "16.2",
+      "reason": "The lesson points to a numbered section of a textbook the students cannot see."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.1",
+      "lesson_text": "Derive wave types from spring and water demos",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Properties of transverse and longitudinal waves / block 5",
+      "summary": "30.00 m string, 2.00 Hz, 20 cm amplitude, wave reaches wall in 6.00 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed on strings and fluids / block 1",
+      "summary": "2.00 m string of mass 0.06 kg, linear density 0.03 kg/m",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed on strings and fluids / block 3",
+      "summary": "Guitar high E and low E strings: wave speed and required tension",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed on strings and fluids / block 4",
+      "summary": "Speed of sound in air at 20 °C about 343 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 3",
+      "summary": "String vibrator power: 2 m, 70 g string, 90 N, 60 Hz, 4 cm amplitude",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+      "summary": "Speaker on a post (spherical) and pebble ripples (circular)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing wave modes and resonance / block 4",
+      "summary": "Guitar strings, flute, engine Fourier analysis, earthquake building resonance",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Derive wave types from spring and water demos / block 1",
+      "summary": "Spring moved side to side carrying a transverse wave",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Derive wave types from spring and water demos / block 3",
+      "summary": "Stone dropped in pond, leaf bobbing on ripples",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Calculate wave speed, period, and wavelength / block 2",
+      "summary": "Rope wave 12.0 m in 4.0 s; 340 Hz sound with 1.0 m wavelength",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.3: Classify real-world waves as transverse or longitudinal / block 2",
+      "summary": "Shaken string, bell sound in air, pond ripples",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2: Fix mistakes in calculating medium particle velocity / block 2",
+      "summary": "Wave y = 0.030 sin(4.0x − 12.0t), particle velocity",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.3: Reconstruct wave direction and speed from equation / block 2",
+      "summary": "Wave y = 0.05 sin(4x − 12t), speed 3.0 m/s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.1: Predict guitar string speed after doubling tension / block 2",
+      "summary": "Guitar string tension doubled",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Compute wave speeds in strings and fluids / block 2",
+      "summary": "Violinist tightening a string; two fluids with different bulk modulus",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Predict power changes when doubling wave frequency / block 2",
+      "summary": "Source's string vibrator values with frequency doubled",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.3: Correct errors in spherical wave intensity scaling / block 2",
+      "summary": "12.0 W loudspeaker intensity at 3.0 m",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Apply superposition to overlapping phase-shifted waves / block 2",
+      "summary": "Rope fixed to wall, two speakers, joined strings of different density",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3: Determine phase shift from resultant wave amplitude / block 2",
+      "summary": "Two 0.60 cm waves giving a 0.60 cm resultant",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Identify nodes and antinodes from vibrating strings / block 1",
+      "summary": "Plucked guitar string with nodes at ends",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Identify nodes and antinodes from vibrating strings / block 3",
+      "summary": "Metal rod clamped at both ends, struck in middle, center vibrates most",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.2: Find normal mode wavelengths and resonant frequencies / block 2",
+      "summary": "0.8 m string with v = 120 m/s, fundamental 75 Hz",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3: Explain structural resonance in bridges and buildings / block 2",
+      "summary": "Tacoma Narrows Bridge collapse in wind",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.3: Explain structural resonance in bridges and buildings / block 2",
+      "summary": "Earthquake waves matching building resonant frequencies",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3: Explain structural resonance in bridges and buildings / block 2",
+      "summary": "Gymnasium roofs vibrating in storms from wind",
+      "from_source": false,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 5,
+    "major": 7,
+    "minor": 10
+  },
+  "second_pass": {
+    "checked": 5,
+    "dropped": 0
+  },
+  "critical_in_practice": 5
+}

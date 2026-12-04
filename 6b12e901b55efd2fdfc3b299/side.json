@@ -1,0 +1,336 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 8,
+    "wrong_viewpoint": 0,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 2,
+    "x4": 1,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 2,
+    "x10": 0,
+    "x11": 0,
+    "x12": 1,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 0,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 15,
+  "examples_from_source": 8,
+  "made_up_examples": 4,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 101,
+  "score": 83,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 92,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.3: Fix errors in reading wave graph properties / block 4",
+      "lesson_text": "Step 4: Uses wrong period $$T = 0.25 \\text{ s}$$; correct period is $$T = 1 / 2.0 \\text{ Hz} = 0.50 \\text{ s}$$.",
+      "source_text": "not in source",
+      "reason": "Python gives 2.0/4 = 0.5, so the wrong period first appears as an arithmetic slip in Step 2 ('T = 2.0 s / 4 = 0.25 s'); the marking guide never flags Step 2 and blames Step 4 instead. [Second pass kept it: Python gives 2.0/4 = 0.5 s, so the wrong period 0.25 s first appears as an arithmetic slip in Step 2, which the marking guide never flags while blaming Step 4.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+      "lesson_text": "$$k$$ is the wave number, which tells how many wave cycles fit in one meter.",
+      "source_text": "not in source",
+      "reason": "k = 2π/λ is in radians per meter; cycles per meter is 1/λ, so the answer key 'Wave number, cycles per meter' and its explanation are wrong. [Second pass kept it: The source defines k = 2π/λ in inverse meters (radians per meter), while cycles per meter is 1/λ, so the keyed answer 'cycles per meter' and its explanation are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Reconstruct a wave function from wave graphs / block 2",
+      "lesson_text": "At $$t = 0.25$$ s, $$y = 0.10$$ m. At $$t = 0.50$$ s, $$y = 0$$. ... The wave function is $$y(x, t) = 0.10 \\, \\sin(2\\pi x - 4\\pi t)$$",
+      "source_text": "not in source",
+      "reason": "Python shows that the given solution gives y(0, 0.25 s) = 0.10 sin(-π) = 0, not 0.10 m; a sine wave with T = 0.50 s that is 0 at t = 0 cannot peak at t = T/2, so the data and the solution contradict each other, and grading criterion 5 cannot be met. [Second pass kept it: Python gives y(0, 0.25 s) = 0.10·sin(-π) ≈ 0, not the stated 0.10 m, so the situation data contradict the given solution and criterion 5 cannot be met.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Infer power scaling from vibrating string examples / block 3",
+      "lesson_text": "The teacher increases the shaking amplitude from 0.05 m to 0.10 m and doubles the frequency from 2 Hz to 4 Hz. The waves travel faster and appear more energetic.",
+      "source_text": "The speed of the wave on the string can be derived from the linear mass density and the tension of the string",
+      "reason": "Wave speed depends only on tension and linear density (about 34.6 m/s here), not on amplitude or frequency, so the waves do not travel faster. [Second pass kept it: Wave speed is √(F_T/μ) = √(60/0.05) ≈ 34.6 m/s, independent of amplitude and frequency (the source says speed comes from tension and linear density), so 'the waves travel faster' is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Infer power scaling from vibrating string examples / block 4",
+      "lesson_text": "Increasing tension, so power increases by about twice ... Doubling tension increases power by about $$\\frac{1}{2}$$ times.",
+      "source_text": "If the speed were doubled, by increasing the tension by a factor of four, the power would also be doubled.",
+      "reason": "Power ∝ v ∝ √F_T, so doubling the tension raises power by √2 ≈ 1.41 (checked in Python), not 'about twice' and not '1/2 times'; the key and the explanation are wrong. [Second pass kept it: Since P ∝ v ∝ √F_T, doubling tension multiplies power by √2 ≈ 1.41 (Python), so both 'about twice' and 'about 1/2 times' are wrong, and the source itself says a fourfold tension is needed to double the power.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Apply superposition to overlapping wave pulses / block 2",
+      "lesson_text": "A sound wave bounces off a solid wall. The reflected wave is inverted compared to the original, causing a noticeable echo.",
+      "source_text": "yell, you can hear the sound waves reflect off the rigid surface as an echo",
+      "reason": "An echo is just a reflection; inversion does not cause it, and the pressure wave of sound reflects from a rigid wall without inverting, so the card and its keyed quiz answer mislead. [Second pass kept it: The source only says sound reflects off a rigid surface as an echo, so the card is wrong to say inversion causes the echo; this holds even though displacement inversion at a rigid wall can be defended, so the quiz key itself is debatable.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Determine phase shift from resultant wave amplitude / block 2",
+      "lesson_text": "The phase difference between the two waves is 1.05 radians.",
+      "source_text": "not in source",
+      "reason": "Python gives 2·arccos(4.2/6.0) = 2·arccos(0.7) = 1.59 rad, and φ = 1.05 rad would give A_R = 5.19 cm, so the given solution and grading criterion 4 are wrong. [Second pass kept it: Python gives 2·arccos(0.7) = 1.59 rad, and φ = 1.05 rad would give A_R = 5.19 cm, so the stated solution and criterion 4 are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.3: Correct invalid standing wave modes on strings / block 4",
+      "lesson_text": "The errors are: Step 1 confuses boundary conditions (should be nodes at both ends), Step 2 uses the wrong formula for the fundamental wavelength (should be twice the string length), and Step 3 uses the wrong formula for the fundamental frequency (should divide by twice the length).",
+      "source_text": "not in source",
+      "reason": "Steps 4 and 5 are also wrong (λ2 should be L = 1.2 m, λ3 = 2L/3 = 0.8 m, f2 = 50 Hz, f3 = 75 Hz since f1 = 25 Hz), but the marking guide treats them as correct. [Second pass kept it: Python gives λ = 2.4, 1.2, 0.8 m and f = 25, 50, 75 Hz, so Steps 4 and 5 (λ₂ = 0.6 m, λ₃ = 0.4 m, 100 Hz, 150 Hz) are also wrong but the marking guide omits them.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 5.2: Apply superposition to overlapping wave pulses / block 1",
+      "lesson_text": "Superposition explains many real-world phenomena, such as echoes, noise-cancelling headphones, and the patterns seen in water waves.",
+      "source_text": "not in source",
+      "reason": "The source never mentions noise-cancelling headphones."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.2: Compute string wave power and spherical intensity / block 2",
+      "lesson_text": "Doubling amplitude, power increases by factor of 4 ... Doubling frequency, power increases by factor of 4",
+      "source_text": "If either the angular frequency or the amplitude of the wave were doubled, the power would increase by a factor of four.",
+      "reason": "Two options are equally correct, and the explanation even admits this and cites an 'MCQ length rule'. [Second pass kept it: P ∝ A²ω², so doubling amplitude and doubling frequency both give a factor of 4, making two options equally correct, as the explanation itself admits.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.2: Calculate wave speed, period, and wavelength / block 2",
+      "lesson_text": "questions[2].options: 0.78 s / 440 s / 343 s / 0.0023 s",
+      "source_text": "not about the source",
+      "reason": "The distractors 440 s and 343 s are absurd periods for a 440 Hz sound and just recycle other numbers, so the answer is obvious."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.2: Reconstruct a wave function from wave graphs / block 3",
+      "lesson_text": "It sets the maximum displacement, because period is amplitude ... It fixes the phase shift, because period is zero",
+      "source_text": "not about the source",
+      "reason": "The wrong options are plainly nonsensical, so nobody who studied the lesson would pick them."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 2.2: Reconstruct a wave function from wave graphs / block 3",
+      "lesson_text": "Determine the wave number from the wavelength",
+      "source_text": "not about the source",
+      "reason": "The situation gives no wavelength and no wave speed, so students cannot derive k = 2π m⁻¹; the exercise asks for a step its data cannot support."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+      "lesson_text": "cards[1].altText: Sunlight shining through a window onto a floor",
+      "source_text": "not about the source",
+      "reason": "The image is a dim curtained room with a sliver of light; it shows no power spread over an area and does not match its alt text."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "lesson_text": "Steady vibrations from a refrigerator motor or a box fan can set up stationary circular standing waves on the surface of milk in a glass or bowl.",
+      "source_text": "not about the source",
+      "reason": "The image is an empty ceramic bowl with no liquid or standing waves, so it does not support the idea."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "lesson_text": "Engineers record engine noise and use Fourier analysis to spot resonant frequencies",
+      "source_text": "not about the source",
+      "reason": "The image shows a mechanic pouring engine oil, which has nothing to do with vibration or resonance analysis."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+      "lesson_text": "$$K_\\lambda = U_\\lambda = \\frac{1}{4}\\mu A^2 \\omega^2 \\lambda$$",
+      "source_text": "not about the source",
+      "reason": "The energy per wavelength is stated with no reasoning linking it to the mass elements' SHM kinetic energy, so students cannot see where the 1/4 comes from."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 4",
+      "lesson_text": "Comparing the medium's acceleration $$\\frac{\\partial^2 y}{\\partial t^2}$$ to its curvature $$\\frac{\\partial^2 y}{\\partial x^2}$$ using $$v = \\frac{\\omega}{k}$$ yields the **linear wave equation**.",
+      "source_text": "not about the source",
+      "reason": "The step from the two second derivatives to the wave equation is asserted, not shown."
+    },
+    {
+      "check": "x4",
+      "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 3",
+      "lesson_text": "To find the characteristics of a sinusoidal wave from its equation, write it in the form $$y(x, t) = A \\sin(kx \\mp \\omega t + \\phi)$$",
+      "source_text": "Characteristics of a Traveling Wave on a String A transverse wave on a taut string is modeled with the wave function",
+      "reason": "The wave-function method and the particle velocity and acceleration are explained only in symbols, with no worked numeric case, even though the source has one."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 4",
+      "lesson_text": "$$a_y(x, t) = \\frac{\\partial v_y}{\\partial t} = -A\\omega^2 \\sin(kx - \\omega t + \\phi)$$",
+      "source_text": "not about the source",
+      "reason": "Objective 2 asks students to calculate particle acceleration (and the linear wave equation is taught), but no exercise practices either."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 4",
+      "lesson_text": "The maximum acceleration of the medium is $$|a_{y\\text{max}}| = A\\omega^2$$.",
+      "source_text": "not about the source",
+      "reason": "The transverse acceleration a_y and its maximum Aω² are never asked about in any exercise."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 4",
+      "lesson_text": "including a system with antinodes at both ends (such as a metal rod supported one-quarter of its length from each end)",
+      "source_text": "not about the source",
+      "reason": "Objective 5 promises normal modes for strings with free ends, but free-end modes get only a passing remark and are never practiced."
+    },
+    {
+      "check": "x1",
+      "location": "Exercise 1.1: Classify everyday waves by medium and motion / block 2",
+      "lesson_text": "it creates compressions and rarefactions in the air",
+      "source_text": "not about the source",
+      "reason": "'Rarefactions' is never introduced; the concept only says 'compressions and expansions'."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Types and characteristics of traveling waves / block 4",
+      "summary": "30.00-m string, wave reaches the end in 6.00 s, driven at 2.00 Hz",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed in strings and fluids / block 1",
+      "summary": "2.00 m string of 0.06 kg, linear density and 1 mm segment mass",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed in strings and fluids / block 1",
+      "summary": "Guitar high E and low E string speed and tension",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+      "summary": "Seagull lifted by ocean waves, earthquakes, loud sounds",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 3",
+      "summary": "String vibrator power: 2 m, 70 g string, 90 N, 60 Hz, 4 cm",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+      "summary": "Speaker on a post (spherical) and pebble in pond (circular)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave reflection, superposition, and interference / block 3",
+      "summary": "Sound from two stereo speakers reflecting off walls",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "summary": "Milk on fridge/box fan, automotive Fourier troubleshooting, earthquakes and buildings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify everyday waves by medium and motion / block 2",
+      "summary": "Speaker sound, pond ripples, sunlight through space",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Infer power scaling from vibrating string examples / block 1",
+      "summary": "Guitar string plucked at 0.020 m, 440 Hz",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1: Infer power scaling from vibrating string examples / block 3",
+      "summary": "Teacher shaking rope, doubling amplitude and frequency",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.2: Apply superposition to overlapping wave pulses / block 2",
+      "summary": "Echo, light-to-heavy string junction, two speakers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3: Determine phase shift from resultant wave amplitude / block 2",
+      "summary": "Two 3.0 cm waves giving a 4.2 cm resultant",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Identify node and antinode patterns from snapshots / block 3",
+      "summary": "Metal rod supported at both ends and center",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.3: Correct invalid standing wave modes on strings / block 2",
+      "summary": "1.2 m string at 60 m/s, first three harmonics",
+      "from_source": false,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 9,
+    "major": 10,
+    "minor": 8
+  },
+  "second_pass": {
+    "checked": 9,
+    "dropped": 0
+  },
+  "critical_in_practice": 9
+}

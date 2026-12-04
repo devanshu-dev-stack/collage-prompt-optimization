@@ -1,0 +1,402 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 10,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 2,
+    "x2": 0,
+    "x3": 0,
+    "x4": 0,
+    "x5": 1,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 0,
+    "x11": 1,
+    "x12": 0,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 3,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 26,
+  "examples_from_source": 14,
+  "made_up_examples": 1,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 105,
+  "score": 82,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 95,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and revolution periods / block 2",
+      "lesson_text": "Not quite. Remember that $$\\vartheta$$ is measured in radians.",
+      "source_text": "Lesson's own definition (Concept 1 block 1): \"Because $$\\vartheta$$ is a ratio of two lengths, it is a **unitless** quantity\"",
+      "reason": "This feedback says ϑ is measured in radians, but the lesson itself defines ϑ = s/r as unitless. [Second pass kept it: The lesson says ϑ = s/r is unitless and that radians belong to the polar angle θ, so feedback saying ϑ is measured in radians contradicts the lesson's own definition.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and revolution periods / block 2",
+      "lesson_text": "A clock's minute hand starts at the 12 and moves to the 3. Which statement about its rotational coordinate $$\\vartheta$$ is correct?",
+      "source_text": "not about the source",
+      "reason": "The question never picks a positive direction, and the lesson says you must choose one, so 'decreases by π/2' (counterclockwise positive) is as valid as the keyed 'increases by π/2'. [Second pass kept it: The question sets no positive direction even though the lesson says you must choose one, so 'decreases by π/2' (counterclockwise positive, the usual math convention) is as defensible as the keyed 'increases by π/2'.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Fix errors in constant rotational acceleration kinematics / block 4",
+      "lesson_text": "Step 2: assigns units m/s to rotational velocity instead of rad/s; correct units are rad/s, so $$\\omega_{\\vartheta,f} = 12.0$$ rad/s.",
+      "source_text": "Lesson: \"The SI unit of rotational velocity is the inverse second (s⁻¹)\" and ϑ is \"unitless\"",
+      "reason": "The marking guide gives rad/s and radians as the correct units, which contradicts the lesson's own s⁻¹ and unitless ϑ (the numbers 3.0×4.0 = 12 and ½·3·16 = 24 do check out in Python). [Second pass kept it: The rubric's own numbers check out (3.0×4.0 = 12 and ½·3·16 = 24), but it calls rad/s and radians the 'correct units' while the lesson teaches s⁻¹ and a unitless ϑ, so a student who follows the lesson could be marked against.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.1: Compare rotating disk points to derive rotational velocity / block 2",
+      "lesson_text": "Coin B moves faster in a straight line because it travels farther",
+      "source_text": "not in source",
+      "reason": "The coins move in circles, not straight lines; the keyed answer mixes up 'linear speed' with straight-line motion and can teach a misconception. [Second pass kept it: The coins move in circles, so the keyed answer 'moves faster in a straight line' (repeated in the grading criteria) mixes up linear speed with straight-line motion and invites a misconception.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Compare colliding pucks to infer rotational inertia / block 3",
+      "lesson_text": "When both are pushed with the same force, the child near the center starts spinning much faster than the one on the edge",
+      "source_text": "not in source",
+      "reason": "Two children standing on the same rigid merry-go-round must share one rotational speed, so one cannot spin faster than the other; the scenario is physically impossible. [Second pass kept it: Two children standing on the same rigid merry-go-round must turn at the same rotational speed, so 'the child near the center starts spinning much faster' is physically impossible.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "lesson_text": "Object A still has $$r_\\perp = 2.0\\text{ m}$$, but its motion now decreases $$\\vartheta$$, giving $$L_{A\\vartheta} = -2.4\\text{ kg}\\cdot\\text{m}^2/\\text{s}$$",
+      "source_text": "not available",
+      "reason": "Both bottom corners lie 2.0 m below A's line of motion, so A turns the same way about each; a cross-product computation in Python gives +2.4 kg·m²/s about both, not -2.4. [Second pass kept it: Both bottom corners lie 2.0 m below A's line of motion, so A turns the same way about each; a Python cross product gives +2.4 kg·m²/s about both corners, not −2.4 about the bottom-right one.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 6: Conservation of Angular Momentum in Systems / block 3",
+      "lesson_text": "\\frac{9.4\\text{ kg}\\cdot\\text{m}^2}{3.1\\text{ kg}\\cdot\\text{m}^2}(1.2\\text{ s}^{-1}) = 3.6\\text{ s}^{-1}",
+      "source_text": "Lesson: ϑ \"increases by $$2\\pi$$ for each complete revolution\"",
+      "reason": "1.2 revolutions per second is 2π×1.2 ≈ 7.54 s⁻¹ under the lesson's own definition, so writing it as 1.2 s⁻¹ (and the result as 3.6 s⁻¹) is wrong; the 9.4/3.1 ≈ 3.03 ratio itself is correct. [Second pass kept it: Python gives 9.4/3.1 × 1.2 = 3.64, which is only right in rev/s; under the lesson's own definition of ω (ϑ increases by 2π per revolution), 1.2 rev/s is 7.54 s⁻¹, so labelling the input 1.2 s⁻¹ and the result 3.6 s⁻¹ is a unit error.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Compute rotational kinetic energy and particle angular momentum / block 2",
+      "lesson_text": "Rotational kinetic energy is $$K_{\\text{rot}} = \\frac{1}{2}I0^2 = \\frac{1}{2}(0.25)(4.0^2) = 2.0$$ J.",
+      "source_text": "Lesson: $$K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$$",
+      "reason": "ω has been replaced by the digit 0 in the stem and explanation, so the formula as written gives zero; the value 2.0 J itself checks out in Python. [Second pass kept it: The number is right (½·0.25·16 = 2.0 J in Python), but ω has been replaced by the digit 0, so the formula as shown, ½I0², would give zero and is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Compute rotational kinetic energy and particle angular momentum / block 2",
+      "lesson_text": "Use $$K_{\\text{rot}} = \\frac{1}{2}I0^2 = \\frac{1}{2}(0.80)(3.0^2) = 3.6$$ J.",
+      "source_text": "Lesson: $$K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$$",
+      "reason": "Again ω appears as 0, so the stated formula is wrong even though the number 3.6 J is right. [Second pass kept it: The number is right (½·0.80·9 = 3.6 J in Python), but the formula is again printed as ½I0², which is wrong as written.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.2: Compute rotational kinetic energy and particle angular momentum / block 2",
+      "lesson_text": "The angular momentum is $$L_0 = I0$$, calculated using the same values.",
+      "source_text": "Lesson: $$L_\\vartheta \\equiv I\\omega_\\vartheta$$",
+      "reason": "The marking guide writes angular momentum as I·0, which is wrong and cannot be used to mark answers. [Second pass kept it: The grading criterion writes angular momentum as L_0 = I0 instead of L_ϑ = Iω_ϑ, which is wrong and can't be used to mark answers.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Correct mistakes in a dumbbell collision solution / block 4",
+      "lesson_text": "Step 3: Uses $$2\\ell$$ instead of $$\\ell$$ in angular momentum; correct equation is $$v_{x,\\text{i}} = v_{x,\\text{f}} + \\ell\\omega_{\\vartheta,\\text{f}}$$.",
+      "source_text": "Lesson: \"Solving these two equations together gives $$\\omega_{\\vartheta,\\text{f}} = +\\frac{4v_{\\text{i}}}{3\\ell}$$ ... $$v_{x,\\text{f}} = -\\frac{1}{3}v_{\\text{i}}$$\"",
+      "reason": "The marking guide leaves out the wrong Step 4 answers (ω = vᵢ/(2ℓ), v = 0); solving the flawed Steps 2–3 in sympy does not even give them, and the correct values are 4vᵢ/(3ℓ) and -vᵢ/3, so the guide is incomplete. [Second pass kept it: Sympy shows the flawed Steps 2–3 give ω = 4vᵢ/(5ℓ) and v = −3vᵢ/5, not Step 4's ω = vᵢ/(2ℓ) and v = 0, and the correct answers are 4vᵢ/(3ℓ) and −vᵢ/3; the rubric never addresses the wrong Step 4 results, which are the very quantities the exercise asks for.]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 3",
+      "lesson_text": "A bucket swung in a horizontal circle by a rope",
+      "source_text": "not about the source",
+      "reason": "The image shows water splashing into a bucket sitting on a table, with no rope and no circular motion, so it does not show the force being described."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 3",
+      "lesson_text": "A person pressed against the inner wall of a spinning cylinder",
+      "source_text": "not about the source",
+      "reason": "The image is a swing carousel with riders hanging from chains, not a person against a wall, so it misrepresents the normal-force case in the text."
+    },
+    {
+      "check": "x1",
+      "location": "Exercise 3.2: Draw inertial free-body diagrams for circular turns / block 2",
+      "lesson_text": "What is the name of the net force that points toward the center of a circle during circular motion?",
+      "source_text": "not about the source",
+      "reason": "The keyed answer is 'Centripetal force', a term the lesson never introduces; it only talks about a net inward force causing centripetal acceleration."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 4",
+      "lesson_text": "the downward gravitational force $$F^G_{\\text{Ep},y} = -mg$$ and the road's contact force $$F^c_{\\text{sp}}$$",
+      "source_text": "not about the source",
+      "reason": "The superscript/subscript force notation (G, c, Ep, sp) is used without ever being explained."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "lesson_text": "object B (inertia 0.50 kg, speed 1.0 m/s) moves along the diagonal at 30° to the vertical side of length 2.0 m",
+      "source_text": "not about the source",
+      "reason": "The lever-arm geometry is given only in words, with no diagram and no stated direction of travel, so students cannot follow the signs or the trigonometry."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Centripetal and Tangential Acceleration in Circles / block 3",
+      "lesson_text": "$$a_t = \\frac{dv}{dt} = r\\alpha_\\vartheta$$",
+      "source_text": "not about the source",
+      "reason": "Tangential acceleration a_t, rα and the total-acceleration magnitude are never asked about, even though Exercise 2.1's title promises tangential acceleration."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.3: Classify everyday motions as revolving or rotating / block 3",
+      "lesson_text": "The example *Earth spinning on its axis* shows a motion where the axis passes through the object. What type of motion is this?",
+      "source_text": "not about the source",
+      "reason": "The cards just above say 'This is an example of rotation', and the question wording restates the definition, so the answer is given away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Compare rotating disk points to derive rotational velocity / block 4",
+      "lesson_text": "On the spinning potter's wheel, what explains why the lump near the edge moves faster than the one at the center?",
+      "source_text": "not about the source",
+      "reason": "The example text already says the edge lump 'moves much faster along its path', and the distractors (heavier lump, closer is faster) are not plausible."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 6.1: Predict diver spin rate after tucking arms / block 2",
+      "lesson_text": "A diver leaves the diving board rotating at 1.2 revolutions per second with arms and legs extended. The diver's rotational inertia is 9.4 kg·m².",
+      "source_text": "not about the source",
+      "reason": "The 'prediction' uses the same numbers as the worked example in Concept 6 block 3, so students can copy the answer instead of applying the idea."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.1",
+      "lesson_text": "Compare rotating disk points to derive rotational velocity",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Interpret variables in angular momentum and lever arm",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.2",
+      "lesson_text": "Compute rotational kinetic energy and particle angular momentum",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Circular Motion, Rotational Coordinates, and Velocity / block 1",
+      "summary": "Clock hour hand at 4:30, ϑ = +2.36",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Circular Motion, Rotational Coordinates, and Velocity / block 2",
+      "summary": "Train on a straight track as translational motion",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Compare rotating disk points to derive rotational velocity / block 1",
+      "summary": "Two coins on a spinning disk",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Compare rotating disk points to derive rotational velocity / block 3",
+      "summary": "Clay lumps on a potter's wheel",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Calculate rotational coordinates, speeds, and revolution periods / block 2",
+      "summary": "Merry-go-round children, wheel rim speed, platform period",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.3: Classify everyday motions as revolving or rotating / block 2",
+      "summary": "Earth spinning, Moon orbiting, potter's wheel",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 1",
+      "summary": "Car turning right, passenger pressed against door",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 1",
+      "summary": "Cube sliding off a turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 3",
+      "summary": "Cyclist, bucket on rope, person against spinning wall",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Inward Forces in Inertial Reference Frames / block 4",
+      "summary": "Rollerblader leaning into a curve, θ ≈ 30°",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Decode centripetal and tangential acceleration equations / block 7",
+      "summary": "Numerical centripetal acceleration, car on a track",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2: Fix errors in constant rotational acceleration kinematics / block 2",
+      "summary": "Disk with α = 3.0 s⁻², flawed solution",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Draw inertial free-body diagrams for circular turns / block 2",
+      "summary": "60 kg rollerblader inward force, 192 N",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Mass Distribution / block 1",
+      "summary": "Pucks on strings, hammer, skaters and tightrope walkers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Mass Distribution / block 2",
+      "summary": "Uniform rod about its center by integration",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Mass Distribution / block 4",
+      "summary": "Uniform rod about one end by parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Compare colliding pucks to infer rotational inertia / block 1",
+      "summary": "Pucks on 20 cm and 40 cm strings struck equally",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Compare colliding pucks to infer rotational inertia / block 3",
+      "summary": "Children at different radii on a merry-go-round",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.2: Reconstruct rod rotational inertia using parallel-axis theorem / block 2",
+      "summary": "2.0 kg, 1.2 m rod about its end, 0.96 kg·m²",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "summary": "Objects A and B on a rectangle, lever arms about corners",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Interpret variables in angular momentum and lever arm / block 7",
+      "summary": "Numerical L for particles",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2: Compute rotational kinetic energy and particle angular momentum / block 2",
+      "summary": "Disk, ring and wheel K_rot and L numericals",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Systems / block 3",
+      "summary": "Diver tucking, 9.4 to 3.1 kg·m²",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum in Systems / block 4",
+      "summary": "Puck hitting a dumbbell elastically",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Predict diver spin rate after tucking arms / block 2",
+      "summary": "Diver tucking prediction",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Correct mistakes in a dumbbell collision solution / block 2",
+      "summary": "Dumbbell collision flawed solution",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 11,
+    "major": 3,
+    "minor": 10
+  },
+  "second_pass": {
+    "checked": 12,
+    "dropped": 1
+  },
+  "critical_in_practice": 9
+}
