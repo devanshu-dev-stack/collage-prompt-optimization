@@ -1,0 +1,273 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Explain variables in the wave power equation / block 7",
+   "lesson_text": "questions[1].correctAnswer: 11.25 W ... $$P_{\\text{ave}} = \\frac{1}{2} \\times 0.025 \\times (0.030)^2 \\times (250)^2 \\times 40$$. This gives $$P_{\\text{ave}} = 11.25$$ W.",
+   "source_text": "not about the source (P_ave = ½ μ A² ω² v)",
+   "reason": "Python gives 0.5·0.025·0.030²·250²·40 = 28.125 W, so the 11.25 W answer key is wrong. [Second pass kept it: Python gives 0.5*0.025*0.030^2*250^2*40 = 28.125 W, so the 11.25 W answer key and explanation are wrong by the lesson's own formula P_ave = ½μA²ω²v.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.1: Explain variables in the wave power equation / block 7",
+   "lesson_text": "questions[2].correctAnswer: 18 W ... $$P_{\\text{ave}} = \\frac{1}{2} \\times 0.040 \\times (0.020)^2 \\times (300)^2 \\times 50$$. The result is $$P_{\\text{ave}} = 18$$ W.",
+   "source_text": "not about the source (P_ave = ½ μ A² ω² v)",
+   "reason": "Python gives 0.5·0.040·0.020²·300²·50 = 36 W, so the 18 W answer key is wrong. [Second pass kept it: Python gives 0.5*0.040*0.020^2*300^2*50 = 36 W, so the 18 W answer key is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Correct mistakes in finding transverse medium acceleration / block 4",
+   "lesson_text": "Step 4: Calculates $$\\frac{\\partial y}{\\partial t}$$ as $$-0.3 \\times 2.0 \\times 1$$ instead of $$-0.3 \\times 2.0 \\times 1$$; correct value is $$-0.6\\text{ m/s}$$ but this is not needed for acceleration.",
+   "source_text": "not about the source",
+   "reason": "Step 4 is correct (Python confirms -0.6 m/s) and the 'error' compares an expression with itself, so this marking criterion rewards finding an error that is not there. [Second pass kept it: Step 4 of the flawed solution is correct (Python: -0.3*2.0*1 = -0.6 m/s), and the criterion compares the expression with itself, so it marks a nonexistent error as one students must find.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.2: Calculate wave speeds in stretched strings and fluids / block 2",
+   "lesson_text": "The other changes increase $$\\mu$$ or decrease $$F_T$$, lowering the speed.",
+   "source_text": "the linear density is defined as the mass per length",
+   "reason": "Shortening a string does not change its linear density (mass per length), so the explanation for the 'Shorten the string' option is wrong. [Second pass kept it: Shortening a uniform string keeps its mass per length the same (Python: 0.045/1.5 = 0.03 kg/m for any cut piece), so the speed stays √(90/0.03) ≈ 54.8 m/s and the explanation's claim that shortening raises μ and lowers the speed is false.]"
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Sinusoidal Wave Functions and Medium Motion / block 5",
+   "lesson_text": "To check if a given function is a valid wave solution, compute its second partial derivatives with respect to $$x$$ and $$t$$ and verify that their ratio equals $$\\frac{1}{v^2}$$.",
+   "source_text": "not about the source",
+   "reason": "Objective 2 asks students to verify solutions to the linear wave equation, but no exercise asks them to do it."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 2: Sinusoidal Wave Functions and Medium Motion / block 5",
+   "lesson_text": "Comparing this curvature to the particle acceleration $$a_y = \\frac{\\partial^2 y}{\\partial t^2}$$ and substituting $$v = \\frac{\\omega}{k}$$ yields the **linear wave equation**",
+   "source_text": "not about the source",
+   "reason": "The algebra (dividing -Ak² sin by -Aω² sin to get k²/ω² = 1/v²) is skipped, so students cannot see where the equation comes from."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 3",
+   "lesson_text": "**Wavelength:** Multiply the wave speed by the period: $$\\lambda = vT = (5.00\\text{ m/s})(0.50\\text{ s}) = 2.50\\text{ m}$$.",
+   "source_text": "not about the source",
+   "reason": "The worked example uses λ = vT before block 4 introduces the relation v = λ/T."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+   "lesson_text": "Their wavelengths are given by $$\\lambda_n = \\frac{2}{n}L$$, where $$v$$ is the wave speed on the string.",
+   "source_text": "not about the source",
+   "reason": "v is defined in a sentence about wavelengths that does not contain v, and the lesson never explains why nodes at both ends give λ = 2L/n."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "lesson_text": "supporting a metallic rod one-quarter of its length from each end forces nodes at those points, making the $$n = 1$$ mode impossible.",
+   "source_text": "In part (b), the rod is supported at positions one quarter of the length from each end of the rod, and there are free boundary conditions at both ends.",
+   "reason": "The lesson does not explain that the rod's ends are free (antinodes), so students cannot follow why the n = 1 mode is ruled out."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 1",
+   "lesson_text": "$$y(x, t) = [2A \\sin(kx)] \\cos(\\omega t)$$",
+   "source_text": "The standing wave patterns that are possible for a string, the first four of which are shown in Figure 16.29",
+   "reason": "Node and antinode positions are given only as formulas, with no diagram linking them to the visible standing-wave patterns that the normal-mode table depends on."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 5: Wave Reflection, Transmission, and Superposition / block 4",
+   "lesson_text": "y_R(x, t) = \\left[2A \\cos\\left(\\frac{\\phi}{2}\\right)\\right] \\sin\\left(kx - \\omega t + \\frac{\\phi}{2}\\right)",
+   "source_text": "not about the source",
+   "reason": "No exercise asks for the resultant amplitude A_R, or how it depends on the phase shift φ."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "lesson_text": "cards[3].altText: Multi-story city buildings and a wide-span gymnasium roof",
+   "source_text": "not about the source",
+   "reason": "The image is a night city skyline with no gymnasium roof and nothing showing resonance or earthquake damage, so it does not match its alt text or the idea."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "lesson_text": "cards[2].altText: A stretched metal spring coil showing compressions",
+   "source_text": "not about the source",
+   "reason": "The image is a blurry close-up of a tightly wound spring with no visible compressions or expansions, so it does not show a longitudinal wave."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classify mechanical, electromagnetic, and matter wave examples / block 3",
+   "lesson_text": "The air molecules oscillate back and forth in the direction the sound moves, making this a longitudinal mechanical wave.",
+   "source_text": "not about the source",
+   "reason": "The example cards state each answer outright ('longitudinal mechanical wave', 'do not require a medium', 'known as matter waves'), so the questions can be answered by copying."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 6.2: Identify standing wave resonance in real-world systems / block 3",
+   "lesson_text": "questions[1].options[4]: Every point on the string stays still",
+   "source_text": "not about the source",
+   "reason": "Wrong options such as 'Every point on the string stays still' and 'The string vibrates at random frequencies' are implausible to anyone who studied the lesson."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.1: Decode parameters in a sinusoidal wave function / block 3",
+   "lesson_text": "What does the symbol $$A$$ represent in the wave function $$y(x, t) = A \\sin(kx - \\omega t + \\phi)$$?",
+   "source_text": "not about the source",
+   "reason": "All six questions ask only for the name and unit of a symbol, which the equation block just above gives, so they test recall rather than modelling."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 1.2: Calculate wavelength, period, and wave speed from graphs / block 1",
+   "lesson_text": "Answer the questions below covering calculation of wavelength, period, and wave speed from given values or graphs.",
+   "source_text": "not about the source",
+   "reason": "The exercise promises graphs, but there are none, so it does not test reading wave properties from a graph."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 1.2",
+   "lesson_text": "Calculate wavelength, period, and wave speed from graphs",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Calculate wave speeds in stretched strings and fluids",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse reflection at fixed and free boundaries",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Derive constructive and destructive interference from wave graphs",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "summary": "Transverse waves: guitar strings, pond ripples, S-waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "summary": "Longitudinal wave on a spring; sound; P-waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "summary": "Ocean waves and seismic waves combine both motions",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 3",
+   "summary": "30.00 m string shaken at 2.00 Hz, pulse reaches wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify mechanical, electromagnetic, and matter wave examples / block 2",
+   "summary": "Sound from a speaker in air",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Classify mechanical, electromagnetic, and matter wave examples / block 2",
+   "summary": "Light from a lamp as an electromagnetic wave",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Classify mechanical, electromagnetic, and matter wave examples / block 2",
+   "summary": "Electron diffraction as a matter wave",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Sinusoidal Wave Functions and Medium Motion / block 3",
+   "summary": "y = 0.2 m sin(6.28x − 1.57t) wave on a taut string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "2.00 m string of 0.06 kg gives μ = 0.03 kg/m",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "High E and low E guitar string speeds and tensions",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "Speed of sound in air at 20 °C is 343 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 1",
+   "summary": "Water wave lifting a seagull",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 3",
+   "summary": "2.00 m, 70 g string at 90 N, 60 Hz, 4.00 cm amplitude gives 201.59 W",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Energy, Power, and Intensity of Waves / block 4",
+   "summary": "Speaker on a post (spherical) and pebble in a pond (circular)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection, Transmission, and Superposition / block 1",
+   "summary": "String tied to a wall and to a ring on a frictionless pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Wave Reflection, Transmission, and Superposition / block 3",
+   "summary": "Stereo speakers and wall reflections loud and quiet spots",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+   "summary": "2.00 m string with 2.00 kg hanging mass, first three normal modes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "summary": "Metallic rod supported at quarter points",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 5",
+   "summary": "Guitar/flute, automobile part resonance with Fourier analysis, buildings in earthquakes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Identify standing wave resonance in real-world systems / block 2",
+   "summary": "Guitar string, metal rod at quarter supports, building during earthquake",
+   "from_source": true,
+   "source_had_one": false
+  }
+ ]
+}

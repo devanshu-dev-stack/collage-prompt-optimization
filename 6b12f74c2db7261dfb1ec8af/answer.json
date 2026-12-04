@@ -1,0 +1,268 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Determine string tension from observed harmonic frequencies / block 2",
+   "lesson_text": "Solution:\nThe tension in the string is 230 N.",
+   "source_text": "not in source",
+   "reason": "Re-computed in Python: λ3 = 2(1.0)/3 = 0.667 m, v = 240 × 0.667 = 160 m/s, F_T = 0.005 × 160² = 128 N (≈130 N, as the lesson's own grading criterion says), so the stated solution of 230 N is wrong. [Second pass kept it: Python gives λ3 = 0.667 m, v = 160 m/s and F_T = 0.005×160² = 128 N (about 130 N, matching the lesson's own grading criteria), so the stated solution of 230 N is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.3: Fix errors in summing phase-shifted sinusoidal waves / block 4",
+   "lesson_text": "Step 3: Uses the wrong sine addition formula; should use sin(α) + sin(β) = 2 sin[(α + β)/2] cos[(α - β)/2]; correct expansion: y_R(x, t) = 2 × 2.0 cm × sin(5.0x - 10t + π/6) × cos(π/6).",
+   "source_text": "The resultant wave has the same wave number and angular frequency, an amplitude of",
+   "reason": "Checked numerically: sin(α+β)+sin(α) and 2 sin(α+β/2)cos(β/2) both give 1.6287 for a test value, so the flawed Step 3 is actually correct, and the marking guide wrongly marks it as an error (its 'correct expansion' is the same as Step 3). [Second pass kept it: Python confirms sin(α+β)+sin(α) = 2 sin(α+β/2)cos(β/2) (both 1.6287 at α=0.7, β=π/3), so Step 3 is correct and the marking guide wrongly marks it as an error, giving the same expansion as its 'correction'.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+   "lesson_text": "Wave number, cycles per meter",
+   "source_text": "is dehned as the wave number. The symbol for the wave number is k and has units of inverse meters,",
+   "reason": "k = 2π/λ counts radians per meter, not cycles per meter (cycles per meter is 1/λ), so the answer key and its explanation are wrong. [Second pass kept it: The source and the lesson define k = 2π/λ in inverse meters, which is radians per meter; 'cycles per meter' is 1/λ, so the keyed answer and its explanation are off by a factor of 2π.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+   "lesson_text": "Angular frequency, cycles per second",
+   "source_text": "not in source",
+   "reason": "ω = 2π/T is in radians per second; cycles per second is the frequency f, so the keyed answer mixes up ω and f. [Second pass kept it: ω = 2π/T is radians per second; cycles per second is the frequency f = ω/2π, so the keyed answer confuses ω with f.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Concept 5: Boundary Reflection, Superposition, and Wave Interference / block 1",
+   "lesson_text": "In both cases, the reflected and transmitted waves have smaller amplitudes than the incident wave",
+   "source_text": "Both the incident and the reflected waves have amplitudes less than the",
+   "reason": "For a wave going from a high-density string into a low-density string, the transmitted amplitude is larger than the incident amplitude (2Z1/(Z1+Z2) > 1). The source's sentence for that case is garbled and does not support the claim for transmitted waves. [Second pass kept it: The source's sentence for the high-to-low density case is garbled, and standard physics gives a transmitted amplitude ratio of 2Z1/(Z1+Z2) > 1 (1.33 for Z1=2, Z2=1), so saying the transmitted wave is smaller in both cases is wrong.]"
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 2.2: Reconstruct wave properties from a given graph / block 2",
+   "lesson_text": "At time $$t = 0$$, the displacement of the string is modeled by $$y(x, 0) = 0.10 \\sin(4.00\\,x + \\frac{\\pi}{3})$$",
+   "source_text": "not about the source",
+   "reason": "The exercise refers to 'the given wave graph', but no graph is shown, and the situation never gives ω, speed or period, so students cannot reach the solution's ω = 2.00 s⁻¹, T = 3.14 s or v = 0.50 m/s."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.3: Calculate normal mode wavelengths and resonant frequencies / block 2",
+   "lesson_text": "$$x = n\\frac{\\lambda}{2}$$, $$n = 0, 1, 2, \\dots$$",
+   "source_text": "not about the source",
+   "reason": "This is the lesson's own general node formula, and for the second harmonic (λ = L) it gives the same node positions as the keyed option x = nL/2, so two options are defensible. [Second pass kept it: For the second harmonic λ = L, so the option x = nλ/2 (the lesson's own node formula) gives nodes at 0, L/2 and L on the string, the same as the keyed option, which makes two answers defensible.]"
+  },
+  {
+   "check": "x1",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+   "lesson_text": "Second harmonic (first overtone)",
+   "source_text": "not about the source",
+   "reason": "The table uses normal modes, harmonics and overtones before block 3 defines normal modes and block 5 explains harmonics and overtones."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 5: Boundary Reflection, Superposition, and Wave Interference / block 4",
+   "lesson_text": "y_R(x, t) = \\left[2A \\cos\\left(\\frac{\\phi}{2}\\right)\\right] \\sin\\left(kx - \\omega t + \\frac{\\phi}{2}\\right)",
+   "source_text": "not about the source",
+   "reason": "The resultant is stated with no trig identity or steps, yet Exercise 5.3 asks students to judge that very sum-to-product step."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 2",
+   "lesson_text": "Scientific electron microscope inside a physics lab",
+   "source_text": "not about the source",
+   "reason": "The image shows an ordinary light microscope (oil-immersion objectives over a glass slide), not an electron microscope, so it misleads as an illustration of matter waves."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "lesson_text": "Collapsed building rubble after an earthquake",
+   "source_text": "not about the source",
+   "reason": "The photo shows rubble that looks like an airstrike in a dense city block, not a selective resonance collapse, so it does not show the building-height resonance the card describes."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 2: Mathematical Wave Functions and Medium Motion / block 4",
+   "lesson_text": "**Transverse acceleration**: $$a_y(x,t) = \\frac{\\partial v_y}{\\partial t} = -A\\omega^2 \\sin(kx - \\omega t + \\phi)$$",
+   "source_text": "not about the source",
+   "reason": "Objective 2 asks students to compute particle acceleration, but no exercise practices transverse acceleration or the linear wave equation."
+  },
+  {
+   "check": "x18",
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 4",
+   "lesson_text": "the bulk modulus is $$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+   "source_text": "not about the source",
+   "reason": "The quantities ΔP, ΔV and V₀ in the bulk modulus equation are never asked about in any exercise."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 2.1: Decode variables in the sinusoidal wave function / block 3",
+   "lesson_text": "In the wave function, what does $$x$$ stand for?",
+   "source_text": "not about the source",
+   "reason": "Seven questions only ask students to copy symbol meanings from the equation block shown just above, while the objective calls for modeling and analysis."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 4.1: Explain how amplitude and frequency affect power / block 3",
+   "lesson_text": "What does $$P_{\\text{ave}}$$ represent in the equation above?",
+   "source_text": "not about the source",
+   "reason": "Five questions only test recall of symbol definitions that are printed directly above them."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.1: Classify everyday waves as transverse or longitudinal / block 3",
+   "lesson_text": "When you speak, sound waves travel through air as regions of compression and rarefaction. What type of mechanical wave is this?",
+   "source_text": "not about the source",
+   "reason": "The wording 'compression and rarefaction' gives the answer away, and 'Electromagnetic wave' is not a believable option for a question that asks which type of mechanical wave this is."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 2",
+   "lesson_text": "Normal Modes on a String with Fixed Ends",
+   "source_text": "not about the source",
+   "reason": "Normal modes appear only as a table of formulas, with no diagram linking λ = 2L/n to the node and antinode patterns students must find."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 6.1: Identify nodes, antinodes, and resonance in physical systems / block 3",
+   "lesson_text": "Explains how the bottle example shows standing waves and resonance in the air column, with nodes and antinodes forming along its length.",
+   "source_text": "not about the source",
+   "reason": "The concept never teaches where nodes and antinodes form in air columns, yet the exercise requires students to explain them."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 6.1: Identify nodes, antinodes, and resonance in physical systems / block 3",
+   "lesson_text": "Resonance, because wind matches the bridge's natural frequency",
+   "source_text": "not in source",
+   "reason": "It strengthens the common misconception that a steady wind drives a bridge at a matching frequency (real wind-induced collapses involve aeroelastic flutter), with no correction."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict pulse reflection at fixed and free ends",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Derive constructive and destructive interference from overlapping pulses",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Identify nodes, antinodes, and resonance in physical systems",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 5",
+   "summary": "30.00 m string, 2.00 Hz, wave reaches wall in 6.00 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Types and Properties of Traveling Waves / block 1",
+   "summary": "Guitar string, pond ripples, sound, seismic P/S waves",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Mathematical Wave Functions and Medium Motion / block 3",
+   "summary": "y = 0.2 sin(6.28x − 1.57t) characteristics",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 1",
+   "summary": "2.00 m, 0.06 kg string and 1.00 mm section mass",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 3",
+   "summary": "High E and low E guitar string speeds and tension",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Wave Speed in Strings and Fluids / block 4",
+   "summary": "Speed of sound in air 343 m/s at 20 °C",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave Energy, Power, and Intensity / block 1",
+   "summary": "Water wave lifting a seagull",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave Energy, Power, and Intensity / block 3",
+   "summary": "String vibrator power, 70 g, 90 N, 60 Hz, 4 cm",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Wave Energy, Power, and Intensity / block 5",
+   "summary": "Speaker on a post (spherical) and pebble in pond (circular)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Boundary Reflection, Superposition, and Wave Interference / block 3",
+   "summary": "Stereo speakers creating loud and quiet spots",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 1",
+   "summary": "Refrigerator vibrations on a glass of milk",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 3",
+   "summary": "Child on a swing; metal rod held at quarter points",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Standing Waves, Normal Modes, and Resonance / block 4",
+   "summary": "Guitar, flute, car part resonance, earthquake building collapse",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1: Identify nodes, antinodes, and resonance in physical systems / block 2",
+   "summary": "Blowing across a bottle to make an air-column standing wave",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1: Identify nodes, antinodes, and resonance in physical systems / block 2",
+   "summary": "Bridge swaying in steady wind as resonance",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.2: Derive constructive and destructive interference from overlapping pulses / block 1",
+   "summary": "Two identical pulses overlapping on a string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2: Determine string tension from observed harmonic frequencies / block 2",
+   "summary": "1.0 m string, third harmonic 240 Hz, find tension",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2: Calculate wave speed, period, and wavelength / block 2",
+   "summary": "Practice: 20.0 m rope pulse; 340 m/s sound at 170 Hz",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

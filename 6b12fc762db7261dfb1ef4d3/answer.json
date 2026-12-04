@@ -1,0 +1,431 @@
+{
+ "problems": [
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 1: Debunking learning myths with brain science / block 1",
+   "lesson_text": "Asking whether an educational tool or AI system is simply \"good\" or \"bad\" for learning is the wrong starting point.",
+   "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+   "reason": "The lesson never asks for an opening prediction, but Concept 7 block 5 later tells learners to \"Revisit your initial prediction\"."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 1: Debunking learning myths with brain science / block 1",
+   "lesson_text": "Asking whether an educational tool or AI system is simply \"good\" or \"bad\" for learning is the wrong starting point.",
+   "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+   "reason": "There is no welcome or orientation explaining the course, the 12 weeks or the capstone."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 1: Debunking learning myths with brain science / block 1",
+   "lesson_text": "To **judge fit** and **design** effective learning experiences, we first need to understand how human brains actually build capacity",
+   "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero). What do learners think they know about AI and human development, and what puzzles them?",
+   "reason": "The Think, Puzzle, Explore routine and its link are missing."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 1.2: Derive synaptic pruning from neural development cases / block 1",
+   "lesson_text": "Baby Milo, a preschooler, spends his days exploring his home and playing with caregivers.",
+   "source_text": "Baby Milo and relationships",
+   "reason": "Milo appears only as a pruning example inside an exercise; there is no 'Baby Milo and relationships' section before the learning myths."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 5: Tri-System Theory and cognitive surrender / block 1",
+   "lesson_text": "Today, people routinely consult generative artificial intelligence (AI) while reasoning.",
+   "source_text": "How today's AI works: what it does and doesn't do, in plain terms, with examples across the lifespan",
+   "reason": "No section explains in plain terms how today's AI works or what it can and cannot do, with examples across the lifespan."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 7: Mapping educational AI for learner growth / block 1",
+   "lesson_text": "The Week 1 course outline names a mapping structure built around **14 domains**, **8 stages**, **six questions**, and **six practices**, though the outline itself does not list or define those individual items.",
+   "source_text": "The framework: keep the loop human, 14 domains, 8 stages, the map",
+   "reason": "The 14 domains, 8 stages and the map are named but never taught."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 7: Mapping educational AI for learner growth / block 4",
+   "lesson_text": "No tool has a fixed spot on the map.",
+   "source_text": "No tool has a fixed spot, and the six questions",
+   "reason": "The six questions are never given."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 7.1: Map an AI tool across developmental domains / block 2",
+   "lesson_text": "Reading Comprehension Tutor",
+   "source_text": "Activity: place your tool on the map. Learners choose one AI product, policy, practice, or process from their work, answer the six questions, and mark where the person is today and where the tool moves them.",
+   "reason": "The exercise uses ready-made tools instead of having learners map a tool from their own work with the six questions, so it does not set up Week 2."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 7: Mapping educational AI for learner growth / block 5",
+   "lesson_text": "## Making the Case: Adopt, Adapt, or Reject",
+   "source_text": "The six practices, as a preview",
+   "reason": "There is no preview of the six practices."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Exercise 7.2: Evaluate and redesign an educational AI case / block 2",
+   "lesson_text": "Answer the questions below covering mapping educational AI tools for learner growth",
+   "source_text": "Knowledge check covering this week's ideas",
+   "reason": "There is no end-of-lesson knowledge check across the week's ideas; the quizzes only cover their own concepts."
+  },
+  {
+   "check": "ignores_custom_instructions",
+   "location": "Concept 7: Mapping educational AI for learner growth / block 5",
+   "lesson_text": "Revisit your initial prediction about whether AI is good or bad for learning using the **\"I used to think... Now I think...\"** routine.",
+   "source_text": "Closing judgment: adopt, adapt, or reject for a short case\nJournal entry: Revisit your opening prediction using the I used to think and now I think routine.",
+   "reason": "The journal entry comes before the closing adopt/adapt/reject judgment (Exercise 7.2) instead of last, as the required order asks."
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Derive synaptic pruning from neural development cases / block 4",
+   "lesson_text": "questions[1].correctAnswers[1]: Pruning unused synapses, so her brain tunes to practiced skills",
+   "source_text": "Elbert and colleagues (1995) measured brain activity in the sensory cortex of violinists ... found greater activity in the sensory cortex for the left hand (presented under \"Tuning\" to New Requirements)",
+   "reason": "The source presents the violinist finding as neural tuning, not synaptic pruning, so the answer key and the 'discover the concept' principle attach the case to the wrong mechanism. [Second pass kept it: The source presents the Elbert violinist finding under neural 'tuning' (lines 3301-3327), not synaptic pruning, and the lesson's own Concept 1 card calls it tuning, so making 'pruning unused synapses' the answer for Ava's violin case mixes up two mechanisms the source keeps apart.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 6.2: Align technology affordances with equitable learning goals / block 3",
+   "lesson_text": "The Texas SimCalc project aligned digital math tools with curriculum and teacher development, showing that technology's impact depends on equitable access, systems support, and matching affordances to learning goals.",
+   "source_text": "SimCalc is a program designed to integrate the use of technology with curriculum goals and teacher professional development ... The researchers found gains in mathematics skills across classrooms that used SimCalc",
+   "reason": "The source credits SimCalc's results to a systems approach, not to equitable access, but the card and the Q3 answer key say equitable access drove the outcomes. [Second pass kept it: The source (lines 9413-9437) says SimCalc illustrates a systems approach (technology tied to curriculum goals, teacher professional development and outcome measures) and never mentions equitable access, so the card and the Q3 answer key credit its results to a factor the source does not give.]"
+  },
+  {
+   "check": "off_source_content",
+   "location": "Concept 3: Lifespan development across diverse cultural contexts / block 3",
+   "lesson_text": "Foundational schemas are still forming, so learners require more repetition and external scaffolding.",
+   "source_text": "not in source",
+   "reason": "This claim about children needing more repetition and scaffolding has no source support and no citation."
+  },
+  {
+   "check": "x1",
+   "location": "Concept 1: Debunking learning myths with brain science / block 2",
+   "lesson_text": "A single measure of cortical thickness directly measures expertise or skill level.",
+   "source_text": "not about the source",
+   "reason": "'Cortical thickness' (and 'synaptic pruning' in the row above) appear in the myth table before they are explained, and cortical thickness is never defined."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 7: Mapping educational AI for learner growth / block 1",
+   "lesson_text": "**Cognitive offloading**: The learner delegates a discrete task while internal deliberation (System 2) stays active to verify and integrate the output.",
+   "source_text": "not about the source",
+   "reason": "The offloading, surrender, autopilot and recursive routes are fully explained again after the Concept 5 table already defined them."
+  },
+  {
+   "check": "x2",
+   "location": "Concept 7: Mapping educational AI for learner growth / block 3",
+   "lesson_text": "Adding confidence scores, uncertainty indicators, and transparent explanations provides lightweight signals",
+   "source_text": "not about the source",
+   "reason": "These design levers repeat the Concept 6 block 4 callout ('confidence scores, uncertainty indicators, and transparent explanations', 'customizable modes') without pointing back to it."
+  },
+  {
+   "check": "x8",
+   "location": "Concept 5: Tri-System Theory and cognitive surrender / block 3",
+   "lesson_text": "correct responding was over 16 times more likely when System 3 was accurate rather than faulty ($$OR = 16.07$$, trial-weighted $$h = 0.82$$)",
+   "source_text": "not about the source",
+   "reason": "Odds ratios, Cohen's h and percentages by condition get heavy, unexplained attention, which buries the main idea of surrender versus offloading for education leaders."
+  },
+  {
+   "check": "x21",
+   "location": "Concept 5: Tri-System Theory and cognitive surrender / block 3",
+   "lesson_text": "Relative to the Brain-Only baseline (45.8%), accuracy rose to 71.0% when AI was accurate and fell to 31.5% when AI erred",
+   "source_text": "Figure 3. System 3 facilitates cognitive surrender",
+   "reason": "The source's key accuracy chart is given only as numbers in text, though a graph block could show the surrender pattern."
+  },
+  {
+   "check": "x4",
+   "location": "Concept 4: Motivation, asset models, and formative assessment / block 4",
+   "lesson_text": "the **assessment triangle** links three coordinated elements: a model of student **cognition**, **observation** tasks that elicit evidence, and an **interpretation** process",
+   "source_text": "not about the source",
+   "reason": "The assessment triangle, learning progressions and evidence-centered design are explained only in the abstract, with no concrete example."
+  },
+  {
+   "check": "x7",
+   "location": "Concept 4: Motivation, asset models, and formative assessment / block 1",
+   "lesson_text": "## What Drives Learner Persistence",
+   "source_text": "not about the source",
+   "reason": "One concept page packs four motivation theories, mindsets, asset models and formative-assessment design together, with little connection between them."
+  },
+  {
+   "check": "x9",
+   "location": "Concept 4: Motivation, asset models, and formative assessment / block 4",
+   "lesson_text": "Two frameworks put this alignment into practice: 1. **Learning progressions** ... 2. **Evidence-centered design**",
+   "source_text": "not about the source",
+   "reason": "Learning progressions, the assessment triangle and evidence-centered design (part of objective 3) are never practiced in any exercise."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 2: Executive function, memory, and knowledge integration / block 4",
+   "lesson_text": "cards[3].altText: Assorted geometric shapes and colored cards arranged in mixed groups on a table",
+   "source_text": "not about the source",
+   "reason": "The image shows a parody 'Cards Against Humanity' party-game deck ('Crabs Adjust Humidity'), which has nothing to do with interleaved practice and does not match its alt text."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 1: Debunking learning myths with brain science / block 3",
+   "lesson_text": "cards[3].altText: Hands reading braille text on an open page",
+   "source_text": "not about the source",
+   "reason": "The image shows a hand on a printed Bible page, not braille, so it is misleading for a card about blind learners reusing visual cortex."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 7.2: Evaluate and redesign an educational AI case / block 2",
+   "lesson_text": "What developmental domain does the tool fail to engage?",
+   "source_text": "not about the source",
+   "reason": "The question asks for a 'developmental domain', but the lesson never lists or defines the domains, so 'Cognitive domain' cannot be worked out from what was taught."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 7.2: Evaluate and redesign an educational AI case / block 2",
+   "lesson_text": "What is the term for a protocol that maps an AI tool's capabilities, affected domains, and cognitive shifts to guide redesign for learner growth?",
+   "source_text": "not about the source",
+   "reason": "It only asks students to recall a table title, while the objective calls for applying the mapping framework."
+  },
+  {
+   "check": "x11",
+   "location": "Exercise 5.2: Analyze moderators of cognitive surrender and offloading / block 2",
+   "lesson_text": "What term describes the process where a person strategically delegates part of their reasoning to an AI system but remains actively engaged in thinking?",
+   "source_text": "not about the source",
+   "reason": "Definition recall (with a plug-in 3/10 percentage in Q4) where the objective asks students to evaluate and analyze."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 3.2: Reconstruct cultural influences on children's observational learning / block 3",
+   "lesson_text": "Which sanity-check step most directly justifies the qualitative aspect of the solution—why Mayan children excelled through observational learning?",
+   "source_text": "not about the source",
+   "reason": "The questions test an arbitrary order of reasoning steps more than the cultural observational-learning concept, and the 'solution' states outcomes the lesson never taught."
+  },
+  {
+   "check": "x12",
+   "location": "Exercise 5.1: Predict accuracy under faulty AI and time pressure / block 2",
+   "lesson_text": "Predict the expected accuracy rate for frequent AI users on faulty AI trials under time pressure. ... Immediate feedback is provided after each response.",
+   "source_text": "not about the source",
+   "reason": "The setup combines time pressure and feedback, which no study in the lesson tested together, so the instruction gives no basis for the numeric prediction it asks for."
+  },
+  {
+   "check": "x15",
+   "location": "Exercise 6.1: Trace Universal Design principles in adaptive tools / block 2",
+   "lesson_text": "allows learners to choose between visual and auditory instructions",
+   "source_text": "not about the source",
+   "reason": "Offering a choice of visual versus auditory instruction is praised without separating it from the learning-styles myth debunked in Concept 1, inviting a predictable confusion."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 7.1: Map an AI tool across developmental domains / block 3",
+   "lesson_text": "Autopilot, which ensures students double-check the summaries",
+   "source_text": "not about the source",
+   "reason": "Wrong options carry self-contradicting descriptions (autopilot 'ensures' double-checking; 'Transparent process' for an opaque tool), which give the answers away."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 7.2: Evaluate and redesign an educational AI case / block 2",
+   "lesson_text": "questions[2].options[2]: Leaderboard ranking",
+   "source_text": "not about the source",
+   "reason": "The distractors ('Instant solution generation', 'Leaderboard ranking', 'Automatic answer reveal') would not attract anyone who studied the lesson."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 3.1: Apply lifespan cognitive shifts to adult training / block 4",
+   "lesson_text": "Emotional safety, because adults require constant reassurance",
+   "source_text": "not about the source",
+   "reason": "Wrong options like this, 'Anxiety, because it drives performance' and 'Rapid information delivery, because older adults process quickly' are implausible."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 2.1",
+   "lesson_text": "Predict recall outcomes under spaced versus massed practice",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.1",
+   "lesson_text": "Predict accuracy under faulty AI and time pressure",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1 / block 1",
+   "summary": "Learning styles myth (Pashler et al.)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "Garden pruning analogy for synaptic pruning",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "Wiesel & Hubel vision critical period",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "Blind people reuse visual cortex for spatial tasks",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "Violinists' left-hand sensory cortex (Elbert)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1 / block 2",
+   "summary": "School learning-styles intervention",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2 / block 1",
+   "summary": "Baby Milo preschooler pruning",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2 / block 3",
+   "summary": "Ava middle-schooler violin pruning",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 2 / block 1",
+   "summary": "9-year-olds adult-led vs self-directed activities (Barker)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2 / block 2",
+   "summary": "Mauna Loa knowledge integration",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2 / block 3",
+   "summary": "Baseball player recalling statistics",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1 / block 2",
+   "summary": "Vocabulary spaced vs massed study",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2 / block 2",
+   "summary": "Science quizzes mixing topics; algebra/geometry/stats alternation",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 1",
+   "summary": "Vanuatu imitation, Muller-Lyer, Mayan observation, Romanian orphans",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 2",
+   "summary": "Iron deficiency, 36-hour sleep loss, lead vs IQ",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.1 / block 3",
+   "summary": "Adult workplace training, nutrition workshop, culturally responsive coaching",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 3.2 / block 2",
+   "summary": "Mayan vs U.S. children weaving task",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 4 / block 3",
+   "summary": "Rap lyrics cultural modeling; funds of knowledge (car repair)",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.1 / block 2",
+   "summary": "13/20 math test feedback",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2 / block 1",
+   "summary": "Ms. Alvarez family skills in math",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 4.2 / block 3",
+   "summary": "Mr. Chen dance physics",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Concept 5 / block 3",
+   "summary": "Shaw & Nave CRT experiments with faulty AI",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1 / block 2",
+   "summary": "Adults under 30-second limit with faulty AI",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2 / block 2",
+   "summary": "Teacher's AI assistant; 10-problem offloading count",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 1",
+   "summary": "FaCT system, AutoTutor",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 3",
+   "summary": "132-school trial, Texas SimCalc, smartphone ownership gap",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1 / block 2",
+   "summary": "Adaptive middle-school math tool",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.2 / block 3",
+   "summary": "FaCT, museum display, SimCalc",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.1 / block 2",
+   "summary": "Reading tutor, math checker, essay grader",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.2 / block 2",
+   "summary": "AI reading assistant, math tutor modes, grammar checker, spelling checker",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}

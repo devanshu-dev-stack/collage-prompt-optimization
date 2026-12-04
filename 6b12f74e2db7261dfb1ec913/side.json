@@ -1,0 +1,286 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 5,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 1,
+    "x3": 1,
+    "x4": 0,
+    "x5": 1,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 0,
+    "x11": 0,
+    "x12": 0,
+    "x14": 3,
+    "x15": 0,
+    "x16": 0,
+    "x17": 4,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 1
+  },
+  "examples_total": 9,
+  "examples_from_source": 8,
+  "made_up_examples": 0,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 50,
+  "score": 92,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 92,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.2: Reconstruct free-body diagrams from circular motion scenarios / block 2",
+      "lesson_text": "Lean angle \\theta = 0.28 rad (about 16°), inward toward the center of the circle.",
+      "source_text": "not about the source",
+      "reason": "Python gives tanθ = 16/(9.8×6.0) = 0.272, so θ = atan(0.272) = 0.266 rad ≈ 15.2°, not 0.28 rad / 16° (Exercise 3.3 even gives 15° for the same situation); grading criterion 5 repeats the wrong value. [Second pass kept it: Python gives tanθ = 0.272 and θ = 0.266 rad ≈ 15.2°, not 0.28 rad (16.0°); this also conflicts with Exercise 3.3's 15° for the same situation, and grading criterion 5 repeats the wrong value.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Reconstruct collision solutions using angular momentum conservation / block 2",
+      "lesson_text": "After the collision, the dumbbell spins at 5.0 rad/s and the puck rebounds at -0.50 m/s.",
+      "source_text": "not about the source",
+      "reason": "Python gives ω = 4v_i/(3ℓ) = 4(1.5)/(3×0.60) = 3.3 s⁻¹, and (0.036)(5.0)+(0.20)(−0.50)(0.30) = 0.15 ≠ 0.090 kg·m²/s, so the solution and grading criterion 3's claim that the equation 'holds' are both wrong. [Second pass kept it: Python gives I = 0.036 kg·m² and L_i = 0.090 kg·m²/s, but 0.036(5.0) − 0.20(0.50)(0.30) = 0.15 ≠ 0.090; the correct ω = 4v_i/(3ℓ) = 3.33 s⁻¹ (which does give 0.090), so both the solution and criterion 3's 'holds' are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.2: Reconstruct collision solutions using angular momentum conservation / block 3",
+      "lesson_text": "Explain that the direction (sign) of the puck's rebound speed is justified because the total angular momentum before and after must match, so the puck must rebound in the opposite direction to balance the dumbbell's spin.",
+      "source_text": "not about the source",
+      "reason": "Angular momentum conservation alone doesn't force a rebound; the rebound direction comes from combining it with kinetic-energy conservation (the elastic condition), so this marking criterion teaches a wrong justification. [Second pass kept it: Angular momentum conservation alone allows a forward-moving puck (e.g. v_f = +0.2 m/s with ω = 2.17 s⁻¹ also gives 0.090), so the rebound direction needs the kinetic-energy condition, as the lesson's own Concept 6 card says, and the criterion's justification is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.1: Predict what happens when static friction reaches maximum / block 2",
+      "lesson_text": "The only forces acting horizontally on the block are static friction (which points toward the center of the turntable) and the required inward force for circular motion.",
+      "source_text": "not about the source",
+      "reason": "The 'required inward force' isn't a separate force; static friction is the only horizontal force and is what supplies the needed inward net force, so this setup reinforces a known misconception. [Second pass kept it: Listing 'the required inward force' as a separate horizontal force next to static friction contradicts the lesson's Concept 3, which says static friction supplies the inward force, and reinforces a known misconception.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Calculate rotational inertia using integration and parallel axes / block 2",
+      "lesson_text": "Give your answer to two decimal places.",
+      "source_text": "not about the source",
+      "reason": "Python gives I = (2/5)(3.0)(0.20)² = 0.048 kg·m², which is 0.05 to two decimal places, so the key '0.048 kg·m²' doesn't match the precision the question asks for. [Second pass kept it: Python gives 0.048 kg·m², which is 0.05 to the two decimal places the question asks for, so the key contradicts the question's own instruction.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 1.1: Distinguish revolving and rotating motion from examples / block 2",
+      "lesson_text": "In Example 1, what kind of motion does the stone experience as it moves in a circle around you?",
+      "source_text": "not about the source",
+      "reason": "The example says the stone's 'orientation stays the same', and the lesson defines translational motion as motion where 'an object's orientation does not change', so 'Translational motion' is also correct by the lesson's own definitions. [Second pass kept it: The example says the stone's orientation stays the same, and the lesson defines translational motion by unchanged orientation, so 'Translational motion' is defensible and the item has no single correct answer.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.2: Reconstruct free-body diagrams from circular motion scenarios / block 3",
+      "lesson_text": "What is the most useful first step to reconstruct how the lean angle was found",
+      "source_text": "not about the source",
+      "reason": "Concept 3 tells students to start by drawing a free-body diagram, so 'Draw the free-body diagram for the rollerblader' is as defensible as the keyed 'Identify all forces'. [Second pass kept it: Concept 3 says to begin by drawing a free-body diagram, defined as a sketch showing all the forces, so 'Draw the free-body diagram' is as defensible a first step as the keyed 'Identify all forces'.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.2: Reconstruct collision solutions using angular momentum conservation / block 3",
+      "lesson_text": "Which check most directly justifies the sign of the puck's rebound speed in the solution?",
+      "source_text": "not about the source",
+      "reason": "'Check the dumbbell's rotation direction' and 'Check the direction of angular momentum' overlap, and neither alone settles the rebound sign, so there is no single clearly correct option. [Second pass kept it: The dumbbell's rotation direction and the direction of angular momentum are essentially the same check, and neither alone settles the rebound sign without energy conservation, so the item is ambiguous.]"
+    },
+    {
+      "check": "x2",
+      "location": "Concept 2: Kinematics of constant and accelerated rotation / block 5",
+      "lesson_text": "Even when $$\\alpha_{\\vartheta} = 0$$ in constant-speed circular motion, $$a_c = \\frac{v^2}{r}$$ is nonzero because the velocity vector continuously turns.",
+      "source_text": "not about the source",
+      "reason": "This explains again the Concept 1 block 4 callout on nonzero centripetal acceleration at constant speed, and Concept 3 block 1 explains it a third time."
+    },
+    {
+      "check": "x1",
+      "location": "Concept 3: Forces and reference frames in circles / block 3",
+      "lesson_text": "keep an object of inertia $$m$$ moving at constant speed",
+      "source_text": "not about the source",
+      "reason": "The lesson uses 'inertia m' for mass throughout but never explains that it means the object's mass, which can confuse students used to 'mass'."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Rotational inertia and mass distribution / block 1",
+      "lesson_text": "Skaters spin faster by pulling their arms close to their bodies, which brings mass closer to the rotation axis and lowers $$I$$.",
+      "source_text": "not about the source",
+      "reason": "Going from 'lower I' to 'spin faster' needs conservation of angular momentum, which isn't taught until Concept 6, so the reasoning skips a step."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+      "lesson_text": "Suppose object A (2.0 kg, moving at 0.60 m/s) travels along one short side of a rectangle whose long side is 2.0 m, while object B (0.50 kg, moving at 1.0 m/s) travels along the diagonal at 30° to the long side.",
+      "source_text": "not about the source",
+      "reason": "The lever arms, axes and signs in this geometric example can't be followed without a diagram, and none is given."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces and reference frames in circles / block 4",
+      "lesson_text": "cards[2].altText: Bucket swung in a circle at the end of a rope",
+      "source_text": "not about the source",
+      "reason": "The image is a still close-up of a rope knot on a bucket handle, with nothing swinging in a circle and no tension shown, so it doesn't support the idea."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces and reference frames in circles / block 4",
+      "lesson_text": "cards[3].altText: Banked curve on a race track",
+      "source_text": "not about the source",
+      "reason": "The image is an aerial view of a flat RC track, so it doesn't show a banked surface or a normal force from a wall."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+      "lesson_text": "cards[1].altText: A diver tucked tightly in midair while spinning above a swimming pool",
+      "source_text": "not about the source",
+      "reason": "The photo shows a straight, untucked head-first dive, which contradicts the card's point about tucking to reduce rotational inertia."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Kinematics of constant and accelerated rotation / block 2",
+      "lesson_text": "a = \\sqrt{a_r^2 + a_t^2}",
+      "source_text": "not about the source",
+      "reason": "No exercise or quiz asks for the total acceleration magnitude a; exercises only ask for a_r and a_t separately."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational resistance / block 4",
+      "lesson_text": "The ice becomes rougher, so spinning speeds up",
+      "source_text": "not about the source",
+      "reason": "Wrong options like rougher ice or 'Gravity gets stronger' (and 'blocks wind' in block 2) are implausible, so anyone who studied the lesson can pick the answer without understanding it."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Predict what happens when static friction reaches maximum",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.2",
+      "lesson_text": "Calculate rotational inertia using integration and parallel axes",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Decode rotational kinetic energy and angular momentum equations",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1",
+      "lesson_text": "Predict rotational speed changes when divers tuck in",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Describing circular and rotational motion / block 3",
+      "summary": "Puck makes 3 revolutions in the negative direction in 2.0 s; ω and T computed",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Kinematics of constant and accelerated rotation / block 4",
+      "summary": "Made-up bicycle wheel r = 0.35 m accelerating at 2.0 s⁻² for 4.0 s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and reference frames in circles / block 1",
+      "summary": "Passenger pushed by the car door in a right turn; cube sliding off a turntable",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and reference frames in circles / block 5",
+      "summary": "Rollerblader on a 4.5 m arc at 5.0 m/s leans 0.52 rad",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational inertia and mass distribution / block 1",
+      "summary": "Pucks on strings of different length; hammer, figure skater, tightrope walker",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational inertia and mass distribution / block 3",
+      "summary": "Uniform rod I_cm by integration and about its end by the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational kinetic energy and angular momentum / block 3",
+      "summary": "Objects A and B on a rectangle, angular momentum about two axes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+      "summary": "Diver tucks: I from 9.4 to 3.1 kg·m², 1.2 to 3.6 rev/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of angular momentum in systems / block 3",
+      "summary": "Puck elastically strikes a dumbbell, ω = 4v_i/3ℓ",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 8,
+    "major": 2,
+    "minor": 11
+  },
+  "second_pass": {
+    "checked": 8,
+    "dropped": 0
+  },
+  "critical_in_practice": 8
+}

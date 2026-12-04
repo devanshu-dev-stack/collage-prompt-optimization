@@ -1,0 +1,328 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 1,
+    "wrong_viewpoint": 0,
+    "off_source_content": 1,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 3,
+    "x4": 0,
+    "x5": 0,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 1,
+    "x12": 0,
+    "x14": 2,
+    "x15": 3,
+    "x16": 0,
+    "x17": 0,
+    "x18": 2,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 5
+  },
+  "examples_total": 16,
+  "examples_from_source": 13,
+  "made_up_examples": 3,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 6,
+  "points_lost": 26,
+  "score": 96,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 91,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Identify nodes and antinodes across physical systems / block 1",
+      "lesson_text": "nodes are spaced at $$n\\frac{\\lambda}{2}$$ and antinodes at $$n\\frac{\\lambda}{4}$$, where $$n$$ is an integer",
+      "source_text": "Antinodes appear at odd multiples of a quarter wavelength (as also stated in Concept 6 block 1: n = 1, 3, 5, ...)",
+      "reason": "Antinodes are only at odd multiples of λ/4; with any integer n, even n gives λ/2, λ, which are nodes, so the statement is wrong and contradicts the lesson's own Concept 6. [Second pass kept it: Python check of |sin(kx)| at x = nλ/4 gives amplitude 1 only for odd n and 0 (nodes) for even n, and source line 1423 says antinodes are at odd multiples of a quarter wavelength, so the exercise's 'n is an integer' wording is wrong and contradicts Concept 6.]"
+    },
+    {
+      "check": "off_source_content",
+      "location": "Exercise 6.1: Identify nodes and antinodes across physical systems / block 3",
+      "lesson_text": "Open ends of a tube are antinodes, closed ends are nodes. The boundary conditions set the pattern.",
+      "source_text": "not in source (source only says: \"The air in a tube, such as found in a musical instrument like a flute, can be forced into resonance and produce a pleasant sound, as we discuss in Sound.\")",
+      "reason": "The open/closed tube-end rules are not in this module but are tested as if they were taught."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 1.2: Calculate wavelength, period, frequency, and wave speed / block 2",
+      "lesson_text": "If frequency increases and wavelength stays the same, wave speed increases.",
+      "source_text": "The speed of a wave depends on the characteristics of the medium.",
+      "reason": "The marking guide reinforces the common misconception that changing frequency changes wave speed, when in a given medium speed is fixed and wavelength changes instead."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 1.3: Decode the fundamental wave speed relationship / block 5",
+      "lesson_text": "Since $$v = \\lambda f$$, doubling $$\\lambda$$ doubles $$v$$ if $$f$$ is unchanged.",
+      "source_text": "The speed of a wave depends on the characteristics of the medium.",
+      "reason": "It treats v as set by λ and f and never says that the medium sets v, which leaves the predictable misconception unaddressed."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.2: Calculate wave speeds in strings and fluids / block 2",
+      "lesson_text": "options[1]: It increases by a factor of 2 ... options[3]: It doubles",
+      "source_text": "not about the source",
+      "reason": "\"Increases by a factor of 2\" and \"doubles\" mean the same thing, so two options are correct. [Second pass kept it: sqrt(200/50) = 2.0, so both 'It increases by a factor of 2' (the keyed answer) and 'It doubles' are correct, making the item have two right options.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.2: Calculate wave power and spherical wave intensity / block 2",
+      "lesson_text": "options[2]: Intensity drops to one quarter ... options[4]: Intensity drops by four times",
+      "source_text": "not about the source",
+      "reason": "\"Drops by four times\" is commonly read as dropping to one quarter, so two options are correct. [Second pass kept it: Computed 1/2^2 = 0.25, so intensity falls to one quarter, and 'drops by four times' normally means the same thing, giving the question two correct options.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Classify everyday waves as transverse or longitudinal / block 3",
+      "lesson_text": "options: Matter / Longitudinal / Electromagnetic / Transverse",
+      "source_text": "not about the source",
+      "reason": "\"Matter\" and \"Electromagnetic\" are implausible for a guitar string or pond ripple, and the cards just above already state the direction of motion."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.2: Calculate wavelength, period, frequency, and wave speed / block 2",
+      "lesson_text": "options: Equilibrium / Amplitude / Crest / Wave speed",
+      "source_text": "not about the source",
+      "reason": "Only one option is a quantity that could be computed from wavelength and period, so nobody who studied the lesson would pick the others."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.1: Explain how tension and density affect speed / block 3",
+      "lesson_text": "options: Volume, cubic meters / Linear mass density, kilograms per meter / Area, square meters / Force, newtons",
+      "source_text": "not about the source",
+      "reason": "The equation block right above gives each definition and unit, and the distractors are clearly unrelated."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.2: Reconstruct string length from normal mode frequencies / block 3",
+      "lesson_text": "Which check most directly justifies the units and sign of the reported string length?",
+      "source_text": "not about the source",
+      "reason": "The wording \"units and sign\" gives away the answer \"Ensure the length is positive and in meters\"."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.1: Infer boundary rules from reflected wave pulses / block 2",
+      "lesson_text": "The pulse returns as an inverted shape ... The amplitude of the reflected pulse matches the original ... The wall does not move",
+      "source_text": "not about the source",
+      "reason": "The example text states the answer outright, so the question only asks students to copy it back."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 1: Types and basic properties of waves / block 4",
+      "lesson_text": "and the wavelength is $$\\lambda = 2.50\\text{ m}$$.",
+      "source_text": "not about the source",
+      "reason": "The wavelength is given with no reasoning, and the relation λ = v/f it relies on is only introduced in the next block."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 4: Energy, power, and intensity of waves / block 1",
+      "lesson_text": "Over one full wavelength ($$\\lambda$$), the kinetic energy and potential energy are equal: $$K_\\lambda = U_\\lambda = \\frac{1}{4} \\mu A^2 \\omega^2 \\lambda$$",
+      "source_text": "not about the source",
+      "reason": "The formula appears with no reasoning about where it comes from or why K equals U, so students cannot follow the connection."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 3: Wave speed in strings and fluids / block 1",
+      "lesson_text": "Applying Newton's second law to a small segment of mass $$\\Delta m$$ shows that its acceleration depends on the ratio of tension to linear density, which sets the speed of the traveling wave.",
+      "source_text": "not about the source",
+      "reason": "It jumps from Newton's second law straight to the speed formula with no steps in between."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 4",
+      "lesson_text": "The Linear Wave Equation",
+      "source_text": "not about the source",
+      "reason": "Neither the linear wave equation nor transverse acceleration (part of objective 2) is practiced in any exercise."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 4: Energy, power, and intensity of waves / block 2",
+      "lesson_text": "P_{\\text{ave}} = \\frac{E_\\lambda}{T} = \\frac{1}{2} \\mu A^2 \\omega^2 v",
+      "source_text": "not about the source",
+      "reason": "The exercises only vary amplitude; μ, ω (frequency) and v in the power equation are never asked about, even though objective 4 names frequency dependence."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 3: Wave speed in strings and fluids / block 3",
+      "lesson_text": "$$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+      "source_text": "not about the source",
+      "reason": "The bulk modulus definition (ΔP, ΔV, V0) is taught but never practiced; the exercises only use B as a given value."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Types and basic properties of waves / block 2",
+      "lesson_text": "cards[3].altText: Scientific instruments inside a physics laboratory",
+      "source_text": "not about the source",
+      "reason": "A generic render of a vacuum chamber with laser beams shows nothing about matter waves or the wave behavior of particles."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "lesson_text": "Supporting the rod one-quarter of its length from each end creates free boundary conditions with antinodes at the ends",
+      "source_text": "not about the source",
+      "reason": "The image is a pile of rusty rebar and shows no supports, nodes or antinodes, so it does not help with the rod boundary conditions explained beside it."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 1.1: Classify everyday waves as transverse or longitudinal / block 1",
+      "lesson_text": "in **transverse waves**, the disturbance is perpendicular to the direction the wave travels (like ripples on water); in **longitudinal waves**, the disturbance is parallel to the direction the wave travels (like sound in air).",
+      "source_text": "not about the source",
+      "reason": "The intro names the very examples the quiz then asks about, so classifying them is recall, not application."
+    },
+    {
+      "check": "x15",
+      "location": "Concept 5: Boundary reflection, superposition, and wave interference / block 1",
+      "lesson_text": "Both the reflected and transmitted waves have smaller amplitudes than the incident wave",
+      "source_text": "not about the source",
+      "reason": "Never connects reflection at a boundary to energy conservation (reflected and transmitted energy add up to the incident), so the common idea that 'energy is lost' goes unaddressed and is even used as a distractor."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Types and basic properties of waves / block 4",
+      "summary": "30.00 m string shaken at 2.00 Hz, wave arrives in 6.00 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Types and basic properties of waves / block 2",
+      "summary": "Water waves, light through vacuum, de Broglie matter waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Mathematical modeling of sinusoidal traveling waves / block 1",
+      "summary": "Reading A, k, ω from y = 0.2 sin(6.28x − 1.57t)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed in strings and fluids / block 1",
+      "summary": "2.00 m string of mass 0.06 kg gives μ = 0.03 kg/m",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Concept 3: Wave speed in strings and fluids / block 3",
+      "summary": "High E and low E guitar string wave speeds and tensions",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Wave speed in strings and fluids / block 3",
+      "summary": "Speed of sound in air 343 m/s at 20 °C",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 2",
+      "summary": "70.00 g string vibrator at 60 Hz, 4.00 cm amplitude, 201.59 W",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Energy, power, and intensity of waves / block 4",
+      "summary": "Speaker on a post (spherical) and pebble in a pond (circular)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Boundary reflection, superposition, and wave interference / block 1",
+      "summary": "String tied to a wall versus to a frictionless ring on a pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Boundary reflection, superposition, and wave interference / block 3",
+      "summary": "Stereo speakers making louder and quieter spots",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Standing waves, normal modes, and resonance / block 5",
+      "summary": "Metallic rods, flute air column, car engine part, earthquake buildings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify everyday waves as transverse or longitudinal / block 2",
+      "summary": "Guitar string, sound in air, pond ripples",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Reconstruct wave parameters from a sinusoidal function / block 2",
+      "summary": "Worked situation y = 0.10 sin(4.0x − 2.0t) with solution values",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 5.1: Infer boundary rules from reflected wave pulses / block 1",
+      "summary": "Rope pulses at a wall, a free ring, and a thin-to-thick junction",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Identify nodes and antinodes across physical systems / block 2",
+      "summary": "String fixed at both ends, rod supported at quarter points, air column",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Reconstruct string length from normal mode frequencies / block 2",
+      "summary": "Fundamental 120 Hz, speed 192 m/s, string length 0.8 m",
+      "from_source": false,
+      "source_had_one": true
+    }
+  ],
+  "tiers": {
+    "critical": 3,
+    "major": 7,
+    "minor": 14
+  },
+  "second_pass": {
+    "checked": 3,
+    "dropped": 0
+  },
+  "critical_in_practice": 3
+}
