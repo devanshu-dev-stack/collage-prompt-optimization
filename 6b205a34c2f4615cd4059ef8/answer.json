@@ -1,0 +1,300 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 4.3: Calculate particle rotational inertia and kinetic energy / block 2",
+   "lesson_text": "questions[4].correctAnswer: $$K_{\\text{rot}} = 4.5$$ J",
+   "source_text": "not about the source",
+   "reason": "Re-computed in Python: I = 0.50 kg × (2.0 m)² = 2.0 kg·m², so K_rot = ½ × 2.0 × (3.0 s⁻¹)² = 9.0 J, not 4.5 J. [Second pass kept it: Recomputed I = 0.50 kg × (2.0 m)² = 2.0 kg·m² and K_rot = ½(2.0)(3.0)² = 9.0 J, so the lesson's answer of 4.5 J is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Concept 6: Angular Momentum of Objects and Particles / block 3",
+   "lesson_text": "Because its motion increases $$\\vartheta$$ around axis 2, $$L_{B\\vartheta} = +(1.0\\text{ m})(0.50\\text{ kg})(1.0\\text{ m/s}) = +0.50\\text{ kg}\\cdot\\text{m}^2/\\text{s}$$.",
+   "source_text": "source file could not be opened",
+   "reason": "Using the geometry the lesson describes, a Python cross-product check shows that both A and B turn counterclockwise about the bottom-right axis 2, where ϑ increases clockwise, so B's angular momentum should be negative like A's, not +0.50 kg·m²/s. [Second pass kept it: With axis 2 at the origin, cross products give a counterclockwise sense for both A (L_z = +2.0) and B (L_z = +1.0); because ϑ increases clockwise around axis 2 and the lesson itself makes A negative, B should be −0.50 kg·m²/s, not +0.50.]"
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Inertial Frames and Centripetal Forces / block 3",
+   "lesson_text": "cards[3].altText: A metal bucket attached to a rope.",
+   "source_text": "not about the source",
+   "reason": "The image shows a rope tied on a boat cleat, not a bucket swung in a circle, so it doesn't fit the free-body explanation."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Inertial Frames and Centripetal Forces / block 3",
+   "lesson_text": "cards[4].title: Rider Against a Spinning Wall",
+   "source_text": "not about the source",
+   "reason": "The image is a chair-swing tower ride at dusk, not riders pressed against the wall of a spinning cylinder, so it misleads about where the normal force comes from."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Inertial Frames and Centripetal Forces / block 3",
+   "lesson_text": "cards[2].altText: A bicycle leaning through a turn on a curved road.",
+   "source_text": "not about the source",
+   "reason": "The photo shows a cyclist riding upright on a straight road, so it doesn't show the lean or the inward friction the card describes."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 4: Rotational Inertia and Rotational Kinetic Energy / block 2",
+   "lesson_text": "cards[1].altText: A figure skater spinning with arms tucked in on an ice rink",
+   "source_text": "not about the source",
+   "reason": "The image is a pair of skaters doing a death spiral with arms extended, not a single skater spinning with arms tucked."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 4: Rotational Inertia and Rotational Kinetic Energy / block 2",
+   "lesson_text": "cards[4].altText: A tightrope walker holding a long balancing pole",
+   "source_text": "not about the source",
+   "reason": "The image shows a slackliner with no pole, so it can't show the point about a pole adding rotational inertia."
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.3: Calculate angular momentum using lever arm distances / block 2",
+   "lesson_text": "Which factor most increases its angular momentum relative to axis A?",
+   "source_text": "not about the source",
+   "reason": "Since L = r⊥mv, greater inertia, higher speed and a greater lever arm each raise L in the same proportion, so more than one option is correct. [Second pass kept it: Because L = r⊥mv, doubling mass, speed or lever arm each doubles L (Python: 3.6 → 7.2 kg·m²/s in every case), so 'most increases' has no single correct option and the item is ambiguous.]"
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.3: Calculate rotational coordinates, speeds, and periods / block 2",
+   "lesson_text": "questions[1].options[1]: 1.5 m",
+   "source_text": "not about the source",
+   "reason": "Only one option has the unit s⁻¹ (the others are in m or s), so the units give away the answer."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 7.2: Trace conservation laws in a dumbbell collision / block 3",
+   "lesson_text": "Verify mass sign, because mass determines direction",
+   "source_text": "not about the source",
+   "reason": "Wrong options like 'mass sign' and 'energy is always positive' are ones no student who studied the lesson would pick."
+  },
+  {
+   "check": "x1",
+   "location": "Exercise 2.3: Solve problems using rotational kinematics and accelerations / block 2",
+   "lesson_text": "A disk rotates with constant angular acceleration $$\\alpha_\\vartheta$$.",
+   "source_text": "not about the source",
+   "reason": "The lesson only ever defines 'rotational acceleration' and 'rotational velocity', but the quiz switches to 'angular acceleration' and 'angular velocity' without introducing them."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.2",
+   "lesson_text": "Predict when a revolving object begins to slide",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 3.3",
+   "lesson_text": "Determine inward forces and lean angles in turns",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 4.2",
+   "lesson_text": "Explain the rotational kinetic energy and inertia equations",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.2",
+   "lesson_text": "Spot the flaw in comparing hollow cylinder inertia",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 5.3",
+   "lesson_text": "Compute extended object inertia using integration and shifting",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 6.1",
+   "lesson_text": "Determine angular momentum for linear and rotating paths",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  },
+  {
+   "check": "x17",
+   "location": "Exercise 7.1",
+   "lesson_text": "Predict spin and energy changes during a tuck",
+   "source_text": "not about the source",
+   "reason": "Counted by code: the title has 8 words."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1 / block 1",
+   "summary": "Dust on CD, stone on string, Ferris wheel",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 2",
+   "summary": "Clock hand at 4:30, faucet 3/4 turn, 78.3° polar angle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1 / block 3",
+   "summary": "Puck rotational velocity 0.80 s⁻¹; 3 revolutions in 2.0 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.2 / block 7",
+   "summary": "Disk point 0.25 m at 4.0 s⁻¹; wheel 6.0 s⁻¹ at 0.5 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.3 / block 2",
+   "summary": "Puck on 2.0 m circle; disk points at 1.0 and 3.0 m; 4.0 m/s on 2.0 m circle",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2 / block 1",
+   "summary": "Car over hill, cyclist turning left, runner slowing",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.2 / block 2",
+   "summary": "Puck on 2.0 m circle at 3.0 m/s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.3 / block 2",
+   "summary": "Wheel with α = 2.0 s⁻² for 3.0 s",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 1",
+   "summary": "Car door pushes passenger inward; eraser on book",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 3",
+   "summary": "Cube on turntable, cyclist, bucket, rotor-wall rider free-body diagrams",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3 / block 4",
+   "summary": "Rollerblader lean angle, r = 4.5 m, v = 5.0 m/s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4 / block 1",
+   "summary": "Pucks B and C on strings; hammer held at head vs. handle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4 / block 2",
+   "summary": "Skaters, bent-leg running, balance beam, tightrope pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.2 / block 7",
+   "summary": "2.0 kg at 3.0 m; 1.5 kg at 2.0 m, ω = 3.0 s⁻¹",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 4.3 / block 2",
+   "summary": "0.50 kg particle at 2.0 m, ω = 3.0 s⁻¹",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5 / block 1",
+   "summary": "Rod about center; hollow-core cylinder integration",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5 / block 3",
+   "summary": "Rod about one end via parallel-axis theorem",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.1 / block 2",
+   "summary": "Solid cylinder 2.0 kg, R = 0.30 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.2 / block 2",
+   "summary": "Hollow cylinder 3.0 kg, radii 0.5 and 1.0 m",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 5.3 / block 2",
+   "summary": "Rod 3.0 kg, 2.0 m, about one end",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 1",
+   "summary": "Puck striking a rod pivoted at one end",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6 / block 3",
+   "summary": "Objects A and B about two corner axes of a rectangle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 6.1 / block 2",
+   "summary": "Puck strikes a disk near its edge",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.1 / block 2",
+   "summary": "Ball rolling in a straight line past a fixed axis",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 6.3 / block 2",
+   "summary": "0.80 kg puck at 1.5 m/s, 1.0 m lever arm",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7 / block 1",
+   "summary": "Puck A hits puck B on a string",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7 / block 3",
+   "summary": "Diver tuck 9.4→3.1 kg·m²; puck hits pivoted dumbbell",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 7.3 / block 2",
+   "summary": "1.0 kg puck at 2.0 m/s, string radius 1.5 m",
+   "from_source": false,
+   "source_had_one": false
+  }
+ ]
+}
