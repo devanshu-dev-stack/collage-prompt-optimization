@@ -58,7 +58,7 @@ jobs:
           COMMIT: ${{ steps.request.outputs.commit }}
         run: >
           gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY"
-          --body "Started: running the preview at ${COMMIT:0:7}, then dev. Log: $RUN_URL"
+          --body "Started: running the cycle test cases on the preview at ${COMMIT:0:7}. Log: $RUN_URL"
 
       - name: Run the preview, then dev, and compare
         env:
@@ -66,12 +66,13 @@ jobs:
           COMMIT: ${{ steps.request.outputs.commit }}
         run: |
           set +e
-          python -m runner --target "$TARGET" --run-name try
+          # Only the cycle's test cases, one lesson each; dev is compared through its fixed scores.
+          CASES=$(python -c "from runner.constants import CYCLE_CASES; print(' '.join(f'--case test-set/{c}' for c in CYCLE_CASES))")
+          python -m runner --target "$TARGET" --run-name try $CASES
           if ls outputs/try/*/result.json > /dev/null 2>&1; then
-            python -m runner --target dev --run-name baseline
-            python -m runner.compare --baseline outputs/baseline --experiment outputs/try \
+            python -m runner.compare --experiment outputs/try \
               --target "$TARGET" --commit "$COMMIT" --issue "$ISSUE" --out "publish/runs/$ISSUE"
-            cp -r outputs/try outputs/baseline "publish/runs/$ISSUE/"
+            cp -r outputs/try "publish/runs/$ISSUE/"
           fi
           exit 0
 
