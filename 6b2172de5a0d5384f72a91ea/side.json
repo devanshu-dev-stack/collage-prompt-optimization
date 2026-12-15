@@ -1,0 +1,308 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 5,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 0,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 0,
+    "x11": 1,
+    "x12": 1,
+    "x14": 0,
+    "x15": 1,
+    "x16": 0,
+    "x17": 0,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 22,
+  "examples_from_source": 18,
+  "made_up_examples": 2,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 7,
+  "points_lost": 60,
+  "score": 91,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 97,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Trace steps deriving hollow-cylinder rotational inertia / block 2",
+      "lesson_text": "The rotational inertia of the cylinder about its central axis is $$0.055\\ \\text{kg}\\ \\text{m}^2$$.",
+      "source_text": "not about the source (formula I = ½m(R_outer² + R_inner²) is in the lesson/source)",
+      "reason": "Recomputed in Python: ½(0.40 kg)(0.050² + 0.020²) m² = 5.8×10⁻⁴ kg·m², not 0.055 kg·m², so the given worked answer is wrong by about a factor of 100. [Second pass kept it: Python gives ½(0.40)(0.050²+0.020²) = 5.8×10⁻⁴ kg·m², so the stated 0.055 kg·m² is about 100 times too large.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Trace steps deriving hollow-cylinder rotational inertia / block 3",
+      "lesson_text": "questions[2].correctAnswers[1]: 0.00659 $$\\text{m}^3$$",
+      "source_text": "not about the source",
+      "reason": "Recomputed: π(0.050² − 0.020²)(0.100) m³ = 6.60×10⁻⁴ m³, so the keyed 0.00659 m³ is ten times too large. [Second pass kept it: Python gives π(0.050²−0.020²)(0.100) = 6.60×10⁻⁴ m³, so the keyed 0.00659 m³ is ten times too large.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Trace steps deriving hollow-cylinder rotational inertia / block 3",
+      "lesson_text": "questions[4].correctAnswers[1]: 0.205 $$\\text{kg}\\ \\text{m}^2$$",
+      "source_text": "not about the source",
+      "reason": "Recomputed: ½(0.40)(0.10² + 0.020²) = 2.08×10⁻³ kg·m², so the keyed 0.205 kg·m² is wrong, and none of the options is correct. [Second pass kept it: Python gives ½(0.40)(0.10²+0.020²) = 2.08×10⁻³ kg·m² (about 0.0095 kg·m² if the mass is scaled up with the new volume), so the keyed 0.205 kg·m² is wrong and no option is correct.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Fix misconceptions about drilling hollow cylinders / block 4",
+      "lesson_text": "Step 2: Incorrect formula for drilled cylinder; correct: $$I_{\\text{drilled}} = \\frac{1}{2}m(R^2 - r^2)$$.",
+      "source_text": "The lesson's own result: $$I_{\\text{hollow-core cylinder}} = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$$",
+      "reason": "The marking guide's 'correct' formula is wrong: a hollow-core cylinder has ½m(R²+r²) with m its remaining mass, or ½m_orig(R⁴−r⁴)/R² in terms of the original mass, and neither is ½m(R²−r²). [Second pass kept it: Checked numerically with R=1, r=0.5, m=1: the correct drilled-cylinder value ½m(R⁴−r⁴)/R² = 0.469 (equal to ½m_remaining(R²+r²), matching the lesson's own derivation), while the guide's ½m(R²−r²) gives 0.375, so the guide's 'correct' formula is wrong under either mass convention.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.2: Solve constant rotational acceleration kinematics problems / block 2",
+      "lesson_text": "questions[2].correctAnswers[1]: tangential acceleration ... correctFeedback: Correct! Tangential acceleration increases as speed changes.",
+      "source_text": "Lesson Concept 2: \"$$a_c = \\frac{v^2}{r}$$\" and \"$$a_t = \\frac{dv}{dt}$$\"",
+      "reason": "As speed rises the radial (centripetal) component v²/r grows, while the tangential component only has to be nonzero and stays constant at a steady rate of speed-up, so the keyed answer and its feedback are wrong. [Second pass kept it: At speeds of 3, 4 and 5 m/s on a 2.0 m radius, v²/r grows from 4.5 to 8.0 to 12.5 m/s² while a_t = dv/dt stays at 1.0 m/s² for a steady speed-up, so the radial component is the one that increases and the keyed tangential answer and its feedback are wrong.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 5",
+      "lesson_text": "An ice skater spins faster by pulling her arms in close to her body. ... By moving her mass closer to the axis of rotation, she reduces her resistance to rotational velocity changes.",
+      "source_text": "not about the source",
+      "reason": "The text supports the common misconception that lower rotational inertia by itself speeds up a spin, and nowhere here does it mention angular momentum conservation."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Classify revolving versus rotating objects / block 3",
+      "lesson_text": "questions[3].options[2]: Sun rotates around the Earth",
+      "source_text": "not about the source",
+      "reason": "The questions already say 'revolving' and the cards above state the answer outright ('so it is revolving'), and wrong options like 'Sun rotates around the Earth' are implausible, so the answer is given away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 6.1: Explain lever arm in straight-line angular momentum / block 5",
+      "lesson_text": "questions[2].options[1]: sign doubles ... questions[2].options[3]: sign halves",
+      "source_text": "not about the source",
+      "reason": "A sign cannot double or halve, so nobody who studied the lesson would pick these options."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 2: Centripetal, Tangential, and Rotational Acceleration / block 3",
+      "lesson_text": "$$\\vartheta_f = \\vartheta_i + \\omega_{\\vartheta,i}\\Delta t + \\frac{1}{2}\\alpha_\\vartheta(\\Delta t)^2$$",
+      "source_text": "not about the source",
+      "reason": "No exercise ever asks for a rotational coordinate or rotational displacement from this equation; only the ω_f equation is practiced (Exercise 2.2 Q4)."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Rotational Inertia of Extended Objects / block 4",
+      "lesson_text": "Because the center of mass lies at the origin of the center-of-mass coordinates, the cross terms $$\\sum_n \\delta m_n x_n$$ and $$\\sum_n \\delta m_n y_n$$ vanish when shifting the axis by $$(d_x, d_y)$$, leaving $$I = I_{\\text{cm}} + md^2$$.",
+      "source_text": "not about the source",
+      "reason": "It mentions cross terms without ever writing out the expansion of (x+d_x)²+(y+d_y)² that produces them, so a student cannot follow the derivation."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Centripetal, Tangential, and Rotational Acceleration / block 2",
+      "lesson_text": "similar triangles give $$\\frac{|\\Delta\\vec{r}|}{r} = \\frac{|\\Delta\\vec{v}|}{v}$$. Taking the limit as $$\\Delta t \\rightarrow 0$$ yields the centripetal acceleration magnitude $$a_c = \\frac{v^2}{r}$$.",
+      "source_text": "not about the source",
+      "reason": "It skips the step of dividing by Δt and identifying |Δr|/Δt → v and |Δv|/Δt → a, so the jump to v²/r is not explained."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 4.2: Rank rotational inertia across different rotation axes / block 3",
+      "lesson_text": "In the Hammer Rotation example, what happens to the rotational inertia when the hammer is held at the handle instead of near the head?",
+      "source_text": "not about the source",
+      "reason": "The exercise promises ranking across different axes, but it only asks students to repeat the cards' qualitative descriptions; nothing is ranked or compared numerically."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 1.1: Classify revolving versus rotating objects / block 4",
+      "lesson_text": "For each of the three examples above, name the part that shows whether it is revolving or rotating, and explain why it fits the definition.",
+      "source_text": "not about the source",
+      "reason": "Each card already gives the classification and the reason, so students can copy the answer instead of applying the concept."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Rotational Coordinates and Circular Speed / block 1",
+      "summary": "Clock hour hand at 4:30 p.m., ϑ = +2.36",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Rotational Coordinates and Circular Speed / block 1",
+      "summary": "Faucet turned 3/4 turn clockwise, ϑ = −3π/2",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Rotational Coordinates and Circular Speed / block 2",
+      "summary": "Puck makes 3 revolutions in 2.0 s: rotational velocity and period",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify revolving versus rotating objects / block 2",
+      "summary": "Stone whirled on a string (revolving)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.1: Classify revolving versus rotating objects / block 2",
+      "summary": "Spinning turntable (rotating)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify revolving versus rotating objects / block 2",
+      "summary": "Earth orbiting the Sun (revolving)",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1: Fix errors in circular acceleration directions / block 2",
+      "summary": "Particle on a 2.0 m circle speeding up from 3.0 to 5.0 m/s",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Reference Frames in Circular Motion / block 1",
+      "summary": "Passenger pressed against the door in a sharp right turn",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Reference Frames in Circular Motion / block 1",
+      "summary": "Eraser on a book that is pushed across a table",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Reference Frames in Circular Motion / block 3",
+      "summary": "Turntable cube, leaning cyclist, swung bucket, spinning-cylinder ride",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Reference Frames in Circular Motion / block 4",
+      "summary": "Rollerblader lean angle, 4.5 m radius at 5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Mass Distribution / block 1",
+      "summary": "Puck-and-string collision experiment with strings r_B and r_C",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Mass Distribution / block 4",
+      "summary": "Hammer, skaters, balance beam/tightrope, running with bent legs",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1: Infer how mass distribution affects rotational inertia / block 1",
+      "summary": "Pucks on 1.0 m and 2.0 m strings (source experiment with numbers added)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Inertia of Extended Objects / block 2",
+      "summary": "Hoop, rod and hollow-core cylinder integrations",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Inertia of Extended Objects / block 5",
+      "summary": "Rod about one end via the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Trace steps deriving hollow-cylinder rotational inertia / block 2",
+      "summary": "Numerical hollow cylinder: 2.0/5.0 cm radii, 0.40 kg",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3: Fix misconceptions about drilling hollow cylinders / block 2",
+      "summary": "Drilling a hole along the axis of a solid cylinder",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Rotational Kinetic Energy and Angular Momentum / block 1",
+      "summary": "Puck striking a rod free to rotate about one end",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "summary": "Objects A and B on a rectangle: angular momentum about two corners",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Conservation of Angular Momentum in Interactions / block 3",
+      "summary": "Diver tucking: 9.4 to 3.1 kg·m², 1.2 to 3.6 s⁻¹",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Conservation of Angular Momentum in Interactions / block 4",
+      "summary": "Elastic collision of a puck with a rotating dumbbell",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 5,
+    "major": 5,
+    "minor": 5
+  },
+  "second_pass": {
+    "checked": 6,
+    "dropped": 1
+  },
+  "critical_in_practice": 5
+}

@@ -1,0 +1,747 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 0,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 17,
+    "x1": 0,
+    "x2": 1,
+    "x3": 0,
+    "x4": 1,
+    "x5": 0,
+    "x6": 3,
+    "x7": 2,
+    "x8": 1,
+    "x9": 3,
+    "x10": 1,
+    "x11": 1,
+    "x12": 0,
+    "x14": 1,
+    "x15": 1,
+    "x16": 2,
+    "x17": 4,
+    "x18": 0,
+    "x19": 2,
+    "x20": 0,
+    "x21": 1,
+    "x22": 3
+  },
+  "examples_total": 59,
+  "examples_from_source": 40,
+  "made_up_examples": 7,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 7,
+  "points_lost": 35,
+  "score": 95,
+  "instructions_score": 15,
+  "has_custom_instructions": true,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Lesson start (Concept 1 / block 1)",
+      "lesson_text": "Evaluating whether an educational tool or learning environment builds human capacity rather than replacing it...",
+      "source_text": "Opening prompt: is AI good or bad for learning? A quick prediction learners revisit later.",
+      "reason": "The lesson never poses the opening prediction prompt; it only refers back to it at the end."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Welcome from Tessa: why this course, how the 12 weeks work, and the capstone",
+      "reason": "The welcome/orientation step is left out."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI Tools and Preserving Agency / block 1",
+      "lesson_text": "Asking whether artificial intelligence (AI) is simply \"good\" or \"bad\" for learning frames the issue too broadly.",
+      "source_text": "Hook: good or bad is the wrong question",
+      "reason": "The hook is moved from third position to the final concept."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "using the **Think, Puzzle, Explore** and **I used to think... now I think...** routines from the course outline",
+      "source_text": "Thinking routine: Think, Puzzle, Explore (Project Zero). What do learners think they know about AI and human development, and what puzzles them?",
+      "reason": "The Think, Puzzle, Explore activity is not run near the start, and the link is not given; it is only mentioned in passing at the end."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Baby Milo and relationships",
+      "reason": "The required Baby Milo section is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 4: Tri-System Theory and Artificial Cognition / block 1",
+      "lesson_text": "Tri-System Theory introduces System 3 (artificial cognition)",
+      "source_text": "How today's AI works: what it does and doesn't do, in plain terms, with examples across the lifespan",
+      "reason": "A plain-terms explanation of how AI works, with lifespan examples, is replaced by a technical theory section."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI Tools and Preserving Agency / block 1",
+      "lesson_text": "though the outline names these components without defining or enumerating them",
+      "source_text": "The framework: keep the loop human, 14 domains, 8 stages, the map",
+      "reason": "The 14 domains, 8 stages and the map are never taught."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI Tools and Preserving Agency",
+      "lesson_text": "not in lesson",
+      "source_text": "No tool has a fixed spot, and the six questions",
+      "reason": "The six questions are never given."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Exercise 7.1: Map AI tools using six diagnostic questions / block 2",
+      "lesson_text": "Select an AI product, policy, or process relevant to your educational context. Using the mapping framework and six diagnostic questions, make a reasoned judgment",
+      "source_text": "Activity: place your tool on the map ... answer the six questions, and mark where the person is today and where the tool moves them. Sets up the Week 2 capstone scoping.",
+      "reason": "The place-your-tool activity is replaced by an adopt/adapt/reject essay, with no map placement and no Week 2 setup."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "The six practices, as a preview",
+      "reason": "The six practices preview is missing."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "Knowledge check covering this week's ideas",
+      "reason": "There is no knowledge check covering the week's ideas, only concept-specific exercises."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 7: Mapping AI Tools and Preserving Agency / block 5",
+      "lesson_text": "To consolidate these insights, revisit your initial prediction",
+      "source_text": "Journal entry: Revisit your opening prediction using the I used to think and now I think routine.",
+      "reason": "The journal entry is reduced to one sentence of text with no journal activity."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson (concept order)",
+      "lesson_text": "Concept 1: Brain Plasticity... Concept 3: Cultural Assets... Concept 4: Tri-System Theory... Concept 7: Mapping AI Tools",
+      "source_text": "Learning myths ... How the brain builds capacity ... Development across the life span ... How today's AI works ... What AI does to thinking ... The framework",
+      "reason": "The required sequence is reordered and padded with unrequested sections (culture/assessment, digital affordances)."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Concept 3 and Concept 6",
+      "lesson_text": "Cultural Assets, Bias, and Inclusive Design ... Digital Technology Affordances and Inclusive Implementation",
+      "source_text": "the other two sources being supplemental (informing \"did you know\" callouts and extra gaps in the lesson)",
+      "reason": "The lesson is built mainly on the supplemental sources rather than the named lesson structure."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "not in lesson",
+      "source_text": "informing \"did you know\" callouts",
+      "reason": "There are no 'did you know' callouts drawn from the supplemental sources."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Exercise 7.1: Map AI tools using six diagnostic questions / block 2",
+      "lesson_text": "Select an AI product, policy, or process relevant to your educational context.",
+      "source_text": "Closing judgment: adopt, adapt, or reject for a short case",
+      "reason": "The closing judgment is not tied to a provided short case and is folded into another exercise."
+    },
+    {
+      "check": "ignores_custom_instructions",
+      "location": "Whole lesson",
+      "lesson_text": "Thinking routine requested by the instructions is not run as an activity",
+      "source_text": "What do learners think they know about AI and human development, and what puzzles them?",
+      "reason": "The learner-elicitation step is replaced by direct exposition."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.3: Derive System 3 tradeoffs from task comparisons / block 2",
+      "lesson_text": "questions[1].options[4]: Automation bias",
+      "source_text": "Whereas automation bias focuses on specific errors of omission or commission in response to automated tools",
+      "reason": "Accepting a confident but wrong AI recommendation is an error of commission, so 'Automation bias' is also correct by the lesson's own definition. [Second pass kept it: The source (lines 530-532) defines automation bias as specific errors of omission or commission in response to automated tools, and the question targets the moment clinicians accept a confident but incorrect AI recommendation without review, a textbook commission error, so 'Automation bias' is also defensible and the item has two correct answers.]"
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 4.1: Classify human-AI scenarios by canonical cognitive route / block 3",
+      "lesson_text": "The driver is bypassing internal cognition and immediately adopting the AI output—this is the autopilot route.",
+      "source_text": "following Google Maps through unfamiliar streets ... reflects a distinct phenomenon we call \"cognitive surrender\"",
+      "reason": "Near-identical uncritical-adoption cases are keyed as autopilot (driver) and surrender (email), and the source calls following Google Maps surrender, so the surrender/autopilot confusion is never addressed."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 7.1: Map AI tools using six diagnostic questions / block 2",
+      "lesson_text": "Using the mapping framework and six diagnostic questions, make a reasoned judgment",
+      "source_text": "not about the source",
+      "reason": "The six diagnostic questions are never taught, yet the exercise requires them."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 1: Brain Plasticity, Memory, and Executive Function / block 3",
+      "lesson_text": "Learners orchestrate their own learning through three interrelated capacities: **metacognition**, **executive function**, and **self-regulation**",
+      "source_text": "not about the source",
+      "reason": "Executive function, metacognition and self-regulation are taught at length but never practiced in an exercise beyond flashcards."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 3: Cultural Assets, Bias, and Inclusive Design / block 3",
+      "lesson_text": "**Stereotype threat** occurs when individuals experience an unconscious worry",
+      "source_text": "not about the source",
+      "reason": "Stereotype threat and identity-safe design (named in objective 3) get no exercise."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 2: Lifespan Cognitive Development and Motivational Dynamics / block 4",
+      "lesson_text": "Evidence-Based Strategies for Retention and Deep Integration",
+      "source_text": "not about the source",
+      "reason": "Study strategies (retrieval, spacing, interleaving) are placed inside a lifespan/motivation concept with no clear link."
+    },
+    {
+      "check": "x7",
+      "location": "Concept 3: Cultural Assets, Bias, and Inclusive Design / block 5",
+      "lesson_text": "## Designing Assessments Grounded in How Students Learn",
+      "source_text": "not about the source",
+      "reason": "Assessment design, disciplinary inquiry, culture and stereotype threat are packed into one concept with no unifying thread."
+    },
+    {
+      "check": "x8",
+      "location": "Concept 5: Cognitive Surrender Evidence and Moderators / block 1",
+      "lesson_text": "($$\\beta = 1.43$$, $$z = 3.87$$, $$p = 1.09 \\times 10^{-4}$$, $$\\text{OR} = 4.19$$)",
+      "source_text": "not about the source",
+      "reason": "Dense test statistics take as much space as the core takeaway for education professionals."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 6: Digital Technology Affordances and Inclusive Implementation / block 4",
+      "lesson_text": "In a federally funded randomized controlled trial across 132 schools, the same reading and mathematics software produced positive impacts in some schools and negative impacts in others",
+      "source_text": "not about the source",
+      "reason": "This repeats the Dynarski finding already explained in block 3 of the same concept."
+    },
+    {
+      "check": "x16",
+      "location": "Concept 6: Digital Technology Affordances and Inclusive Implementation / block 4",
+      "lesson_text": "Following Conclusions 8-1 and 8-2 of How People Learn II (2018)",
+      "source_text": "CONCLUSION 8-1: The decision to use a technology for learning should be based on evidence",
+      "reason": "Points students to numbered conclusions they cannot see."
+    },
+    {
+      "check": "x16",
+      "location": "Concept 6: Digital Technology Affordances and Inclusive Implementation / block 5",
+      "lesson_text": "Box 8-1 identifies eight key affordances",
+      "source_text": "not about the source",
+      "reason": "Refers to a numbered source box and 'Chapter 8' that students cannot see."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 5: Cognitive Surrender Evidence and Moderators / block 3",
+      "lesson_text": "Accuracy followed a dose-response curve with System 3 usage, rising toward 92–94% as reliance approached 100% on accurate trials and falling sharply on faulty trials.",
+      "source_text": "Figure 10. Cognitive surrender as a function of System 3 usage across three studies",
+      "reason": "The source's dose-response graph is only described in words, though a graph block could show it."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Lifespan Cognitive Development and Motivational Dynamics / block 4",
+      "lesson_text": "altText: Mixed geometric shapes and math problems arranged on a whiteboard",
+      "source_text": "not about the source",
+      "reason": "The image is a chalkboard with a single economics derivation, not mixed problem types, so it doesn't illustrate interleaving and the alt text is wrong."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Cultural Assets, Bias, and Inclusive Design / block 2",
+      "lesson_text": "altText: Open literature book beside handwritten notes on a wooden desk",
+      "source_text": "not about the source",
+      "reason": "The Cultural Modeling card shows a blank spiral notebook, which doesn't match the alt text or the concept."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Cultural Assets, Bias, and Inclusive Design / block 2",
+      "lesson_text": "altText: Students collaborating around a table with books and graphic novels",
+      "source_text": "not about the source",
+      "reason": "Third Spaces and Communal Learning reuse the same stock office-meeting photo, with no comics or students, so it gives no help with either concept."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.2: Select asset-based practices for diverse classroom cases / block 3",
+      "lesson_text": "options[2]: Strict curriculum adherence / options[3]: Remediation of family errors / options[4]: Deficit model intervention",
+      "source_text": "not about the source",
+      "reason": "No one who studied the lesson would pick these distractors."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 7.2: Trace the reasoning behind an AI adoption judgment / block 3",
+      "lesson_text": "options[2]: Because increasing automation always improves student independence / options[3]: Because teacher involvement is unnecessary for student agency",
+      "source_text": "not about the source",
+      "reason": "Absolute, obviously wrong distractors give the answer away."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 5.2: Trace how CRT experiments isolate cognitive surrender / block 3",
+      "lesson_text": "options[2]: Because participants guessed randomly whenever the AI's answer seemed uncertain",
+      "source_text": "not about the source",
+      "reason": "The distractors are implausible, and the correct option echoes the solution text word for word."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 7.1: Map AI tools using six diagnostic questions / block 2",
+      "lesson_text": "Name the interface feature that acts as a lightweight cue prompting System 2 deliberation when AI outputs may be uncertain or flawed.",
+      "source_text": "not about the source",
+      "reason": "The question can be answered by copying the table row, whereas the objective calls for application."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 1.1: Correct a flawed learning-styles classroom intervention / block 1",
+      "lesson_text": "A worked solution below contains several errors. Identify each one, explain why it is wrong, and give the correct step.",
+      "source_text": "not about the source",
+      "reason": "The generic instruction doesn't say which idea or skill is tested; the same boilerplate recurs in Exercises 3.1, 4.2, 5.3, 6.1 and 7.3."
+    },
+    {
+      "check": "x19",
+      "location": "Exercise 2.3: Trace compensatory mechanisms in older adult reasoning / block 1",
+      "lesson_text": "Deconstruct the solution: work back through the steps needed to go from the situation to the solution provided, by answering the questions.",
+      "source_text": "not about the source",
+      "reason": "The generic boilerplate doesn't state the idea tested; it is repeated in Exercises 1.3, 3.3, 5.2 and 7.2."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 7: Mapping AI Tools and Preserving Agency / block 1",
+      "lesson_text": "**Track learner positioning**: Mark where the learner is today and where using the tool moves them.",
+      "source_text": "mark where the learner is today and where the tool moves them",
+      "reason": "Objective 4 (classify a tool on the map by domains and positioning) is never practiced, because no exercise asks for domains or positioning."
+    },
+    {
+      "check": "x4",
+      "location": "Concept 7: Mapping AI Tools and Preserving Agency / block 1",
+      "lesson_text": "**Identify affected domains**: Name the domains the tool touches.",
+      "source_text": "name the domains it touches",
+      "reason": "'Domains' is left abstract with no example of what a domain is."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Predict override rates under time pressure and incentives",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.3",
+      "lesson_text": "Identify flawed claims about incentive and confidence data",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.2",
+      "lesson_text": "Trace the reasoning behind an AI adoption judgment",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.3",
+      "lesson_text": "Redesign an AI policy to preserve learner agency",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Learning-styles myth",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Wiesel & Hubel visual deprivation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Braille learners recruit visual cortex",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Violinists' left-hand cortex",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 1",
+      "summary": "Literate vs illiterate adults word specialization",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 3",
+      "summary": "9-year-olds structured activities and intrinsic EF (Barker)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 3",
+      "summary": "Tools of the Mind doers/checkers",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 4",
+      "summary": "Guitar practice consolidation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 4",
+      "summary": "9/11 flashbulb memories",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 4",
+      "summary": "Sleep word list false recall",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1 / block 4",
+      "summary": "Burglar vs homebuyer perspective",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Physicians rely on expertise",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Older baseball experts recall",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Lawyer to K-12 teacher",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Abacus masters, radiologists",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 1",
+      "summary": "Horses not zebras; climate polarization",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 3",
+      "summary": "Heart-surgery pump physics framing",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2 / block 4",
+      "summary": "Water molecule drawing; handwritten notes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 1",
+      "summary": "Alphabet displays; Native American book perspectives",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 2",
+      "summary": "Funds of knowledge, rap lyrics, Iliad with comics",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 3",
+      "summary": "Basketball statistics vs math framing",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3 / block 5",
+      "summary": "Earth in solar system learning progression",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4 / block 1",
+      "summary": "ChatGPT itineraries, Google Maps, endoscopy deskilling",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5 / blocks 1-3",
+      "summary": "Shaw & Nave CRT-7 studies",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 1",
+      "summary": "FaCT, AutoTutor, Wikis study, SMALLab, TLCTS",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 3",
+      "summary": "ASSISTments, Dynarski 132 schools, Texas SimCalc",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6 / block 2",
+      "summary": "Universal design higher-ed examples",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1 / block 2",
+      "summary": "Biology teacher groups by learning style",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2 / block 1",
+      "summary": "Child raised in dark for six months",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2 / block 3",
+      "summary": "Sighted adult learning Braille",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.3 / block 2",
+      "summary": "Student recalls lecture on guitar memory stages",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1 / block 2",
+      "summary": "Praise for intelligence vs effort",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2 / block 2",
+      "summary": "Retired engineer learning photography",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.2 / block 2",
+      "summary": "First-year chemistry student switches strategies",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.2 / block 2",
+      "summary": "Nurse learning EHR system",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.3 / block 2",
+      "summary": "Mr. Chen financial app with bilateral activation",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1 / block 2",
+      "summary": "Cartoon animal alphabet chart lesson",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Home gardening/construction in science unit",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Hip hop interpretive strategies for classic novel",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2 / block 2",
+      "summary": "Comics and historical texts third space",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.3 / block 2",
+      "summary": "Day/night ordered multiple-choice diagnostic",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1 / block 2",
+      "summary": "Driver following navigation app",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.1 / block 2",
+      "summary": "Clinician integrating AI diagnosis",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.1 / block 2",
+      "summary": "User sends AI-drafted email unread",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.2 / block 2",
+      "summary": "AI math tutor step-by-step solutions",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 4.3 / block 1",
+      "summary": "Hospital radiology AI misdiagnosis",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 4.3 / block 3",
+      "summary": "Student submits AI summaries unchecked",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1 / block 2",
+      "summary": "CRT-7 time pressure and incentives conditions",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.2 / block 2",
+      "summary": "Study 1 Brain-Only vs AI-Assisted accuracy",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.3 / block 2",
+      "summary": "Study 3 44-point gap and confidence OR",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1 / block 2",
+      "summary": "Online module with redundant text and separated diagram",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "Adaptive fact practice retiring facts after three correct",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "Physics circuit tutor with linked representations",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2 / block 2",
+      "summary": "Collaborative platform concentrated in higher-resourced schools",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.3 / block 2",
+      "summary": "District adaptive math platform across unequal schools",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 7.1 / block 2",
+      "summary": "University AI tutoring system with instant answers",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1 / block 2",
+      "summary": "Policymaker choosing lever for AI writing assistant",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.2 / block 2",
+      "summary": "AI reading tutor in early elementary",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.3 / block 2",
+      "summary": "Fully automated AI essay grading",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 1,
+    "major": 28,
+    "minor": 22
+  },
+  "second_pass": {
+    "checked": 2,
+    "dropped": 1
+  },
+  "critical_in_practice": 1
+}

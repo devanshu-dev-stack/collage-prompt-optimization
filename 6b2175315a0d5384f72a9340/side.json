@@ -1,0 +1,439 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 8,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 3,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 0,
+    "x11": 3,
+    "x12": 1,
+    "x14": 2,
+    "x15": 0,
+    "x16": 0,
+    "x17": 10,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 2,
+    "x22": 4
+  },
+  "examples_total": 17,
+  "examples_from_source": 17,
+  "made_up_examples": 0,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 8,
+  "points_lost": 80,
+  "score": 90,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.1: Trace the derivation of the linear wave equation / block 3",
+      "lesson_text": "questions[2].correctAnswers[1]: $$-0.36\\pi^2\\text{ m}^{-1}\\sin(0.30\\pi x - 6.00\\pi t)$$",
+      "source_text": "not in source",
+      "reason": "Re-computed: -Ak² = -(0.40)(0.30π)² = -0.036π² m⁻¹, so the keyed answer is ten times too large and no option is correct. [Second pass kept it: Computed -Ak^2 = -0.40*(0.30π)^2 = -0.036π^2 m^-1, so the keyed -0.36π^2 m^-1 is ten times too large and no option is correct.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Compute particle velocity and verify wave equation solutions / block 2",
+      "lesson_text": "The maximum transverse velocity is $$A\\omega = 0.30\\text{ m} \\times 2.00\\pi\\text{ s}^{-1} = 0.60\\text{ m/s}$$.",
+      "source_text": "not in source",
+      "reason": "Re-computed: Aω = 0.30 × 2π = 1.88 m/s; the key and feedback drop the factor π. [Second pass kept it: Computed Aω = 0.30*2π = 1.885 m/s, so the keyed 0.60 m/s (and its feedback) drops the factor π.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Compute particle velocity and verify wave equation solutions / block 2",
+      "lesson_text": "questions[3].correctAnswer: 1.20 m/s²",
+      "source_text": "not in source",
+      "reason": "Re-computed: |a_y max| = Aω² = 0.40 × 3.00² = 3.60 m/s²; the key gives Aω instead. [Second pass kept it: Computed |a_y,max| = Aω^2 = 0.40*3.00^2 = 3.60 m/s^2, so the keyed 1.20 m/s^2 is just Aω.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Explain amplitude and frequency in wave power / block 7",
+      "lesson_text": "questions[1].correctAnswer: 6.41 W",
+      "source_text": "not in source",
+      "reason": "Re-computed: ½(0.050)(0.030)²(2π·40)²(60) = 85.27 W, not 6.41 W. [Second pass kept it: Computed ½(0.050)(0.030)^2(2π·40)^2(60) = 85.27 W, not 6.41 W.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 6.1: Explain amplitude and frequency in wave power / block 7",
+      "lesson_text": "questions[2].correctAnswer: 3.78 W",
+      "source_text": "not in source",
+      "reason": "Re-computed: ½(0.045)(0.025)²(2π·35)²(55) = 37.40 W, not 3.78 W. [Second pass kept it: Computed ½(0.045)(0.025)^2(2π·35)^2(55) = 37.40 W, not 3.78 W.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Derive standing wave nodes from opposing traveling waves / block 2",
+      "lesson_text": "The frequency required to produce this mode is $$65.9$$ Hz.",
+      "source_text": "not in source",
+      "reason": "Re-computed: v = √(1.50·9.8/0.004) = 60.6 m/s and λ₃ = 1.00 m, so f₃ = 60.6 Hz; the marking guide even says '60.6 Hz (rounded to 65.9 Hz)'. [Second pass kept it: Computed v = √(1.50·9.8/0.004) = 60.62 m/s and λ3 = 1.00 m, so f3 = 60.6 Hz, and the lesson's own marking guide contradicts the stated 65.9 Hz.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Derive standing wave nodes from opposing traveling waves / block 3",
+      "lesson_text": "questions[4].correctAnswers[1]: 93.2 Hz",
+      "source_text": "not in source",
+      "reason": "Re-computed: with 3.00 kg, v = √(3.00·9.8/0.004) = 85.7 m/s, so f₃ = 85.7 Hz, not 93.2 Hz. [Second pass kept it: Computed v = √(3.00·9.8/0.004) = 85.73 m/s, so f3 = 85.7 Hz; the keyed 93.2 Hz is the wrong 65.9 Hz times √2.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.2: Identify invalid normal modes violating boundary conditions / block 4",
+      "lesson_text": "questions[1].gradingCriteria[2].criterion: Step 2: Draws the second mode with a node at one end and an antinode at the other",
+      "source_text": "The first normal mode that has a node on each end is a half wavelength. The next two modes are found by adding a half of a wavelength.",
+      "reason": "The marking guide covers only Steps 1 and 2, so it treats Step 3 ('λ₃ = 0.67 m') as correct, when the third mode is λ₃ = 2L/3 = 1.33 m. [Second pass kept it: The marking guide covers only Steps 1 and 2 and treats Step 3 (λ3 = 0.67 m) as correct, but the source says each mode adds a half wavelength, so λ3 = 2L/3 = 1.33 m (computed).]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 3.1: Explain each term in the sinusoidal wave function / block 3",
+      "lesson_text": "questions[2].options[2]: per meter",
+      "source_text": "not about the source",
+      "reason": "'per meter' and the keyed 'inverse meter' are the same unit (m⁻¹), so two options are correct. [Second pass kept it: 'Per meter' and 'inverse meter' both mean m^-1, so the question has two correct options.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.1: Trace the derivation of the linear wave equation / block 3",
+      "lesson_text": "If the angular frequency $$\\omega$$ were doubled, what would the wave speed $$v$$ become?",
+      "source_text": "not about the source",
+      "reason": "With k held fixed, 'double to 40.0 m/s' is correct; on the same string, 'remain 20.0 m/s' is correct; the keyed vague option is also defensible. [Second pass kept it: The question does not say whether k or the medium is held fixed, so 'remain 20.0 m/s' (same string), 'double to 40.0 m/s' (fixed k) and the keyed answer are all defensible, which makes the item ambiguous.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.1: Compare particle motion in springs and fluids / block 2",
+      "lesson_text": "The direction of the spring's motion is always perpendicular to the direction the wave travels.",
+      "source_text": "not about the source",
+      "reason": "The example text states the answer outright, and the distractor 'Random with respect' is a cut-off phrase nobody would pick."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.1: Compare particle motion in springs and fluids / block 4",
+      "lesson_text": "each molecule vibrates parallel to the wave's direction",
+      "source_text": "not about the source",
+      "reason": "The example gives the answer word for word just before the question asks it."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 7.2: Determine interference type from wave phase differences / block 3",
+      "lesson_text": "The reflected pulse returns inverted, with the same amplitude as the incident pulse.",
+      "source_text": "not about the source",
+      "reason": "Each quiz question just asks students to repeat what the card above it already says."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 3.1: Explain each term in the sinusoidal wave function / block 5",
+      "lesson_text": "If the amplitude $$A$$ of a wave is doubled, what happens to the maximum displacement of the medium?",
+      "source_text": "not about the source",
+      "reason": "Amplitude is defined as the maximum displacement, so the question answers itself."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 5.1: Predict wave speed changes from tension and density / block 2",
+      "lesson_text": "The tension is then doubled, so the new tension is $$2F_T$$",
+      "source_text": "not about the source",
+      "reason": "The prediction was already given in Concept 5 ('If the tension is doubled... the wave speed increases by a factor of √2'), so this is recall, not prediction."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 6.3: Calculate wave power and intensity at various distances / block 2",
+      "lesson_text": "questions[4].correctAnswer: $$201.59\\text{ W}$$",
+      "source_text": "not about the source",
+      "reason": "This is the Concept 6 worked example with the same numbers, so students can copy the answer."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 4.2: Compute particle velocity and verify wave equation solutions / block 2",
+      "lesson_text": "Verify whether the wave function $$y(x, t) = 0.50\\text{ m}\\cos(0.20\\pi\\text{ m}^{-1}x - 4.00\\pi\\text{ s}^{-1}t + \\frac{\\pi}{10})$$ is a solution",
+      "source_text": "not about the source",
+      "reason": "This repeats the Concept 4 worked verification word for word, so it tests copying rather than applying the method."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 2: Transverse and Longitudinal Mechanical Waves / block 4",
+      "lesson_text": "Comparing snapshots of the spring's height $$y$$ versus position $$x$$ at $$t = 0.00\\ \\text{s}$$ and $$t = 3.00\\ \\text{s}$$",
+      "source_text": "FIGURE 16.6 A transverse wave shown at two instants of time.",
+      "reason": "The example is about reading a graph, but the source graph is only described in words."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 3: Modeling Sinusoidal Waves with Wave Functions / block 4",
+      "lesson_text": "Plotting $$y$$ versus $$x$$ at two different times (such as $$t = 0.00\\text{ s}$$ and $$t = 0.80\\text{ s}$$) shows the wave pattern shifting forward",
+      "source_text": "not about the source",
+      "reason": "The source's y-x and y-t plots are described but never shown as a graph block."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Types and Characteristics of Traveling Waves / block 2",
+      "lesson_text": "cards[3].altText: Scientific visualization of subatomic particles",
+      "source_text": "not about the source",
+      "reason": "The image is an optical microscope objective, not particles, so it does not match the alt text and suggests light rather than matter waves."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 2: Transverse and Longitudinal Mechanical Waves / block 3",
+      "lesson_text": "cards[3].altText: Seismograph recording earthquake wave vibrations",
+      "source_text": "not about the source",
+      "reason": "The image is an unlabelled abstract white shape on black and shows nothing about P- or S-wave motion."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 4",
+      "lesson_text": "cards[1].altText: Close-up of acoustic guitar strings and a flute",
+      "source_text": "not about the source",
+      "reason": "The image shows only guitar strings, with no flute and no nodes, so it does not match its description."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 1",
+      "lesson_text": "$$x = n\\frac{\\lambda}{2} \\quad (n = 0, 1, 2, 3, \\dots)$$",
+      "source_text": "not about the source",
+      "reason": "The standing-wave equation and the node and antinode positions are never used in any exercise; only the word 'Nodes' is asked."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 5: Wave Speed in Strings and Fluids / block 3",
+      "lesson_text": "$$B = -\\frac{\\Delta P}{\\Delta V / V_0}$$",
+      "source_text": "not about the source",
+      "reason": "ΔP and ΔV/V₀ in the bulk modulus equation are never asked about in any exercise."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Mechanical Wave Energy, Power, and Intensity / block 1",
+      "lesson_text": "Integrating the potential energy over one wavelength yields:",
+      "source_text": "not about the source",
+      "reason": "The potential-energy expression and the cos² integral that gives the ¼ factor are skipped, so students cannot follow how K_λ and U_λ are reached."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 8.1: Derive standing wave nodes from opposing traveling waves / block 3",
+      "lesson_text": "Derive standing wave nodes from opposing traveling waves",
+      "source_text": "not about the source",
+      "reason": "The exercise tests normal-mode frequency from tension and length, not deriving nodes from two opposing traveling waves as the title says."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Explain each term in the sinusoidal wave function",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.3",
+      "lesson_text": "Correct a sign error in wave propagation direction",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.1",
+      "lesson_text": "Trace the derivation of the linear wave equation",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.2",
+      "lesson_text": "Compute particle velocity and verify wave equation solutions",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Predict wave speed changes from tension and density",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.2",
+      "lesson_text": "Calculate wave speeds in stretched strings and fluids",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.2",
+      "lesson_text": "Predict intensity changes with distance from a source",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.3",
+      "lesson_text": "Calculate wave power and intensity at various distances",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.1",
+      "lesson_text": "Predict reflected pulse phase at different string boundaries",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 8.1",
+      "lesson_text": "Derive standing wave nodes from opposing traveling waves",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Types and Characteristics of Traveling Waves / block 1",
+      "summary": "Ripples from a rock in a pond, speaker cone sound, seismic waves, seagull on a water wave",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Types and Characteristics of Traveling Waves / block 3",
+      "summary": "30.00 m string driven at 2.00 Hz, first wave arrives in 6.00 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify waves by medium and restoring force / block 2",
+      "summary": "Pond ripples, radio transmitter, electron matter waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Transverse and Longitudinal Mechanical Waves / block 1",
+      "summary": "Stretched spring as transverse and longitudinal; strings, pond, sound, P/S seismic waves, ocean waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Transverse and Longitudinal Mechanical Waves / block 4",
+      "summary": "Transverse wave snapshots at 0 s and 3 s giving λ, A, v, T, f",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Compare particle motion in springs and fluids / block 1",
+      "summary": "Spring shaken up and down, speaker in air, earthquake waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Modeling Sinusoidal Waves with Wave Functions / block 4",
+      "summary": "Wave y = 0.2 m sin(6.28x − 1.57t) on a taut string",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Medium Motion and Linear Wave Equation / block 3",
+      "summary": "Verifying the cosine wave 0.50 m cos(0.20πx − 4.00πt + π/10) solves the wave equation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave Speed in Strings and Fluids / block 1",
+      "summary": "2.00 m, 0.06 kg string linear density; high and low E guitar strings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave Speed in Strings and Fluids / block 3",
+      "summary": "Speed of sound in air 343 m/s at 20 °C",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Mechanical Wave Energy, Power, and Intensity / block 1",
+      "summary": "Earthquakes, ultrasound, lasers, seagull lifted by a wave",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Mechanical Wave Energy, Power, and Intensity / block 3",
+      "summary": "2.00 m, 70 g string vibrator power calculation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Mechanical Wave Energy, Power, and Intensity / block 4",
+      "summary": "Speaker on a post (spherical) and pebble in a pond (circular)",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Boundary Reflection, Transmission, and Wave Interference / block 1",
+      "summary": "String fixed to a wall; string tied to a ring on a frictionless pole; joined strings",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 1",
+      "summary": "Milk on a box fan or in a refrigerator; child on a swing",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 2",
+      "summary": "Metallic rod supported at the ends vs at L/4; 2.00 m string with 2.00 kg hanging mass",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 4",
+      "summary": "Musical instruments, automobile resonance and Fourier analysis, earthquake building collapse",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 10,
+    "major": 3,
+    "minor": 23
+  },
+  "second_pass": {
+    "checked": 10,
+    "dropped": 0
+  },
+  "critical_in_practice": 10
+}
