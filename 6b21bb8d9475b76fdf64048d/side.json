@@ -1,0 +1,382 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 1,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 2,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 1,
+    "x10": 1,
+    "x11": 1,
+    "x12": 1,
+    "x14": 0,
+    "x15": 1,
+    "x16": 0,
+    "x17": 13,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 1
+  },
+  "examples_total": 18,
+  "examples_from_source": 14,
+  "made_up_examples": 1,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 7,
+  "points_lost": 15,
+  "score": 98,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 3.1: Fix a noninertial frame error in circular motion / block 4",
+      "lesson_text": "The left door provides the only real force, which points inward and causes centripetal acceleration—net force is not zero.",
+      "source_text": "not in source (could not open the source file)",
+      "reason": "Gravity and the seat's normal force also act on the passenger, so the door is only the horizontal inward force, not the only real force; this error is in the marking guide. [Second pass kept it: I couldn't open the source, but by standard physics gravity, the seat's upward push and usually seat friction also act on the passenger, so calling the door the 'only real force' is false and could penalise correct answers; there were no numbers to re-compute.]"
+    },
+    {
+      "check": "x3",
+      "location": "Concept 2: Centripetal, Radial, and Tangential Acceleration / block 2",
+      "lesson_text": "It comes from the similar-triangles geometry of the rotating position and velocity vectors: $$\\frac{|\\Delta\\vec{r}|}{r} = \\frac{|\\Delta\\vec{v}|}{v}$$ as $$\\Delta t \\rightarrow 0$$.",
+      "source_text": "not about the source",
+      "reason": "The step from the similar-triangle ratio to a_c = v²/r, dividing by Δt and using |Δr|/Δt → v, is never shown."
+    },
+    {
+      "check": "x9",
+      "location": "Concept 2: Centripetal, Radial, and Tangential Acceleration / block 4",
+      "lesson_text": "When $$\\alpha_{\\vartheta}$$ (and thus $$a_t$$) is constant, the rotational kinematics equations mirror the translational equations for constant acceleration",
+      "source_text": "not about the source",
+      "reason": "Rotational acceleration and the constant-α kinematics equations are in learning objective 1, but no exercise asks students to use them."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 1: Rotational Coordinates, Velocity, and Period / block 2",
+      "lesson_text": "$$\\vartheta \\equiv \\frac{s}{r}$$",
+      "source_text": "not about the source",
+      "reason": "No exercise asks students to find a rotational coordinate ϑ, even though Exercise 1.1 is titled 'Calculate rotational coordinate'."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 4.1: Predict how axis location changes rotational inertia / block 3",
+      "lesson_text": "Explicitly identifies and names the principle or law that determines how axis location affects rotational inertia (e.g., parallel-axis theorem).",
+      "source_text": "not about the source",
+      "reason": "The exercise expects the parallel-axis theorem and the uniform-rod case, but both are taught only later, in Concept 5."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 5.1: Break down the integral for a cylinder's inertia / block 3",
+      "lesson_text": "Express the mass element $$dm$$ for a shell as $$dm = \\rho 2\\pi r \\ell dr$$, where $$\\rho = \\frac{m}{\\pi R^2 \\ell}$$",
+      "source_text": "not about the source",
+      "reason": "Concept 5 only states the result for cylindrical shells without deriving it, so students have not been taught the shell setup the grading expects."
+    },
+    {
+      "check": "x11",
+      "location": "Exercise 7.1: Predict how tucking arms changes a diver's spin / block 2",
+      "lesson_text": "A diver is spinning in midair with arms and legs outstretched at a rotational velocity of $$1.2\\ \\text{s}^{-1}$$. After leaving the board, the diver tucks in his arms and legs, reducing his rotational inertia from $$9.4\\ \\text{kg}\\cdot\\text{m}^2$$ to $$3.1\\ \\text{kg}\\cdot\\text{m}^2$$.",
+      "source_text": "not about the source",
+      "reason": "The 'prediction' uses the same numbers as the worked example in Concept 7 block 4, so students can copy the answer instead of reasoning."
+    },
+    {
+      "check": "x1",
+      "location": "Exercise 7.3: Solve angular momentum conservation problems for colliding objects / block 2",
+      "lesson_text": "Remember that angular momentum is conserved when no external torques act.",
+      "source_text": "not about the source",
+      "reason": "The lesson never introduces 'torque'; it states the conservation condition as no tangential forces."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 3: Forces and Inertial Frames in Circular Motion / block 5",
+      "lesson_text": "the road's contact force $$\\vec{F}_{\\text{sp}}^{c}$$ angled at $$\\theta$$ from the vertical",
+      "source_text": "not about the source",
+      "reason": "Objective 2 calls for free-body diagrams, but the forces are only described in words and no diagram links them to the component equations."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 6: Angular Momentum and Lever Arm Distance / block 5",
+      "lesson_text": "Drawing a line from axis 2 perpendicular to the diagonal forms a right triangle with hypotenuse 2.0 m and angle 30°",
+      "source_text": "not about the source",
+      "reason": "The rectangle, axes and lever-arm geometry are given only in words, with no diagram, which makes the lever arms hard to picture."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 3: Forces and Inertial Frames in Circular Motion / block 4",
+      "lesson_text": "For a rider pressed against the inner wall of a spinning drum, the horizontal component of the contact force exerted by the wall (the normal force) pushes the rider toward the center.",
+      "source_text": "not about the source",
+      "reason": "The image shows a chain swing ride, where chain tension, not a wall's normal force, supplies the inward force, so it contradicts the card."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 4: Rotational Inertia and Rotational Kinetic Energy / block 2",
+      "lesson_text": "A gymnastics balance beam in a gym",
+      "source_text": "not about the source",
+      "reason": "The image shows a statue with its arms at its sides on a beam between buildings, not a gymnast spreading her arms, so it does not show the idea."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 2.1: Identify acceleration directions from velocity vector sketches / block 3",
+      "lesson_text": "their acceleration vector has two components: one pointing toward the center of the curve and another pointing along the direction of motion, tangent to the track.",
+      "source_text": "not about the source",
+      "reason": "The example text states the answer to the question that follows it."
+    },
+    {
+      "check": "x15",
+      "location": "Exercise 2.1: Identify acceleration directions from velocity vector sketches / block 1",
+      "lesson_text": "the driver feels a force pulling them toward the outside",
+      "source_text": "not about the source",
+      "reason": "This states the outward-force misconception without challenge, before the lesson corrects it, and no feedback addresses it."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 1.2",
+      "lesson_text": "Explain how radius links speed to rotational velocity",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Fix a noninertial frame error in circular motion",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.2",
+      "lesson_text": "Identify the inward force in varied circular motions",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.3",
+      "lesson_text": "Predict when a cube slides off a turntable",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.2",
+      "lesson_text": "Calculate particle rotational inertia and rotational kinetic energy",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Break down the integral for a cylinder's inertia",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.2",
+      "lesson_text": "Calculate extended object inertia using the parallel-axis theorem",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.3",
+      "lesson_text": "Predict how drilling a hole changes cylinder inertia",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1",
+      "lesson_text": "Explain lever arm distance in straight-line angular momentum",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.2",
+      "lesson_text": "Determine angular momentum relative to different rotation axes",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.1",
+      "lesson_text": "Predict how tucking arms changes a diver's spin",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.2",
+      "lesson_text": "Trace conservation steps in an elastic dumbbell collision",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.3",
+      "lesson_text": "Solve angular momentum conservation problems for colliding objects",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Rotational Coordinates, Velocity, and Period / block 2",
+      "summary": "Clock hour hand at 4:30 and faucet turned 3/4 turn",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Rotational Coordinates, Velocity, and Period / block 3",
+      "summary": "Puck makes 3 revolutions in 2.0 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Centripetal, Radial, and Tangential Acceleration / block 5",
+      "summary": "Made-up puck speeding up on a 2.0 m track",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Inertial Frames in Circular Motion / block 3",
+      "summary": "Cube on a turntable and eraser on a book",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Inertial Frames in Circular Motion / block 4",
+      "summary": "Cyclist, bucket on a string, spinning drum ride",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Forces and Inertial Frames in Circular Motion / block 5",
+      "summary": "Rollerblader leaning into a 4.5 m curve",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Rotational Kinetic Energy / block 1",
+      "summary": "Pucks B and C on strings of different length",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Rotational Kinetic Energy / block 2",
+      "summary": "Hammer, skater, balance beam, running with bent legs",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Rotational Kinetic Energy / block 6",
+      "summary": "Made-up 0.20 kg puck with I and K_rot values",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Inertia of Extended Objects / block 2",
+      "summary": "Uniform rod about its center by integration",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Inertia of Extended Objects / block 6",
+      "summary": "Uniform rod about one end with the parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Angular Momentum and Lever Arm Distance / block 1",
+      "summary": "Puck striking a rod pivoted at one end",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Angular Momentum and Lever Arm Distance / block 5",
+      "summary": "Objects A and B around rectangle-corner axes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Conservation of Angular Momentum in Systems / block 1",
+      "summary": "Puck A strikes puck B on a string",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Conservation of Angular Momentum in Systems / block 4",
+      "summary": "Diver tucking, 9.4 to 3.1 kg·m²",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Conservation of Angular Momentum in Systems / block 5",
+      "summary": "Elastic collision of a puck with a dumbbell",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 2.1: Identify acceleration directions from velocity vector sketches / block 1",
+      "summary": "Car on a roundabout at constant speed",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 2.1: Identify acceleration directions from velocity vector sketches / block 3",
+      "summary": "Runner speeding up on a curve",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 1,
+    "major": 6,
+    "minor": 21
+  },
+  "second_pass": {
+    "checked": 1,
+    "dropped": 0
+  },
+  "critical_in_practice": 1
+}

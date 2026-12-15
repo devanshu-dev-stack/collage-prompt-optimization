@@ -1,0 +1,350 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 6,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 0,
+    "x11": 0,
+    "x12": 0,
+    "x14": 2,
+    "x15": 0,
+    "x16": 0,
+    "x17": 4,
+    "x18": 0,
+    "x19": 0,
+    "x20": 0,
+    "x21": 3,
+    "x22": 1
+  },
+  "examples_total": 22,
+  "examples_from_source": 19,
+  "made_up_examples": 2,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 8,
+  "points_lost": 70,
+  "score": 91,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 96,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Explain how amplitude and frequency affect wave power / block 7",
+      "lesson_text": "questions[1].correctAnswer: 4.50 W",
+      "source_text": "not about the source (P_ave = ½μA²ω²v)",
+      "reason": "I recomputed it in Python: ½(0.025)(0.030)²(300)²(40) = 40.5 W, so the key of 4.50 W is off by a factor of 10. [Second pass kept it: Python gives ½(0.025)(0.030)²(300)²(40) = 40.5 W, so the 4.50 W key is wrong by a factor of 10.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Explain how amplitude and frequency affect wave power / block 7",
+      "lesson_text": "questions[2].correctAnswer: 24.00 W",
+      "source_text": "not about the source (P_ave = ½μA²ω²v)",
+      "reason": "I recomputed it in Python: ½(0.040)(0.050)²(400)²(60) = 480 W, not 24.00 W. [Second pass kept it: Python gives ½(0.040)(0.050)²(400)²(60) = 480 W, not the keyed 24.00 W.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 7.2: Find the resultant of two overlapping waves / block 2",
+      "lesson_text": "questions[4].correctAnswer: 0.10 m",
+      "source_text": "not about the source (A_R = 2A cos(φ/2))",
+      "reason": "I recomputed it in Python: 2(0.10 m)cos(π/4) ≈ 0.141 m, so the key of 0.10 m is wrong. [Second pass kept it: Python gives A_R = 2(0.10 m)cos(π/4) ≈ 0.141 m, which matches the lesson's own table entry 2A cos(π/4), so the 0.10 m key is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Trace standing wave nodes back to opposing waves / block 2",
+      "lesson_text": "The standing wave is the second normal mode ($$n = 2$$), with wavelength $$\\lambda = 0.60$$ m, frequency $$f = 80$$ Hz",
+      "source_text": "λn = (2/n)L",
+      "reason": "For L = 1.20 m and n = 2, λ = (2/2)(1.20 m) = 1.20 m and f = 48/1.20 = 40 Hz (checked in Python); the solution and the marking guide in block 3 both repeat the wrong 0.60 m and 80 Hz. [Second pass kept it: By the source formula λn = (2/n)L, n = 2 on a 1.20 m string gives λ = 1.20 m and f = 48/1.20 = 40 Hz (checked in Python), and the stated nodes at 0, 0.60 and 1.20 m also mean λ = 1.20 m, so the 0.60 m and 80 Hz in the solution and marking guide are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.2: Calculate normal-mode wavelengths and frequencies on strings / block 2",
+      "lesson_text": "questions[1].correctAnswers[1]: 1.00 m",
+      "source_text": "λn = (2/n)L",
+      "reason": "For L = 1.50 m and n = 2, λ2 = L = 1.50 m (checked in Python), so the key and its feedback ('λ2 = L, so 1.00 m') are wrong. [Second pass kept it: λ2 = L = 1.50 m for L = 1.50 m (checked in Python), and 1.50 m is one of the options, so the 1.00 m key and its feedback are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.2: Calculate normal-mode wavelengths and frequencies on strings / block 2",
+      "lesson_text": "questions[4].correctAnswer: 50.0 Hz",
+      "source_text": "fn = n v/(2L)",
+      "reason": "I recomputed it in Python: f2 = 2(50.0)/(2·2.00) = 25.0 Hz, not 50.0 Hz. [Second pass kept it: f2 = 2(50.0)/(2·2.00) = 25.0 Hz (checked in Python), not the keyed 50.0 Hz.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 8.1: Trace standing wave nodes back to opposing waves / block 3",
+      "lesson_text": "Count antinodes, because more antinodes indicate higher mode.",
+      "source_text": "not about the source",
+      "reason": "Counting antinodes (two antinodes means n = 2) is just as valid a check as counting nodes, so two options are correct. [Second pass kept it: On a string fixed at both ends, the number of antinodes equals n, so counting the two antinodes is an equally valid and direct check, which makes the distractor also correct.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 8.3: Test which standing modes fit boundary constraints / block 3",
+      "lesson_text": "questions[2].options[2]: Third harmonic, antinodes at supports",
+      "source_text": "Since the rod is mounted at a point one quarter of the length from each side, a node must exist there",
+      "reason": "The quarter-point supports must be nodes, so a mode with antinodes at the supports is also prevented, and so is the n = 3 mode; more than one option is correct. [Second pass kept it: The source says the quarter-point supports must be nodes; Python shows the free-free n = 3 mode has cos(3π/4) ≠ 0 there, and any mode with antinodes at the supports is ruled out, so option 2 is also a prevented mode and the question has more than one correct answer.]"
+    },
+    {
+      "check": "x6",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 5",
+      "lesson_text": "cards[1].altText: Close-up of a metal rod clamped to laboratory stands",
+      "source_text": "FIGURE 16.32 (a) A metallic rod of length L (red) supported by two supports (blue) on each end.",
+      "reason": "The image is a bundle of rebar with no supports, so it cannot show where the supports sit or the node and antinode positions the card explains, and its alt text describes something that is not in the picture."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 1: Mechanical Waves and Basic Wave Properties / block 2",
+      "lesson_text": "cards[3].altText: Electron microscope equipment in a physics laboratory",
+      "source_text": "not about the source",
+      "reason": "The photo shows an optical light microscope, not an electron microscope, so it is mislabeled and does not illustrate matter waves."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 2: Sinusoidal Wave Functions and Wave Parameters / block 3",
+      "lesson_text": "**$$y$$ versus $$x$$ (at a fixed time $$t$$):** Shows a snapshot of the wave's shape along the medium",
+      "source_text": "Graphs of y(x,t) as a function of x for various times",
+      "reason": "The source teaches these two kinds of graph with figures, but the lesson only describes them in words when a graph block could show them."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 7: Superposition and Interference of Sinusoidal Waves / block 1",
+      "lesson_text": "At $$x = 0.75\\text{ m}$$, if $$y_1 = 8.00\\text{ m}$$ and $$y_2 = 10.00\\text{ m}$$, the resultant height is $$y_1 + y_2 = 18.00\\text{ m}$$.",
+      "source_text": "FIGURE 16.22 ... This plot shows two waves (red and blue) added together, along with the resulting wave (black).",
+      "reason": "The source's point-by-point superposition graph is reduced to two pairs of numbers instead of being shown as a graph."
+    },
+    {
+      "check": "x21",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 3",
+      "lesson_text": "**Nodes:** Fixed points where the resultant wave is always zero, regardless of time.",
+      "source_text": "FIGURE 16.27 When two identical waves are moving in opposite directions, the resultant wave is a standing wave. Nodes appear at integer multiples of half wavelengths.",
+      "reason": "The source's standing-wave snapshots and normal-mode figures are only described in words, so students never see where the nodes and antinodes are."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 2",
+      "lesson_text": "y(x, t) = [2A \\sin(kx)] \\cos(\\omega t)",
+      "source_text": "This can be simplihed using the trigonometric identity",
+      "reason": "The standing-wave equation is stated with no steps from y1 + y2, even though the source derives it with a trigonometric identity."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 7.1: Identify interference types from wave phase shifts / block 3",
+      "lesson_text": "Loud spots, because speakers are randomly placed",
+      "source_text": "not about the source",
+      "reason": "Distractors such as 'speakers are randomly placed' and 'sound travels farther' are implausible to anyone who studied the lesson, which gives the answer away."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Correct a confusion between particle and wave speed",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.2",
+      "lesson_text": "Trace how partial derivatives form the wave equation",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Explain how amplitude and frequency affect wave power",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 8.1",
+      "lesson_text": "Trace standing wave nodes back to opposing waves",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Mechanical Waves and Basic Wave Properties / block 6",
+      "summary": "30.00-m string oscillated at 2.00 Hz; find speed, period, wavelength",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Sinusoidal Wave Functions and Wave Parameters / block 4",
+      "summary": "y = 0.2 sin(6.28x − 1.57t) characteristics",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Medium Particle Motion and Wave Equation / block 3",
+      "summary": "Particle velocity and acceleration for the same string wave",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Medium Particle Motion and Wave Equation / block 7",
+      "summary": "Verifying that a cosine wave satisfies the linear wave equation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 1",
+      "summary": "2.00 m, 0.06 kg string linear density",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 4",
+      "summary": "High E and low E guitar strings: wave speed and tension",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 5",
+      "summary": "Speed of sound in air at 20 °C",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave Energy, Power, and Intensity / block 4",
+      "summary": "String vibrator power, 60 Hz, 4.00 cm amplitude",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Wave Energy, Power, and Intensity / block 5",
+      "summary": "Speaker spherical waves and pebble-in-pond circular waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Wave Reflection and Transmission at Boundaries / block 1",
+      "summary": "Echo off a cliff face",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Superposition and Interference of Sinusoidal Waves / block 1",
+      "summary": "Point-by-point addition of two wave heights",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Superposition and Interference of Sinusoidal Waves / block 2",
+      "summary": "Stereo speakers giving loud and quiet spots",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Superposition and Interference of Sinusoidal Waves / block 5",
+      "summary": "Made-up example: A = 0.05 m, φ = π/3 resultant",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 1",
+      "summary": "Milk bowl on a box fan or refrigerator",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 4",
+      "summary": "Vibrator, pulley and 2 kg mass: first three normal modes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 5",
+      "summary": "Metallic rods, flute, engine troubleshooting, earthquake damage",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify real waves by medium and motion / block 2",
+      "summary": "Pond ripples and tuning fork sound",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify real waves by medium and motion / block 2",
+      "summary": "Cell tower radio waves",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 6.1: Compare boundary reflections to find inversion rules / block 1",
+      "summary": "Wall, ring on pole, and density junction pulses",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1: Identify interference types from wave phase shifts / block 2",
+      "summary": "Stereo speakers and two stones in a pond",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1: Identify interference types from wave phase shifts / block 2",
+      "summary": "Noise-cancelling headphones",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 8.3: Test which standing modes fit boundary constraints / block 2",
+      "summary": "Guitar string, rod supported at quarter points, gymnasium roof",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 8,
+    "major": 3,
+    "minor": 10
+  },
+  "second_pass": {
+    "checked": 9,
+    "dropped": 1
+  },
+  "critical_in_practice": 8
+}
