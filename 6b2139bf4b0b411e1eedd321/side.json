@@ -1,0 +1,381 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 6,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 2,
+    "x3": 2,
+    "x4": 0,
+    "x5": 0,
+    "x6": 1,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 1,
+    "x11": 0,
+    "x12": 1,
+    "x14": 3,
+    "x15": 0,
+    "x16": 1,
+    "x17": 0,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 26,
+  "examples_from_source": 18,
+  "made_up_examples": 2,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 8,
+  "points_lost": 70,
+  "score": 91,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 93,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 1.1: Classify translational, revolving, and rotating motions / block 3",
+      "lesson_text": "questions[2].correctAnswers[1]: Rotating, because the block moves about an internal axis",
+      "source_text": "Lesson's source-based text (Concept 1 block 1): \"a block dragged along a circle by a rotating turntable ... revolve[s] around a vertical axis that is external to them\"",
+      "reason": "The answer key says the block on the turntable rotates about an internal axis, but the block revolves around an external axis, as the lesson itself says in Concept 1 and in Exercise 1.2 Q2. [Second pass kept it: The lesson's own source-based text (Concept 1) and Exercise 1.2 Q2 say a block dragged by a turntable revolves around an external axis, so the key 'Rotating, because the block moves about an internal axis' is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 7.1: Trace integration steps for hollow cylinder inertia / block 2",
+      "lesson_text": "I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2) = \\frac{1}{2} \\times 0.80\\,\\text{kg} \\times (0.050^2 + 0.020^2)\\,\\text{m}^2 = 0.012\\,\\text{kg}\\cdot\\text{m}^2",
+      "source_text": "not in source (numeric exercise)",
+      "reason": "Re-computed in Python: 0.5×0.80×(0.0025+0.0004) = 0.00116 kg·m², so the given solution (repeated in the Stage 4 grading criterion) is about ten times too large. [Second pass kept it: Python gives 0.5*0.80*(0.050^2+0.020^2) = 0.00116 kg·m², so the stated 0.012 kg·m² in the solution and the Stage 4 criterion is about ten times too large.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Explain the parallel-axis theorem and minimum inertia / block 5",
+      "lesson_text": "questions[1].correctAnswers[1]: $$I$$ increases by a factor of four",
+      "source_text": "I = I_cm + md^2",
+      "reason": "Doubling d only quadruples the md² term, not all of I (Python check: for a rod about its end, I grows by a factor of 3.25), so the key and its feedback are wrong. [Second pass kept it: With I = I_cm + md^2, doubling d quadruples only the md^2 term; Python gives a factor of 3.25 for a rod about its end, so 'I increases by a factor of four' and its feedback are wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Explain the parallel-axis theorem and minimum inertia / block 5",
+      "lesson_text": "questions[2].correctAnswers[1]: $$I$$ increases by a factor proportional to $$m$$ ... so $$I$$ increases proportionally.",
+      "source_text": "I = I_cm + md^2",
+      "reason": "With I_cm held fixed, raising m increases I by an added md² term; I does not grow in proportion to m, so the key and feedback are wrong. [Second pass kept it: With I_cm fixed, raising m only adds to the md^2 term, so I is not proportional to m, and the keyed wording and feedback 'I increases proportionally' are false.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "lesson_text": "For object A (moving leftward along the top edge), $$\\vartheta$$ decreases (clockwise), while $$r_\\perp = 2.0\\text{ m}$$, so $$L_{A\\vartheta} = -(2.0\\text{ m})(2.0\\text{ kg})(0.60\\text{ m/s}) = -2.4\\text{ kg}\\cdot\\text{m}^2/\\text{s}$$",
+      "source_text": "source not readable by judge; checked by physics",
+      "reason": "Re-computed L_z = x·v_y − y·v_x for A at height 2.0 m moving left: it is +2.4 kg·m²/s about the bottom-right corner too (counterclockwise), so the negative sign is wrong. [Second pass kept it: Python gives L_z = m(x v_y - y v_x) = +2.4 kg·m²/s about both bottom corners for A moving left along the top edge (both corners are below its line of action), so the lesson's -2.4 about the bottom-right corner contradicts its own +2.4 about the bottom-left.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Explain the parallel-axis theorem and minimum inertia / block 3",
+      "lesson_text": "Not quite. $$m$$ is the object's mass, not an inertia.",
+      "source_text": "Lesson's source-based text: \"$$m$$ is the total inertia of the object\" (Concept 8 block 2)",
+      "reason": "The source uses 'inertia' for the quantity m, so the feedback contradicts the source's terms and the lesson's own explanation. [Second pass kept it: The lesson's source-based text uses 'inertia' for m ('m is the total inertia of the object', and 'Total inertia (mass)' in the same exercise), so feedback saying m is 'not an inertia' contradicts the source's terms.]"
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "lesson_text": "Moving rightward above the axis decreases $$\\vartheta$$? Wait: moving rightward along the top edge from left to right corresponds to clockwise motion about the bottom-left corner? No—let us trace carefully: A is at the top-left moving rightward, which is clockwise if it passes over the top, wait—in the setup where A moves leftward",
+      "source_text": "not about the source",
+      "reason": "The worked example contradicts itself mid-sentence (A is set up moving rightward, then leftward), so students cannot follow how the sign is found."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 6: Conservation of Angular Momentum / block 3",
+      "lesson_text": "Substituting $$v_{x,\\text{f}} = v_{x,\\text{i}} - \\ell\\omega_{\\vartheta,\\text{f}}$$ into the kinetic energy equation and solving the resulting quadratic equation gives:",
+      "source_text": "not about the source",
+      "reason": "The algebra that turns the two conservation equations into ω = 4v/3ℓ is skipped, although Exercise 6.2 later asks students to rebuild exactly this step."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 3: Rotational Kinematics and Acceleration Components / block 1",
+      "lesson_text": "For an object moving along a circle of radius $$r$$, its **rotational coordinate** $$\\vartheta$$ is defined ... The **rotational speed** is the magnitude $$\\omega = |\\omega_\\vartheta|$$ ... the **period** $$T$$ (the time for one complete revolution)",
+      "source_text": "not about the source",
+      "reason": "Rotational coordinate, rotational velocity, rotational speed and period are all defined again from scratch after Concept 1 block 2 already taught them."
+    },
+    {
+      "check": "x2",
+      "location": "Concept 3: Rotational Kinematics and Acceleration Components / block 3",
+      "lesson_text": "Even when an object moves in a circle at constant speed ($$\\alpha_\\vartheta = 0$$), it still accelerates because the direction of its velocity $$\\vec{v}$$ changes continuously.",
+      "source_text": "not about the source",
+      "reason": "The qualitative centripetal-acceleration explanation from Concept 1 blocks 3–4 is repeated instead of being pointed back to."
+    },
+    {
+      "check": "x16",
+      "location": "Learning objectives, objective[1] and objective[3]",
+      "lesson_text": "Apply the relationships and rotational kinematic equations in Table 11.1 and Table 11.2 ... using integration, Table 11.3, and the parallel-axis theorem",
+      "source_text": "not about the source",
+      "reason": "The objectives send students to the source's numbered tables, which they cannot see."
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 8.2: Calculate rotational inertia about shifted parallel axes / block 2",
+      "lesson_text": "options[2]: Find distance from center to axis. options[3]: Determine $$d = \\frac{1}{2}\\ell$$ from center to end.",
+      "source_text": "not about the source",
+      "reason": "Both options describe the same necessary step (finding d from the center of mass to the end axis), so two options are correct. [Second pass kept it: 'Find distance from center to axis' and 'Determine d = ½ℓ from center to end' describe the same necessary step, so two options are correct.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 4.1: Compare rotating objects to deduce rotational inertia / block 4",
+      "lesson_text": "options[1]: Because the axis is farther from the center.",
+      "source_text": "not about the source",
+      "reason": "Holding the hammer at the handle does put the axis farther from its center of mass, so this option is also correct alongside the keyed answer. [Second pass kept it: Holding the hammer at the handle does put the axis farther from its center of mass (which is near the head), so 'the axis is farther from the center' is also a valid answer alongside the keyed one.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 6.2: Trace steps in an elastic dumbbell collision / block 3",
+      "lesson_text": "questions[4].correctAnswers[1]: Solve angular momentum equation for $$v_{x,\\text{f}}$$",
+      "source_text": "not about the source",
+      "reason": "The negative sign comes only from combining both equations (energy and angular momentum), so 'Use kinetic energy conservation' is just as valid and no single option clearly wins. [Second pass kept it: The angular momentum equation alone gives v_xf = v_xi - ℓω, whose sign depends on ω, which needs the energy equation too, so the keyed answer is not clearly better than 'Use kinetic energy conservation' and its feedback is misleading.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 7.1: Trace integration steps for hollow cylinder inertia / block 3",
+      "lesson_text": "Which check most directly justifies the units and sign of the reported rotational inertia solution? ... Verify that the answer is in $$\\text{kg}\\cdot\\text{m}^2$$ and positive.",
+      "source_text": "not about the source",
+      "reason": "The question's wording ('units and sign') gives away the only option that mentions units and sign."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.1: Compare rotating objects to deduce rotational inertia / block 6",
+      "lesson_text": "options[1]: Because her mass increases as she pulls in her arms.",
+      "source_text": "not about the source",
+      "reason": "Nobody who studied the lesson would think pulling in her arms raises the skater's mass, so this distractor is a throwaway."
+    },
+    {
+      "check": "x10",
+      "location": "Exercise 4.1: Compare rotating objects to deduce rotational inertia / block 5",
+      "lesson_text": "A skater spins on ice and pulls her arms in. As she brings her arms closer to her body, she spins faster.",
+      "source_text": "not about the source",
+      "reason": "Explaining why lower rotational inertia makes a free skater spin faster needs conservation of angular momentum, which is not taught until Concept 6."
+    },
+    {
+      "check": "x12",
+      "location": "Exercise 7.3: Critique claim that drilling holes increases inertia / block 4",
+      "lesson_text": "correct: $$I = \\frac{1}{2}m(R^2 + R_{\\text{inner}}^2)$$, but drilling the hole reduces mass and inertia compared to the original solid cylinder.",
+      "source_text": "not about the source",
+      "reason": "The situation gives both cylinders the same mass m and the lesson never discusses how removing material changes m, so the key's reasoning has no support and contradicts its own formula."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 4: Rotational Inertia and Axis Location / block 3",
+      "lesson_text": "cards[2].caption: Pulling arms inward lowers rotational inertia.",
+      "source_text": "not about the source",
+      "reason": "The image shows recreational skaters gliding on a public rink, with no one spinning or pulling arms in, so it does not show the idea it is meant to illustrate."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 7: Rotational Inertia of Extended Objects / block 1",
+      "lesson_text": "Define the **inertia per unit area** $$\\sigma \\equiv dm/dA$$, giving $$I = \\sigma \\int r^2\\,dA$$",
+      "source_text": "not about the source",
+      "reason": "The two-dimensional density σ and its integral are taught but never used in any exercise."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Circular Motion, Coordinates, and Centripetal Acceleration / block 1",
+      "summary": "Dust on a CD, stone on a string, Ferris wheel; block on turntable and tethered puck",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Circular Motion, Coordinates, and Centripetal Acceleration / block 2",
+      "summary": "Clock hand at 4:30, faucet 3/4 turn, polar angle 78.3°",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Circular Motion, Coordinates, and Centripetal Acceleration / block 2",
+      "summary": "Puck: 3 revolutions in 2.0 s; puck from 0 to +0.80 to +1.6",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and Reference Frames in Circular Motion / block 2",
+      "summary": "Car sharp right turn and emergency stop",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and Reference Frames in Circular Motion / block 2",
+      "summary": "Cube sliding off a speeding turntable; eraser on a book",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Forces and Reference Frames in Circular Motion / block 4",
+      "summary": "Free-body table: cube, cyclist, bucket on string, person on rotating wall",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational Kinematics and Acceleration Components / block 1",
+      "summary": "Converting 6.1 rad and 265° to rotational coordinates",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: Rotational Kinematics and Acceleration Components / block 3",
+      "summary": "Rollerblader leaning on 4.5 m curve at 5.0 m/s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Axis Location / block 1",
+      "summary": "Pucks B and C on short and long strings struck by puck A",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Rotational Inertia and Axis Location / block 3",
+      "summary": "Hammer, spinning skaters, bent legs when running, tightrope pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 1",
+      "summary": "Puck on string twice as long (I_C = 4I_B, ω_B = 2ω_C); hinged rod",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 3",
+      "summary": "Objects A and B on a rectangle, angular momentum about two corners",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum / block 3",
+      "summary": "Tucking diver 9.4 to 3.1 kg·m² at 1.2 s⁻¹",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Conservation of Angular Momentum / block 3",
+      "summary": "Elastic collision of puck with pivoted dumbbell",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Rotational Inertia of Extended Objects / block 3",
+      "summary": "Integrals for hoop, rod, hollow and solid cylinder",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Applying the Parallel-Axis Theorem / block 3",
+      "summary": "Uniform rod about one end via parallel-axis theorem",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify translational, revolving, and rotating motions / block 2",
+      "summary": "Person walking in a straight line as translational motion",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.2: Calculate rotational coordinates and rotational velocities / block 2",
+      "summary": "Puck completes 2 revolutions in 3.0 s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 1.2: Calculate rotational coordinates and rotational velocities / block 2",
+      "summary": "Puck moves from 0 to +1.2 in 1.0 s",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.1: Explain radial and tangential acceleration component equations / block 7",
+      "summary": "Numeric radial, tangential and total acceleration problems",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 5.1: Explain the lever-arm angular momentum equation / block 7",
+      "summary": "Numeric lever-arm angular momentum problems (1.5 kg, 0.80 kg)",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Predict diver spin and energy when tucking / block 2",
+      "summary": "Tucking diver",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.2: Trace steps in an elastic dumbbell collision / block 2",
+      "summary": "Puck–dumbbell elastic collision",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.1: Trace integration steps for hollow cylinder inertia / block 2",
+      "summary": "Hollow cylinder 2.0 cm / 5.0 cm, 0.80 kg",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 7.3: Critique claim that drilling holes increases inertia / block 2",
+      "summary": "Drilling a hole through a solid cylinder",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 8.1: Explain the parallel-axis theorem and minimum inertia / block 7",
+      "summary": "Numeric rod rotational inertia about end and center",
+      "from_source": false,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 9,
+    "major": 6,
+    "minor": 7
+  },
+  "second_pass": {
+    "checked": 9,
+    "dropped": 0
+  },
+  "critical_in_practice": 8
+}

@@ -1,0 +1,463 @@
+{
+  "problem_counts": {
+    "invented_quote": 0,
+    "inexact_quote": 0,
+    "misattributed_quote": 0,
+    "factual_error": 11,
+    "wrong_viewpoint": 0,
+    "off_source_content": 0,
+    "ignores_custom_instructions": 0,
+    "x1": 0,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 1,
+    "x6": 2,
+    "x7": 0,
+    "x8": 0,
+    "x9": 0,
+    "x10": 0,
+    "x11": 0,
+    "x12": 0,
+    "x14": 1,
+    "x15": 0,
+    "x16": 0,
+    "x17": 17,
+    "x18": 1,
+    "x19": 0,
+    "x20": 0,
+    "x21": 0,
+    "x22": 2
+  },
+  "examples_total": 21,
+  "examples_from_source": 19,
+  "made_up_examples": 1,
+  "checked": [
+    "invented_quote",
+    "inexact_quote",
+    "misattributed_quote",
+    "factual_error",
+    "wrong_viewpoint",
+    "off_source_content",
+    "ignores_custom_instructions",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+  ],
+  "concepts": 8,
+  "points_lost": 115,
+  "score": 86,
+  "instructions_score": null,
+  "has_custom_instructions": false,
+  "teaching_score": 95,
+  "problems": [
+    {
+      "check": "factual_error",
+      "location": "Exercise 4.2: Calculate wave speeds in stretched strings and fluids / block 2",
+      "lesson_text": "questions[4].correctAnswer: $$15.81\\text{ m/s}$$",
+      "source_text": "not about the source",
+      "reason": "I re-computed v = sqrt(F_T/μ) = sqrt(50 N / 0.02 kg/m) = sqrt(2500) = 50.00 m/s, so the key of 15.81 m/s (which is sqrt(250)) is wrong. [Second pass kept it: Computed sqrt(50/0.02) = 50.00 m/s; the key of 15.81 m/s is sqrt(250), so the keyed answer is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Explain how amplitude and frequency govern wave power / block 7",
+      "lesson_text": "questions[1].correctAnswer: 0.90 W",
+      "source_text": "not about the source",
+      "reason": "I re-computed P = ½(0.050)(0.030)²(200)²(40) = 36.0 W, not 0.90 W. [Second pass kept it: Computed 0.5*0.050*0.030^2*200^2*40 = 36.0 W, so the key of 0.90 W is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.1: Explain how amplitude and frequency govern wave power / block 7",
+      "lesson_text": "questions[2].correctAnswer: 7.35 W",
+      "source_text": "not about the source",
+      "reason": "I re-computed P = ½(0.040)(0.025)²(350)²(60) = 91.88 W, not 7.35 W. [Second pass kept it: Computed 0.5*0.040*0.025^2*350^2*60 = 91.875 W, so the key of 7.35 W is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 5.3: Calculate average wave power and spherical wave intensity / block 2",
+      "lesson_text": "questions[4].correctAnswer: 5.32 W",
+      "source_text": "not about the source",
+      "reason": "I re-computed P = ½(0.025)(0.030)²(350)²(45) = 62.02 W, not 5.32 W. [Second pass kept it: Computed 0.5*0.025*0.030^2*350^2*45 = 62.02 W, so the key of 5.32 W is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.1: Explain nodes and antinodes in standing wave equations / block 7",
+      "lesson_text": "questions[1].correctAnswer: 0.10 m",
+      "source_text": "not about the source",
+      "reason": "I re-computed the amplitude at x = 2 m as 2A sin(kx) = 2(0.05) sin(π) = 0, so x = 2 m is a node and the key of 0.10 m is wrong. [Second pass kept it: Computed 2*0.05*sin((pi/2)*2) = 1.2e-17, which is effectively 0, so x = 2 m is a node and the key of 0.10 m is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.3: Calculate normal mode wavelengths and frequencies on strings / block 2",
+      "lesson_text": "questions[1].correctAnswers[1]: Nodes at both ends and two antinodes between, spaced at $$L/3$$ intervals.",
+      "source_text": "not about the source",
+      "reason": "In the third normal mode (λ = 2L/3), three half-wavelengths fit on the string, so there are three antinodes and two inner nodes, not two antinodes; the keyed answer is wrong. [Second pass kept it: In the third mode, three half-wavelengths fit on the string, giving three antinodes and two inner nodes, so the keyed 'two antinodes' answer is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.3: Calculate normal mode wavelengths and frequencies on strings / block 2",
+      "lesson_text": "questions[2].correctAnswers[1]: 60.0 Hz",
+      "source_text": "not about the source",
+      "reason": "I re-computed f₂ = v/L = 60.0 m/s / 2.00 m = 30.0 Hz, so the key of 60.0 Hz is wrong (30.0 Hz is one of the distractors). [Second pass kept it: Computed f2 = v/L = 60.0/2.00 = 30.0 Hz, so the key of 60.0 Hz is wrong even though the lesson's own feedback uses f2 = v/L.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.3: Calculate normal mode wavelengths and frequencies on strings / block 2",
+      "lesson_text": "questions[4].correctAnswer: 60.0 Hz",
+      "source_text": "not about the source",
+      "reason": "I re-computed f₃ = 3v/(2L) = 3(50.0)/(2·2.50) = 30.0 Hz, not 60.0 Hz. [Second pass kept it: Computed f3 = 3*50/(2*2.5) = 30.0 Hz, so the key of 60.0 Hz is wrong.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.3: Calculate normal mode wavelengths and frequencies on strings / block 2",
+      "lesson_text": "using the formulas $$\\lambda_n = 2L/n$$ for nodes and $$\\lambda_n = L/n$$ for antinodes.",
+      "source_text": "Given the proper frequency, this rod can also be driven into resonance with a wavelength equal to the length of the rod, but there are antinodes at each end.",
+      "reason": "The marking guide gives a wrong formula: the lesson itself says symmetric boundary conditions (nodes at both ends or antinodes at both ends) both give λ_n = 2L/n, so λ_n = L/n for antinodes is incorrect. [Second pass kept it: The source and the lesson both indicate that symmetric antinode-antinode boundary conditions give the same lambda_n = 2L/n (and the source says a rod supported at its quarter points resonates at lambda = L), so the rubric's lambda_n = L/n for antinodes is incorrect.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 8.2: Identify an impossible mode violating string boundary conditions / block 4",
+      "lesson_text": "only integer multiples of half-wavelengths are allowed, so Mode 2 is impossible for fixed ends.",
+      "source_text": "not about the source",
+      "reason": "I re-computed λ_n = 2L/n = 3.00/n m: λ = 0.75 m is n = 4 and λ = 1.00 m is n = 3, so both listed wavelengths are allowed modes, and calling them impossible without pointing out that the descriptions and numbers disagree is wrong. [Second pass kept it: Computed lambda_n = 3.00/n m, giving 3.0, 1.5, 1.0, 0.75 m, so 0.75 m (n = 4) and 1.00 m (n = 3) are allowed, and the rubric wrongly calls these listed modes impossible without noting that the descriptions and the numbers disagree.]"
+    },
+    {
+      "check": "factual_error",
+      "location": "Exercise 2.1: Interpret each parameter in a sinusoidal wave function / block 3",
+      "lesson_text": "questions[2].correctAnswers[1]: number of waves per unit length",
+      "source_text": "not about the source",
+      "reason": "Since k = 2π/λ, it is radians per unit length (2π times the number of waves per unit length); the number of waves per unit length is 1/λ, so the keyed meaning is inaccurate. [Second pass kept it: The lesson and the source define k = 2*pi/lambda, which is radians per unit length; 'number of waves per unit length' is 1/lambda, so the keyed meaning is off by a factor of 2*pi.]"
+    },
+    {
+      "check": "x14",
+      "location": "Exercise 5.3: Calculate average wave power and spherical wave intensity / block 2",
+      "lesson_text": "questions[2].options[1]: Intensity decreases by four times ... questions[2].options[3]: Intensity decreases to one quarter",
+      "source_text": "not about the source",
+      "reason": "\"Decreases by four times\" and \"decreases to one quarter\" mean the same thing, so two options are correct but only one is keyed. [Second pass kept it: 'Decreases by four times' and 'decreases to one quarter' both describe I becoming I/4 when r doubles, so the item has two correct options but only one is keyed.]"
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 4.2: Calculate wave speeds in stretched strings and fluids / block 2",
+      "lesson_text": "questions[1].options[1]: Lower tension ... questions[1].options[3]: Higher linear density ... questions[1].options[4]: Heavier string",
+      "source_text": "not about the source",
+      "reason": "Three of the four options obviously lower the speed, so anyone who knows v = sqrt(F_T/μ) can only pick \"Greater tension\"."
+    },
+    {
+      "check": "x22",
+      "location": "Exercise 1.1: Classify everyday waves by type and motion / block 3",
+      "lesson_text": "questions[1].options[1]: It is electromagnetic, because the ripples are visible light waves.",
+      "source_text": "not about the source",
+      "reason": "Distractors such as ripples being \"visible light waves\" or mechanical waves moving \"without a medium\" are implausible, which leaves the answer obvious."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 5",
+      "lesson_text": "cards[1].altText: Metallic rod mounted on supports for resonance testing",
+      "source_text": "In part (a), the rod is supported at the ends, and there are fixed boundary conditions at both ends.",
+      "reason": "The image is a pile of rusty rebar with no supports, nodes or antinodes, so it does not show the support placement the card is about, and the alt text misdescribes it."
+    },
+    {
+      "check": "x6",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 5",
+      "lesson_text": "cards[2].altText: Flute musical instrument and mechanical engine components",
+      "source_text": "not about the source",
+      "reason": "The image shows only recorders, with no engine parts and nothing about resonance, so it does not support the engine-troubleshooting half of the card."
+    },
+    {
+      "check": "x18",
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 3",
+      "lesson_text": "v = \\sqrt{\\frac{B}{\\rho}}",
+      "source_text": "not about the source",
+      "reason": "No exercise asks students to calculate with or reason about B or ρ (or ΔP and ΔV in the bulk modulus); the only question just asks them to recognise the formula."
+    },
+    {
+      "check": "x3",
+      "location": "Concept 5: Energy, Power, and Intensity of Waves / block 1",
+      "lesson_text": "Integrating $$dU = \\frac{1}{2}\\mu\\omega^2 x^2\\,dx$$ over one wavelength yields:",
+      "source_text": "not about the source",
+      "reason": "The step from U = ½k_s x² with k_s = Δm ω² to this integrand is not explained, and x is used both for displacement and for position, which makes the step hard to follow."
+    },
+    {
+      "check": "x5",
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 4",
+      "lesson_text": "title: First Four Normal Modes on a String of Length L",
+      "source_text": "not about the source",
+      "reason": "Normal modes and their nodes and antinodes appear only as formulas and a table, with no diagram of the mode shapes, yet exercises ask students to picture node and antinode patterns."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.1",
+      "lesson_text": "Interpret each parameter in a sinusoidal wave function",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.2",
+      "lesson_text": "Fix a confusion between wave and medium velocities",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 2.3",
+      "lesson_text": "Compute wave properties and medium motion from functions",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.1",
+      "lesson_text": "Trace curvature and acceleration to the wave equation",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 3.2",
+      "lesson_text": "Test whether given functions satisfy the wave equation",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.1",
+      "lesson_text": "Predict how changing tension or density affects speed",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 4.2",
+      "lesson_text": "Calculate wave speeds in stretched strings and fluids",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.1",
+      "lesson_text": "Explain how amplitude and frequency govern wave power",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.2",
+      "lesson_text": "Predict how intensity changes with distance from source",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 5.3",
+      "lesson_text": "Calculate average wave power and spherical wave intensity",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.1",
+      "lesson_text": "Compare boundary reflections to deduce phase inversion rules",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 6.2",
+      "lesson_text": "Predict reflected and transmitted pulses at string junctions",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.1",
+      "lesson_text": "Trace trigonometric steps to the resultant interference wave",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 7.3",
+      "lesson_text": "Find resultant amplitudes and phases of interfering waves",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 8.1",
+      "lesson_text": "Explain nodes and antinodes in standing wave equations",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 8.2",
+      "lesson_text": "Identify an impossible mode violating string boundary conditions",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    },
+    {
+      "check": "x17",
+      "location": "Exercise 8.3",
+      "lesson_text": "Calculate normal mode wavelengths and frequencies on strings",
+      "source_text": "not about the source",
+      "reason": "Counted by code: the title has 8 words."
+    }
+  ],
+  "examples": [
+    {
+      "location": "Concept 1: Types and Basic Characteristics of Waves / block 1",
+      "summary": "Pond ripples, sound waves, seismic waves as mechanical waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Types and Basic Characteristics of Waves / block 1",
+      "summary": "Spring moved up and down vs back and forth for transverse/longitudinal waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 1: Types and Basic Characteristics of Waves / block 3",
+      "summary": "30.00-m string, 2.00 Hz, wave reaches wall in 6.00 s",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 2: Sinusoidal Wave Functions and Medium Motion / block 3",
+      "summary": "Wave y = 0.2 sin(6.28x − 1.57t): amplitude, wavelength, period, speed",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 3: The Linear Wave Equation / block 3",
+      "summary": "Two students send waves, one at twice the frequency; speed of the sum",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 1",
+      "summary": "2.00 m, 0.06 kg string linear density and 1-mm section",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 1",
+      "summary": "Guitar high E and low E strings speed and tension",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 4: Wave Speed in Strings and Fluids / block 1",
+      "summary": "Speed of sound in air 343 m/s at 20 °C",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Energy, Power, and Intensity of Waves / block 1",
+      "summary": "Seagull lifted by larger water wave",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Energy, Power, and Intensity of Waves / block 3",
+      "summary": "String vibrator, 2.00 m, 70 g, 90 N, 60 Hz, 4 cm power calculation",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 5: Energy, Power, and Intensity of Waves / block 3",
+      "summary": "Speaker on a post emitting spherical waves; pond ripple circular waves",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 6: Wave Reflection and Transmission at Boundaries / block 1",
+      "summary": "Echo from cliff; string tied to wall; ring on frictionless pole",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 7: Superposition and Interference of Sinusoidal Waves / block 1",
+      "summary": "Two rocks in pond; stereo loud and quiet spots",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 1",
+      "summary": "Milk in refrigerator and bowl of milk on box fan",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 3",
+      "summary": "2.00 m string, μ = 0.006 kg/m, 2 kg hanging mass normal modes",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Concept 8: Standing Waves, Normal Modes, and Resonance / block 5",
+      "summary": "Metallic rod supports, flute and engine resonance, earthquake building damage",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 1.1: Classify everyday waves by type and motion / block 2",
+      "summary": "Pebble ripples, radio antenna, guitar string classification",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Test whether given functions satisfy the wave equation / block 3",
+      "summary": "Sinusoidal function y = 0.5 sin(2x − 4t) on a string",
+      "from_source": false,
+      "source_had_one": true
+    },
+    {
+      "location": "Exercise 3.2: Test whether given functions satisfy the wave equation / block 3",
+      "summary": "Sum of two waves 0.4 sin(3x − 6t) + 0.4 sin(6x + 12t), a numeric version of the two-student case",
+      "from_source": true,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 3.2: Test whether given functions satisfy the wave equation / block 3",
+      "summary": "Gaussian pulse e^{-(x−5t)²}",
+      "from_source": false,
+      "source_had_one": false
+    },
+    {
+      "location": "Exercise 6.1: Compare boundary reflections to deduce phase inversion rules / block 1",
+      "summary": "Pulses at wall, free ring and string density junction",
+      "from_source": true,
+      "source_had_one": false
+    }
+  ],
+  "tiers": {
+    "critical": 12,
+    "major": 2,
+    "minor": 23
+  },
+  "second_pass": {
+    "checked": 12,
+    "dropped": 0
+  },
+  "critical_in_practice": 12
+}
