@@ -1,0 +1,277 @@
+{
+ "problems": [
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Relate translational and rotational motion quantities / block 7",
+   "lesson_text": "questions[1].correctAnswer: 6.5",
+   "source_text": "not about the source",
+   "reason": "Re-computed with the lesson's equation: 0 + (2)(3) + ½(1)(3)² = 10.5, not 6.5. [Second pass kept it: Computed in Python: 0 + 2·3 + ½·1·3² = 10.5, so the key of 6.5 is wrong by the lesson's own equation.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 1.2: Relate translational and rotational motion quantities / block 7",
+   "lesson_text": "questions[2].correctAnswer: 3.0",
+   "source_text": "not about the source",
+   "reason": "Re-computed: 1.0 + 0 + ½(2)(2)² = 5.0, not 3.0. [Second pass kept it: Computed in Python: 1.0 + 0 + ½·2·2² = 5.0, so the key of 3.0 is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 2.2: Determine radial, tangential, and total accelerations / block 2",
+   "lesson_text": "questions[2].correctAnswers[1]: Tangential acceleration",
+   "source_text": "not about the source",
+   "reason": "As the runner speeds up, the radial (centripetal) acceleration v²/r is the component that grows. The tangential component is only nonzero; speeding up does not make it larger, so the key is wrong. [Second pass kept it: Radial acceleration v²/r is the component that grows as speed rises; tangential acceleration depends on how fast the speed changes, not on the speed, so keying 'Tangential acceleration' is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 3.1: Correct misconception about outward turning forces / block 4",
+   "lesson_text": "Step 2: Calculates $$F = m \\frac{v^2}{r} = 6480$$ N as an outward force; correct step: this force is the inward net force required for centripetal acceleration.",
+   "source_text": "not about the source",
+   "reason": "6480 N comes from the car's 1200 kg mass, so it is the force on the whole car. The marking guide wrongly accepts it as the inward force on the passenger. [Second pass kept it: Computed 1200·18²/60 = 6480 N, which uses the car's mass; the question asks for the force on the passenger, yet the guide accepts this number as the needed inward force and never flags the wrong mass.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 5.2: Calculate angular momentum using lever arm distances / block 2",
+   "lesson_text": "questions[1].correctAnswers[1]: 0.135 J",
+   "source_text": "not about the source",
+   "reason": "Re-computed: I = 0.30(0.40)² = 0.048 kg·m² and ω = 3.75 s⁻¹, so K_rot = ½Iω² = ½mv² = 0.3375 J. That is the 0.34 J option, not 0.135 J. [Second pass kept it: Computed ½(0.30)(1.5)² = ½(0.048)(3.75)² = 0.3375 J, which matches the 0.34 J option, not the keyed 0.135 J.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 7.1: Trace integration steps for a hollow cylinder / block 2",
+   "lesson_text": "The rotational inertia is $$0.022\\ \\text{kg}\\cdot\\text{m}^2$$.",
+   "source_text": "not about the source",
+   "reason": "Re-computed: ½(0.40)(0.05² + 0.02²) = 5.8×10⁻⁴ kg·m², not 0.022 kg·m². The marking guide repeats the wrong value. [Second pass kept it: Computed ½(0.40)(0.05² + 0.02²) = 5.8×10⁻⁴ kg·m², so the stated solution and marking guide value of 0.022 kg·m² is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Exercise 8.1: Explain terms in the parallel-axis theorem / block 5",
+   "lesson_text": "questions[1].correctAnswers[1]: It increases by four times, because $$md^2$$ depends on $$d^2$$",
+   "source_text": "not about the source",
+   "reason": "Only the md² term quadruples; I = I_cm + md² does not (for the lesson's own disk, I goes from 0.87 to 3.12 kg·m², about 3.6×), so the keyed answer is wrong. [Second pass kept it: I = I_cm + md² does not quadruple when d doubles unless I_cm = 0; for the lesson's disk it goes from 0.87 to 3.12 kg·m² (about 3.59 times), so the keyed answer is wrong.]"
+  },
+  {
+   "check": "factual_error",
+   "location": "Concept 6: Conservation of Angular Momentum / block 4",
+   "lesson_text": "rotates at 1.2 revolutions per second ($$\\omega_{\\vartheta,i} = 1.2\\text{ s}^{-1}$$)",
+   "source_text": "not about the source",
+   "reason": "By the lesson's own definition (ϑ increases by 2π per revolution), 1.2 rev/s is ω = 7.54 s⁻¹, so the 1.2 s⁻¹ value and the 3.6 s⁻¹ result are mislabeled. [Second pass kept it: By the lesson's definition (ϑ grows by 2π per revolution), 1.2 rev/s is 7.54 s⁻¹ (computed), so writing ω = 1.2 s⁻¹ and getting 3.6 s⁻¹ mislabels the units; I could not open the source, so this rests on the lesson's own definitions.]"
+  },
+  {
+   "check": "x14",
+   "location": "Exercise 6.2: Work backward through an elastic rotational collision / block 3",
+   "lesson_text": "questions[3].correctAnswers[1]: Set up the angular momentum equation",
+   "source_text": "not about the source",
+   "reason": "The lesson's own worked example applies kinetic energy conservation before angular momentum, so 'Apply conservation of kinetic energy' is an equally valid next step. [Second pass kept it: The lesson's worked example and its own marking guide apply kinetic energy conservation before angular momentum, so 'Apply conservation of kinetic energy' is at least as valid a next step and the question has more than one right answer.]"
+  },
+  {
+   "check": "x1",
+   "location": "Concept 3: Forces and Inertial Reference Frames / block 4",
+   "lesson_text": "(the inertia $$m$$ cancels out)",
+   "source_text": "not about the source",
+   "reason": "Using 'inertia' to mean mass is not explained until Concept 4, block 1, so students meet the term before it is defined."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and Inertial Reference Frames / block 3",
+   "lesson_text": "The string tilts at an angle below the horizontal. The horizontal component of the tensile force exerted by the string pulls the bucket toward the center of its circular path.",
+   "source_text": "not about the source",
+   "reason": "The image shows a bucket hanging straight down and leaking water, not a bucket swung in a circle on a tilted string, so it misleads."
+  },
+  {
+   "check": "x6",
+   "location": "Concept 3: Forces and Inertial Reference Frames / block 3",
+   "lesson_text": "Inside a spinning cylindrical drum, the horizontal component of the contact force exerted by the wall (normal force) pushes the rider inward toward the center.",
+   "source_text": "not about the source",
+   "reason": "The image is a chain-swing tower ride, where chain tension supplies the inward force, not a drum wall."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 2: Centripetal and Tangential Acceleration / block 1",
+   "lesson_text": "you can draw $$\\vec{v}_i$$ and $$\\vec{v}_f$$ with their tails together; $$\\Delta\\vec{v}$$ points from the tip of $$\\vec{v}_i$$ to the tip of $$\\vec{v}_f$$",
+   "source_text": "not about the source",
+   "reason": "The vector construction that explains why the acceleration points inward is only described in words; no diagram is shown."
+  },
+  {
+   "check": "x5",
+   "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 5",
+   "lesson_text": "Drawing a perpendicular line from axis 2 to B's diagonal path forms a right triangle with hypotenuse 2.0 m and angle 30°",
+   "source_text": "not about the source",
+   "reason": "The rectangle and lever-arm geometry is described only in words, with no diagram, so the lever-arm reasoning is hard to follow."
+  },
+  {
+   "check": "x3",
+   "location": "Concept 2: Centripetal and Tangential Acceleration / block 2",
+   "lesson_text": "a_c = \\frac{v^2}{r}",
+   "source_text": "not about the source",
+   "reason": "The magnitude formula is stated with no reasoning linking it to the qualitative Δv argument before it."
+  },
+  {
+   "check": "x10",
+   "location": "Exercise 4.2: Rank rotational inertia for different axes / block 3",
+   "lesson_text": "questions[2].correctAnswers[1]: The skater spins faster, because rotational inertia decreases.",
+   "source_text": "not about the source",
+   "reason": "Explaining why the skater spins faster needs conservation of angular momentum, which is not taught until Concept 6; Concept 4 only says skaters 'spin more easily'."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 4.2: Rank rotational inertia for different axes / block 3",
+   "lesson_text": "Friction is greater at the handle, because the surface is rougher.",
+   "source_text": "not about the source",
+   "reason": "The distractors (rough handle, thin grip, pole adds friction) are implausible to anyone who studied the lesson."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.3: Calculate rotational coordinates, speeds, and periods / block 2",
+   "lesson_text": "A wheel rotates about its internal axis and a block moves in a circle around an external center.",
+   "source_text": "not about the source",
+   "reason": "The question stem already states the answer that the correct option repeats."
+  },
+  {
+   "check": "x22",
+   "location": "Exercise 1.2: Relate translational and rotational motion quantities / block 3",
+   "lesson_text": "Radius, distance from axis of rotation",
+   "source_text": "not about the source",
+   "reason": "Radius and period are offered as meanings for symbols in an equation that contains neither, so nobody would pick them."
+  }
+ ],
+ "examples": [
+  {
+   "location": "Concept 1: Circular Motion and Rotational Kinematics / block 2",
+   "summary": "Clock hour hand at 4:30 p.m., ϑ = 2.36",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 1: Circular Motion and Rotational Kinematics / block 3",
+   "summary": "Puck makes 3 revolutions in 2.0 s",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 2: Centripetal and Tangential Acceleration / block 5",
+   "summary": "Toy car on 2.0 m track, total acceleration 8.5 m/s²",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and Inertial Reference Frames / block 3",
+   "summary": "Cyclist, bucket on string, rider against rotating wall",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 3: Forces and Inertial Reference Frames / block 4",
+   "summary": "Rollerblader leaning into a 4.5 m curve",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia and Axis Location / block 1",
+   "summary": "Pucks B and C on strings of different length",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia and Axis Location / block 2",
+   "summary": "Rotating a hammer held near the head vs at the handle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 4: Rotational Inertia and Axis Location / block 4",
+   "summary": "Skaters, bent-leg running, beam, tightrope pole",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 1",
+   "summary": "Hypothetical 0.20 kg puck on 0.50 m string",
+   "from_source": false,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 5: Rotational Kinetic Energy and Angular Momentum / block 5",
+   "summary": "Objects A and B on a rectangle, angular momentum about two axes",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of Angular Momentum / block 1",
+   "summary": "Puck A transferring angular momentum to tethered puck B",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of Angular Momentum / block 4",
+   "summary": "Diver tucking from 9.4 to 3.1 kg·m²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 6: Conservation of Angular Momentum / block 5",
+   "summary": "Elastic puck-dumbbell collision",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Rotational Inertia of Extended Objects / block 3",
+   "summary": "Uniform hoop I = mR²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 7: Rotational Inertia of Extended Objects / block 4",
+   "summary": "Uniform rod and hollow-core cylinder integrations",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Concept 8: Applying the Parallel-Axis Theorem / block 5",
+   "summary": "Rod rotating about one end, I = ⅓mℓ²",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating everyday objects / block 3",
+   "summary": "Earth around the Sun and a spinning top",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 1.1: Distinguish revolving and rotating everyday objects / block 3",
+   "summary": "Ferris wheel passenger car",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Infer acceleration direction from velocity vectors / block 1",
+   "summary": "Child turning left on a bicycle",
+   "from_source": true,
+   "source_had_one": false
+  },
+  {
+   "location": "Exercise 2.1: Infer acceleration direction from velocity vectors / block 3",
+   "summary": "Marble rolling inside a hoop",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 3.1: Correct misconception about outward turning forces / block 2",
+   "summary": "Car turning right, 1200 kg, 18 m/s, 60 m",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 5.3: Fix error in straight-line angular momentum calculation / block 2",
+   "summary": "1.2 kg particle at 3.0 m/s, lever arm 2.5 m",
+   "from_source": false,
+   "source_had_one": true
+  },
+  {
+   "location": "Exercise 7.1: Trace integration steps for a hollow cylinder / block 2",
+   "summary": "Hollow cylinder with 2.0 cm and 5.0 cm radii, 0.40 kg",
+   "from_source": false,
+   "source_had_one": true
+  }
+ ]
+}
