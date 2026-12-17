@@ -43,8 +43,9 @@ def run_assessment_case(client: CollageClient, course_id: str, case: LessonCase,
         "uploadSessionId": session_id,
         "language": case.language,
         "objectives": list(assessment.objectives),
-        # One group with no supporting media, like a teacher who only picks question types.
-        "questionGroups": [{"questionTypes": [spec.model_dump(mode="json", by_alias=True) for spec in assessment.questions]}],
+        # One group with no supporting media that tests every objective, like a teacher who only picks question types.
+        "questionGroups": [{"objectiveIndexes": list(range(len(assessment.objectives))),
+                            "questionTypes": [spec.model_dump(mode="json", by_alias=True) for spec in assessment.questions]}],
     }
     if assessment.custom_instructions and assessment.custom_instructions.strip():
         body["customInstructions"] = assessment.custom_instructions.strip()
