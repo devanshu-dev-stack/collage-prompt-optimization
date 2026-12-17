@@ -1,0 +1,646 @@
+{
+  "case_id": "ap50a-m9-circular",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:23:32.928286+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240c91ada48f5a84b121df",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240c91ada48f5a84b121df/edit",
+  "objectives": [
+    "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+    "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+    "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+    "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 11.024455717000002,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "Chapter 11.pdf",
+              "sizeBytes": 2931229
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b240c90ada48f5a84b121db",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 55.791221576,
+      "reply": {
+        "data": {
+          "_id": "6b240c91ada48f5a84b121df",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:24:39.408567Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+              "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+              "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+              "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 49005,
+            "outputTokens": 13049
+          },
+          "sections": [
+            {
+              "_id": "6b240cc7ada48f5a84b121f1",
+              "blocks": [
+                {
+                  "blockId": "6b240cc7ada48f5a84b121f0",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b240cc7ada48f5a84b121f2",
+              "blocks": [
+                {
+                  "blockId": "6b240cc7ada48f5a84b121ef",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "Rider A moves at a higher linear speed while keeping the same rotational speed"
+                      ],
+                      "correctFeedback": "Correct! Both riders complete each turn in the same time, but the outer rider travels a longer circular path.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121e5",
+                      "incorrectFeedback": "Not quite. Compare how much angle each rider sweeps out per second versus how far each rider travels along the circle.",
+                      "options": [
+                        "Rider A has the same linear speed and the same rotational speed",
+                        "Rider A has a higher linear speed and a higher rotational speed",
+                        "Rider A moves at a higher linear speed while keeping the same rotational speed",
+                        "Rider A has the same linear speed but a higher rotational speed"
+                      ],
+                      "points": 10.0,
+                      "question": "Two riders sit on a merry-go-round that turns at a steady rate. Rider A sits near the outer rim, and Rider B sits halfway between the center and the rim. How do their motions compare?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The passenger's body tends to move straight ahead while the car turns right"
+                      ],
+                      "correctFeedback": "Correct! Because of inertia, your body resists changing direction until the door pushes you inward into the turn.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121e6",
+                      "incorrectFeedback": "Not quite. Think about what your body would do in an inertial frame if no sideways force acted on it.",
+                      "options": [
+                        "An outward force pushes the passenger's body toward the left door",
+                        "Gravity pulls the passenger sideways away from the right-hand turn",
+                        "The passenger's body tends to move straight ahead while the car turns right",
+                        "Seat friction slides the passenger outward against the left door"
+                      ],
+                      "points": 10.0,
+                      "question": "A passenger sits in the front seat of a car that makes a sharp right turn at steady speed. The passenger feels pressed firmly against the left door. What causes this sensation?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It increases rotational inertia, because mass sits farther from the wire"
+                      ],
+                      "correctFeedback": "Correct! Placing mass farther from the axis of rotation increases rotational inertia, giving the walker more time to adjust.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121e7",
+                      "incorrectFeedback": "Not quite. Consider how the distance of mass from the rotation axis affects resistance to tipping.",
+                      "options": [
+                        "It lowers rotational inertia, because the pole brings the center of mass downward",
+                        "It keeps rotational inertia unchanged, because total mass stays centered on the wire",
+                        "It increases rotational inertia, because mass sits farther from the wire",
+                        "It decreases rotational inertia, because the pole's weight pulls the walker straight down"
+                      ],
+                      "points": 10.0,
+                      "question": "A tightrope walker carries a long, heavy pole horizontally while crossing a high wire. Why does carrying this pole make it easier to keep from tipping over?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "0.82 m/s²"
+                      ],
+                      "correctFeedback": "Correct! Finding the speed from the circumference divided by the period and then squaring it over the radius gives 0.82 m/s².",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121e8",
+                      "incorrectFeedback": "Not quite. First find the passenger's linear speed using the circumference and period, then use the centripetal acceleration relation.",
+                      "options": [
+                        "0.82 m/s²",
+                        "0.26 m/s²",
+                        "3.1 m/s²",
+                        "0.021 m/s²"
+                      ],
+                      "points": 10.0,
+                      "question": "A Ferris wheel of radius 12 m turns at a constant speed, completing one full revolution every 24 s. What is the magnitude of the centripetal acceleration of a passenger?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "5400 N"
+                      ],
+                      "correctFeedback": "Correct! Static friction supplies the inward force equal to mass times centripetal acceleration.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121e9",
+                      "incorrectFeedback": "Not quite. Set the static friction force equal to the mass multiplied by the centripetal acceleration.",
+                      "options": [
+                        "360 N",
+                        "5400 N",
+                        "11,800 N",
+                        "2700 N"
+                      ],
+                      "points": 10.0,
+                      "question": "A 1200 kg car rounds a flat circular curve of radius 50 m at a constant speed of 15 m/s. What is the magnitude of the static friction force exerted by the road on the car?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "2.0 rev/s"
+                      ],
+                      "correctFeedback": "Correct! Because no external tangential forces act, angular momentum stays constant, so increasing rotational inertia lowers the rotational speed.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121ea",
+                      "incorrectFeedback": "Not quite. Apply conservation of angular momentum by setting the initial and final products of rotational inertia and rotational speed equal.",
+                      "options": [
+                        "1.3 rev/s",
+                        "4.5 rev/s",
+                        "2.45 rev/s",
+                        "2.0 rev/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A turntable with a rotational inertia of 0.40 kg·m² spins freely at 3.0 rev/s with negligible friction. A lump of clay is dropped straight down onto the turntable, increasing the total rotational inertia to 0.60 kg·m². What is the new rotational speed of the turntable?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It becomes 3 times as large"
+                      ],
+                      "correctFeedback": "Correct! Adding the parallel-axis shift term MR² to the central value of 0.5 MR² yields 1.5 MR², which is three times the original.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121eb",
+                      "incorrectFeedback": "Not quite. Use the parallel-axis theorem by adding the mass times the squared distance from the center to the edge.",
+                      "options": [
+                        "It grows to 4 times the original",
+                        "It is 1.5 times larger",
+                        "It becomes 3 times as large",
+                        "It becomes 2 times as large"
+                      ],
+                      "points": 10.0,
+                      "question": "A uniform solid cylinder of mass 2.0 kg and radius 0.50 m ($I_{\\text{cm}} = \\frac{1}{2}MR^2$) is mounted on a shaft. First, the shaft passes through the cylinder's central axis. Next, the shaft is moved to a parallel axis along the outer edge of the cylinder. How does the new rotational inertia compare to the original value?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Northeast, inward toward the center and forward"
+                      ],
+                      "correctFeedback": "Correct! The radial component points north toward the center, and the tangential component points east because the car is speeding up.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121ec",
+                      "incorrectFeedback": "Not quite. Combine the inward radial acceleration with the forward tangential acceleration.",
+                      "options": [
+                        "Northeast, inward toward the center and forward",
+                        "Due east, straight along the car's path",
+                        "Due north, toward the center",
+                        "Northwest, inward and opposite the car's forward motion"
+                      ],
+                      "points": 10.0,
+                      "question": "A car enters a flat circular track moving counterclockwise and steadily presses the gas pedal so its speed increases as it rounds the curve. At the instant the car is at the southernmost point of the track heading east, in which general direction does its net acceleration vector point?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Both slide together, because mass cancels from friction and centripetal force"
+                      ],
+                      "correctFeedback": "Correct! Both the maximum static friction force and the required centripetal force are proportional to mass, so both cubes reach the limit at the same speed.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121ed",
+                      "incorrectFeedback": "Not quite. Compare how both the maximum static friction and the required centripetal force depend on mass.",
+                      "options": [
+                        "Cube 2 slides first, because its lower inertia resists outward motion much less",
+                        "Both slide together, because mass cancels from friction and centripetal force",
+                        "Cube 1 slides first, because its larger mass requires a greater inward force",
+                        "Cube 2 slides first, because its smaller mass produces a weaker friction force"
+                      ],
+                      "points": 10.0,
+                      "question": "Two wooden cubes of the same material sit on a flat turntable at equal distances from the center. Cube 1 has twice the mass of Cube 2. As the turntable's rotational speed is slowly increased, which cube begins to slide first?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It doubles, because rotational speed doubles while angular momentum stays constant"
+                      ],
+                      "correctFeedback": "Correct! Halving rotational inertia doubles the rotational speed, and squaring the speed while halving inertia makes the kinetic energy twice as large.",
+                      "explanation": null,
+                      "id": "6b240cc7ada48f5a84b121ee",
+                      "incorrectFeedback": "Not quite. First find how the rotational speed changes from conservation of angular momentum, then check the rotational kinetic energy formula.",
+                      "options": [
+                        "It stays constant, because no external tangential forces act on the skater's body",
+                        "It becomes four times larger, because her rotational speed doubles and gets squared",
+                        "It decreases by half, because her rotational inertia drops to half its value",
+                        "It doubles, because rotational speed doubles while angular momentum stays constant"
+                      ],
+                      "points": 10.0,
+                      "question": "A spinning ice skater pulls her outstretched arms tightly against her chest, cutting her rotational inertia in half while no external tangential forces act on her. What happens to her rotational kinetic energy?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b240cc7ada48f5a84b121f4",
+              "blocks": [
+                {
+                  "blockId": "6b240cc7ada48f5a84b121f3",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "Chapter 11.pdf",
+                "hasText": true,
+                "id": "6b240c8eada48f5a84b121d8",
+                "sizeBytes": 2931229
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Rotational Kinematics and Dynamics Assessment",
+          "updatedAt": "2026-12-17T16:24:39.408565Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.11492859499999497,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240c91ada48f5a84b121df",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:24:39.408000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+        "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+        "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+        "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 49005,
+      "outputTokens": 13049
+    },
+    "sections": [
+      {
+        "_id": "6b240cc7ada48f5a84b121f1",
+        "blocks": [
+          {
+            "blockId": "6b240cc7ada48f5a84b121f0",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b240cc7ada48f5a84b121f2",
+        "blocks": [
+          {
+            "blockId": "6b240cc7ada48f5a84b121ef",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "Rider A moves at a higher linear speed while keeping the same rotational speed"
+                ],
+                "correctFeedback": "Correct! Both riders complete each turn in the same time, but the outer rider travels a longer circular path.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121e5",
+                "incorrectFeedback": "Not quite. Compare how much angle each rider sweeps out per second versus how far each rider travels along the circle.",
+                "options": [
+                  "Rider A has the same linear speed and the same rotational speed",
+                  "Rider A has a higher linear speed and a higher rotational speed",
+                  "Rider A moves at a higher linear speed while keeping the same rotational speed",
+                  "Rider A has the same linear speed but a higher rotational speed"
+                ],
+                "points": 10.0,
+                "question": "Two riders sit on a merry-go-round that turns at a steady rate. Rider A sits near the outer rim, and Rider B sits halfway between the center and the rim. How do their motions compare?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The passenger's body tends to move straight ahead while the car turns right"
+                ],
+                "correctFeedback": "Correct! Because of inertia, your body resists changing direction until the door pushes you inward into the turn.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121e6",
+                "incorrectFeedback": "Not quite. Think about what your body would do in an inertial frame if no sideways force acted on it.",
+                "options": [
+                  "An outward force pushes the passenger's body toward the left door",
+                  "Gravity pulls the passenger sideways away from the right-hand turn",
+                  "The passenger's body tends to move straight ahead while the car turns right",
+                  "Seat friction slides the passenger outward against the left door"
+                ],
+                "points": 10.0,
+                "question": "A passenger sits in the front seat of a car that makes a sharp right turn at steady speed. The passenger feels pressed firmly against the left door. What causes this sensation?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It increases rotational inertia, because mass sits farther from the wire"
+                ],
+                "correctFeedback": "Correct! Placing mass farther from the axis of rotation increases rotational inertia, giving the walker more time to adjust.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121e7",
+                "incorrectFeedback": "Not quite. Consider how the distance of mass from the rotation axis affects resistance to tipping.",
+                "options": [
+                  "It lowers rotational inertia, because the pole brings the center of mass downward",
+                  "It keeps rotational inertia unchanged, because total mass stays centered on the wire",
+                  "It increases rotational inertia, because mass sits farther from the wire",
+                  "It decreases rotational inertia, because the pole's weight pulls the walker straight down"
+                ],
+                "points": 10.0,
+                "question": "A tightrope walker carries a long, heavy pole horizontally while crossing a high wire. Why does carrying this pole make it easier to keep from tipping over?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "0.82 m/s²"
+                ],
+                "correctFeedback": "Correct! Finding the speed from the circumference divided by the period and then squaring it over the radius gives 0.82 m/s².",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121e8",
+                "incorrectFeedback": "Not quite. First find the passenger's linear speed using the circumference and period, then use the centripetal acceleration relation.",
+                "options": [
+                  "0.82 m/s²",
+                  "0.26 m/s²",
+                  "3.1 m/s²",
+                  "0.021 m/s²"
+                ],
+                "points": 10.0,
+                "question": "A Ferris wheel of radius 12 m turns at a constant speed, completing one full revolution every 24 s. What is the magnitude of the centripetal acceleration of a passenger?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "5400 N"
+                ],
+                "correctFeedback": "Correct! Static friction supplies the inward force equal to mass times centripetal acceleration.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121e9",
+                "incorrectFeedback": "Not quite. Set the static friction force equal to the mass multiplied by the centripetal acceleration.",
+                "options": [
+                  "360 N",
+                  "5400 N",
+                  "11,800 N",
+                  "2700 N"
+                ],
+                "points": 10.0,
+                "question": "A 1200 kg car rounds a flat circular curve of radius 50 m at a constant speed of 15 m/s. What is the magnitude of the static friction force exerted by the road on the car?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "2.0 rev/s"
+                ],
+                "correctFeedback": "Correct! Because no external tangential forces act, angular momentum stays constant, so increasing rotational inertia lowers the rotational speed.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121ea",
+                "incorrectFeedback": "Not quite. Apply conservation of angular momentum by setting the initial and final products of rotational inertia and rotational speed equal.",
+                "options": [
+                  "1.3 rev/s",
+                  "4.5 rev/s",
+                  "2.45 rev/s",
+                  "2.0 rev/s"
+                ],
+                "points": 10.0,
+                "question": "A turntable with a rotational inertia of 0.40 kg·m² spins freely at 3.0 rev/s with negligible friction. A lump of clay is dropped straight down onto the turntable, increasing the total rotational inertia to 0.60 kg·m². What is the new rotational speed of the turntable?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It becomes 3 times as large"
+                ],
+                "correctFeedback": "Correct! Adding the parallel-axis shift term MR² to the central value of 0.5 MR² yields 1.5 MR², which is three times the original.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121eb",
+                "incorrectFeedback": "Not quite. Use the parallel-axis theorem by adding the mass times the squared distance from the center to the edge.",
+                "options": [
+                  "It grows to 4 times the original",
+                  "It is 1.5 times larger",
+                  "It becomes 3 times as large",
+                  "It becomes 2 times as large"
+                ],
+                "points": 10.0,
+                "question": "A uniform solid cylinder of mass 2.0 kg and radius 0.50 m ($I_{\\text{cm}} = \\frac{1}{2}MR^2$) is mounted on a shaft. First, the shaft passes through the cylinder's central axis. Next, the shaft is moved to a parallel axis along the outer edge of the cylinder. How does the new rotational inertia compare to the original value?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Northeast, inward toward the center and forward"
+                ],
+                "correctFeedback": "Correct! The radial component points north toward the center, and the tangential component points east because the car is speeding up.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121ec",
+                "incorrectFeedback": "Not quite. Combine the inward radial acceleration with the forward tangential acceleration.",
+                "options": [
+                  "Northeast, inward toward the center and forward",
+                  "Due east, straight along the car's path",
+                  "Due north, toward the center",
+                  "Northwest, inward and opposite the car's forward motion"
+                ],
+                "points": 10.0,
+                "question": "A car enters a flat circular track moving counterclockwise and steadily presses the gas pedal so its speed increases as it rounds the curve. At the instant the car is at the southernmost point of the track heading east, in which general direction does its net acceleration vector point?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Both slide together, because mass cancels from friction and centripetal force"
+                ],
+                "correctFeedback": "Correct! Both the maximum static friction force and the required centripetal force are proportional to mass, so both cubes reach the limit at the same speed.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121ed",
+                "incorrectFeedback": "Not quite. Compare how both the maximum static friction and the required centripetal force depend on mass.",
+                "options": [
+                  "Cube 2 slides first, because its lower inertia resists outward motion much less",
+                  "Both slide together, because mass cancels from friction and centripetal force",
+                  "Cube 1 slides first, because its larger mass requires a greater inward force",
+                  "Cube 2 slides first, because its smaller mass produces a weaker friction force"
+                ],
+                "points": 10.0,
+                "question": "Two wooden cubes of the same material sit on a flat turntable at equal distances from the center. Cube 1 has twice the mass of Cube 2. As the turntable's rotational speed is slowly increased, which cube begins to slide first?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It doubles, because rotational speed doubles while angular momentum stays constant"
+                ],
+                "correctFeedback": "Correct! Halving rotational inertia doubles the rotational speed, and squaring the speed while halving inertia makes the kinetic energy twice as large.",
+                "explanation": null,
+                "id": "6b240cc7ada48f5a84b121ee",
+                "incorrectFeedback": "Not quite. First find how the rotational speed changes from conservation of angular momentum, then check the rotational kinetic energy formula.",
+                "options": [
+                  "It stays constant, because no external tangential forces act on the skater's body",
+                  "It becomes four times larger, because her rotational speed doubles and gets squared",
+                  "It decreases by half, because her rotational inertia drops to half its value",
+                  "It doubles, because rotational speed doubles while angular momentum stays constant"
+                ],
+                "points": 10.0,
+                "question": "A spinning ice skater pulls her outstretched arms tightly against her chest, cutting her rotational inertia in half while no external tangential forces act on her. What happens to her rotational kinetic energy?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b240cc7ada48f5a84b121f4",
+        "blocks": [
+          {
+            "blockId": "6b240cc7ada48f5a84b121f3",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "Chapter 11.pdf",
+          "hasText": true,
+          "id": "6b240c8eada48f5a84b121d8",
+          "sizeBytes": 2931229
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Rotational Kinematics and Dynamics Assessment",
+    "updatedAt": "2026-12-17T16:24:39.408000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}

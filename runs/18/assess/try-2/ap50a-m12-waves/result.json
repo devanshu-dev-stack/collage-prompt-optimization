@@ -1,0 +1,643 @@
+{
+  "case_id": "ap50a-m12-waves",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:26:53.545736+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240d59ada48f5a84b12244",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240d59ada48f5a84b12244/edit",
+  "objectives": [
+    "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+    "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+    "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 10.100058396999998,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "module_12_waves.pdf",
+              "sizeBytes": 5858506
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b240d57ada48f5a84b1223f",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 55.371415660000025,
+      "reply": {
+        "data": {
+          "_id": "6b240d59ada48f5a84b12244",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:27:58.410799Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+              "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+              "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 50329,
+            "outputTokens": 11726
+          },
+          "sections": [
+            {
+              "_id": "6b240d8eada48f5a84b1225f",
+              "blocks": [
+                {
+                  "blockId": "6b240d8eada48f5a84b1225e",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b240d8eada48f5a84b12260",
+              "blocks": [
+                {
+                  "blockId": "6b240d8eada48f5a84b1225d",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "The wave carries energy forward, while the water oscillates vertically around equilibrium"
+                      ],
+                      "correctFeedback": "Correct! Mechanical waves transport energy through a medium without carrying the mass of the medium along with them.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12253",
+                      "incorrectFeedback": "Not quite. Think about what actually travels across the pond versus how the water molecules themselves move.",
+                      "options": [
+                        "The wave pushes water forward, while the heavy cork sinks through each passing crest",
+                        "The water molecules move back and forth horizontally, cancelling the forward push on the cork",
+                        "The wave transfers water mass toward shore, while its energy stays oscillating in place",
+                        "The wave carries energy forward, while the water oscillates vertically around equilibrium"
+                      ],
+                      "points": 10.0,
+                      "question": "A cork floats on a calm pond when a steady train of ripples passes underneath it. As the ripples move horizontally across the water toward the shore, the cork bobs straight up and down in place. Why does the cork not travel to the shore with the ripples?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The wave speed stays the same, and the wavelength drops by half"
+                      ],
+                      "correctFeedback": "Correct! Wave speed depends only on the string's tension and linear density, so doubling the frequency cuts the wavelength in half.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12254",
+                      "incorrectFeedback": "Not quite. Remember that wave speed on a string is set by the medium's properties, and frequency times wavelength equals speed.",
+                      "options": [
+                        "The wave speed drops by half, and the wavelength remains unchanged",
+                        "The wave speed becomes twice as fast, and the wavelength becomes twice as long",
+                        "The wave speed stays the same, and the wavelength drops by half",
+                        "The wave speed doubles, and the wavelength remains unchanged"
+                      ],
+                      "points": 10.0,
+                      "question": "A student holds one end of a long taut string attached to a wall and shakes it up and down at a steady rate to send waves down the string. Keeping the tension unchanged, the student begins shaking the string twice as fast. How do the wave speed and wavelength on the string change?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It returns upside down with the same amplitude as the incoming pulse"
+                      ],
+                      "correctFeedback": "Correct! At a fixed boundary, the wall exerts an equal and opposite force on the string, inverting the pulse without changing its amplitude.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12255",
+                      "incorrectFeedback": "Not quite. Consider how Newton's third law acts on the string when it pulls upward on a fixed wall.",
+                      "options": [
+                        "It returns upside down with the same amplitude as the incoming pulse",
+                        "It disappears at the rigid wall, so no reflected pulse travels back along the string",
+                        "It returns upside down with a much smaller amplitude than the original incoming pulse",
+                        "It returns right-side up with the same amplitude as before"
+                      ],
+                      "points": 10.0,
+                      "question": "A single upward pulse travels to the right along a stretched string whose far end is tied tightly to a heavy, immovable brick wall. After the pulse hits the wall and bounces back, what does the reflected pulse look like?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "4.0 m/s in the negative $x$-direction"
+                      ],
+                      "correctFeedback": "Correct! Dividing the angular frequency by the wave number gives 4.0 m/s, and the plus sign in $(kx + \\omega t)$ indicates travel in the negative $x$-direction.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12256",
+                      "incorrectFeedback": "Not quite. Check how wave speed relates to angular frequency and wave number, and test what happens to $x$ as $t$ increases to keep the phase constant.",
+                      "options": [
+                        "4.0 m/s in the positive $x$-direction",
+                        "4.0 m/s in the negative $x$-direction",
+                        "0.25 m/s toward $+x$",
+                        "100 m/s moving along the negative $x$-direction"
+                      ],
+                      "points": 10.0,
+                      "question": "A transverse wave on a taut cord is described by the equation $y(x, t) = 0.04\\sin(5.0x + 20t)$, where $x$ and $y$ are in meters and $t$ is in seconds. What is the speed and direction of this wave?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "100 m/s"
+                      ],
+                      "correctFeedback": "Correct! The linear mass density is 0.010 kg/m, and taking the square root of tension divided by linear density gives 100 m/s.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12257",
+                      "incorrectFeedback": "Not quite. First find the mass per unit length of the string, then use it with the tension in the string wave speed equation.",
+                      "options": [
+                        "50 m/s",
+                        "100 m/s",
+                        "10000 m/s",
+                        "71 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A 2.0-m-long guitar string has a total mass of 0.020 kg and is stretched to a tension of 100 N. What is the speed of a transverse wave on this string?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "0.10 W/m²"
+                      ],
+                      "correctFeedback": "Correct! Because spherical wave intensity is inversely proportional to the square of the distance, doubling the distance reduces the intensity to one-fourth.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12258",
+                      "incorrectFeedback": "Not quite. Think about how the surface area of a sphere changes when its radius doubles.",
+                      "options": [
+                        "1.60 W/m²",
+                        "0.80 W/m²",
+                        "0.10 W/m²",
+                        "0.20 W/m²"
+                      ],
+                      "points": 10.0,
+                      "question": "An outdoor loudspeaker mounted on a pole emits sound uniformly in all directions as a spherical wave. At a distance of 5.0 m from the speaker, a listener measures the sound intensity to be 0.40 W/m². If the listener walks away to a distance of 10 m from the speaker, what is the new sound intensity?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "3.0 s"
+                      ],
+                      "correctFeedback": "Correct! The wavelength is 6.0 m and the wave travels 3.0 m (half a wavelength) in 1.5 s, so one full period is 3.0 s.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b12259",
+                      "incorrectFeedback": "Not quite. Find both the wavelength from the crest spacing and the wave speed from how far the crest moved in 1.5 s.",
+                      "options": [
+                        "3.0 s",
+                        "1.8 s",
+                        "1.5 s",
+                        "4.0 s"
+                      ],
+                      "points": 10.0,
+                      "question": "A student records two snapshots of a transverse wave moving in the positive $x$-direction on a long spring. At $t = 0.0$ s, a crest is located at $x = 2.0$ m, and the next nearest crest is at $x = 8.0$ m. At $t = 1.5$ s, the first crest has moved to $x = 5.0$ m without passing a full wavelength. Based on these measurements, what is the period of this wave?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Wave 2 carries the exact same amount of power"
+                      ],
+                      "correctFeedback": "Correct! Since power is proportional to both amplitude squared and frequency squared, halving the amplitude (factor of 1/4) and doubling the frequency (factor of 4) cancel out.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b1225a",
+                      "incorrectFeedback": "Not quite. Check how the time-averaged power of a mechanical wave depends on both the square of the amplitude and the square of the frequency.",
+                      "options": [
+                        "Wave 2 carries twice as much average power",
+                        "Wave 2 carries the exact same amount of power",
+                        "Wave 2 carries four times as much power",
+                        "Wave 2 carries one-fourth as much average power"
+                      ],
+                      "points": 10.0,
+                      "question": "Two identical stretched strings under the same tension carry sinusoidal waves. Wave 1 has an amplitude of 2.0 cm and a frequency of 30 Hz. Wave 2 has an amplitude of 1.0 cm and a frequency of 60 Hz. How does the average power of Wave 2 compare to the average power of Wave 1?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "20 Hz"
+                      ],
+                      "correctFeedback": "Correct! A standing wave with 4 total nodes has 3 antinodes (the third harmonic), so dividing 60 Hz by 3 gives the fundamental frequency of 20 Hz.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b1225b",
+                      "incorrectFeedback": "Not quite. Sketch the standing wave with a node at each end and two nodes in between to see how many half-wavelengths fit on the string.",
+                      "options": [
+                        "30 Hz",
+                        "20 Hz",
+                        "15 Hz",
+                        "180 Hz"
+                      ],
+                      "points": 10.0,
+                      "question": "A 1.2-m-long string is fixed at both ends and vibrated at an adjustable frequency. At a frequency of 60 Hz, a standing wave forms with a total of 4 nodes (counting both fixed ends). If the tension in the string is kept constant, what is the lowest frequency that will produce a standing wave on this string?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The 10-story height matched a standing wave condition, causing resonance with the earthquake"
+                      ],
+                      "correctFeedback": "Correct! When a building's height matches the condition for a standing wave at the earthquake's frequency, resonance produces large-amplitude vibrations.",
+                      "explanation": null,
+                      "id": "6b240d8eada48f5a84b1225c",
+                      "incorrectFeedback": "Not quite. Think about how a structure's natural frequency and standing-wave conditions relate to the driving frequency of the ground waves.",
+                      "options": [
+                        "The 10-story height trapped higher-amplitude seismic waves from the ground",
+                        "The 20-story towers had stronger frames, while 2-story houses were too light to shake",
+                        "Earthquake waves cancelled out completely at the 10-story buildings through destructive interference",
+                        "The 10-story height matched a standing wave condition, causing resonance with the earthquake"
+                      ],
+                      "points": 10.0,
+                      "question": "During an earthquake, ground waves of a single dominant frequency shake a neighborhood. Several 10-story apartment buildings collapse, while nearby 20-story towers and 2-story houses remain standing. What best explains why only the 10-story buildings suffered severe damage?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b240d8eada48f5a84b12262",
+              "blocks": [
+                {
+                  "blockId": "6b240d8eada48f5a84b12261",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "module_12_waves.pdf",
+                "hasText": true,
+                "id": "6b240d56ada48f5a84b1223c",
+                "sizeBytes": 5858506
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Mechanical Waves: Kinematics, Energy, and Superposition Assessment",
+          "updatedAt": "2026-12-17T16:27:58.410796Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.10754727500000172,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240d59ada48f5a84b12244",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:27:58.410000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+        "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+        "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 50329,
+      "outputTokens": 11726
+    },
+    "sections": [
+      {
+        "_id": "6b240d8eada48f5a84b1225f",
+        "blocks": [
+          {
+            "blockId": "6b240d8eada48f5a84b1225e",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b240d8eada48f5a84b12260",
+        "blocks": [
+          {
+            "blockId": "6b240d8eada48f5a84b1225d",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "The wave carries energy forward, while the water oscillates vertically around equilibrium"
+                ],
+                "correctFeedback": "Correct! Mechanical waves transport energy through a medium without carrying the mass of the medium along with them.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12253",
+                "incorrectFeedback": "Not quite. Think about what actually travels across the pond versus how the water molecules themselves move.",
+                "options": [
+                  "The wave pushes water forward, while the heavy cork sinks through each passing crest",
+                  "The water molecules move back and forth horizontally, cancelling the forward push on the cork",
+                  "The wave transfers water mass toward shore, while its energy stays oscillating in place",
+                  "The wave carries energy forward, while the water oscillates vertically around equilibrium"
+                ],
+                "points": 10.0,
+                "question": "A cork floats on a calm pond when a steady train of ripples passes underneath it. As the ripples move horizontally across the water toward the shore, the cork bobs straight up and down in place. Why does the cork not travel to the shore with the ripples?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The wave speed stays the same, and the wavelength drops by half"
+                ],
+                "correctFeedback": "Correct! Wave speed depends only on the string's tension and linear density, so doubling the frequency cuts the wavelength in half.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12254",
+                "incorrectFeedback": "Not quite. Remember that wave speed on a string is set by the medium's properties, and frequency times wavelength equals speed.",
+                "options": [
+                  "The wave speed drops by half, and the wavelength remains unchanged",
+                  "The wave speed becomes twice as fast, and the wavelength becomes twice as long",
+                  "The wave speed stays the same, and the wavelength drops by half",
+                  "The wave speed doubles, and the wavelength remains unchanged"
+                ],
+                "points": 10.0,
+                "question": "A student holds one end of a long taut string attached to a wall and shakes it up and down at a steady rate to send waves down the string. Keeping the tension unchanged, the student begins shaking the string twice as fast. How do the wave speed and wavelength on the string change?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It returns upside down with the same amplitude as the incoming pulse"
+                ],
+                "correctFeedback": "Correct! At a fixed boundary, the wall exerts an equal and opposite force on the string, inverting the pulse without changing its amplitude.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12255",
+                "incorrectFeedback": "Not quite. Consider how Newton's third law acts on the string when it pulls upward on a fixed wall.",
+                "options": [
+                  "It returns upside down with the same amplitude as the incoming pulse",
+                  "It disappears at the rigid wall, so no reflected pulse travels back along the string",
+                  "It returns upside down with a much smaller amplitude than the original incoming pulse",
+                  "It returns right-side up with the same amplitude as before"
+                ],
+                "points": 10.0,
+                "question": "A single upward pulse travels to the right along a stretched string whose far end is tied tightly to a heavy, immovable brick wall. After the pulse hits the wall and bounces back, what does the reflected pulse look like?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "4.0 m/s in the negative $x$-direction"
+                ],
+                "correctFeedback": "Correct! Dividing the angular frequency by the wave number gives 4.0 m/s, and the plus sign in $(kx + \\omega t)$ indicates travel in the negative $x$-direction.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12256",
+                "incorrectFeedback": "Not quite. Check how wave speed relates to angular frequency and wave number, and test what happens to $x$ as $t$ increases to keep the phase constant.",
+                "options": [
+                  "4.0 m/s in the positive $x$-direction",
+                  "4.0 m/s in the negative $x$-direction",
+                  "0.25 m/s toward $+x$",
+                  "100 m/s moving along the negative $x$-direction"
+                ],
+                "points": 10.0,
+                "question": "A transverse wave on a taut cord is described by the equation $y(x, t) = 0.04\\sin(5.0x + 20t)$, where $x$ and $y$ are in meters and $t$ is in seconds. What is the speed and direction of this wave?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "100 m/s"
+                ],
+                "correctFeedback": "Correct! The linear mass density is 0.010 kg/m, and taking the square root of tension divided by linear density gives 100 m/s.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12257",
+                "incorrectFeedback": "Not quite. First find the mass per unit length of the string, then use it with the tension in the string wave speed equation.",
+                "options": [
+                  "50 m/s",
+                  "100 m/s",
+                  "10000 m/s",
+                  "71 m/s"
+                ],
+                "points": 10.0,
+                "question": "A 2.0-m-long guitar string has a total mass of 0.020 kg and is stretched to a tension of 100 N. What is the speed of a transverse wave on this string?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "0.10 W/m²"
+                ],
+                "correctFeedback": "Correct! Because spherical wave intensity is inversely proportional to the square of the distance, doubling the distance reduces the intensity to one-fourth.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12258",
+                "incorrectFeedback": "Not quite. Think about how the surface area of a sphere changes when its radius doubles.",
+                "options": [
+                  "1.60 W/m²",
+                  "0.80 W/m²",
+                  "0.10 W/m²",
+                  "0.20 W/m²"
+                ],
+                "points": 10.0,
+                "question": "An outdoor loudspeaker mounted on a pole emits sound uniformly in all directions as a spherical wave. At a distance of 5.0 m from the speaker, a listener measures the sound intensity to be 0.40 W/m². If the listener walks away to a distance of 10 m from the speaker, what is the new sound intensity?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "3.0 s"
+                ],
+                "correctFeedback": "Correct! The wavelength is 6.0 m and the wave travels 3.0 m (half a wavelength) in 1.5 s, so one full period is 3.0 s.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b12259",
+                "incorrectFeedback": "Not quite. Find both the wavelength from the crest spacing and the wave speed from how far the crest moved in 1.5 s.",
+                "options": [
+                  "3.0 s",
+                  "1.8 s",
+                  "1.5 s",
+                  "4.0 s"
+                ],
+                "points": 10.0,
+                "question": "A student records two snapshots of a transverse wave moving in the positive $x$-direction on a long spring. At $t = 0.0$ s, a crest is located at $x = 2.0$ m, and the next nearest crest is at $x = 8.0$ m. At $t = 1.5$ s, the first crest has moved to $x = 5.0$ m without passing a full wavelength. Based on these measurements, what is the period of this wave?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Wave 2 carries the exact same amount of power"
+                ],
+                "correctFeedback": "Correct! Since power is proportional to both amplitude squared and frequency squared, halving the amplitude (factor of 1/4) and doubling the frequency (factor of 4) cancel out.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b1225a",
+                "incorrectFeedback": "Not quite. Check how the time-averaged power of a mechanical wave depends on both the square of the amplitude and the square of the frequency.",
+                "options": [
+                  "Wave 2 carries twice as much average power",
+                  "Wave 2 carries the exact same amount of power",
+                  "Wave 2 carries four times as much power",
+                  "Wave 2 carries one-fourth as much average power"
+                ],
+                "points": 10.0,
+                "question": "Two identical stretched strings under the same tension carry sinusoidal waves. Wave 1 has an amplitude of 2.0 cm and a frequency of 30 Hz. Wave 2 has an amplitude of 1.0 cm and a frequency of 60 Hz. How does the average power of Wave 2 compare to the average power of Wave 1?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "20 Hz"
+                ],
+                "correctFeedback": "Correct! A standing wave with 4 total nodes has 3 antinodes (the third harmonic), so dividing 60 Hz by 3 gives the fundamental frequency of 20 Hz.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b1225b",
+                "incorrectFeedback": "Not quite. Sketch the standing wave with a node at each end and two nodes in between to see how many half-wavelengths fit on the string.",
+                "options": [
+                  "30 Hz",
+                  "20 Hz",
+                  "15 Hz",
+                  "180 Hz"
+                ],
+                "points": 10.0,
+                "question": "A 1.2-m-long string is fixed at both ends and vibrated at an adjustable frequency. At a frequency of 60 Hz, a standing wave forms with a total of 4 nodes (counting both fixed ends). If the tension in the string is kept constant, what is the lowest frequency that will produce a standing wave on this string?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The 10-story height matched a standing wave condition, causing resonance with the earthquake"
+                ],
+                "correctFeedback": "Correct! When a building's height matches the condition for a standing wave at the earthquake's frequency, resonance produces large-amplitude vibrations.",
+                "explanation": null,
+                "id": "6b240d8eada48f5a84b1225c",
+                "incorrectFeedback": "Not quite. Think about how a structure's natural frequency and standing-wave conditions relate to the driving frequency of the ground waves.",
+                "options": [
+                  "The 10-story height trapped higher-amplitude seismic waves from the ground",
+                  "The 20-story towers had stronger frames, while 2-story houses were too light to shake",
+                  "Earthquake waves cancelled out completely at the 10-story buildings through destructive interference",
+                  "The 10-story height matched a standing wave condition, causing resonance with the earthquake"
+                ],
+                "points": 10.0,
+                "question": "During an earthquake, ground waves of a single dominant frequency shake a neighborhood. Several 10-story apartment buildings collapse, while nearby 20-story towers and 2-story houses remain standing. What best explains why only the 10-story buildings suffered severe damage?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b240d8eada48f5a84b12262",
+        "blocks": [
+          {
+            "blockId": "6b240d8eada48f5a84b12261",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "module_12_waves.pdf",
+          "hasText": true,
+          "id": "6b240d56ada48f5a84b1223c",
+          "sizeBytes": 5858506
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Mechanical Waves: Kinematics, Energy, and Superposition Assessment",
+    "updatedAt": "2026-12-17T16:27:58.410000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "case_id": "ap50a-m9-circular",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:25:44.878141+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240d15ada48f5a84b1221e",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240d15ada48f5a84b1221e/edit",
+  "objectives": [
+    "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+    "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+    "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+    "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 10.665961761000005,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "Chapter 11.pdf",
+              "sizeBytes": 2931229
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b240d13ada48f5a84b1221a",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 57.79541769100001,
+      "reply": {
+        "data": {
+          "_id": "6b240d15ada48f5a84b1221e",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:26:52.875727Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+              "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+              "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+              "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 49005,
+            "outputTokens": 13262
+          },
+          "sections": [
+            {
+              "_id": "6b240d4cada48f5a84b12236",
+              "blocks": [
+                {
+                  "blockId": "6b240d4cada48f5a84b12235",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b240d4cada48f5a84b12237",
+              "blocks": [
+                {
+                  "blockId": "6b240d4cada48f5a84b12234",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "Its velocity changes direction continuously, so it accelerates toward the circle's center"
+                      ],
+                      "correctFeedback": "Correct! Acceleration occurs whenever velocity changes, and in uniform circular motion the changing direction of velocity produces an inward acceleration.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b1222a",
+                      "incorrectFeedback": "Not quite. Remember that velocity is a vector with both magnitude and direction, so think about what happens to its direction along a curve.",
+                      "options": [
+                        "Its speed stays steady, so its velocity vector stays unchanged",
+                        "Its path curves, yet its acceleration stays equal to zero",
+                        "Its velocity changes direction continuously, so it accelerates toward the circle's center",
+                        "Its velocity points along the track, so acceleration points forward"
+                      ],
+                      "points": 10.0,
+                      "question": "A toy train travels around a circular track at a steady speed. Which statement best explains why the train is accelerating?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The passenger's body tends to move straight, so the door pushes inward"
+                      ],
+                      "correctFeedback": "Correct! Because of inertia, your body tends to continue in a straight line while the car turns right, so the door exerts an inward force on you.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b1222b",
+                      "incorrectFeedback": "Not quite. Analyze the motion from an inertial reference frame outside the car and consider what the passenger's body would do without any force.",
+                      "options": [
+                        "The left door pulls the passenger outward away from the center of curvature",
+                        "Seat friction pushes the passenger leftward while the car turns right",
+                        "The passenger's body tends to move straight, so the door pushes inward",
+                        "An outward force pushes the passenger into the door"
+                      ],
+                      "points": 10.0,
+                      "question": "A passenger sits in the front seat of a car making a sharp right turn at constant speed. The passenger feels pressed against the left door. What best explains this sensation?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "More mass sits farther out, increasing rotational inertia"
+                      ],
+                      "correctFeedback": "Correct! Moving the axis to one end places much of the rod's material farther from the axis, which increases its rotational inertia.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b1222c",
+                      "incorrectFeedback": "Not quite. Think about how the distance of the rod's material from the rotation axis affects its resistance to changes in rotational motion.",
+                      "options": [
+                        "More mass sits closer, so its rotational inertia grows",
+                        "Its center of mass shifts, so its total mass grows",
+                        "More mass sits farther out, increasing rotational inertia",
+                        "Its total mass increases, so spinning it takes more effort"
+                      ],
+                      "points": 10.0,
+                      "question": "A uniform metal rod is spun first about an axis through its center and then about a parallel axis through one end. Why is the rod harder to spin about its end?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "4.0 m/s²"
+                      ],
+                      "correctFeedback": "Correct! Squaring the speed and dividing by the radius gives the centripetal acceleration.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b1222d",
+                      "incorrectFeedback": "Not quite. Recall the relationship between centripetal acceleration, speed, and the radius of the circular path.",
+                      "options": [
+                        "2.0 m/s²",
+                        "4.0 m/s²",
+                        "3.0 m/s²",
+                        "0.33 m/s²"
+                      ],
+                      "points": 10.0,
+                      "question": "A go-kart drives at a constant speed of 12 m/s around a circular track of radius 36 m. What is the magnitude of the go-kart's centripetal acceleration?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "45°"
+                      ],
+                      "correctFeedback": "Correct! The tangent of the lean angle equals the squared speed divided by the product of gravitational acceleration and radius, which is 1.0 here.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b1222e",
+                      "incorrectFeedback": "Not quite. Draw a free-body diagram of the cyclist and compare the horizontal and vertical components of the road's contact force.",
+                      "options": [
+                        "45°",
+                        "90°",
+                        "60°",
+                        "30°"
+                      ],
+                      "points": 10.0,
+                      "question": "A cyclist rounds a flat circular curve of radius 20 m at a constant speed of 14 m/s. To avoid tipping, at approximately what angle from the vertical must the cyclist lean inward? (Use $g = 9.8\\text{ m/s}^2$.)",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "4.0 s⁻¹"
+                      ],
+                      "correctFeedback": "Correct! Because angular momentum is conserved, the product of rotational inertia and rotational speed stays constant.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b1222f",
+                      "incorrectFeedback": "Not quite. Think about which rotational quantity remains constant when no external tangential forces act on the skater.",
+                      "options": [
+                        "0.56 s⁻¹",
+                        "2.4 s⁻¹",
+                        "1.5 s⁻¹",
+                        "4.0 s⁻¹"
+                      ],
+                      "points": 10.0,
+                      "question": "An ice skater spins with her arms outstretched at a rotational speed of 1.5 s⁻¹ and a rotational inertia of 4.0 kg·m². She pulls her arms in close to her body, reducing her rotational inertia to 1.5 kg·m². Assuming no external tangential forces act on her, what is her new rotational speed?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It points inward and forward, because both components exist"
+                      ],
+                      "correctFeedback": "Correct! The car has both an inward radial component to curve its path and a forward tangential component to increase its speed.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b12230",
+                      "incorrectFeedback": "Not quite. Separate the acceleration into its radial and tangential components and consider what each component does.",
+                      "options": [
+                        "It points outward from the circle, because speeding up pushes outward",
+                        "It points inward and forward, because both components exist",
+                        "It points straight toward the center, because the path is circular",
+                        "It points purely along the path, because the speed is increasing"
+                      ],
+                      "points": 10.0,
+                      "question": "A car enters a circular roundabout and speeds up steadily as it travels around the curve. Which statement accurately describes the car's acceleration vector during this maneuver?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Coin B slides first, because its larger radius requires more static friction"
+                      ],
+                      "correctFeedback": "Correct! Both coins share the same rotational speed, so the outer coin needs greater centripetal acceleration and reaches maximum static friction first.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b12231",
+                      "incorrectFeedback": "Not quite. Both coins have the same rotational speed, so compare how their required centripetal acceleration depends on distance from the center.",
+                      "options": [
+                        "Coin A slides first, because its smaller radius requires more friction",
+                        "Both slide at once, because identical coins on one surface share the same friction",
+                        "Coin B slides first, because its larger radius requires more static friction",
+                        "Coin B slides first, because its larger speed reduces static friction"
+                      ],
+                      "points": 10.0,
+                      "question": "Two identical coins, A and B, rest on a horizontal turntable. Coin A is 10 cm from the center, and coin B is 20 cm from the center. As the turntable slowly speeds up from rest, which coin slides off first, and why?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It triples, because her tripled speed outweighs smaller inertia"
+                      ],
+                      "correctFeedback": "Correct! With angular momentum conserved, her rotational speed triples, and since kinetic energy depends on speed squared and rotational inertia to the first power, it triples.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b12232",
+                      "incorrectFeedback": "Not quite. First find how her rotational speed changes from conservation of angular momentum, then substitute both changes into the rotational kinetic energy formula.",
+                      "options": [
+                        "It triples, because her tripled speed outweighs smaller inertia",
+                        "It drops to one-third, because her rotational inertia decreases to one-third",
+                        "It stays constant, because angular momentum conservation keeps total energy fixed",
+                        "It increases ninefold, because her rotational speed triples and gets squared"
+                      ],
+                      "points": 10.0,
+                      "question": "A diver spins in midair with her body outstretched and then tucks her arms and legs tightly into her chest, reducing her rotational inertia to one-third of its initial value. What happens to her rotational kinetic energy?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It is smaller, because removing mass from the center reduces the sum of contributions"
+                      ],
+                      "correctFeedback": "Correct! Every remaining piece of metal stays at the same distance from the axis while the removed central metal no longer contributes, so the total rotational inertia decreases.",
+                      "explanation": null,
+                      "id": "6b240d4cada48f5a84b12233",
+                      "incorrectFeedback": "Not quite. Think of rotational inertia as the sum of mass times distance squared for every small piece of the cylinder, and consider what happens when pieces are removed.",
+                      "options": [
+                        "It is smaller, because removing mass from the center reduces the sum of contributions",
+                        "It is larger, because the hollow-core formula adds an inner radius term",
+                        "It stays equal, because the outer radius of the cylinder stays unchanged",
+                        "It stays equal, because mass near the center contributes no inertia"
+                      ],
+                      "points": 10.0,
+                      "question": "A machinist takes a solid uniform metal cylinder and drills a cylindrical hole straight through its center along its symmetry axis, removing some of the metal. How does the rotational inertia of the resulting hollow-core cylinder compare to that of the original solid cylinder about the same central axis?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b240d4cada48f5a84b12239",
+              "blocks": [
+                {
+                  "blockId": "6b240d4cada48f5a84b12238",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "Chapter 11.pdf",
+                "hasText": true,
+                "id": "6b240d12ada48f5a84b12217",
+                "sizeBytes": 2931229
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Rotational Kinematics and Dynamics Assessment",
+          "updatedAt": "2026-12-17T16:26:52.875725Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.12420527899999456,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240d15ada48f5a84b1221e",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:26:52.875000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+        "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+        "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+        "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 49005,
+      "outputTokens": 13262
+    },
+    "sections": [
+      {
+        "_id": "6b240d4cada48f5a84b12236",
+        "blocks": [
+          {
+            "blockId": "6b240d4cada48f5a84b12235",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b240d4cada48f5a84b12237",
+        "blocks": [
+          {
+            "blockId": "6b240d4cada48f5a84b12234",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "Its velocity changes direction continuously, so it accelerates toward the circle's center"
+                ],
+                "correctFeedback": "Correct! Acceleration occurs whenever velocity changes, and in uniform circular motion the changing direction of velocity produces an inward acceleration.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b1222a",
+                "incorrectFeedback": "Not quite. Remember that velocity is a vector with both magnitude and direction, so think about what happens to its direction along a curve.",
+                "options": [
+                  "Its speed stays steady, so its velocity vector stays unchanged",
+                  "Its path curves, yet its acceleration stays equal to zero",
+                  "Its velocity changes direction continuously, so it accelerates toward the circle's center",
+                  "Its velocity points along the track, so acceleration points forward"
+                ],
+                "points": 10.0,
+                "question": "A toy train travels around a circular track at a steady speed. Which statement best explains why the train is accelerating?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The passenger's body tends to move straight, so the door pushes inward"
+                ],
+                "correctFeedback": "Correct! Because of inertia, your body tends to continue in a straight line while the car turns right, so the door exerts an inward force on you.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b1222b",
+                "incorrectFeedback": "Not quite. Analyze the motion from an inertial reference frame outside the car and consider what the passenger's body would do without any force.",
+                "options": [
+                  "The left door pulls the passenger outward away from the center of curvature",
+                  "Seat friction pushes the passenger leftward while the car turns right",
+                  "The passenger's body tends to move straight, so the door pushes inward",
+                  "An outward force pushes the passenger into the door"
+                ],
+                "points": 10.0,
+                "question": "A passenger sits in the front seat of a car making a sharp right turn at constant speed. The passenger feels pressed against the left door. What best explains this sensation?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "More mass sits farther out, increasing rotational inertia"
+                ],
+                "correctFeedback": "Correct! Moving the axis to one end places much of the rod's material farther from the axis, which increases its rotational inertia.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b1222c",
+                "incorrectFeedback": "Not quite. Think about how the distance of the rod's material from the rotation axis affects its resistance to changes in rotational motion.",
+                "options": [
+                  "More mass sits closer, so its rotational inertia grows",
+                  "Its center of mass shifts, so its total mass grows",
+                  "More mass sits farther out, increasing rotational inertia",
+                  "Its total mass increases, so spinning it takes more effort"
+                ],
+                "points": 10.0,
+                "question": "A uniform metal rod is spun first about an axis through its center and then about a parallel axis through one end. Why is the rod harder to spin about its end?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "4.0 m/s²"
+                ],
+                "correctFeedback": "Correct! Squaring the speed and dividing by the radius gives the centripetal acceleration.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b1222d",
+                "incorrectFeedback": "Not quite. Recall the relationship between centripetal acceleration, speed, and the radius of the circular path.",
+                "options": [
+                  "2.0 m/s²",
+                  "4.0 m/s²",
+                  "3.0 m/s²",
+                  "0.33 m/s²"
+                ],
+                "points": 10.0,
+                "question": "A go-kart drives at a constant speed of 12 m/s around a circular track of radius 36 m. What is the magnitude of the go-kart's centripetal acceleration?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "45°"
+                ],
+                "correctFeedback": "Correct! The tangent of the lean angle equals the squared speed divided by the product of gravitational acceleration and radius, which is 1.0 here.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b1222e",
+                "incorrectFeedback": "Not quite. Draw a free-body diagram of the cyclist and compare the horizontal and vertical components of the road's contact force.",
+                "options": [
+                  "45°",
+                  "90°",
+                  "60°",
+                  "30°"
+                ],
+                "points": 10.0,
+                "question": "A cyclist rounds a flat circular curve of radius 20 m at a constant speed of 14 m/s. To avoid tipping, at approximately what angle from the vertical must the cyclist lean inward? (Use $g = 9.8\\text{ m/s}^2$.)",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "4.0 s⁻¹"
+                ],
+                "correctFeedback": "Correct! Because angular momentum is conserved, the product of rotational inertia and rotational speed stays constant.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b1222f",
+                "incorrectFeedback": "Not quite. Think about which rotational quantity remains constant when no external tangential forces act on the skater.",
+                "options": [
+                  "0.56 s⁻¹",
+                  "2.4 s⁻¹",
+                  "1.5 s⁻¹",
+                  "4.0 s⁻¹"
+                ],
+                "points": 10.0,
+                "question": "An ice skater spins with her arms outstretched at a rotational speed of 1.5 s⁻¹ and a rotational inertia of 4.0 kg·m². She pulls her arms in close to her body, reducing her rotational inertia to 1.5 kg·m². Assuming no external tangential forces act on her, what is her new rotational speed?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It points inward and forward, because both components exist"
+                ],
+                "correctFeedback": "Correct! The car has both an inward radial component to curve its path and a forward tangential component to increase its speed.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b12230",
+                "incorrectFeedback": "Not quite. Separate the acceleration into its radial and tangential components and consider what each component does.",
+                "options": [
+                  "It points outward from the circle, because speeding up pushes outward",
+                  "It points inward and forward, because both components exist",
+                  "It points straight toward the center, because the path is circular",
+                  "It points purely along the path, because the speed is increasing"
+                ],
+                "points": 10.0,
+                "question": "A car enters a circular roundabout and speeds up steadily as it travels around the curve. Which statement accurately describes the car's acceleration vector during this maneuver?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Coin B slides first, because its larger radius requires more static friction"
+                ],
+                "correctFeedback": "Correct! Both coins share the same rotational speed, so the outer coin needs greater centripetal acceleration and reaches maximum static friction first.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b12231",
+                "incorrectFeedback": "Not quite. Both coins have the same rotational speed, so compare how their required centripetal acceleration depends on distance from the center.",
+                "options": [
+                  "Coin A slides first, because its smaller radius requires more friction",
+                  "Both slide at once, because identical coins on one surface share the same friction",
+                  "Coin B slides first, because its larger radius requires more static friction",
+                  "Coin B slides first, because its larger speed reduces static friction"
+                ],
+                "points": 10.0,
+                "question": "Two identical coins, A and B, rest on a horizontal turntable. Coin A is 10 cm from the center, and coin B is 20 cm from the center. As the turntable slowly speeds up from rest, which coin slides off first, and why?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It triples, because her tripled speed outweighs smaller inertia"
+                ],
+                "correctFeedback": "Correct! With angular momentum conserved, her rotational speed triples, and since kinetic energy depends on speed squared and rotational inertia to the first power, it triples.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b12232",
+                "incorrectFeedback": "Not quite. First find how her rotational speed changes from conservation of angular momentum, then substitute both changes into the rotational kinetic energy formula.",
+                "options": [
+                  "It triples, because her tripled speed outweighs smaller inertia",
+                  "It drops to one-third, because her rotational inertia decreases to one-third",
+                  "It stays constant, because angular momentum conservation keeps total energy fixed",
+                  "It increases ninefold, because her rotational speed triples and gets squared"
+                ],
+                "points": 10.0,
+                "question": "A diver spins in midair with her body outstretched and then tucks her arms and legs tightly into her chest, reducing her rotational inertia to one-third of its initial value. What happens to her rotational kinetic energy?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It is smaller, because removing mass from the center reduces the sum of contributions"
+                ],
+                "correctFeedback": "Correct! Every remaining piece of metal stays at the same distance from the axis while the removed central metal no longer contributes, so the total rotational inertia decreases.",
+                "explanation": null,
+                "id": "6b240d4cada48f5a84b12233",
+                "incorrectFeedback": "Not quite. Think of rotational inertia as the sum of mass times distance squared for every small piece of the cylinder, and consider what happens when pieces are removed.",
+                "options": [
+                  "It is smaller, because removing mass from the center reduces the sum of contributions",
+                  "It is larger, because the hollow-core formula adds an inner radius term",
+                  "It stays equal, because the outer radius of the cylinder stays unchanged",
+                  "It stays equal, because mass near the center contributes no inertia"
+                ],
+                "points": 10.0,
+                "question": "A machinist takes a solid uniform metal cylinder and drills a cylindrical hole straight through its center along its symmetry axis, removing some of the metal. How does the rotational inertia of the resulting hollow-core cylinder compare to that of the original solid cylinder about the same central axis?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b240d4cada48f5a84b12239",
+        "blocks": [
+          {
+            "blockId": "6b240d4cada48f5a84b12238",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "Chapter 11.pdf",
+          "hasText": true,
+          "id": "6b240d12ada48f5a84b12217",
+          "sizeBytes": 2931229
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Rotational Kinematics and Dynamics Assessment",
+    "updatedAt": "2026-12-17T16:26:52.875000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}

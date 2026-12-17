@@ -1,0 +1,643 @@
+{
+  "case_id": "ap50a-m12-waves",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:24:40.123460+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240cd3ada48f5a84b121fe",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240cd3ada48f5a84b121fe/edit",
+  "objectives": [
+    "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+    "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+    "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 9.753680313999993,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "module_12_waves.pdf",
+              "sizeBytes": 5858506
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b240cd1ada48f5a84b121fa",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 54.04886146400001,
+      "reply": {
+        "data": {
+          "_id": "6b240cd3ada48f5a84b121fe",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:25:43.436847Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+              "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+              "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 50328,
+            "outputTokens": 12543
+          },
+          "sections": [
+            {
+              "_id": "6b240d07ada48f5a84b12210",
+              "blocks": [
+                {
+                  "blockId": "6b240d07ada48f5a84b1220f",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b240d07ada48f5a84b12211",
+              "blocks": [
+                {
+                  "blockId": "6b240d07ada48f5a84b1220e",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "It moves up and down, then returns to equilibrium"
+                      ],
+                      "correctFeedback": "Correct! In a transverse wave, particles of the medium oscillate perpendicular to the wave's direction and return to their equilibrium position.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b12204",
+                      "incorrectFeedback": "Not quite. Remember that mechanical waves transfer energy without transferring mass, and think about which way a transverse disturbance moves the medium.",
+                      "options": [
+                        "It moves up and down, then returns to equilibrium",
+                        "It oscillates back and forth parallel to the spring's length",
+                        "It rises up and stays at that height",
+                        "It travels forward along the spring toward the wall"
+                      ],
+                      "points": 10.0,
+                      "question": "A student flicks the end of a long stretched spring up and down, sending a single transverse pulse horizontally along the spring toward a wall. A small piece of tape is tied to the middle of the spring. How does the piece of tape move as the pulse passes through it?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It reflects upright, in phase with the pulse"
+                      ],
+                      "correctFeedback": "Correct! At a free boundary, the medium is free to move, so the wave reflects without inversion and stays in phase.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b12205",
+                      "incorrectFeedback": "Not quite. Think about how a free boundary differs from a fixed wall when a crest arrives.",
+                      "options": [
+                        "It reflects upright, with half of the incoming amplitude",
+                        "It stops at the ring with no reflected wave",
+                        "It reflects inverted, out of phase with the pulse",
+                        "It reflects upright, in phase with the pulse"
+                      ],
+                      "points": 10.0,
+                      "question": "A transverse pulse travels along a rope toward a post. At the post, the rope is tied to a lightweight ring that slides without friction up and down the post. What happens to the pulse when it reaches the ring?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It quadruples, since amplitude is squared in power"
+                      ],
+                      "correctFeedback": "Correct! The time-averaged power of a mechanical wave is proportional to the square of its amplitude, so doubling the amplitude increases power by a factor of four.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b12206",
+                      "incorrectFeedback": "Not quite. Recall how the time-averaged power equation depends on the wave's amplitude.",
+                      "options": [
+                        "It is double, because power scales linearly with amplitude",
+                        "It is unchanged, because both waves have equal speed",
+                        "It is unchanged, because both waves have equal frequency",
+                        "It quadruples, since amplitude is squared in power"
+                      ],
+                      "points": 10.0,
+                      "question": "Two identical stretched strings carry sinusoidal waves at the same speed. Wave B has twice the amplitude and the same frequency as Wave A. How does the time-averaged power of Wave B compare to that of Wave A?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "3.0 m/s in the positive $x$-direction"
+                      ],
+                      "correctFeedback": "Correct! Wave speed equals $\\omega / k$, and the minus sign in $kx - \\omega t$ indicates propagation in the positive $x$-direction.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b12207",
+                      "incorrectFeedback": "Not quite. Check how wave speed relates to angular frequency and wave number, and what the sign between them tells you about direction.",
+                      "options": [
+                        "0.33 m/s in the positive $x$-direction",
+                        "3.0 m/s in the negative $x$-direction",
+                        "48 m/s in the positive $x$-direction",
+                        "3.0 m/s in the positive $x$-direction"
+                      ],
+                      "points": 10.0,
+                      "question": "A transverse wave on a taut string is described by $y(x, t) = 0.15\\text{ m} \\sin(4.0\\text{ m}^{-1}\\,x - 12.0\\text{ s}^{-1}\\,t)$. What is the speed and direction of this wave?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "80 m/s"
+                      ],
+                      "correctFeedback": "Correct! Dividing mass by length gives a linear density of 0.010 kg/m, and taking the square root of tension over linear density gives the wave speed.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b12208",
+                      "incorrectFeedback": "Not quite. First find the linear mass density (mass per unit length), then use the tension and linear density to find the wave speed.",
+                      "options": [
+                        "57 m/s",
+                        "0.80 m/s",
+                        "80 m/s",
+                        "6400 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A 2.0 m guitar string has a total mass of 0.020 kg and is stretched to a tension of 64 N. What is the speed of a transverse wave on this string?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "180 m/s"
+                      ],
+                      "correctFeedback": "Correct! For the third harmonic, the wavelength is two-thirds of the wire's length (1.00 m), and multiplying wavelength by frequency gives the wave speed.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b12209",
+                      "incorrectFeedback": "Not quite. Find the wavelength of the third harmonic for a string fixed at both ends, then multiply by the frequency.",
+                      "options": [
+                        "540 m/s",
+                        "180 m/s",
+                        "270 m/s",
+                        "90 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A 1.50 m wire is fixed at both ends and vibrates in its third harmonic ($n = 3$) at a frequency of 180 Hz. What is the speed of the waves traveling along this wire?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Wave 2 is faster, because higher frequency outweighs smaller amplitude"
+                      ],
+                      "correctFeedback": "Correct! Maximum transverse speed is the product of amplitude and angular frequency, so Wave 2 reaches 0.60 m/s compared to 0.40 m/s for Wave 1.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b1220a",
+                      "incorrectFeedback": "Not quite. Recall that the maximum transverse speed of the medium depends on both amplitude and angular frequency.",
+                      "options": [
+                        "Wave 1 is faster, because it has the larger wave amplitude",
+                        "Both are equal, because they travel on identical strings",
+                        "Wave 2 is faster, because higher frequency outweighs smaller amplitude",
+                        "Wave 1 is faster, because amplitude matters more than frequency"
+                      ],
+                      "points": 10.0,
+                      "question": "Two sinusoidal waves travel along identical strings. Wave 1 has amplitude 0.04 m and angular frequency $10\\text{ s}^{-1}$. Wave 2 has amplitude 0.02 m and angular frequency $30\\text{ s}^{-1}$. Which statement correctly compares the maximum transverse speed of the string particles in the two waves?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "It is double, to match the doubled density"
+                      ],
+                      "correctFeedback": "Correct! Because wave speed in a fluid depends on the square root of bulk modulus divided by density, doubling both keeps the ratio and the speed constant.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b1220b",
+                      "incorrectFeedback": "Not quite. Look at how wave speed in a fluid depends on the ratio of bulk modulus to density.",
+                      "options": [
+                        "It is four times larger, because speed uses a square root",
+                        "It is the same, because both liquids have equal speed",
+                        "It is double, to match the doubled density",
+                        "It is half as large, to offset the doubled density"
+                      ],
+                      "points": 10.0,
+                      "question": "An engineer measures the speed of sound in two liquids, Liquid X and Liquid Y. Liquid Y has twice the density of Liquid X, yet sound travels at the exact same speed in both liquids. What must be true about the bulk modulus of Liquid Y compared to Liquid X?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "$\\frac{2\\pi}{3}$ rad"
+                      ],
+                      "correctFeedback": "Correct! The resultant amplitude is $2A\\cos(\\phi/2)$, which equals $A$ when $\\cos(\\phi/2) = 1/2$, giving a phase shift of $\\frac{2\\pi}{3}$ rad.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b1220c",
+                      "incorrectFeedback": "Not quite. Use the resultant amplitude formula for two phase-shifted waves and notice that the cosine acts on half the phase shift.",
+                      "options": [
+                        "$\\pi$ rad",
+                        "$\\frac{2\\pi}{3}$ rad",
+                        "$\\frac{\\pi}{3}$ rad",
+                        "$\\frac{\\pi}{2}$ rad"
+                      ],
+                      "points": 10.0,
+                      "question": "Two identical sinusoidal waves with amplitude $A$ travel in the same direction along a string, differing only by a constant phase shift $\\phi$. A sensor measures the resultant wave and finds its amplitude is still equal to $A$. What is the phase shift $\\phi$ between the two waves?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The fundamental mode lacks nodes at the two clamp points"
+                      ],
+                      "correctFeedback": "Correct! The clamps force nodes at $L/4$ from each end, whereas the $n = 1$ free-end mode has only a single node at the center.",
+                      "explanation": null,
+                      "id": "6b240d07ada48f5a84b1220d",
+                      "incorrectFeedback": "Not quite. Think about where the nodes must be located when the rod is held at the two clamp points.",
+                      "options": [
+                        "The fundamental mode lacks nodes at the two clamp points",
+                        "Free ends require nodes at the ends, not antinodes",
+                        "The rod is too short to fit half a wavelength",
+                        "Two clamps prevent any standing wave from forming along the rod"
+                      ],
+                      "points": 10.0,
+                      "question": "A metal rod of length $L$ is clamped at two points, each a distance $L/4$ from an end, leaving both ends free to vibrate. Why is the fundamental mode ($n = 1$, with $\\lambda = 2L$) impossible on this rod?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b240d07ada48f5a84b12213",
+              "blocks": [
+                {
+                  "blockId": "6b240d07ada48f5a84b12212",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "module_12_waves.pdf",
+                "hasText": true,
+                "id": "6b240cd0ada48f5a84b121f7",
+                "sizeBytes": 5858506
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Mechanical Waves: Kinematics, Energy, and Superposition Assessment",
+          "updatedAt": "2026-12-17T16:25:43.436845Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.09943929600001411,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240cd3ada48f5a84b121fe",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:25:43.436000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+        "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+        "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 50328,
+      "outputTokens": 12543
+    },
+    "sections": [
+      {
+        "_id": "6b240d07ada48f5a84b12210",
+        "blocks": [
+          {
+            "blockId": "6b240d07ada48f5a84b1220f",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b240d07ada48f5a84b12211",
+        "blocks": [
+          {
+            "blockId": "6b240d07ada48f5a84b1220e",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "It moves up and down, then returns to equilibrium"
+                ],
+                "correctFeedback": "Correct! In a transverse wave, particles of the medium oscillate perpendicular to the wave's direction and return to their equilibrium position.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b12204",
+                "incorrectFeedback": "Not quite. Remember that mechanical waves transfer energy without transferring mass, and think about which way a transverse disturbance moves the medium.",
+                "options": [
+                  "It moves up and down, then returns to equilibrium",
+                  "It oscillates back and forth parallel to the spring's length",
+                  "It rises up and stays at that height",
+                  "It travels forward along the spring toward the wall"
+                ],
+                "points": 10.0,
+                "question": "A student flicks the end of a long stretched spring up and down, sending a single transverse pulse horizontally along the spring toward a wall. A small piece of tape is tied to the middle of the spring. How does the piece of tape move as the pulse passes through it?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It reflects upright, in phase with the pulse"
+                ],
+                "correctFeedback": "Correct! At a free boundary, the medium is free to move, so the wave reflects without inversion and stays in phase.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b12205",
+                "incorrectFeedback": "Not quite. Think about how a free boundary differs from a fixed wall when a crest arrives.",
+                "options": [
+                  "It reflects upright, with half of the incoming amplitude",
+                  "It stops at the ring with no reflected wave",
+                  "It reflects inverted, out of phase with the pulse",
+                  "It reflects upright, in phase with the pulse"
+                ],
+                "points": 10.0,
+                "question": "A transverse pulse travels along a rope toward a post. At the post, the rope is tied to a lightweight ring that slides without friction up and down the post. What happens to the pulse when it reaches the ring?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It quadruples, since amplitude is squared in power"
+                ],
+                "correctFeedback": "Correct! The time-averaged power of a mechanical wave is proportional to the square of its amplitude, so doubling the amplitude increases power by a factor of four.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b12206",
+                "incorrectFeedback": "Not quite. Recall how the time-averaged power equation depends on the wave's amplitude.",
+                "options": [
+                  "It is double, because power scales linearly with amplitude",
+                  "It is unchanged, because both waves have equal speed",
+                  "It is unchanged, because both waves have equal frequency",
+                  "It quadruples, since amplitude is squared in power"
+                ],
+                "points": 10.0,
+                "question": "Two identical stretched strings carry sinusoidal waves at the same speed. Wave B has twice the amplitude and the same frequency as Wave A. How does the time-averaged power of Wave B compare to that of Wave A?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "3.0 m/s in the positive $x$-direction"
+                ],
+                "correctFeedback": "Correct! Wave speed equals $\\omega / k$, and the minus sign in $kx - \\omega t$ indicates propagation in the positive $x$-direction.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b12207",
+                "incorrectFeedback": "Not quite. Check how wave speed relates to angular frequency and wave number, and what the sign between them tells you about direction.",
+                "options": [
+                  "0.33 m/s in the positive $x$-direction",
+                  "3.0 m/s in the negative $x$-direction",
+                  "48 m/s in the positive $x$-direction",
+                  "3.0 m/s in the positive $x$-direction"
+                ],
+                "points": 10.0,
+                "question": "A transverse wave on a taut string is described by $y(x, t) = 0.15\\text{ m} \\sin(4.0\\text{ m}^{-1}\\,x - 12.0\\text{ s}^{-1}\\,t)$. What is the speed and direction of this wave?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "80 m/s"
+                ],
+                "correctFeedback": "Correct! Dividing mass by length gives a linear density of 0.010 kg/m, and taking the square root of tension over linear density gives the wave speed.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b12208",
+                "incorrectFeedback": "Not quite. First find the linear mass density (mass per unit length), then use the tension and linear density to find the wave speed.",
+                "options": [
+                  "57 m/s",
+                  "0.80 m/s",
+                  "80 m/s",
+                  "6400 m/s"
+                ],
+                "points": 10.0,
+                "question": "A 2.0 m guitar string has a total mass of 0.020 kg and is stretched to a tension of 64 N. What is the speed of a transverse wave on this string?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "180 m/s"
+                ],
+                "correctFeedback": "Correct! For the third harmonic, the wavelength is two-thirds of the wire's length (1.00 m), and multiplying wavelength by frequency gives the wave speed.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b12209",
+                "incorrectFeedback": "Not quite. Find the wavelength of the third harmonic for a string fixed at both ends, then multiply by the frequency.",
+                "options": [
+                  "540 m/s",
+                  "180 m/s",
+                  "270 m/s",
+                  "90 m/s"
+                ],
+                "points": 10.0,
+                "question": "A 1.50 m wire is fixed at both ends and vibrates in its third harmonic ($n = 3$) at a frequency of 180 Hz. What is the speed of the waves traveling along this wire?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Wave 2 is faster, because higher frequency outweighs smaller amplitude"
+                ],
+                "correctFeedback": "Correct! Maximum transverse speed is the product of amplitude and angular frequency, so Wave 2 reaches 0.60 m/s compared to 0.40 m/s for Wave 1.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b1220a",
+                "incorrectFeedback": "Not quite. Recall that the maximum transverse speed of the medium depends on both amplitude and angular frequency.",
+                "options": [
+                  "Wave 1 is faster, because it has the larger wave amplitude",
+                  "Both are equal, because they travel on identical strings",
+                  "Wave 2 is faster, because higher frequency outweighs smaller amplitude",
+                  "Wave 1 is faster, because amplitude matters more than frequency"
+                ],
+                "points": 10.0,
+                "question": "Two sinusoidal waves travel along identical strings. Wave 1 has amplitude 0.04 m and angular frequency $10\\text{ s}^{-1}$. Wave 2 has amplitude 0.02 m and angular frequency $30\\text{ s}^{-1}$. Which statement correctly compares the maximum transverse speed of the string particles in the two waves?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "It is double, to match the doubled density"
+                ],
+                "correctFeedback": "Correct! Because wave speed in a fluid depends on the square root of bulk modulus divided by density, doubling both keeps the ratio and the speed constant.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b1220b",
+                "incorrectFeedback": "Not quite. Look at how wave speed in a fluid depends on the ratio of bulk modulus to density.",
+                "options": [
+                  "It is four times larger, because speed uses a square root",
+                  "It is the same, because both liquids have equal speed",
+                  "It is double, to match the doubled density",
+                  "It is half as large, to offset the doubled density"
+                ],
+                "points": 10.0,
+                "question": "An engineer measures the speed of sound in two liquids, Liquid X and Liquid Y. Liquid Y has twice the density of Liquid X, yet sound travels at the exact same speed in both liquids. What must be true about the bulk modulus of Liquid Y compared to Liquid X?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "$\\frac{2\\pi}{3}$ rad"
+                ],
+                "correctFeedback": "Correct! The resultant amplitude is $2A\\cos(\\phi/2)$, which equals $A$ when $\\cos(\\phi/2) = 1/2$, giving a phase shift of $\\frac{2\\pi}{3}$ rad.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b1220c",
+                "incorrectFeedback": "Not quite. Use the resultant amplitude formula for two phase-shifted waves and notice that the cosine acts on half the phase shift.",
+                "options": [
+                  "$\\pi$ rad",
+                  "$\\frac{2\\pi}{3}$ rad",
+                  "$\\frac{\\pi}{3}$ rad",
+                  "$\\frac{\\pi}{2}$ rad"
+                ],
+                "points": 10.0,
+                "question": "Two identical sinusoidal waves with amplitude $A$ travel in the same direction along a string, differing only by a constant phase shift $\\phi$. A sensor measures the resultant wave and finds its amplitude is still equal to $A$. What is the phase shift $\\phi$ between the two waves?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The fundamental mode lacks nodes at the two clamp points"
+                ],
+                "correctFeedback": "Correct! The clamps force nodes at $L/4$ from each end, whereas the $n = 1$ free-end mode has only a single node at the center.",
+                "explanation": null,
+                "id": "6b240d07ada48f5a84b1220d",
+                "incorrectFeedback": "Not quite. Think about where the nodes must be located when the rod is held at the two clamp points.",
+                "options": [
+                  "The fundamental mode lacks nodes at the two clamp points",
+                  "Free ends require nodes at the ends, not antinodes",
+                  "The rod is too short to fit half a wavelength",
+                  "Two clamps prevent any standing wave from forming along the rod"
+                ],
+                "points": 10.0,
+                "question": "A metal rod of length $L$ is clamped at two points, each a distance $L/4$ from an end, leaving both ends free to vibrate. Why is the fundamental mode ($n = 1$, with $\\lambda = 2L$) impossible on this rod?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b240d07ada48f5a84b12213",
+        "blocks": [
+          {
+            "blockId": "6b240d07ada48f5a84b12212",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "module_12_waves.pdf",
+          "hasText": true,
+          "id": "6b240cd0ada48f5a84b121f7",
+          "sizeBytes": 5858506
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Mechanical Waves: Kinematics, Energy, and Superposition Assessment",
+    "updatedAt": "2026-12-17T16:25:43.436000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}
