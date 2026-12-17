@@ -1,0 +1,643 @@
+{
+  "case_id": "ap50a-m12-waves",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:10:14.619109+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240972696c963e42217d34",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240972696c963e42217d34/edit",
+  "objectives": [
+    "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+    "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+    "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 10.283725938999964,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "module_12_waves.pdf",
+              "sizeBytes": 5858506
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b240970696c963e42217d30",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 62.652440257999956,
+      "reply": {
+        "data": {
+          "_id": "6b240972696c963e42217d34",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:11:27.115455Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+              "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+              "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 48367,
+            "outputTokens": 15551
+          },
+          "sections": [
+            {
+              "_id": "6b2409af696c963e42217d4b",
+              "blocks": [
+                {
+                  "blockId": "6b2409af696c963e42217d4a",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b2409af696c963e42217d4c",
+              "blocks": [
+                {
+                  "blockId": "6b2409af696c963e42217d49",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "The wave moves in the negative $x$-direction, while the dot oscillates vertically."
+                      ],
+                      "correctFeedback": "A plus sign between the position and time terms indicates propagation in the negative direction, and in a transverse wave the medium oscillates perpendicular to the wave motion.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d3f",
+                      "incorrectFeedback": "Check how $x$ must change as $t$ increases to keep the phase $(4.0x + 12t)$ constant, and remember whether mass moves along with a mechanical wave.",
+                      "options": [
+                        "The wave travels in the positive $x$-direction, while the dot oscillates up and down.",
+                        "The wave moves in the negative $x$-direction, while the dot oscillates vertically.",
+                        "The wave travels in the negative $x$-direction, carrying the painted dot along with it.",
+                        "The wave travels in the positive $x$-direction, carrying the painted dot along with it."
+                      ],
+                      "points": 10.0,
+                      "question": "A student records the vertical height of a long taut rope as a wave passes along it and models the motion with the equation $y(x, t) = 0.15\\sin(4.0x + 12t)$, where $x$ and $y$ are in meters and $t$ is in seconds. Which statement describes the motion of the wave and a small painted dot on the rope?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Its intensity drops to one-ninth, while the total power carried by the wave stays constant."
+                      ],
+                      "correctFeedback": "Because the surface area of a sphere grows with the square of the radius, tripling the distance reduces intensity by a factor of nine while total power remains conserved.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d40",
+                      "incorrectFeedback": "Recall that intensity is power divided by the surface area of a sphere, $4\\pi r^2$, and no dissipative forces are acting on the wave.",
+                      "options": [
+                        "Its intensity drops to one-ninth, while the total power carried by the wave stays constant.",
+                        "Its intensity drops to one-third, and the total power decreases with the distance.",
+                        "Its intensity drops to one-third, while the total power carried by the wave stays constant.",
+                        "Its intensity drops to one-ninth, while the total power carried by the wave drops to one-ninth."
+                      ],
+                      "points": 10.0,
+                      "question": "A small speaker mounted on a tall pole in an open field emits sound waves equally in all directions as spherical waves, with no energy lost to the air. A listener walks from a spot 10 m away from the speaker to a spot 30 m away. How does the sound wave change at the farther location?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The reflected pulse returns upright, and the transmitted pulse continues upright."
+                      ],
+                      "correctFeedback": "When a wave travels from a higher-density medium to a lower-density medium, both the reflected and transmitted waves remain in phase with the incident wave.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d41",
+                      "incorrectFeedback": "Consider whether a lighter string acts more like a free boundary or a fixed boundary when a pulse arrives from a heavier rope.",
+                      "options": [
+                        "The reflected pulse returns upright, and the transmitted pulse continues upright.",
+                        "The reflected pulse returns inverted, and the transmitted pulse continues moving forward upright.",
+                        "The reflected pulse returns inverted, and the transmitted pulse also continues moving forward inverted.",
+                        "The reflected pulse returns upright, and the transmitted pulse continues moving forward inverted."
+                      ],
+                      "points": 10.0,
+                      "question": "A heavy, thick rope is tied to a light, thin string, and both are pulled tight under the same tension. A student sends a single upward pulse along the heavy rope toward the knot connecting it to the light string. What happens to the pulse right after it reaches the knot?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "0.60 m/s"
+                      ],
+                      "correctFeedback": "The maximum transverse speed of a particle in the medium equals the amplitude multiplied by the angular frequency.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d42",
+                      "incorrectFeedback": "Take the partial derivative of $y(x, t)$ with respect to time $t$ to find the transverse velocity, then identify its maximum value.",
+                      "options": [
+                        "6.0 m/s",
+                        "0.10 m/s",
+                        "0.60 m/s",
+                        "9.0 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A transverse wave on a taut cable is described by $y(x, t) = 0.040\\sin(2.5x - 15t)$, where $x$ and $y$ are in meters and $t$ is in seconds. What is the maximum transverse speed of a point on the cable?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "100 m/s"
+                      ],
+                      "correctFeedback": "Dividing the mass by the length gives a linear mass density of 0.020 kg/m, and taking the square root of tension over linear density yields 100 m/s.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d43",
+                      "incorrectFeedback": "First calculate the linear mass density (mass per unit length) of the wire, then use the relationship between wave speed, tension, and linear density.",
+                      "options": [
+                        "100 m/s",
+                        "25 m/s",
+                        "50 m/s",
+                        "10,000 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A 4.0-m-long wire has a total mass of 0.080 kg and is stretched with a tension of 200 N. At what speed does a transverse pulse travel along this wire?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "420 m/s"
+                      ],
+                      "correctFeedback": "In the third harmonic on a string fixed at both ends, the wavelength is two-thirds of the string length (1.00 m), so multiplying by 420 Hz gives 420 m/s.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d44",
+                      "incorrectFeedback": "Determine how many half-wavelengths fit into the 1.50-m string for the third harmonic, find that wavelength, and multiply by the frequency.",
+                      "options": [
+                        "630 m/s",
+                        "420 m/s",
+                        "1260 m/s",
+                        "210 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A 1.50-m-long violin string fixed at both ends vibrates in its third harmonic at a frequency of 420 Hz. What is the speed of the waves traveling along this string?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Its wave speed is four times as great, and its maximum transverse speed is doubled."
+                      ],
+                      "correctFeedback": "Wave speed equals wavelength times frequency (2 times 2 equals 4), while maximum transverse speed equals amplitude times angular frequency, which only doubles.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d45",
+                      "incorrectFeedback": "Write out the separate formulas for wave speed ($\\lambda f$) and maximum transverse speed ($A\\omega$) and see how doubling both $\\lambda$ and $f$ affects each.",
+                      "options": [
+                        "Its wave speed is twice as great, and its maximum transverse speed doubles.",
+                        "Its wave speed is four times as great, and its maximum transverse speed stays equal.",
+                        "Its wave speed is four times as great, and its maximum transverse speed is doubled.",
+                        "Its wave speed is four times as great, and its maximum transverse speed is four times greater."
+                      ],
+                      "points": 10.0,
+                      "question": "Two identical taut strings carry sinusoidal waves of the same amplitude. The wave on String P has twice the frequency and twice the wavelength of the wave on String Q. How do the wave speed and the maximum transverse speed of a point on String P compare with those on String Q?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The wave speed is cut in half, while the time-averaged power is doubled."
+                      ],
+                      "correctFeedback": "Quadrupling linear mass density at constant tension halves the wave speed, and since time-averaged power is proportional to the product of linear density and wave speed, power doubles.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d46",
+                      "incorrectFeedback": "Check how linear mass density $\\mu$ enters both the wave speed equation and the time-averaged power equation $\\frac{1}{2}\\mu A^2\\omega^2 v$.",
+                      "options": [
+                        "The wave speed is halved, and the time-averaged power is halved.",
+                        "The wave speed is halved, while the time-averaged power is quadrupled.",
+                        "The wave speed is quartered, while the time-averaged power stays unchanged.",
+                        "The wave speed is cut in half, while the time-averaged power is doubled."
+                      ],
+                      "points": 10.0,
+                      "question": "A student attaches a string vibrator to String X and sends a sinusoidal wave down it. Then the student replaces String X with String Y, which has four times the linear mass density of String X, while keeping the tension, amplitude, and driving frequency the same. How do the wave speed and time-averaged power on String Y compare with those on String X?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The supports force nodes at the quarter-length points, where a $2L$ wave would be oscillating."
+                      ],
+                      "correctFeedback": "A standing wave of wavelength $2L$ with antinodes at both free ends has its only node at the center, whereas the supports require nodes at $L/4$ from each end.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d47",
+                      "incorrectFeedback": "Sketch the $2L$ standing wave that has antinodes at both ends of the rod and check what the rod is doing at a distance $L/4$ from each end.",
+                      "options": [
+                        "A rod with free ends can only vibrate in even harmonics, so odd harmonics cannot form.",
+                        "The supports force antinodes at the quarter-length points, which prevents a $2L$ standing wave.",
+                        "The supports force nodes at the quarter-length points, where a $2L$ wave would be oscillating.",
+                        "Free ends require nodes at the tips, which only fits a wavelength of $L$."
+                      ],
+                      "points": 10.0,
+                      "question": "A metal rod of length $L$ is mounted on two supports placed a distance $L/4$ from each end, leaving both ends free to vibrate. When an oscillator drives the rod at various frequencies, why can the rod resonate with a standing wavelength equal to $L$, but **NOT** with a standing wavelength equal to $2L$?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The sound wave has the same frequency and half the wavelength in air."
+                      ],
+                      "correctFeedback": "The driving source fixes the frequency to be the same in both media, so halving the wave speed in air halves the wavelength.",
+                      "explanation": null,
+                      "id": "6b2409af696c963e42217d48",
+                      "incorrectFeedback": "Remember that the frequency of a wave is determined by the oscillating source, while the wavelength adjusts according to $v = \\lambda f$.",
+                      "options": [
+                        "The sound wave has the same frequency and half the wavelength in air.",
+                        "The sound wave has half the frequency and half of the wavelength.",
+                        "The sound wave has the exact same frequency and twice as long a wavelength in air.",
+                        "The sound wave has half the frequency and the same wavelength."
+                      ],
+                      "points": 10.0,
+                      "question": "A vibrating tuning fork creates a wave on a taut wire, and the vibrating wire in turn produces a sound wave in the surrounding air. Suppose the wave speed on the wire is twice the speed of sound in air. How do the frequency and wavelength of the sound wave in air compare with those of the wave on the wire?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b2409af696c963e42217d4e",
+              "blocks": [
+                {
+                  "blockId": "6b2409af696c963e42217d4d",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "module_12_waves.pdf",
+                "hasText": true,
+                "id": "6b24096f696c963e42217d2d",
+                "sizeBytes": 5858506
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Mechanical Waves: Properties, Energy, and Superposition",
+          "updatedAt": "2026-12-17T16:11:27.115453Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.13474982800005364,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240972696c963e42217d34",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:11:27.115000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+        "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+        "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 48367,
+      "outputTokens": 15551
+    },
+    "sections": [
+      {
+        "_id": "6b2409af696c963e42217d4b",
+        "blocks": [
+          {
+            "blockId": "6b2409af696c963e42217d4a",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b2409af696c963e42217d4c",
+        "blocks": [
+          {
+            "blockId": "6b2409af696c963e42217d49",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "The wave moves in the negative $x$-direction, while the dot oscillates vertically."
+                ],
+                "correctFeedback": "A plus sign between the position and time terms indicates propagation in the negative direction, and in a transverse wave the medium oscillates perpendicular to the wave motion.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d3f",
+                "incorrectFeedback": "Check how $x$ must change as $t$ increases to keep the phase $(4.0x + 12t)$ constant, and remember whether mass moves along with a mechanical wave.",
+                "options": [
+                  "The wave travels in the positive $x$-direction, while the dot oscillates up and down.",
+                  "The wave moves in the negative $x$-direction, while the dot oscillates vertically.",
+                  "The wave travels in the negative $x$-direction, carrying the painted dot along with it.",
+                  "The wave travels in the positive $x$-direction, carrying the painted dot along with it."
+                ],
+                "points": 10.0,
+                "question": "A student records the vertical height of a long taut rope as a wave passes along it and models the motion with the equation $y(x, t) = 0.15\\sin(4.0x + 12t)$, where $x$ and $y$ are in meters and $t$ is in seconds. Which statement describes the motion of the wave and a small painted dot on the rope?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Its intensity drops to one-ninth, while the total power carried by the wave stays constant."
+                ],
+                "correctFeedback": "Because the surface area of a sphere grows with the square of the radius, tripling the distance reduces intensity by a factor of nine while total power remains conserved.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d40",
+                "incorrectFeedback": "Recall that intensity is power divided by the surface area of a sphere, $4\\pi r^2$, and no dissipative forces are acting on the wave.",
+                "options": [
+                  "Its intensity drops to one-ninth, while the total power carried by the wave stays constant.",
+                  "Its intensity drops to one-third, and the total power decreases with the distance.",
+                  "Its intensity drops to one-third, while the total power carried by the wave stays constant.",
+                  "Its intensity drops to one-ninth, while the total power carried by the wave drops to one-ninth."
+                ],
+                "points": 10.0,
+                "question": "A small speaker mounted on a tall pole in an open field emits sound waves equally in all directions as spherical waves, with no energy lost to the air. A listener walks from a spot 10 m away from the speaker to a spot 30 m away. How does the sound wave change at the farther location?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The reflected pulse returns upright, and the transmitted pulse continues upright."
+                ],
+                "correctFeedback": "When a wave travels from a higher-density medium to a lower-density medium, both the reflected and transmitted waves remain in phase with the incident wave.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d41",
+                "incorrectFeedback": "Consider whether a lighter string acts more like a free boundary or a fixed boundary when a pulse arrives from a heavier rope.",
+                "options": [
+                  "The reflected pulse returns upright, and the transmitted pulse continues upright.",
+                  "The reflected pulse returns inverted, and the transmitted pulse continues moving forward upright.",
+                  "The reflected pulse returns inverted, and the transmitted pulse also continues moving forward inverted.",
+                  "The reflected pulse returns upright, and the transmitted pulse continues moving forward inverted."
+                ],
+                "points": 10.0,
+                "question": "A heavy, thick rope is tied to a light, thin string, and both are pulled tight under the same tension. A student sends a single upward pulse along the heavy rope toward the knot connecting it to the light string. What happens to the pulse right after it reaches the knot?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "0.60 m/s"
+                ],
+                "correctFeedback": "The maximum transverse speed of a particle in the medium equals the amplitude multiplied by the angular frequency.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d42",
+                "incorrectFeedback": "Take the partial derivative of $y(x, t)$ with respect to time $t$ to find the transverse velocity, then identify its maximum value.",
+                "options": [
+                  "6.0 m/s",
+                  "0.10 m/s",
+                  "0.60 m/s",
+                  "9.0 m/s"
+                ],
+                "points": 10.0,
+                "question": "A transverse wave on a taut cable is described by $y(x, t) = 0.040\\sin(2.5x - 15t)$, where $x$ and $y$ are in meters and $t$ is in seconds. What is the maximum transverse speed of a point on the cable?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "100 m/s"
+                ],
+                "correctFeedback": "Dividing the mass by the length gives a linear mass density of 0.020 kg/m, and taking the square root of tension over linear density yields 100 m/s.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d43",
+                "incorrectFeedback": "First calculate the linear mass density (mass per unit length) of the wire, then use the relationship between wave speed, tension, and linear density.",
+                "options": [
+                  "100 m/s",
+                  "25 m/s",
+                  "50 m/s",
+                  "10,000 m/s"
+                ],
+                "points": 10.0,
+                "question": "A 4.0-m-long wire has a total mass of 0.080 kg and is stretched with a tension of 200 N. At what speed does a transverse pulse travel along this wire?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "420 m/s"
+                ],
+                "correctFeedback": "In the third harmonic on a string fixed at both ends, the wavelength is two-thirds of the string length (1.00 m), so multiplying by 420 Hz gives 420 m/s.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d44",
+                "incorrectFeedback": "Determine how many half-wavelengths fit into the 1.50-m string for the third harmonic, find that wavelength, and multiply by the frequency.",
+                "options": [
+                  "630 m/s",
+                  "420 m/s",
+                  "1260 m/s",
+                  "210 m/s"
+                ],
+                "points": 10.0,
+                "question": "A 1.50-m-long violin string fixed at both ends vibrates in its third harmonic at a frequency of 420 Hz. What is the speed of the waves traveling along this string?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Its wave speed is four times as great, and its maximum transverse speed is doubled."
+                ],
+                "correctFeedback": "Wave speed equals wavelength times frequency (2 times 2 equals 4), while maximum transverse speed equals amplitude times angular frequency, which only doubles.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d45",
+                "incorrectFeedback": "Write out the separate formulas for wave speed ($\\lambda f$) and maximum transverse speed ($A\\omega$) and see how doubling both $\\lambda$ and $f$ affects each.",
+                "options": [
+                  "Its wave speed is twice as great, and its maximum transverse speed doubles.",
+                  "Its wave speed is four times as great, and its maximum transverse speed stays equal.",
+                  "Its wave speed is four times as great, and its maximum transverse speed is doubled.",
+                  "Its wave speed is four times as great, and its maximum transverse speed is four times greater."
+                ],
+                "points": 10.0,
+                "question": "Two identical taut strings carry sinusoidal waves of the same amplitude. The wave on String P has twice the frequency and twice the wavelength of the wave on String Q. How do the wave speed and the maximum transverse speed of a point on String P compare with those on String Q?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The wave speed is cut in half, while the time-averaged power is doubled."
+                ],
+                "correctFeedback": "Quadrupling linear mass density at constant tension halves the wave speed, and since time-averaged power is proportional to the product of linear density and wave speed, power doubles.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d46",
+                "incorrectFeedback": "Check how linear mass density $\\mu$ enters both the wave speed equation and the time-averaged power equation $\\frac{1}{2}\\mu A^2\\omega^2 v$.",
+                "options": [
+                  "The wave speed is halved, and the time-averaged power is halved.",
+                  "The wave speed is halved, while the time-averaged power is quadrupled.",
+                  "The wave speed is quartered, while the time-averaged power stays unchanged.",
+                  "The wave speed is cut in half, while the time-averaged power is doubled."
+                ],
+                "points": 10.0,
+                "question": "A student attaches a string vibrator to String X and sends a sinusoidal wave down it. Then the student replaces String X with String Y, which has four times the linear mass density of String X, while keeping the tension, amplitude, and driving frequency the same. How do the wave speed and time-averaged power on String Y compare with those on String X?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The supports force nodes at the quarter-length points, where a $2L$ wave would be oscillating."
+                ],
+                "correctFeedback": "A standing wave of wavelength $2L$ with antinodes at both free ends has its only node at the center, whereas the supports require nodes at $L/4$ from each end.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d47",
+                "incorrectFeedback": "Sketch the $2L$ standing wave that has antinodes at both ends of the rod and check what the rod is doing at a distance $L/4$ from each end.",
+                "options": [
+                  "A rod with free ends can only vibrate in even harmonics, so odd harmonics cannot form.",
+                  "The supports force antinodes at the quarter-length points, which prevents a $2L$ standing wave.",
+                  "The supports force nodes at the quarter-length points, where a $2L$ wave would be oscillating.",
+                  "Free ends require nodes at the tips, which only fits a wavelength of $L$."
+                ],
+                "points": 10.0,
+                "question": "A metal rod of length $L$ is mounted on two supports placed a distance $L/4$ from each end, leaving both ends free to vibrate. When an oscillator drives the rod at various frequencies, why can the rod resonate with a standing wavelength equal to $L$, but **NOT** with a standing wavelength equal to $2L$?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The sound wave has the same frequency and half the wavelength in air."
+                ],
+                "correctFeedback": "The driving source fixes the frequency to be the same in both media, so halving the wave speed in air halves the wavelength.",
+                "explanation": null,
+                "id": "6b2409af696c963e42217d48",
+                "incorrectFeedback": "Remember that the frequency of a wave is determined by the oscillating source, while the wavelength adjusts according to $v = \\lambda f$.",
+                "options": [
+                  "The sound wave has the same frequency and half the wavelength in air.",
+                  "The sound wave has half the frequency and half of the wavelength.",
+                  "The sound wave has the exact same frequency and twice as long a wavelength in air.",
+                  "The sound wave has half the frequency and the same wavelength."
+                ],
+                "points": 10.0,
+                "question": "A vibrating tuning fork creates a wave on a taut wire, and the vibrating wire in turn produces a sound wave in the surrounding air. Suppose the wave speed on the wire is twice the speed of sound in air. How do the frequency and wavelength of the sound wave in air compare with those of the wave on the wire?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b2409af696c963e42217d4e",
+        "blocks": [
+          {
+            "blockId": "6b2409af696c963e42217d4d",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "module_12_waves.pdf",
+          "hasText": true,
+          "id": "6b24096f696c963e42217d2d",
+          "sizeBytes": 5858506
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Mechanical Waves: Properties, Energy, and Superposition",
+    "updatedAt": "2026-12-17T16:11:27.115000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}

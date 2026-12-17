@@ -1,0 +1,646 @@
+{
+  "case_id": "ap50a-m9-circular",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:06:27.859968+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240890696c963e42217cd6",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240890696c963e42217cd6/edit",
+  "objectives": [
+    "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+    "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+    "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+    "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 11.915036810999993,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "Chapter 11.pdf",
+              "sizeBytes": 2931229
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b24088f696c963e42217cd2",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 59.961731154999995,
+      "reply": {
+        "data": {
+          "_id": "6b240890696c963e42217cd6",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:07:39.197462Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+              "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+              "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+              "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 47115,
+            "outputTokens": 14758
+          },
+          "sections": [
+            {
+              "_id": "6b2408cb696c963e42217ce8",
+              "blocks": [
+                {
+                  "blockId": "6b2408cb696c963e42217ce7",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b2408cb696c963e42217ce9",
+              "blocks": [
+                {
+                  "blockId": "6b2408cb696c963e42217ce6",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "Maya moves faster, while both have equal rotational speed."
+                      ],
+                      "correctFeedback": "Every point on a spinning rigid object completes a revolution in the same time, so the rotational speed is identical everywhere while the linear speed increases with distance from the axis.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217cdc",
+                      "incorrectFeedback": "Think about how much angle each rider sweeps out in one second versus how far each rider travels along their circular path.",
+                      "options": [
+                        "Maya moves at a greater speed and a larger rotational speed.",
+                        "Both riders move at the same speed and the same rotational speed.",
+                        "Maya moves faster, while both have equal rotational speed.",
+                        "Maya moves at a greater speed yet a smaller rotational speed."
+                      ],
+                      "points": 10.0,
+                      "question": "Two children ride a carousel that spins at a steady rate. Maya sits near the outer edge, while Leo sits halfway toward the center. How does Maya's motion compare with Leo's?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The passenger's body goes straight as the door pushes inward."
+                      ],
+                      "correctFeedback": "By the law of inertia, the passenger tends to continue in a straight line while the turning car door exerts an inward force to make the passenger follow the curve.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217cdd",
+                      "incorrectFeedback": "Analyze the motion from the perspective of an observer standing on the ground rather than from inside the turning car.",
+                      "options": [
+                        "The passenger's body goes straight as the door pushes inward.",
+                        "Friction from the seat pushes the passenger outward toward the right door.",
+                        "An outward force pushes the passenger away from the center of the turn.",
+                        "The car pulls the passenger outward because its speed is increasing rapidly."
+                      ],
+                      "points": 10.0,
+                      "question": "A passenger sits in the back seat of a car that makes a sharp left turn at constant speed. The passenger slides across the seat until pressing against the right door. Which statement explains why the passenger presses against the door?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Whenever the chosen rotation axis lies on the puck's path."
+                      ],
+                      "correctFeedback": "The angular momentum of a particle moving in a straight line depends on the lever arm distance, which is zero when the line of motion passes through the rotation axis.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217cde",
+                      "incorrectFeedback": "Recall that angular momentum for straight-line motion equals the product of the particle's momentum and the perpendicular distance from the rotation axis to its line of motion.",
+                      "options": [
+                        "Whenever the chosen rotation axis lies on the puck's path.",
+                        "Whenever the puck moves at a constant speed without any acceleration.",
+                        "Whenever the rotation axis is perpendicular to the surface.",
+                        "Whenever the puck moves in a straight line rather than a circle."
+                      ],
+                      "points": 10.0,
+                      "question": "A hockey puck glides in a straight line at constant speed across frictionless ice. When can this puck have zero angular momentum?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "0.28 kg·m²"
+                      ],
+                      "correctFeedback": "Applying the parallel-axis theorem with a distance equal to the sphere's radius adds the product of the inertia and the squared radius to the center-of-mass rotational inertia.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217cdf",
+                      "incorrectFeedback": "Use the parallel-axis theorem and make sure to measure the distance from the center of mass to the tangent axis.",
+                      "options": [
+                        "0.080 kg·m²",
+                        "0.28 kg·m²",
+                        "0.88 kg·m²",
+                        "0.20 kg·m²"
+                      ],
+                      "points": 10.0,
+                      "question": "A uniform solid sphere has inertia 5.0 kg, radius 0.20 m, and rotational inertia $I_{\\text{cm}} = \\frac{2}{5}mR^2$ about an axis through its center. What is its rotational inertia about a parallel axis tangent to its surface?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "1.0 m/s²"
+                      ],
+                      "correctFeedback": "The radial and tangential acceleration components are perpendicular, so the total acceleration magnitude is found by taking the square root of the sum of their squares.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217ce0",
+                      "incorrectFeedback": "Calculate the inward radial acceleration from the speed and radius first, then combine it with the tangential acceleration as two perpendicular vector components.",
+                      "options": [
+                        "1.0 m/s²",
+                        "1.4 m/s²",
+                        "0.80 m/s²",
+                        "0.60 m/s²"
+                      ],
+                      "points": 10.0,
+                      "question": "A cyclist rides on a circular track of radius 20 m. At one instant, her speed is 4.0 m/s and she is speeding up at 0.60 m/s². What is the magnitude of her total acceleration at that instant?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "6.0 s⁻¹ and 36 J"
+                      ],
+                      "correctFeedback": "Because angular momentum is conserved, reducing the rotational inertia by a factor of three triples the rotational speed and triples the rotational kinetic energy.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217ce1",
+                      "incorrectFeedback": "Keep angular momentum constant to find the new rotational speed first, then compute the new rotational kinetic energy from the updated values.",
+                      "options": [
+                        "6.0 s⁻¹ and 36 J",
+                        "0.67 s⁻¹ and 0.44 J",
+                        "3.5 s⁻¹ and 12 J",
+                        "6.0 s⁻¹ and 12 J"
+                      ],
+                      "points": 10.0,
+                      "question": "A figure skater spins on frictionless ice at 2.0 s⁻¹ with her arms extended, giving her a rotational inertia of 6.0 kg·m². She pulls her arms close to her body, reducing her rotational inertia to 2.0 kg·m². What are her new rotational speed and rotational kinetic energy?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Block B slides first because larger radius requires greater acceleration."
+                      ],
+                      "correctFeedback": "Inertia cancels out when comparing the required centripetal force to the maximum static friction, so the block at the larger radius reaches the friction limit at a lower rotational speed.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217ce2",
+                      "incorrectFeedback": "Write the condition for static friction to provide the needed centripetal force for each block and notice what happens to the inertia in the equation.",
+                      "options": [
+                        "Block B slides first because larger radius requires greater acceleration.",
+                        "Both slide together because their mass-radius products are equal at every speed.",
+                        "Block B slides first because its smaller inertia gives less maximum static friction.",
+                        "Block A slides first because its larger inertia requires a greater inward force."
+                      ],
+                      "points": 10.0,
+                      "question": "Two blocks made of the same material sit on a rotating turntable. Block A has inertia $2m$ at radius $r$, and Block B has inertia $m$ at radius $2r$. As the turntable slowly speeds up from rest, which block slides off first, and why?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The claim is incorrect because drilling removes mass and reduces the total rotational inertia."
+                      ],
+                      "correctFeedback": "Drilling a hole removes material that previously contributed to the rotational inertia, so the total rotational inertia decreases even though the factor for a fixed mass looks larger.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217ce3",
+                      "incorrectFeedback": "Check whether the inertia in the two formulas stays the same when you physically drill material out of a solid cylinder.",
+                      "options": [
+                        "The claim is correct because the remaining material lies farther from the central rotation axis.",
+                        "The claim is incorrect because drilling removes mass and reduces the total rotational inertia.",
+                        "The claim is incorrect because rotational inertia depends only on the outer radius.",
+                        "The claim is incorrect because the inner radius term should be subtracted."
+                      ],
+                      "points": 10.0,
+                      "question": "A student compares the rotational inertia formula for a solid cylinder, $I = \\frac{1}{2}mR_{\\text{outer}}^2$, with that for a hollow-core cylinder, $I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$. The student claims that drilling a hole along the central axis of a solid cylinder will increase its rotational inertia because $R_{\\text{outer}}^2 + R_{\\text{inner}}^2 > R_{\\text{outer}}^2$. Which evaluation of this claim is correct?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Between north and east, pointing both inward and forward."
+                      ],
+                      "correctFeedback": "Because the car is both turning toward the center to the north and speeding up toward the east, its acceleration has both inward radial and forward tangential components.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217ce4",
+                      "incorrectFeedback": "Combine the inward radial acceleration needed to curve the path with the tangential acceleration caused by the increasing speed.",
+                      "options": [
+                        "Directly north, pointing straight toward the center of the track.",
+                        "Between north and east, pointing both inward and forward.",
+                        "Between north and west, pointing inward and opposite the car's motion.",
+                        "Directly east, along the car's instantaneous velocity."
+                      ],
+                      "points": 10.0,
+                      "question": "A race car travels counterclockwise around a circular track. As it passes the southernmost point of the track heading east, the driver presses the gas pedal so the car's speed increases. Which statement describes the direction of the car's instantaneous acceleration at that instant?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "No, because the rope must have an upward vertical component to balance downward gravitational force."
+                      ],
+                      "correctFeedback": "Since the bucket moves in a horizontal circle with zero vertical acceleration, the rope must angle upward slightly so its vertical force component cancels gravity.",
+                      "explanation": null,
+                      "id": "6b2408cb696c963e42217ce5",
+                      "incorrectFeedback": "Draw a free-body diagram for the bucket and check which force balances the downward gravitational force.",
+                      "options": [
+                        "Yes, because a larger outward force balances gravity when the speed increases.",
+                        "No, because air resistance prevents the bucket from reaching a high enough speed.",
+                        "No, because the rope must have an upward vertical component to balance downward gravitational force.",
+                        "Yes, because at high speed the horizontal tension becomes much larger than gravity."
+                      ],
+                      "points": 10.0,
+                      "question": "A student swings a water-filled bucket in a horizontal circle at the end of a rope. As the student swings the bucket faster, the rope rises closer to horizontal. Can the student swing the bucket fast enough for the rope to become completely horizontal?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b2408cb696c963e42217ceb",
+              "blocks": [
+                {
+                  "blockId": "6b2408cb696c963e42217cea",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "Chapter 11.pdf",
+                "hasText": true,
+                "id": "6b24088d696c963e42217ccd",
+                "sizeBytes": 2931229
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Rotational Motion and Circular Dynamics Assessment",
+          "updatedAt": "2026-12-17T16:07:39.197461Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.25221753899995747,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240890696c963e42217cd6",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:07:39.197000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+        "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+        "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+        "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 47115,
+      "outputTokens": 14758
+    },
+    "sections": [
+      {
+        "_id": "6b2408cb696c963e42217ce8",
+        "blocks": [
+          {
+            "blockId": "6b2408cb696c963e42217ce7",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b2408cb696c963e42217ce9",
+        "blocks": [
+          {
+            "blockId": "6b2408cb696c963e42217ce6",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "Maya moves faster, while both have equal rotational speed."
+                ],
+                "correctFeedback": "Every point on a spinning rigid object completes a revolution in the same time, so the rotational speed is identical everywhere while the linear speed increases with distance from the axis.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217cdc",
+                "incorrectFeedback": "Think about how much angle each rider sweeps out in one second versus how far each rider travels along their circular path.",
+                "options": [
+                  "Maya moves at a greater speed and a larger rotational speed.",
+                  "Both riders move at the same speed and the same rotational speed.",
+                  "Maya moves faster, while both have equal rotational speed.",
+                  "Maya moves at a greater speed yet a smaller rotational speed."
+                ],
+                "points": 10.0,
+                "question": "Two children ride a carousel that spins at a steady rate. Maya sits near the outer edge, while Leo sits halfway toward the center. How does Maya's motion compare with Leo's?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The passenger's body goes straight as the door pushes inward."
+                ],
+                "correctFeedback": "By the law of inertia, the passenger tends to continue in a straight line while the turning car door exerts an inward force to make the passenger follow the curve.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217cdd",
+                "incorrectFeedback": "Analyze the motion from the perspective of an observer standing on the ground rather than from inside the turning car.",
+                "options": [
+                  "The passenger's body goes straight as the door pushes inward.",
+                  "Friction from the seat pushes the passenger outward toward the right door.",
+                  "An outward force pushes the passenger away from the center of the turn.",
+                  "The car pulls the passenger outward because its speed is increasing rapidly."
+                ],
+                "points": 10.0,
+                "question": "A passenger sits in the back seat of a car that makes a sharp left turn at constant speed. The passenger slides across the seat until pressing against the right door. Which statement explains why the passenger presses against the door?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Whenever the chosen rotation axis lies on the puck's path."
+                ],
+                "correctFeedback": "The angular momentum of a particle moving in a straight line depends on the lever arm distance, which is zero when the line of motion passes through the rotation axis.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217cde",
+                "incorrectFeedback": "Recall that angular momentum for straight-line motion equals the product of the particle's momentum and the perpendicular distance from the rotation axis to its line of motion.",
+                "options": [
+                  "Whenever the chosen rotation axis lies on the puck's path.",
+                  "Whenever the puck moves at a constant speed without any acceleration.",
+                  "Whenever the rotation axis is perpendicular to the surface.",
+                  "Whenever the puck moves in a straight line rather than a circle."
+                ],
+                "points": 10.0,
+                "question": "A hockey puck glides in a straight line at constant speed across frictionless ice. When can this puck have zero angular momentum?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "0.28 kg·m²"
+                ],
+                "correctFeedback": "Applying the parallel-axis theorem with a distance equal to the sphere's radius adds the product of the inertia and the squared radius to the center-of-mass rotational inertia.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217cdf",
+                "incorrectFeedback": "Use the parallel-axis theorem and make sure to measure the distance from the center of mass to the tangent axis.",
+                "options": [
+                  "0.080 kg·m²",
+                  "0.28 kg·m²",
+                  "0.88 kg·m²",
+                  "0.20 kg·m²"
+                ],
+                "points": 10.0,
+                "question": "A uniform solid sphere has inertia 5.0 kg, radius 0.20 m, and rotational inertia $I_{\\text{cm}} = \\frac{2}{5}mR^2$ about an axis through its center. What is its rotational inertia about a parallel axis tangent to its surface?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "1.0 m/s²"
+                ],
+                "correctFeedback": "The radial and tangential acceleration components are perpendicular, so the total acceleration magnitude is found by taking the square root of the sum of their squares.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217ce0",
+                "incorrectFeedback": "Calculate the inward radial acceleration from the speed and radius first, then combine it with the tangential acceleration as two perpendicular vector components.",
+                "options": [
+                  "1.0 m/s²",
+                  "1.4 m/s²",
+                  "0.80 m/s²",
+                  "0.60 m/s²"
+                ],
+                "points": 10.0,
+                "question": "A cyclist rides on a circular track of radius 20 m. At one instant, her speed is 4.0 m/s and she is speeding up at 0.60 m/s². What is the magnitude of her total acceleration at that instant?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "6.0 s⁻¹ and 36 J"
+                ],
+                "correctFeedback": "Because angular momentum is conserved, reducing the rotational inertia by a factor of three triples the rotational speed and triples the rotational kinetic energy.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217ce1",
+                "incorrectFeedback": "Keep angular momentum constant to find the new rotational speed first, then compute the new rotational kinetic energy from the updated values.",
+                "options": [
+                  "6.0 s⁻¹ and 36 J",
+                  "0.67 s⁻¹ and 0.44 J",
+                  "3.5 s⁻¹ and 12 J",
+                  "6.0 s⁻¹ and 12 J"
+                ],
+                "points": 10.0,
+                "question": "A figure skater spins on frictionless ice at 2.0 s⁻¹ with her arms extended, giving her a rotational inertia of 6.0 kg·m². She pulls her arms close to her body, reducing her rotational inertia to 2.0 kg·m². What are her new rotational speed and rotational kinetic energy?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Block B slides first because larger radius requires greater acceleration."
+                ],
+                "correctFeedback": "Inertia cancels out when comparing the required centripetal force to the maximum static friction, so the block at the larger radius reaches the friction limit at a lower rotational speed.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217ce2",
+                "incorrectFeedback": "Write the condition for static friction to provide the needed centripetal force for each block and notice what happens to the inertia in the equation.",
+                "options": [
+                  "Block B slides first because larger radius requires greater acceleration.",
+                  "Both slide together because their mass-radius products are equal at every speed.",
+                  "Block B slides first because its smaller inertia gives less maximum static friction.",
+                  "Block A slides first because its larger inertia requires a greater inward force."
+                ],
+                "points": 10.0,
+                "question": "Two blocks made of the same material sit on a rotating turntable. Block A has inertia $2m$ at radius $r$, and Block B has inertia $m$ at radius $2r$. As the turntable slowly speeds up from rest, which block slides off first, and why?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The claim is incorrect because drilling removes mass and reduces the total rotational inertia."
+                ],
+                "correctFeedback": "Drilling a hole removes material that previously contributed to the rotational inertia, so the total rotational inertia decreases even though the factor for a fixed mass looks larger.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217ce3",
+                "incorrectFeedback": "Check whether the inertia in the two formulas stays the same when you physically drill material out of a solid cylinder.",
+                "options": [
+                  "The claim is correct because the remaining material lies farther from the central rotation axis.",
+                  "The claim is incorrect because drilling removes mass and reduces the total rotational inertia.",
+                  "The claim is incorrect because rotational inertia depends only on the outer radius.",
+                  "The claim is incorrect because the inner radius term should be subtracted."
+                ],
+                "points": 10.0,
+                "question": "A student compares the rotational inertia formula for a solid cylinder, $I = \\frac{1}{2}mR_{\\text{outer}}^2$, with that for a hollow-core cylinder, $I = \\frac{1}{2}m(R_{\\text{outer}}^2 + R_{\\text{inner}}^2)$. The student claims that drilling a hole along the central axis of a solid cylinder will increase its rotational inertia because $R_{\\text{outer}}^2 + R_{\\text{inner}}^2 > R_{\\text{outer}}^2$. Which evaluation of this claim is correct?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Between north and east, pointing both inward and forward."
+                ],
+                "correctFeedback": "Because the car is both turning toward the center to the north and speeding up toward the east, its acceleration has both inward radial and forward tangential components.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217ce4",
+                "incorrectFeedback": "Combine the inward radial acceleration needed to curve the path with the tangential acceleration caused by the increasing speed.",
+                "options": [
+                  "Directly north, pointing straight toward the center of the track.",
+                  "Between north and east, pointing both inward and forward.",
+                  "Between north and west, pointing inward and opposite the car's motion.",
+                  "Directly east, along the car's instantaneous velocity."
+                ],
+                "points": 10.0,
+                "question": "A race car travels counterclockwise around a circular track. As it passes the southernmost point of the track heading east, the driver presses the gas pedal so the car's speed increases. Which statement describes the direction of the car's instantaneous acceleration at that instant?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "No, because the rope must have an upward vertical component to balance downward gravitational force."
+                ],
+                "correctFeedback": "Since the bucket moves in a horizontal circle with zero vertical acceleration, the rope must angle upward slightly so its vertical force component cancels gravity.",
+                "explanation": null,
+                "id": "6b2408cb696c963e42217ce5",
+                "incorrectFeedback": "Draw a free-body diagram for the bucket and check which force balances the downward gravitational force.",
+                "options": [
+                  "Yes, because a larger outward force balances gravity when the speed increases.",
+                  "No, because air resistance prevents the bucket from reaching a high enough speed.",
+                  "No, because the rope must have an upward vertical component to balance downward gravitational force.",
+                  "Yes, because at high speed the horizontal tension becomes much larger than gravity."
+                ],
+                "points": 10.0,
+                "question": "A student swings a water-filled bucket in a horizontal circle at the end of a rope. As the student swings the bucket faster, the rope rises closer to horizontal. Can the student swing the bucket fast enough for the rope to become completely horizontal?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b2408cb696c963e42217ceb",
+        "blocks": [
+          {
+            "blockId": "6b2408cb696c963e42217cea",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "Chapter 11.pdf",
+          "hasText": true,
+          "id": "6b24088d696c963e42217ccd",
+          "sizeBytes": 2931229
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Rotational Motion and Circular Dynamics Assessment",
+    "updatedAt": "2026-12-17T16:07:39.197000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "case_id": "ap50a-m9-circular",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:08:54.061463+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b240920696c963e42217d15",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b240920696c963e42217d15/edit",
+  "objectives": [
+    "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+    "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+    "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+    "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 9.822731038000029,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "Chapter 11.pdf",
+              "sizeBytes": 2931229
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b24091f696c963e42217d11",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 70.33697609399997,
+      "reply": {
+        "data": {
+          "_id": "6b240920696c963e42217d15",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:10:13.676601Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+              "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+              "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+              "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 47115,
+            "outputTokens": 17014
+          },
+          "sections": [
+            {
+              "_id": "6b240965696c963e42217d27",
+              "blocks": [
+                {
+                  "blockId": "6b240965696c963e42217d26",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b240965696c963e42217d28",
+              "blocks": [
+                {
+                  "blockId": "6b240965696c963e42217d25",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "Southeast, because inward and forward accelerations combine"
+                      ],
+                      "correctFeedback": "An object speeding up on a circular path has both a radially inward (southward) centripetal component and a forward (eastward) tangential component, so their vector sum points southeast.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d1b",
+                      "incorrectFeedback": "Consider both the acceleration needed to bend the train's path toward the center of the circle and the acceleration needed to increase its speed along the track.",
+                      "options": [
+                        "Due east, because speeding up causes forward acceleration",
+                        "Southeast, because inward and forward accelerations combine",
+                        "Due south, because circular motion causes inward acceleration",
+                        "Northeast, because outward and forward accelerations both act"
+                      ],
+                      "points": 10.0,
+                      "question": "A toy train travels along a circular track while its speed steadily increases. At the instant it passes the northernmost point of the track moving east, in which direction does its total acceleration vector point?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Maximum static friction cannot supply enough inward force"
+                      ],
+                      "correctFeedback": "Static friction provides the inward force that keeps the washer moving in a circle, and once the required inward force exceeds the maximum static friction, the washer slides off.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d1c",
+                      "incorrectFeedback": "Analyze the forces on the washer from an inertial reference frame and ask which force keeps it turning in a circle.",
+                      "options": [
+                        "An outward force pushes the washer past static friction",
+                        "Maximum static friction cannot supply enough inward force",
+                        "The upward normal force shrinks as rotational speed increases",
+                        "Static friction reverses direction and pushes the washer outward"
+                      ],
+                      "points": 10.0,
+                      "question": "A small metal washer sits near the rim of a potter's wheel that is slowly speeding up. At a certain rotational speed, the washer flies off the wheel. Why does the washer leave its circular path?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Wheel Y has greater rotational inertia, because its mass sits farther out"
+                      ],
+                      "correctFeedback": "Rotational inertia increases with the distance of an object's mass from the rotation axis, so placing the mass at the outer rim gives Wheel Y a larger rotational inertia.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d1d",
+                      "incorrectFeedback": "Think about how the distance of each bit of mass from the central axle affects its contribution to rotational inertia.",
+                      "options": [
+                        "They are equal, because both wheels have identical mass and radius",
+                        "Wheel Y has smaller rotational inertia, because its center is mostly empty",
+                        "Wheel X has greater rotational inertia, because its solid interior resists spinning more",
+                        "Wheel Y has greater rotational inertia, because its mass sits farther out"
+                      ],
+                      "points": 10.0,
+                      "question": "Two wheels have the same total mass and outer radius. Wheel X is a solid uniform disk, while Wheel Y has almost all its mass concentrated in a thin outer rim connected by light spokes. Both spin about their central axles. How do their rotational inertias compare?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "1.2 s⁻¹"
+                      ],
+                      "correctFeedback": "Angular momentum is conserved because no external tangential forces act, and adding the clay's rotational inertia mr² = 2.0 kg·m² increases the total rotational inertia to 5.0 kg·m², reducing the rotational speed to 1.2 s⁻¹.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d1e",
+                      "incorrectFeedback": "Find the rotational inertia of the clay using I = mr², add it to the turntable's rotational inertia, and apply conservation of angular momentum.",
+                      "options": [
+                        "1.5 s⁻¹",
+                        "1.7 s⁻¹",
+                        "3.0 s⁻¹",
+                        "1.2 s⁻¹"
+                      ],
+                      "points": 10.0,
+                      "question": "A turntable with a rotational inertia of 3.0 kg·m² spins freely at 2.0 s⁻¹. A 0.50 kg lump of clay is dropped vertically onto the turntable at a distance of 2.0 m from the rotation axis and sticks to it. What is the final rotational speed of the turntable-clay system?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "18 m/s²"
+                      ],
+                      "correctFeedback": "After 3.0 s the rotational speed is 6.0 s⁻¹, giving a linear speed of 3.0 m/s and a centripetal acceleration of v²/r = 18 m/s².",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d1f",
+                      "incorrectFeedback": "First determine the fan's rotational speed after 3.0 s, then relate it to the speck's linear speed and centripetal acceleration.",
+                      "options": [
+                        "3.0 m/s²",
+                        "18 m/s²",
+                        "1.0 m/s²",
+                        "72 m/s²"
+                      ],
+                      "points": 10.0,
+                      "question": "A ceiling fan blade starts from rest and speeds up with a constant rotational acceleration of 2.0 s⁻² for 3.0 s. What is the magnitude of the centripetal acceleration of a speck of dust located 0.50 m from the center of the fan at t = 3.0 s?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Static friction force, 120 N"
+                      ],
+                      "correctFeedback": "On a flat road, the horizontal static friction force between the tires and the road supplies the centripetal force of magnitude mv²/r = 120 N.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d20",
+                      "incorrectFeedback": "Identify which horizontal force acts between the tires and a flat road when there is no slipping, and use the centripetal acceleration formula.",
+                      "options": [
+                        "Kinetic friction, 120 N",
+                        "Normal force, 120 N",
+                        "Static friction, 20 N",
+                        "Static friction force, 120 N"
+                      ],
+                      "points": 10.0,
+                      "question": "A 50 kg cyclist rides around a flat circular track of radius 15 m at a constant speed of 6.0 m/s without slipping. Which force provides the inward acceleration, and what is its magnitude?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "The system's angular momentum remains the same, while rotational kinetic energy increases"
+                      ],
+                      "correctFeedback": "With no external tangential forces, angular momentum L = Iω stays constant as I decreases, so ω increases and rotational kinetic energy ½Iω² = L²/(2I) increases.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d21",
+                      "incorrectFeedback": "Write rotational kinetic energy in terms of angular momentum and rotational inertia to see how it changes when rotational inertia decreases at constant angular momentum.",
+                      "options": [
+                        "Angular momentum stays constant, and rotational kinetic energy stays constant",
+                        "Angular momentum increases, and rotational kinetic energy stays the same",
+                        "Angular momentum stays constant, and rotational kinetic energy decreases",
+                        "The system's angular momentum remains the same, while rotational kinetic energy increases"
+                      ],
+                      "points": 10.0,
+                      "question": "A student sits on a frictionless rotating stool holding a heavy dumbbell in each outstretched hand while spinning at a constant rate. She then pulls both dumbbells inward toward her chest. Assuming no external tangential forces act on the student-stool-dumbbell system, how do the system's angular momentum and rotational kinetic energy change?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "16 to 7"
+                      ],
+                      "correctFeedback": "Using the parallel-axis theorem I = I_cm + Md², the end axis (d = ℓ/2) gives (1/3)Mℓ² and the quarter-point axis (d = ℓ/4) gives (7/48)Mℓ², whose ratio is 16 to 7.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d22",
+                      "incorrectFeedback": "Apply I = I_cm + Md² separately for d = ℓ/2 and d = ℓ/4 before taking the ratio.",
+                      "options": [
+                        "2 to 1",
+                        "4 to 1",
+                        "16 to 7",
+                        "7 to 4"
+                      ],
+                      "points": 10.0,
+                      "question": "A uniform solid rod of mass $M$ and length $\\ell$ has rotational inertia $I_{\\text{cm}} = \\frac{1}{12}M\\ell^2$ about an axis perpendicular to the rod through its center. What is the ratio of the rod's rotational inertia about a parallel axis through one end to its rotational inertia about a parallel axis through a point halfway between the center and one end?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Same rotational speed, double linear speed, and double the centripetal acceleration"
+                      ],
+                      "correctFeedback": "All points on a rigid rotating platform share the same rotational speed ω, while both linear speed v = rω and centripetal acceleration a_c = rω² are directly proportional to the radius r.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d23",
+                      "incorrectFeedback": "Express both linear speed and centripetal acceleration in terms of radius and rotational speed, remembering that all points on the merry-go-round complete a revolution in the same time.",
+                      "options": [
+                        "Same rotational speed, double linear speed, and four times the centripetal acceleration",
+                        "Double rotational speed, double linear speed, and equal centripetal acceleration",
+                        "Same rotational speed, equal linear speed, and half the centripetal acceleration",
+                        "Same rotational speed, double linear speed, and double the centripetal acceleration"
+                      ],
+                      "points": 10.0,
+                      "question": "Two children, Maya and Leo, ride on a merry-go-round turning at a constant rotational speed. Maya sits twice as far from the center axis as Leo. How do Maya's rotational speed, linear speed, and centripetal acceleration compare with Leo's?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "No, because a horizontal rope cannot provide an upward force against gravity"
+                      ],
+                      "correctFeedback": "The bucket has no vertical acceleration, so an upward vertical component of rope tension is required to balance the downward gravitational force, which is impossible if the rope is purely horizontal.",
+                      "explanation": null,
+                      "id": "6b240965696c963e42217d24",
+                      "incorrectFeedback": "Draw a free-body diagram for the bucket and check which force balances the downward gravitational force.",
+                      "options": [
+                        "No, because air drag steadily pulls the bucket below horizontal",
+                        "No, because a horizontal rope cannot provide an upward force against gravity",
+                        "Yes, because a large enough centripetal force eventually cancels the downward gravitational force",
+                        "Yes, because a high speed makes inward tension balance gravity"
+                      ],
+                      "points": 10.0,
+                      "question": "A student swings a bucket of water in a horizontal circle at the end of a rope. As the student swings the bucket faster and faster, the rope rises closer to horizontal. Can the student ever swing the bucket fast enough for the rope to be **EXACTLY** horizontal?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b240965696c963e42217d2a",
+              "blocks": [
+                {
+                  "blockId": "6b240965696c963e42217d29",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "Chapter 11.pdf",
+                "hasText": true,
+                "id": "6b24091e696c963e42217d0e",
+                "sizeBytes": 2931229
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Rotational Motion and Circular Dynamics Assessment",
+          "updatedAt": "2026-12-17T16:10:13.676599Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.2803502799999933,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b240920696c963e42217d15",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:10:13.676000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+        "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+        "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+        "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 47115,
+      "outputTokens": 17014
+    },
+    "sections": [
+      {
+        "_id": "6b240965696c963e42217d27",
+        "blocks": [
+          {
+            "blockId": "6b240965696c963e42217d26",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b240965696c963e42217d28",
+        "blocks": [
+          {
+            "blockId": "6b240965696c963e42217d25",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "Southeast, because inward and forward accelerations combine"
+                ],
+                "correctFeedback": "An object speeding up on a circular path has both a radially inward (southward) centripetal component and a forward (eastward) tangential component, so their vector sum points southeast.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d1b",
+                "incorrectFeedback": "Consider both the acceleration needed to bend the train's path toward the center of the circle and the acceleration needed to increase its speed along the track.",
+                "options": [
+                  "Due east, because speeding up causes forward acceleration",
+                  "Southeast, because inward and forward accelerations combine",
+                  "Due south, because circular motion causes inward acceleration",
+                  "Northeast, because outward and forward accelerations both act"
+                ],
+                "points": 10.0,
+                "question": "A toy train travels along a circular track while its speed steadily increases. At the instant it passes the northernmost point of the track moving east, in which direction does its total acceleration vector point?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Maximum static friction cannot supply enough inward force"
+                ],
+                "correctFeedback": "Static friction provides the inward force that keeps the washer moving in a circle, and once the required inward force exceeds the maximum static friction, the washer slides off.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d1c",
+                "incorrectFeedback": "Analyze the forces on the washer from an inertial reference frame and ask which force keeps it turning in a circle.",
+                "options": [
+                  "An outward force pushes the washer past static friction",
+                  "Maximum static friction cannot supply enough inward force",
+                  "The upward normal force shrinks as rotational speed increases",
+                  "Static friction reverses direction and pushes the washer outward"
+                ],
+                "points": 10.0,
+                "question": "A small metal washer sits near the rim of a potter's wheel that is slowly speeding up. At a certain rotational speed, the washer flies off the wheel. Why does the washer leave its circular path?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Wheel Y has greater rotational inertia, because its mass sits farther out"
+                ],
+                "correctFeedback": "Rotational inertia increases with the distance of an object's mass from the rotation axis, so placing the mass at the outer rim gives Wheel Y a larger rotational inertia.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d1d",
+                "incorrectFeedback": "Think about how the distance of each bit of mass from the central axle affects its contribution to rotational inertia.",
+                "options": [
+                  "They are equal, because both wheels have identical mass and radius",
+                  "Wheel Y has smaller rotational inertia, because its center is mostly empty",
+                  "Wheel X has greater rotational inertia, because its solid interior resists spinning more",
+                  "Wheel Y has greater rotational inertia, because its mass sits farther out"
+                ],
+                "points": 10.0,
+                "question": "Two wheels have the same total mass and outer radius. Wheel X is a solid uniform disk, while Wheel Y has almost all its mass concentrated in a thin outer rim connected by light spokes. Both spin about their central axles. How do their rotational inertias compare?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "1.2 s⁻¹"
+                ],
+                "correctFeedback": "Angular momentum is conserved because no external tangential forces act, and adding the clay's rotational inertia mr² = 2.0 kg·m² increases the total rotational inertia to 5.0 kg·m², reducing the rotational speed to 1.2 s⁻¹.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d1e",
+                "incorrectFeedback": "Find the rotational inertia of the clay using I = mr², add it to the turntable's rotational inertia, and apply conservation of angular momentum.",
+                "options": [
+                  "1.5 s⁻¹",
+                  "1.7 s⁻¹",
+                  "3.0 s⁻¹",
+                  "1.2 s⁻¹"
+                ],
+                "points": 10.0,
+                "question": "A turntable with a rotational inertia of 3.0 kg·m² spins freely at 2.0 s⁻¹. A 0.50 kg lump of clay is dropped vertically onto the turntable at a distance of 2.0 m from the rotation axis and sticks to it. What is the final rotational speed of the turntable-clay system?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "18 m/s²"
+                ],
+                "correctFeedback": "After 3.0 s the rotational speed is 6.0 s⁻¹, giving a linear speed of 3.0 m/s and a centripetal acceleration of v²/r = 18 m/s².",
+                "explanation": null,
+                "id": "6b240965696c963e42217d1f",
+                "incorrectFeedback": "First determine the fan's rotational speed after 3.0 s, then relate it to the speck's linear speed and centripetal acceleration.",
+                "options": [
+                  "3.0 m/s²",
+                  "18 m/s²",
+                  "1.0 m/s²",
+                  "72 m/s²"
+                ],
+                "points": 10.0,
+                "question": "A ceiling fan blade starts from rest and speeds up with a constant rotational acceleration of 2.0 s⁻² for 3.0 s. What is the magnitude of the centripetal acceleration of a speck of dust located 0.50 m from the center of the fan at t = 3.0 s?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Static friction force, 120 N"
+                ],
+                "correctFeedback": "On a flat road, the horizontal static friction force between the tires and the road supplies the centripetal force of magnitude mv²/r = 120 N.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d20",
+                "incorrectFeedback": "Identify which horizontal force acts between the tires and a flat road when there is no slipping, and use the centripetal acceleration formula.",
+                "options": [
+                  "Kinetic friction, 120 N",
+                  "Normal force, 120 N",
+                  "Static friction, 20 N",
+                  "Static friction force, 120 N"
+                ],
+                "points": 10.0,
+                "question": "A 50 kg cyclist rides around a flat circular track of radius 15 m at a constant speed of 6.0 m/s without slipping. Which force provides the inward acceleration, and what is its magnitude?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "The system's angular momentum remains the same, while rotational kinetic energy increases"
+                ],
+                "correctFeedback": "With no external tangential forces, angular momentum L = Iω stays constant as I decreases, so ω increases and rotational kinetic energy ½Iω² = L²/(2I) increases.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d21",
+                "incorrectFeedback": "Write rotational kinetic energy in terms of angular momentum and rotational inertia to see how it changes when rotational inertia decreases at constant angular momentum.",
+                "options": [
+                  "Angular momentum stays constant, and rotational kinetic energy stays constant",
+                  "Angular momentum increases, and rotational kinetic energy stays the same",
+                  "Angular momentum stays constant, and rotational kinetic energy decreases",
+                  "The system's angular momentum remains the same, while rotational kinetic energy increases"
+                ],
+                "points": 10.0,
+                "question": "A student sits on a frictionless rotating stool holding a heavy dumbbell in each outstretched hand while spinning at a constant rate. She then pulls both dumbbells inward toward her chest. Assuming no external tangential forces act on the student-stool-dumbbell system, how do the system's angular momentum and rotational kinetic energy change?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "16 to 7"
+                ],
+                "correctFeedback": "Using the parallel-axis theorem I = I_cm + Md², the end axis (d = ℓ/2) gives (1/3)Mℓ² and the quarter-point axis (d = ℓ/4) gives (7/48)Mℓ², whose ratio is 16 to 7.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d22",
+                "incorrectFeedback": "Apply I = I_cm + Md² separately for d = ℓ/2 and d = ℓ/4 before taking the ratio.",
+                "options": [
+                  "2 to 1",
+                  "4 to 1",
+                  "16 to 7",
+                  "7 to 4"
+                ],
+                "points": 10.0,
+                "question": "A uniform solid rod of mass $M$ and length $\\ell$ has rotational inertia $I_{\\text{cm}} = \\frac{1}{12}M\\ell^2$ about an axis perpendicular to the rod through its center. What is the ratio of the rod's rotational inertia about a parallel axis through one end to its rotational inertia about a parallel axis through a point halfway between the center and one end?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Same rotational speed, double linear speed, and double the centripetal acceleration"
+                ],
+                "correctFeedback": "All points on a rigid rotating platform share the same rotational speed ω, while both linear speed v = rω and centripetal acceleration a_c = rω² are directly proportional to the radius r.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d23",
+                "incorrectFeedback": "Express both linear speed and centripetal acceleration in terms of radius and rotational speed, remembering that all points on the merry-go-round complete a revolution in the same time.",
+                "options": [
+                  "Same rotational speed, double linear speed, and four times the centripetal acceleration",
+                  "Double rotational speed, double linear speed, and equal centripetal acceleration",
+                  "Same rotational speed, equal linear speed, and half the centripetal acceleration",
+                  "Same rotational speed, double linear speed, and double the centripetal acceleration"
+                ],
+                "points": 10.0,
+                "question": "Two children, Maya and Leo, ride on a merry-go-round turning at a constant rotational speed. Maya sits twice as far from the center axis as Leo. How do Maya's rotational speed, linear speed, and centripetal acceleration compare with Leo's?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "No, because a horizontal rope cannot provide an upward force against gravity"
+                ],
+                "correctFeedback": "The bucket has no vertical acceleration, so an upward vertical component of rope tension is required to balance the downward gravitational force, which is impossible if the rope is purely horizontal.",
+                "explanation": null,
+                "id": "6b240965696c963e42217d24",
+                "incorrectFeedback": "Draw a free-body diagram for the bucket and check which force balances the downward gravitational force.",
+                "options": [
+                  "No, because air drag steadily pulls the bucket below horizontal",
+                  "No, because a horizontal rope cannot provide an upward force against gravity",
+                  "Yes, because a large enough centripetal force eventually cancels the downward gravitational force",
+                  "Yes, because a high speed makes inward tension balance gravity"
+                ],
+                "points": 10.0,
+                "question": "A student swings a bucket of water in a horizontal circle at the end of a rope. As the student swings the bucket faster and faster, the rope rises closer to horizontal. Can the student ever swing the bucket fast enough for the rope to be **EXACTLY** horizontal?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b240965696c963e42217d2a",
+        "blocks": [
+          {
+            "blockId": "6b240965696c963e42217d29",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "Chapter 11.pdf",
+          "hasText": true,
+          "id": "6b24091e696c963e42217d0e",
+          "sizeBytes": 2931229
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Rotational Motion and Circular Dynamics Assessment",
+    "updatedAt": "2026-12-17T16:10:13.676000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}

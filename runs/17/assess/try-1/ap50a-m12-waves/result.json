@@ -1,0 +1,643 @@
+{
+  "case_id": "ap50a-m12-waves",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:07:40.119254+00:00",
+  "finished": true,
+  "failed_step": null,
+  "error": null,
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": "6b2408d7696c963e42217cf5",
+  "summative_url": "https://collageai-dev-pr-2368.onrender.com/courses/6b0f0f49e1746ed477ada5fb/summatives/6b2408d7696c963e42217cf5/edit",
+  "objectives": [
+    "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+    "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+    "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 10.882237861000021,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "module_12_waves.pdf",
+              "sizeBytes": 5858506
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b2408d7696c963e42217cf1",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 201,
+      "seconds": 61.83728216100002,
+      "reply": {
+        "data": {
+          "_id": "6b2408d7696c963e42217cf5",
+          "courseId": "6b0f0f49e1746ed477ada5fb",
+          "createdAt": "2026-12-17T16:08:52.325674Z",
+          "createdBy": "6a1d97043f8542f378dc1aef",
+          "orgId": "691098d38e566e49e3938bd6",
+          "params": {
+            "difficulty": "introductory",
+            "language": "en",
+            "learningObjectives": [
+              "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+              "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+              "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+            ],
+            "lessonIds": null,
+            "questionTypes": [
+              {
+                "bloomType": "comprehension",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "application",
+                "quantity": 3,
+                "type": "multiple_choice"
+              },
+              {
+                "bloomType": "analysis",
+                "quantity": 4,
+                "type": "multiple_choice"
+              }
+            ]
+          },
+          "properties": {
+            "aiModel": "gemini-4-hydrogen",
+            "inputTokens": 48367,
+            "outputTokens": 14205
+          },
+          "sections": [
+            {
+              "_id": "6b240914696c963e42217d07",
+              "blocks": [
+                {
+                  "blockId": "6b240914696c963e42217d06",
+                  "isAiGenerated": false,
+                  "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+                  "type": "text"
+                }
+              ],
+              "order": 0,
+              "title": "Instructions",
+              "type": "instructions"
+            },
+            {
+              "_id": "6b240914696c963e42217d08",
+              "blocks": [
+                {
+                  "blockId": "6b240914696c963e42217d05",
+                  "isAiGenerated": true,
+                  "questions": [
+                    {
+                      "correctAnswers": [
+                        "oscillates vertically up and down, while the wave travels to the left"
+                      ],
+                      "correctFeedback": "Because $y$ is vertical displacement, the dot oscillates up and down, and the plus sign in $kx + \\omega t$ indicates propagation in the negative $x$-direction.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217cfb",
+                      "incorrectFeedback": "Check which axis represents the string displacement $y$, and test how $x$ must change as $t$ increases to keep the phase $kx + \\omega t$ constant.",
+                      "options": [
+                        "moves horizontally along the string, while the wave travels in the positive horizontal direction",
+                        "oscillates horizontally back and forth, while the wave travels in the negative horizontal direction",
+                        "oscillates vertically up and down, while the wave travels to the left",
+                        "oscillates vertically up and down, while the wave travels in the positive horizontal direction"
+                      ],
+                      "points": 10.0,
+                      "question": "A wave on a long horizontal string is modeled by $y(x, t) = 0.05\\text{ m} \\sin(4.0\\text{ m}^{-1}x + 12\\text{ s}^{-1}t)$, where $+x$ points right and $+y$ points up. How does a painted dot on the string move as the wave passes?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "total power stays constant, while intensity decreases as area increases"
+                      ],
+                      "correctFeedback": "Without dissipative forces, the total power passing through any sphere around the source stays constant, so spreading that power over a larger surface area lowers the intensity.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217cfc",
+                      "incorrectFeedback": "Remember that intensity is power divided by surface area, and without friction no energy is lost as the wave expands.",
+                      "options": [
+                        "total power decreases with distance, while intensity decreases inversely with the distance squared",
+                        "total power decreases, while intensity remains the same",
+                        "total power increases with area, while intensity stays the same",
+                        "total power stays constant, while intensity decreases as area increases"
+                      ],
+                      "points": 10.0,
+                      "question": "A small speaker mounted on a pole emits spherical sound waves into open air without losing energy to friction. As a wave front expands outward to a larger radius, how do the total power carried by the wave and its intensity change?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "reflected inverted as a trough, and transmitted upright as a crest"
+                      ],
+                      "correctFeedback": "Moving from a low-density rope to a high-density rope causes the reflected pulse to invert $180^\\circ$ out of phase, while the transmitted pulse remains in phase.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217cfd",
+                      "incorrectFeedback": "Compare the knot to a boundary between a light medium and a heavy medium, and recall which wave flips upside down.",
+                      "options": [
+                        "reflected upright in phase as a crest, and transmitted upright as a crest",
+                        "reflected in phase, and transmitted inverted out of phase",
+                        "reflected inverted as a trough, and transmitted upright as a crest",
+                        "reflected inverted as a trough, and transmitted inverted as a trough"
+                      ],
+                      "points": 10.0,
+                      "question": "A light, thin rope is tied to a heavy, thick rope, and both are pulled tight under the same tension. A student sends an upward pulse along the thin rope toward the knot where the two ropes meet. What happens to the pulse at the knot?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "0.80 m/s"
+                      ],
+                      "correctFeedback": "The maximum transverse speed of a point on the string is the amplitude multiplied by the angular frequency, $(0.040\\text{ m})(20\\text{ s}^{-1}) = 0.80\\text{ m/s}$.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217cfe",
+                      "incorrectFeedback": "Find the vertical velocity by taking the time derivative of $y(x, t)$, and identify its maximum value.",
+                      "options": [
+                        "4.0 m/s",
+                        "0.20 m/s",
+                        "0.80 m/s",
+                        "0.13 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A transverse sinusoidal wave on a string is described by $y(x, t) = 0.040\\text{ m} \\sin(5.0\\text{ m}^{-1}x - 20\\text{ s}^{-1}t)$. What is the maximum vertical speed of a point on the string?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "100 m/s"
+                      ],
+                      "correctFeedback": "The linear mass density is $0.080\\text{ kg} / 4.0\\text{ m} = 0.020\\text{ kg/m}$, so the wave speed is $\\sqrt{200\\text{ N} / 0.020\\text{ kg/m}} = 100\\text{ m/s}$.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217cff",
+                      "incorrectFeedback": "First calculate the mass per unit length of the wire, then use the relationship between wave speed, tension, and linear density.",
+                      "options": [
+                        "25 m/s",
+                        "10,000 m/s",
+                        "50 m/s",
+                        "100 m/s"
+                      ],
+                      "points": 10.0,
+                      "question": "A 4.0-m-long wire with a total mass of 0.080 kg is stretched between two posts under a tension of 200 N. At what speed does a transverse pulse travel along this wire?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "360 Hz"
+                      ],
+                      "correctFeedback": "The fundamental frequency is $v / (2L) = 120\\text{ Hz}$, so the third harmonic ($n = 3$) has a frequency of $3(120\\text{ Hz}) = 360\\text{ Hz}$.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217d00",
+                      "incorrectFeedback": "Determine the wavelength of the fundamental mode for a string fixed at both ends, and remember that the third harmonic corresponds to $n = 3$.",
+                      "options": [
+                        "360 Hz",
+                        "720 Hz",
+                        "120 Hz",
+                        "240 Hz"
+                      ],
+                      "points": 10.0,
+                      "question": "A 1.50-m-long violin string is fixed at both ends, and waves travel along it at a speed of 360 m/s. What is the frequency of the third harmonic (second overtone) of this string?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "Point P has zero vertical speed and accelerates more"
+                      ],
+                      "correctFeedback": "Each point on the string oscillates in simple harmonic motion, so at the crest ($y = +A$) it momentarily stops moving vertically while experiencing maximum restoring acceleration.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217d01",
+                      "incorrectFeedback": "Think of each point on the string as a mass on a spring oscillating between $+A$ and $-A$, and compare its speed and acceleration at the turning point versus equilibrium.",
+                      "options": [
+                        "Point P moves faster vertically and accelerates less",
+                        "Point P stops moving vertically and stops accelerating",
+                        "Point P moves faster vertically and accelerates more",
+                        "Point P has zero vertical speed and accelerates more"
+                      ],
+                      "points": 10.0,
+                      "question": "A sinusoidal transverse wave travels to the right along a string. At a particular instant, Point P is at a wave crest ($y = +A$) and Point Q is passing through the equilibrium position ($y = 0$). How do the vertical velocity and vertical acceleration of the string at Point P compare with those at Point Q?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "18"
+                      ],
+                      "correctFeedback": "Tripling the amplitude multiplies the power by $3^2 = 9$, and quadrupling the tension doubles the wave speed, multiplying the power by an additional factor of $2$ for a total factor of $18$.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217d02",
+                      "incorrectFeedback": "Check how time-averaged power depends on amplitude and wave speed, and how wave speed depends on string tension.",
+                      "options": [
+                        "6",
+                        "36",
+                        "18",
+                        "9"
+                      ],
+                      "points": 10.0,
+                      "question": "A vibrating motor sends sinusoidal waves along a taut string at a constant frequency. If a student triples the wave amplitude and increases the string tension by a factor of four while keeping the frequency and string unchanged, by what factor does the time-averaged power transferred by the wave change?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "only the even-numbered harmonics form"
+                      ],
+                      "correctFeedback": "For a string fixed at both ends, only the even harmonics ($n = 2, 4, 6, \\dots$) have a node at the midpoint $x = L/2$, while all odd harmonics have an antinode there.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217d03",
+                      "incorrectFeedback": "Sketch the first four normal modes on a string fixed at both ends and see which ones stay motionless at the center.",
+                      "options": [
+                        "all harmonics above the fundamental form",
+                        "only the even-numbered harmonics form",
+                        "only the first two harmonics form",
+                        "only the odd-numbered harmonics can form"
+                      ],
+                      "points": 10.0,
+                      "question": "A guitar string of length $L$ fixed at both ends can vibrate in any of its normal modes. If a player lightly touches the exact midpoint of the string to force a node there and plucks the string again, which standing wave modes of the original string can still be produced?",
+                      "type": "MCQ"
+                    },
+                    {
+                      "correctAnswers": [
+                        "$2\\pi/3$ rad"
+                      ],
+                      "correctFeedback": "The resultant amplitude is $2A\\cos(\\phi/2)$, which equals $A$ when $\\cos(\\phi/2) = 1/2$, giving $\\phi/2 = \\pi/3$ rad and $\\phi = 2\\pi/3$ rad.",
+                      "explanation": null,
+                      "id": "6b240914696c963e42217d04",
+                      "incorrectFeedback": "Use the superposition formula for the resultant amplitude of two identical waves differing by a phase shift $\\phi$, and set it equal to $A$.",
+                      "options": [
+                        "$\\pi$ rad",
+                        "$2\\pi/3$ rad",
+                        "$\\pi/3$ rad",
+                        "$\\pi/2$ rad"
+                      ],
+                      "points": 10.0,
+                      "question": "Two identical sinusoidal waves, each with amplitude $A$, wavelength $\\lambda$, and frequency $f$, travel in the same direction along a string. What phase difference $\\phi$ between the two waves will produce a resultant wave whose amplitude is equal to $A$?",
+                      "type": "MCQ"
+                    }
+                  ],
+                  "settings": {
+                    "shuffleQuestions": false
+                  },
+                  "type": "quiz",
+                  "variant": "list"
+                }
+              ],
+              "order": 10,
+              "title": "Questions",
+              "type": "content"
+            },
+            {
+              "_id": "6b240914696c963e42217d0a",
+              "blocks": [
+                {
+                  "blockId": "6b240914696c963e42217d09",
+                  "isAiGenerated": false,
+                  "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+                  "type": "text"
+                }
+              ],
+              "order": 9999,
+              "title": "Submission",
+              "type": "submission"
+            }
+          ],
+          "settings": {
+            "showResults": false,
+            "shuffleQuestions": false
+          },
+          "sourceFiles": null,
+          "sourceMaterial": {
+            "files": [
+              {
+                "extension": ".pdf",
+                "filename": "module_12_waves.pdf",
+                "hasText": true,
+                "id": "6b2408d6696c963e42217cee",
+                "sizeBytes": 5858506
+              }
+            ],
+            "hasManualText": false,
+            "lessons": [],
+            "videos": []
+          },
+          "title": "Mechanical Waves: Properties, Energy, and Superposition",
+          "updatedAt": "2026-12-17T16:08:52.325672Z",
+          "updatedBy": "6a1d97043f8542f378dc1aef"
+        },
+        "skippedFiles": [],
+        "success": true,
+        "textFallbackUsed": false
+      }
+    },
+    {
+      "step": "read_summative",
+      "status_code": 200,
+      "seconds": 0.16601146099998232,
+      "reply": null
+    }
+  ],
+  "summative": {
+    "_id": "6b2408d7696c963e42217cf5",
+    "courseId": "6b0f0f49e1746ed477ada5fb",
+    "createdAt": "2026-12-17T16:08:52.325000Z",
+    "createdBy": "6a1d97043f8542f378dc1aef",
+    "gradingInstructionsMaxLength": 1000,
+    "ocrAvailable": true,
+    "orgId": "691098d38e566e49e3938bd6",
+    "params": {
+      "difficulty": "introductory",
+      "language": "en",
+      "learningObjectives": [
+        "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+        "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+        "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+      ],
+      "lessonIds": null,
+      "questionTypes": [
+        {
+          "bloomType": "comprehension",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "application",
+          "quantity": 3,
+          "type": "multiple_choice"
+        },
+        {
+          "bloomType": "analysis",
+          "quantity": 4,
+          "type": "multiple_choice"
+        }
+      ]
+    },
+    "properties": {
+      "aiModel": "gemini-4-hydrogen",
+      "inputTokens": 48367,
+      "outputTokens": 14205
+    },
+    "sections": [
+      {
+        "_id": "6b240914696c963e42217d07",
+        "blocks": [
+          {
+            "blockId": "6b240914696c963e42217d06",
+            "isAiGenerated": false,
+            "text": "This is a summative assessment designed to evaluate your understanding of the key concepts covered in this unit. Read each question carefully before responding. You may refer to your notes and course materials unless otherwise stated. Provide thorough, well-supported answers that demonstrate critical thinking and application of the material. There is no time limit, but aim to be concise and precise in your responses.",
+            "type": "text"
+          }
+        ],
+        "order": 0,
+        "title": "Instructions",
+        "type": "instructions"
+      },
+      {
+        "_id": "6b240914696c963e42217d08",
+        "blocks": [
+          {
+            "blockId": "6b240914696c963e42217d05",
+            "isAiGenerated": true,
+            "questions": [
+              {
+                "correctAnswers": [
+                  "oscillates vertically up and down, while the wave travels to the left"
+                ],
+                "correctFeedback": "Because $y$ is vertical displacement, the dot oscillates up and down, and the plus sign in $kx + \\omega t$ indicates propagation in the negative $x$-direction.",
+                "explanation": null,
+                "id": "6b240914696c963e42217cfb",
+                "incorrectFeedback": "Check which axis represents the string displacement $y$, and test how $x$ must change as $t$ increases to keep the phase $kx + \\omega t$ constant.",
+                "options": [
+                  "moves horizontally along the string, while the wave travels in the positive horizontal direction",
+                  "oscillates horizontally back and forth, while the wave travels in the negative horizontal direction",
+                  "oscillates vertically up and down, while the wave travels to the left",
+                  "oscillates vertically up and down, while the wave travels in the positive horizontal direction"
+                ],
+                "points": 10.0,
+                "question": "A wave on a long horizontal string is modeled by $y(x, t) = 0.05\\text{ m} \\sin(4.0\\text{ m}^{-1}x + 12\\text{ s}^{-1}t)$, where $+x$ points right and $+y$ points up. How does a painted dot on the string move as the wave passes?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "total power stays constant, while intensity decreases as area increases"
+                ],
+                "correctFeedback": "Without dissipative forces, the total power passing through any sphere around the source stays constant, so spreading that power over a larger surface area lowers the intensity.",
+                "explanation": null,
+                "id": "6b240914696c963e42217cfc",
+                "incorrectFeedback": "Remember that intensity is power divided by surface area, and without friction no energy is lost as the wave expands.",
+                "options": [
+                  "total power decreases with distance, while intensity decreases inversely with the distance squared",
+                  "total power decreases, while intensity remains the same",
+                  "total power increases with area, while intensity stays the same",
+                  "total power stays constant, while intensity decreases as area increases"
+                ],
+                "points": 10.0,
+                "question": "A small speaker mounted on a pole emits spherical sound waves into open air without losing energy to friction. As a wave front expands outward to a larger radius, how do the total power carried by the wave and its intensity change?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "reflected inverted as a trough, and transmitted upright as a crest"
+                ],
+                "correctFeedback": "Moving from a low-density rope to a high-density rope causes the reflected pulse to invert $180^\\circ$ out of phase, while the transmitted pulse remains in phase.",
+                "explanation": null,
+                "id": "6b240914696c963e42217cfd",
+                "incorrectFeedback": "Compare the knot to a boundary between a light medium and a heavy medium, and recall which wave flips upside down.",
+                "options": [
+                  "reflected upright in phase as a crest, and transmitted upright as a crest",
+                  "reflected in phase, and transmitted inverted out of phase",
+                  "reflected inverted as a trough, and transmitted upright as a crest",
+                  "reflected inverted as a trough, and transmitted inverted as a trough"
+                ],
+                "points": 10.0,
+                "question": "A light, thin rope is tied to a heavy, thick rope, and both are pulled tight under the same tension. A student sends an upward pulse along the thin rope toward the knot where the two ropes meet. What happens to the pulse at the knot?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "0.80 m/s"
+                ],
+                "correctFeedback": "The maximum transverse speed of a point on the string is the amplitude multiplied by the angular frequency, $(0.040\\text{ m})(20\\text{ s}^{-1}) = 0.80\\text{ m/s}$.",
+                "explanation": null,
+                "id": "6b240914696c963e42217cfe",
+                "incorrectFeedback": "Find the vertical velocity by taking the time derivative of $y(x, t)$, and identify its maximum value.",
+                "options": [
+                  "4.0 m/s",
+                  "0.20 m/s",
+                  "0.80 m/s",
+                  "0.13 m/s"
+                ],
+                "points": 10.0,
+                "question": "A transverse sinusoidal wave on a string is described by $y(x, t) = 0.040\\text{ m} \\sin(5.0\\text{ m}^{-1}x - 20\\text{ s}^{-1}t)$. What is the maximum vertical speed of a point on the string?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "100 m/s"
+                ],
+                "correctFeedback": "The linear mass density is $0.080\\text{ kg} / 4.0\\text{ m} = 0.020\\text{ kg/m}$, so the wave speed is $\\sqrt{200\\text{ N} / 0.020\\text{ kg/m}} = 100\\text{ m/s}$.",
+                "explanation": null,
+                "id": "6b240914696c963e42217cff",
+                "incorrectFeedback": "First calculate the mass per unit length of the wire, then use the relationship between wave speed, tension, and linear density.",
+                "options": [
+                  "25 m/s",
+                  "10,000 m/s",
+                  "50 m/s",
+                  "100 m/s"
+                ],
+                "points": 10.0,
+                "question": "A 4.0-m-long wire with a total mass of 0.080 kg is stretched between two posts under a tension of 200 N. At what speed does a transverse pulse travel along this wire?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "360 Hz"
+                ],
+                "correctFeedback": "The fundamental frequency is $v / (2L) = 120\\text{ Hz}$, so the third harmonic ($n = 3$) has a frequency of $3(120\\text{ Hz}) = 360\\text{ Hz}$.",
+                "explanation": null,
+                "id": "6b240914696c963e42217d00",
+                "incorrectFeedback": "Determine the wavelength of the fundamental mode for a string fixed at both ends, and remember that the third harmonic corresponds to $n = 3$.",
+                "options": [
+                  "360 Hz",
+                  "720 Hz",
+                  "120 Hz",
+                  "240 Hz"
+                ],
+                "points": 10.0,
+                "question": "A 1.50-m-long violin string is fixed at both ends, and waves travel along it at a speed of 360 m/s. What is the frequency of the third harmonic (second overtone) of this string?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "Point P has zero vertical speed and accelerates more"
+                ],
+                "correctFeedback": "Each point on the string oscillates in simple harmonic motion, so at the crest ($y = +A$) it momentarily stops moving vertically while experiencing maximum restoring acceleration.",
+                "explanation": null,
+                "id": "6b240914696c963e42217d01",
+                "incorrectFeedback": "Think of each point on the string as a mass on a spring oscillating between $+A$ and $-A$, and compare its speed and acceleration at the turning point versus equilibrium.",
+                "options": [
+                  "Point P moves faster vertically and accelerates less",
+                  "Point P stops moving vertically and stops accelerating",
+                  "Point P moves faster vertically and accelerates more",
+                  "Point P has zero vertical speed and accelerates more"
+                ],
+                "points": 10.0,
+                "question": "A sinusoidal transverse wave travels to the right along a string. At a particular instant, Point P is at a wave crest ($y = +A$) and Point Q is passing through the equilibrium position ($y = 0$). How do the vertical velocity and vertical acceleration of the string at Point P compare with those at Point Q?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "18"
+                ],
+                "correctFeedback": "Tripling the amplitude multiplies the power by $3^2 = 9$, and quadrupling the tension doubles the wave speed, multiplying the power by an additional factor of $2$ for a total factor of $18$.",
+                "explanation": null,
+                "id": "6b240914696c963e42217d02",
+                "incorrectFeedback": "Check how time-averaged power depends on amplitude and wave speed, and how wave speed depends on string tension.",
+                "options": [
+                  "6",
+                  "36",
+                  "18",
+                  "9"
+                ],
+                "points": 10.0,
+                "question": "A vibrating motor sends sinusoidal waves along a taut string at a constant frequency. If a student triples the wave amplitude and increases the string tension by a factor of four while keeping the frequency and string unchanged, by what factor does the time-averaged power transferred by the wave change?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "only the even-numbered harmonics form"
+                ],
+                "correctFeedback": "For a string fixed at both ends, only the even harmonics ($n = 2, 4, 6, \\dots$) have a node at the midpoint $x = L/2$, while all odd harmonics have an antinode there.",
+                "explanation": null,
+                "id": "6b240914696c963e42217d03",
+                "incorrectFeedback": "Sketch the first four normal modes on a string fixed at both ends and see which ones stay motionless at the center.",
+                "options": [
+                  "all harmonics above the fundamental form",
+                  "only the even-numbered harmonics form",
+                  "only the first two harmonics form",
+                  "only the odd-numbered harmonics can form"
+                ],
+                "points": 10.0,
+                "question": "A guitar string of length $L$ fixed at both ends can vibrate in any of its normal modes. If a player lightly touches the exact midpoint of the string to force a node there and plucks the string again, which standing wave modes of the original string can still be produced?",
+                "type": "MCQ"
+              },
+              {
+                "correctAnswers": [
+                  "$2\\pi/3$ rad"
+                ],
+                "correctFeedback": "The resultant amplitude is $2A\\cos(\\phi/2)$, which equals $A$ when $\\cos(\\phi/2) = 1/2$, giving $\\phi/2 = \\pi/3$ rad and $\\phi = 2\\pi/3$ rad.",
+                "explanation": null,
+                "id": "6b240914696c963e42217d04",
+                "incorrectFeedback": "Use the superposition formula for the resultant amplitude of two identical waves differing by a phase shift $\\phi$, and set it equal to $A$.",
+                "options": [
+                  "$\\pi$ rad",
+                  "$2\\pi/3$ rad",
+                  "$\\pi/3$ rad",
+                  "$\\pi/2$ rad"
+                ],
+                "points": 10.0,
+                "question": "Two identical sinusoidal waves, each with amplitude $A$, wavelength $\\lambda$, and frequency $f$, travel in the same direction along a string. What phase difference $\\phi$ between the two waves will produce a resultant wave whose amplitude is equal to $A$?",
+                "type": "MCQ"
+              }
+            ],
+            "settings": {
+              "shuffleQuestions": false
+            },
+            "type": "quiz",
+            "variant": "list"
+          }
+        ],
+        "order": 10,
+        "title": "Questions",
+        "type": "content"
+      },
+      {
+        "_id": "6b240914696c963e42217d0a",
+        "blocks": [
+          {
+            "blockId": "6b240914696c963e42217d09",
+            "isAiGenerated": false,
+            "text": "Thank You for Completing the Assessment!\n\nYour responses have been submitted successfully. You can view your results once they are available.",
+            "type": "text"
+          }
+        ],
+        "order": 9999,
+        "title": "Submission",
+        "type": "submission"
+      }
+    ],
+    "settings": {
+      "showResults": false,
+      "shuffleQuestions": false
+    },
+    "sourceFiles": null,
+    "sourceMaterial": {
+      "files": [
+        {
+          "extension": ".pdf",
+          "filename": "module_12_waves.pdf",
+          "hasText": true,
+          "id": "6b2408d6696c963e42217cee",
+          "sizeBytes": 5858506
+        }
+      ],
+      "hasManualText": false,
+      "lessons": [],
+      "videos": []
+    },
+    "submissionCount": 0,
+    "title": "Mechanical Waves: Properties, Energy, and Superposition",
+    "updatedAt": "2026-12-17T16:08:52.325000Z",
+    "updatedBy": "6a1d97043f8542f378dc1aef"
+  }
+}
