@@ -177,6 +177,8 @@ R5_STORED_QUESTION_TYPES: Final[dict[str, str]] = {
 # The try cycle (RELAY.md, "Same cycle for every try"): one lesson per test case first, then more for the top versions.
 CYCLE_CASES: Final[tuple[str, ...]] = ("ap50a-m9-circular", "ap50a-m12-waves", "dbd-week1")
 CYCLE_REFERENCE_ENTRY: Final[str] = "dev-current"
+# The test cases an "Assessment try:" run makes summatives for: the physics modules 9 and 12.
+ASSESSMENT_CASES: Final[tuple[str, ...]] = ("ap50a-m9-circular", "ap50a-m12-waves")
 CYCLE_TOP: Final[int] = 3
 CYCLE_FIRST_RUNS: Final[int] = 1
 CYCLE_FULL_RUNS: Final[int] = 3

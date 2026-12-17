@@ -108,7 +108,7 @@ jobs:
           fi
           gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY"
 
-  # The same request check, but makes 2 summatives per cycle test case on the preview.
+  # The same request check, but makes 2 summatives per assessment test case on the preview.
   assessment-try:
     if: github.event_name == 'issues' && startsWith(github.event.issue.title, 'Assessment try:')
     runs-on: ubuntu-latest
@@ -148,14 +148,14 @@ jobs:
           COMMIT: ${{ steps.request.outputs.commit }}
         run: >
           gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY"
-          --body "Started: making 2 summatives per cycle test case on the preview at ${COMMIT:0:7}. Log: $RUN_URL"
+          --body "Started: making 2 summatives per assessment test case on the preview at ${COMMIT:0:7}. Log: $RUN_URL"
 
       - name: Make the summatives
         env:
           TARGET: ${{ steps.request.outputs.target }}
         run: |
           set +e
-          CASES=$(python -c "from runner.constants import CYCLE_CASES; print(' '.join(f'--case test-set/{c}' for c in CYCLE_CASES))")
+          CASES=$(python -c "from runner.constants import ASSESSMENT_CASES; print(' '.join(f'--case test-set/{c}' for c in ASSESSMENT_CASES))")
           python -m runner.assessment_runner --target "$TARGET" --out outputs --run-name try-1 $CASES
           python -m runner.assessment_runner --target "$TARGET" --out outputs --run-name try-2 $CASES
           if ls outputs/try-*/*/result.json > /dev/null 2>&1; then
