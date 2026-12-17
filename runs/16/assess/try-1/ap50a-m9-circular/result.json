@@ -1,0 +1,58 @@
+{
+  "case_id": "ap50a-m9-circular",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:03:39.183954+00:00",
+  "finished": false,
+  "failed_step": "generate",
+  "error": "The generate step answered with status 400: {'error': 'This page is out of date. Please refresh and try again.', 'errorCode': 'WIZARD_CLIENT_OUT_OF_DATE', 'message': 'This page is out of date. Please refresh and try again.', 'success': False, 'traceId': '9170a3bc4cc84b2583856eccc36ec9c8'}",
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": null,
+  "summative_url": null,
+  "objectives": [
+    "Relate linear and rotational kinematic variables, including rotational position, velocity, tangential acceleration, and centripetal acceleration.",
+    "Analyze the forces acting on objects undergoing circular motion using free-body diagrams to determine centripetal acceleration and net inward force.",
+    "Apply the principle of conservation of angular momentum to solve rotational motion and collision problems in isolated systems.",
+    "Calculate the rotational inertia of discrete particle systems and continuous uniform objects using integration and the parallel-axis theorem."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 11.089958144000008,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "Chapter 11.pdf",
+              "sizeBytes": 2931229
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b2407e7696c963e42217c9d",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 400,
+      "seconds": 0.15778439499999308,
+      "reply": {
+        "error": "This page is out of date. Please refresh and try again.",
+        "errorCode": "WIZARD_CLIENT_OUT_OF_DATE",
+        "message": "This page is out of date. Please refresh and try again.",
+        "success": false,
+        "traceId": "9170a3bc4cc84b2583856eccc36ec9c8"
+      }
+    }
+  ],
+  "summative": null
+}

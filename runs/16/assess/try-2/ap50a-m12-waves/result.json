@@ -1,0 +1,57 @@
+{
+  "case_id": "ap50a-m12-waves",
+  "target": "pr-2368",
+  "base_url": "https://collageai-dev-pr-2368.onrender.com",
+  "started_at": "2026-12-17T16:04:12.991946+00:00",
+  "finished": false,
+  "failed_step": "generate",
+  "error": "The generate step answered with status 400: {'error': 'This page is out of date. Please refresh and try again.', 'errorCode': 'WIZARD_CLIENT_OUT_OF_DATE', 'message': 'This page is out of date. Please refresh and try again.', 'success': False, 'traceId': 'eea9920568194512acd6028210ef086b'}",
+  "course_id": "6b0f0f49e1746ed477ada5fb",
+  "summative_id": null,
+  "summative_url": null,
+  "objectives": [
+    "Analyze the kinematic properties and mathematical representations of traveling sinusoidal waves, including calculating wavelength, frequency, phase, and the transverse velocity and acceleration of the medium.",
+    "Calculate the speed, energy transport, and time-averaged power of mechanical waves on strings and through fluids as functions of medium properties such as tension, linear mass density, and bulk modulus.",
+    "Apply the principle of superposition to predict wave interference patterns, boundary reflection behaviors, and the resonant frequencies and normal modes of standing waves."
+  ],
+  "questions_asked": 10,
+  "steps": [
+    {
+      "step": "upload",
+      "status_code": 201,
+      "seconds": 9.911695621999996,
+      "reply": {
+        "data": {
+          "files": [
+            {
+              "extension": ".pdf",
+              "filename": "module_12_waves.pdf",
+              "sizeBytes": 5858506
+            }
+          ],
+          "hasTextLayer": true,
+          "lessons": [],
+          "multimodal": true,
+          "skippedVideos": [],
+          "uploadSessionId": "6b240806696c963e42217cb0",
+          "videos": []
+        },
+        "message": "Materials added.",
+        "success": true
+      }
+    },
+    {
+      "step": "generate",
+      "status_code": 400,
+      "seconds": 0.12697552999998152,
+      "reply": {
+        "error": "This page is out of date. Please refresh and try again.",
+        "errorCode": "WIZARD_CLIENT_OUT_OF_DATE",
+        "message": "This page is out of date. Please refresh and try again.",
+        "success": false,
+        "traceId": "eea9920568194512acd6028210ef086b"
+      }
+    }
+  ],
+  "summative": null
+}
